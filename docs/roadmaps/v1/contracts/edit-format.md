@@ -1,6 +1,6 @@
 ---
 name: edit-format
-version: 1
+version: 2
 status: frozen
 audience: internal
 defined_by: scaffold
@@ -40,6 +40,9 @@ How one amending law's changes to the text are stored. Written by `corpus-base`,
 - `repeal` keeps the article in the list with `text: null` in later versions, so its history stays.
 - An amending law that changes only words inside an article (rare) is stored as `replace` with the whole resulting text. `log.md` records the words changed.
 - Text is UTF-8, NFC, paragraphs joined by `\n`.
+- A table inside an article is one line per row, cells joined by ` | `. The header row comes first.
+- The Preliminary Article has id `"0"`. No other article uses `0`.
+- A correction may carry `"field": "heading"` when it fixes the heading. The default is `text`. A corrections file may carry a top-level `source` naming the page it corrects.
 
 ## Contract tests
 
@@ -48,3 +51,4 @@ How one amending law's changes to the text are stored. Written by `corpus-base`,
 ## Changes
 
 - v1: initial.
+- v2: table rows, id `0` for the Preliminary Article, `field` and `source` in corrections. Found while parsing the 1930 text.
