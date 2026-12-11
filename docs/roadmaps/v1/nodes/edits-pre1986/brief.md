@@ -1,7 +1,7 @@
 ---
 id: edits-pre1986
 title: Extract edits, laws effective before 1986-02-25 (Acts, CAs, RAs, PDs, BPs)
-status: active
+status: done
 priority: must
 type: feature
 milestone: v1

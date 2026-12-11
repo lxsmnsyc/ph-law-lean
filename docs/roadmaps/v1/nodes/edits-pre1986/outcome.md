@@ -133,3 +133,7 @@
 
 - Estimated M, actual M.
 - Risk estimated medium, measured medium. The pre-1986 sources are OCR copies with transcription errors, and 10 laws needed splices into the text in force.
+
+## Landed
+
+- On `main`, 2026-12-11. Review clean. Open for `replay`: PD 970 gives Arts. 138 and 142 two penalties for overlapping acts, and lowers Art. 138 from reclusion temporal minimum to prision mayor.
