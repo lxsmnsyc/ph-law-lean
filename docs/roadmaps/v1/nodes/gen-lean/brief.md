@@ -1,7 +1,7 @@
 ---
 id: gen-lean
 title: Generate the history as Lean and prove the replay
-status: active
+status: done
 priority: must
 type: feature
 milestone: v1

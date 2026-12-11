@@ -70,3 +70,9 @@ So `replay_ok` and `listed_ok` cost about 3.6 s, and `history_ok` about 15 s. An
 
 - Estimated M, actual M.
 - Risk estimated medium, measured low. The full 77-version proof fit in 15 s, so the fallback to the latest version only was not needed.
+
+## Landed
+
+- On `main`, 2026-12-11. Review clean. After landing, `history_ok` and `listed_ok` were added to the audit next to `replay_ok`.
+- An article no edit touches has one literal that is both start and expected state, so no theorem checks its text; only `tests/test_roundtrip.py` does.
+- `listed_ok` proves one direction: every listed article is touched. It does not prove that every edit is listed (0 unlisted edits in the data today).
