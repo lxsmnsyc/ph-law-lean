@@ -182,7 +182,7 @@
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "Art. 201 (2)(b) says the shows 'which are prescribed by virtue hereof', where 'proscribed' is meant. The reading is that the list that follows names what the article forbids, so 'prescribed' (ordered) is a slip for 'proscribed' (forbidden). The words come from PD 969 (1976-07-24).",
+      "statement": "Art. 201 (2)(b) says 'which are prescribed by virtue hereof', where 'proscribed' is meant. The reading is that the list that follows names what the article forbids, so 'prescribed' (ordered) is a slip for 'proscribed' (forbidden). The words come from PD 969 (1976-07-24).",
       "articles": [
         "rpc.art201"
       ],
@@ -277,7 +277,7 @@
       ],
       "names": [
         "PhLaw.Findings.ReadingBook2a.or_semicolon_123",
-        "PhLaw.Findings.ReadingBook2a.semicolon_or_123_1990"
+        "PhLaw.Findings.ReadingBook2a.semicolon_or_123_1993"
       ],
       "file": "PhLaw/Findings/ReadingBook2a.lean",
       "quotes": [
@@ -329,7 +329,7 @@
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "Art. 245 (1) starts 'Upon any public officer' under the lead-in 'shall be imposed:', and (2) starts 'Any warden' with no 'Upon'. The reading is that (2) lacks the word 'Upon'. It is in the 1932 original text.",
+      "statement": "Art. 245 (1) starts 'Upon any public officer', and (2) starts 'Any warden' with no 'Upon'. The reading is that (2) lacks the word 'Upon'. It is in the 1932 original text.",
       "articles": [
         "rpc.art245"
       ],
@@ -419,7 +419,9 @@
         "PhLaw.Findings.ReadingBook2a.perpetual_226",
         "PhLaw.Findings.ReadingBook2a.perpetual_special_226_2015",
         "PhLaw.Findings.ReadingBook2a.perpetual_special_214",
-        "PhLaw.Findings.ReadingBook2a.art25_no_perpetual_disqualification"
+        "PhLaw.Findings.ReadingBook2a.art25_no_perpetual_disqualification",
+        "PhLaw.Findings.ReadingBook2a.absolute_25",
+        "PhLaw.Findings.ReadingBook2a.temporary_special_25"
       ],
       "file": "PhLaw/Findings/ReadingBook2a.lean",
       "quotes": [
@@ -437,6 +439,16 @@
           "article": "rpc.art214",
           "at": "2026-01-01",
           "text": "temporary special disqualification in its maximum period to perpetual special disqualification shall be imposed"
+        },
+        {
+          "article": "rpc.art25",
+          "at": "2026-01-01",
+          "text": "Perpetual or temporary absolute disqualification"
+        },
+        {
+          "article": "rpc.art25",
+          "at": "2026-01-01",
+          "text": "Perpetual or temporary special disqualification"
         }
       ]
     },

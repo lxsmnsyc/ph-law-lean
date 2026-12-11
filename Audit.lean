@@ -154,7 +154,7 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Findings.ReadingBook2a.coup_136
 #print axioms PhLaw.Findings.ReadingBook2a.coup_136_2015
 #print axioms PhLaw.Findings.ReadingBook2a.or_semicolon_123
-#print axioms PhLaw.Findings.ReadingBook2a.semicolon_or_123_1990
+#print axioms PhLaw.Findings.ReadingBook2a.semicolon_or_123_1993
 #print axioms PhLaw.Findings.ReadingBook2a.double_verb_217
 #print axioms PhLaw.Findings.ReadingBook2a.double_verb_217_2015
 #print axioms PhLaw.Findings.ReadingBook2a.art245_upon_1
@@ -169,6 +169,7 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Findings.ReadingBook2a.perpetual_special_226_2015
 #print axioms PhLaw.Findings.ReadingBook2a.perpetual_special_214
 #print axioms PhLaw.Findings.ReadingBook2a.art25_no_perpetual_disqualification
+#print axioms PhLaw.Findings.ReadingBook2a.absolute_25
 #print axioms PhLaw.Findings.ReadingBook2a.habitual_criminal_160
 #print axioms PhLaw.Findings.ReadingBook2a.rule5_160
 #print axioms PhLaw.Findings.ReadingBook2a.rule5_62

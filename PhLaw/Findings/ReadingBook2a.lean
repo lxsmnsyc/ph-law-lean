@@ -75,7 +75,7 @@ cite coup_136_2015 : rpc.art136 at 2015-08-08 says "The conspiracy and proposal 
 /-! ## "or;" (Art. 123) -/
 
 cite or_semicolon_123 : rpc.art123 at 2026-01-01 says "Whenever the pirates have abandoned their victims without means of saving themselves or;"
-cite semicolon_or_123_1990 : rpc.art123 at 1993-12-30 says "Whenever the pirates have abandoned their victims without means of saving themselves; or"
+cite semicolon_or_123_1993 : rpc.art123 at 1993-12-30 says "Whenever the pirates have abandoned their victims without means of saving themselves; or"
 
 /-! ## Two verbs (Art. 217) -/
 
@@ -90,6 +90,7 @@ cite art245_any_warden_2 : rpc.art245 at 2026-01-01 says "2. Any warden or other
 /-! ## "special temporary disqualification" (Arts. 76, 210, 237) -/
 
 cite temporary_special_25 : rpc.art25 at 2026-01-01 says "Perpetual or temporary special disqualification"
+cite absolute_25 : rpc.art25 at 2026-01-01 says "Perpetual or temporary absolute disqualification"
 cite temporary_special_205 : rpc.art205 at 2026-01-01 says "shall be punished by arresto mayor and temporary special disqualification"
 cite special_temporary_76 : rpc.art76 at 2026-01-01 says "Prision mayor, absolute disqualification and special temporary disqualification"
 cite special_temporary_210 : rpc.art210 at 2026-01-01 says "the culprit shall suffer the penalty of special temporary disqualification"
