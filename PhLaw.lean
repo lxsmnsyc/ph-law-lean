@@ -25,6 +25,7 @@ import PhLaw.Const.Part21Art18
 import PhLaw.Const.Part22Ordinance
 import PhLaw.Findings.History
 import PhLaw.Findings.ReadingBook1
+import PhLaw.Findings.ReadingBook2a
 import PhLaw.Findings.ReadingBook2b
 import PhLaw.Isl
 import PhLaw.Kernel
