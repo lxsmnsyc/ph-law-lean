@@ -1,0 +1,28 @@
+{
+  "law": "ca264",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "143",
+      "heading": "Acts tending to prevent the meeting of the Assembly and similar bodies.",
+      "text": "The penalty of prision correcional or a fine ranging from 200 to 2,000 pesos, or both, shall be imposed upon any person who by force or fraud prevents the meeting of the National Assembly or of any of its committees or subcommittees, constitutional commissions or committees or divisions thereof, or of any provincial board or city or municipal council or board."
+    },
+    {
+      "op": "replace",
+      "article": "144",
+      "text": "The penalty of arresto mayor or a fine ranging from 200 to 1,000 pesos shall be imposed upon any person who disturbs the meetings of the National Assembly or of any of its committees or subcommittees, constitutional commissions or committees or divisions thereof, or of any provincial board or city or municipal council or board, or in the presence of any such bodies should behave in such manner as to interrupt its proceedings or to impair the respect due to it."
+    },
+    {
+      "op": "replace",
+      "article": "145",
+      "text": "The penalty of prision mayor shall be imposed upon any person who shall use force, intimidation, threats, or fraud to prevent any member of the National Assembly from attending the meetings of the Assembly or of any of its committees or subcommittees, constitutional commissions or committees or divisions thereof, from expressing his opinions or casting his vote; and the penalty of prision correctional shall be imposed upon any public officer or employee who shall, while the Assembly is in regular or special session, arrest or search any member thereof, except in case such member has committed a crime punishable under this Code by a penalty higher than prision mayor."
+    }
+  ],
+  "corrections": [
+    {
+      "article": "143",
+      "from": "the meeting of the prevent meeting of Assembly and Assembly and similar bodies",
+      "to": "the meeting of the Assembly and similar bodies"
+    }
+  ]
+}

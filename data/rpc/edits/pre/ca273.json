@@ -1,0 +1,22 @@
+{
+  "law": "ca273",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "310",
+      "text": "The crime of theft shall be punished by the penalties next higher in degree than those respectively specified in the next preceding article, if committed by a domestic servant, or with grave abuse of confidence, or if the property stolen consists of coconuts or fish taken from a fishpond or fishery. The maximum period of the penalty prescribed in this article shall be imposed if the property stolen is large cattle."
+    }
+  ],
+  "corrections": [
+    {
+      "article": "310",
+      "from": "next preceding, article",
+      "to": "next preceding article"
+    },
+    {
+      "article": "310",
+      "from": "domestice servant",
+      "to": "domestic servant"
+    }
+  ]
+}

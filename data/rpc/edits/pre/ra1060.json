@@ -1,0 +1,17 @@
+{
+  "law": "ra1060",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "217",
+      "text": "Any public officer who, by reason of the duties of his office, is accountable for public funds or property, shall appropriate the same, or shall take or misappropriate shall consent, or through abandonment or negligence, shall permit any other person to take such public funds or property, wholly or partially, or shall otherwise be guilty of the misappropriation or malversation of such funds or property, shall suffer:\n1. The penalty of prision correccional in its medium and maximum periods, if the amount involved in the misappropriation or malversation does not exceed two hundred pesos.\n2. The penalty of prision mayor in its minimum and medium periods, if the amount involved is more than two hundred pesos but does not exceed six thousand pesos.\n3. The penalty of prision mayor in its maximum period to reclusion temporal in its minimum period, if the amount involved is more than six thousand pesos but is less than twelve thousand pesos.\n4. The penalty of reclusion temporal in its medium and maximum periods, if the amount involved is more than twelve thousand pesos but is less than twenty-two thousand pesos. If the amount exceeds the latter, the penalty shall be reclusion temporal in its maximum period to reclusion perpetua.\nIn all cases, persons guilty of malversation shall also suffer the penalty of perpetual special disqualification and a fine equal to the amount of the funds malversed or equal to the total value of the property embezzled.\nThe failure of a public officer to have duly forthcoming any public funds or property with which he is chargeable, upon demand by any duly authorized officer, shall be prima facie evidence that he has put such missing funds or property to personal uses."
+    }
+  ],
+  "corrections": [
+    {
+      "article": "217",
+      "from": "personal uses.\"<<",
+      "to": "personal uses.\""
+    }
+  ]
+}

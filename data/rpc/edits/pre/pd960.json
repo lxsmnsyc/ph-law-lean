@@ -1,0 +1,18 @@
+{
+  "law": "pd960",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "201",
+      "heading": "Immoral doctrines, obscene publications and exhibitions, and indecent shows.",
+      "text": "The penalty of prision mayor or a fine ranging from six thousand to twelve thousand pesos, or both such imprisonment and fine, shall be imposed upon:\n1. Those who shall publicly expound or proclaim doctrines openly contrary to public morals;\n2. The authors of obscene literature, published with their knowledge in any form, the editors publishing such literature, and the owners/operators of the book store or other establishments selling the same;\n3. Those who in theaters, fairs cinematographs or any other place, shall exhibit indecent or immoral plays, scenes, acts or shows, including the following:\n(a) Films which tend to incite subversion, insurrection or rebellion against the State;\n(b) Films which tend to undermine the faith and confidence of the people in their Government and/or duly constituted authorities;\n(c) Films which glorify criminals or condone crimes;\n(d) Films which serve no other purpose but to satisfy the market for violence, lust or pornography;\n(e) Films which offend any race or religion;\n(f) Films which tend to abet traffic in the use of prohibited drugs;\n(g) Films contrary to law, public order, morals, good customs, established policies, lawful orders, decrees, edicts, and any or all films which in the judgment of the Board of Censors for Motion Pictures or other agency established by the Government to oversee such motion pictures are objectionable on some other legal or moral grounds.\n4. Those who shall sell, give away or exhibit prints, engravings, sculptures or literature which are offensive to morals."
+    }
+  ],
+  "corrections": [
+    {
+      "article": "201",
+      "from": "give away of exhibit",
+      "to": "give away or exhibit"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "law": "ca417",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "302",
+      "text": "Any robbery committed in an uninhabited place or in a building other than those mentioned in the first paragraph of article 299, if the value of the property taken exceeds 250 pesos, shall be punished by prision correccional in its medium and maximum periods provided that any of the following circumstances is present:\n1. If the entrance has been effected through any opening not intended for entrance or egress.\n2. If any wall, roof, floor or outside door or window has been broken.\n3. If the entrance has been effected through the use of false keys, picklocks or other similar tools.\n4. If any door, wardrobe, chest, or any sealed or closed furniture or receptacle has been broken.\n5. If any closed or sealed receptacle, as mentioned in preceding paragraph, has been removed, even if the same be broken open elsewhere.\nWhen the value of the property taken does not exceed 250 pesos, the penalty next lower in degree shall be imposed.\nIn the cases specified in articles 294, 295, 297, 299, 300, and 302 of this Code, when the property taken is mail matter or large cattle, the offender shall suffer the penalties next higher in degree than those provided in said articles."
+    },
+    {
+      "op": "replace",
+      "article": "310",
+      "text": "The crime of theft shall be punished by the penalties next higher in degree than those respectively specified in the next preceding article, if committed by a domestic servant, or with grave abuse of confidence, or if the property stolen consists of coconuts or fish taken from a fishpond or fishery. The maximum period the penalty prescribed in this article shall be imposed if the property stolen is mail matter or large cattle."
+    }
+  ],
+  "corrections": [
+    {
+      "article": "302",
+      "from": "\"'Art. 302",
+      "to": "\"Art. 302"
+    },
+    {
+      "article": "302",
+      "from": "entrance or:egress",
+      "to": "entrance or egress"
+    },
+    {
+      "article": "302",
+      "from": "any wall,roof",
+      "to": "any wall, roof"
+    },
+    {
+      "article": "302",
+      "from": "If the:entrance",
+      "to": "If the entrance"
+    },
+    {
+      "article": "302",
+      "from": "next higher i in degree",
+      "to": "next higher in degree"
+    },
+    {
+      "article": "310",
+      "from": "theft shall.be punished",
+      "to": "theft shall be punished"
+    }
+  ]
+}

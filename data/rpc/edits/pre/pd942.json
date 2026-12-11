@@ -1,0 +1,60 @@
+{
+  "law": "pd942",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "135",
+      "heading": "Penalties for rebellion or insurrection.",
+      "text": "Any person who promotes, maintains, or heads a rebellion or insurrection, or who, while holding any public office or employment takes part therein, engaging in war against forces of the Government, destroying property or committing serious violence, exacting contributions or diverting public funds from the lawful purpose for which they have been appropriated, shall suffer the penalty of reclusion temporal in its medium period and a fine not to exceed 20,000 pesos.\nAny person merely participating or executing the commands of others in a rebellion shall suffer the penalty of reclusion temporal in its minimum period.\nWhen the rebellion or insurrection shall be under the command of unknown leaders, any person who in fact directed the others, spoke for them, signed receipts and other documents issued in their name, or performed similar acts, on behalf of the rebels shall be deemed the leader of such rebellion."
+    },
+    {
+      "op": "replace",
+      "article": "136",
+      "text": "The conspiracy and proposal to commit rebellion or insurrection shall be punished, respectively, by prision mayor in its maximum period and a fine which shall not exceed 5,000 pesos, and by prision mayor in its medium period and a fine not exceeding 2,000 pesos."
+    },
+    {
+      "op": "replace",
+      "article": "137",
+      "text": "The penalty of prision mayor in its minimum period shall be imposed upon public officers or employees who have failed to resist a rebellion by all means in their power, or shall continue to discharge the duties of their offices under the control of the rebels or shall accept appointment to office under them."
+    },
+    {
+      "op": "replace",
+      "article": "138",
+      "text": "The penalty of reclusion temporal in its minimum period shall be imposed upon any person who, without taking arms or being in open hostility against the Government, shall incite others to the execution of any of the acts specified in article 134 of this Code, by means of speeches, proclamations, writings, emblems, banners or other representations tending to the same end."
+    },
+    {
+      "op": "replace",
+      "article": "140",
+      "text": "The leader of a sedition shall suffer the penalty of reclusion temporal in its minimum period and a fine not exceeding 10,000 pesos.\nOther persons participating therein shall suffer the penalty of prision mayor in its maximum period and fine not exceeding 5,000 pesos."
+    },
+    {
+      "op": "replace",
+      "article": "141",
+      "text": "Persons conspiring to commit the crime of sedition shall be punished by prision mayor in its medium period and a fine not exceeding 2,000 pesos."
+    },
+    {
+      "op": "replace",
+      "article": "142",
+      "text": "The penalty of prision mayor in its maximum period and a fine not exceeding 2,000 pesos shall be imposed upon any person who, without taking any direct part in the crime of sedition, should incite others to the accomplishment of any of the acts which constitute sedition, by means of speeches, proclamations, writings, emblems, cartoon, banners, or other representations tending to the same end, or upon any person or persons who shall utter seditious words or speeches, write, publish or circulate scurrilous libels against the Government of the Philippines, or any of the duly constituted authorities thereof, or which tend to disturb or obstruct any lawful officer in executing the functions of his office, or which tend to instigate others to cabal and meet together for unlawful purposes, or which suggest or incite rebellious conspiracies or riots, or which lead or tend to stir up the people against the lawful authorities or to disturb the peace of the community, the safety and order of the Government, or who shall knowingly conceal such evil practices."
+    },
+    {
+      "op": "insert",
+      "article": "142-A",
+      "after": "142",
+      "heading": "Cases where other offenses are committed.",
+      "text": "When by reason or on the occasion of any of the crimes penalized in this Chapter, acts which constitute offenses upon which graver penalties are imposed by law are committed, the penalty for the most serious offense in its maximum period shall be imposed upon the offender."
+    }
+  ],
+  "corrections": [
+    {
+      "article": "137",
+      "from": "Disloyalty of public officer or employees",
+      "to": "Disloyalty of public officers or employees"
+    },
+    {
+      "article": "142",
+      "from": "which lead to tend to stir",
+      "to": "which lead or tend to stir"
+    }
+  ]
+}

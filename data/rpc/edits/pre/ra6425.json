@@ -1,0 +1,25 @@
+{
+  "law": "ra6425",
+  "edits": [
+    {
+      "op": "repeal",
+      "article": "190"
+    },
+    {
+      "op": "repeal",
+      "article": "191"
+    },
+    {
+      "op": "repeal",
+      "article": "192"
+    },
+    {
+      "op": "repeal",
+      "article": "193"
+    },
+    {
+      "op": "repeal",
+      "article": "194"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "law": "act4000",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "48",
+      "text": "When a single act constitutes two or more grave or less grave felonies, or when an offense is a necessary means for committing the other, the penalty for the most serious crime shall be imposed, the same to be applied in its maximum period."
+    }
+  ]
+}

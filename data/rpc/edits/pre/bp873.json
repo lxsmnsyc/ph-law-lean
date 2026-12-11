@@ -1,0 +1,18 @@
+{
+  "law": "bp873",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "152",
+      "heading": "Persons in authority and agents of persons in authority - Who shall be deemed as such.",
+      "text": "In applying the provisions of the preceding and other articles of this Code, any person directly vested with jurisdiction, whether as an individual or as a member of some court or governmental corporation, board or commission, shall be deemed a person in authority. A barrio captain and a barangay chairman shall also be deemed a person in authority.\nAny person who, by direct provision of law or by election or by appointment by competent authority, is charged with the maintenance of public order and the protection and security of life and property, such as barrio councilman, barrio policeman and barangay leader, and any person who comes to the aid of persons in authority, shall be deemed an agent of a person in authority.\nIn applying the provisions of Articles 148 and 151 of this Code, teachers, professors, and persons charged with the supervision of public or duly recognized private schools, colleges and universities, and lawyers in the actual performance of their professional duties or on the occasion of such performance shall be deemed persons in authority."
+    }
+  ],
+  "corrections": [
+    {
+      "article": "152",
+      "from": "agents of persons is authority",
+      "to": "agents of persons in authority"
+    }
+  ]
+}

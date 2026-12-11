@@ -1,0 +1,18 @@
+{
+  "law": "ca578",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "152",
+      "heading": "Persons in authority - Who shall be deemed as such.",
+      "text": "In applying the provisions of the preceeding and other articles of this Code, any persons directly vested with jurisdiction, whether as an individual or as a member of some court or governmental corporation, board or commission, shall be deemed a person in authority.\nIn applying the provisions of articles one hundred forty-eight and one hundred fifty-one of this Code, teachers, professors, and persons charged with the supervision of public or duly recognized private schools, colleges, and universities, shall be deemed persons in authority."
+    }
+  ],
+  "corrections": [
+    {
+      "article": "152",
+      "from": "whether as in individual",
+      "to": "whether as an individual"
+    }
+  ]
+}
