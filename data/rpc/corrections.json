@@ -1,0 +1,233 @@
+{
+  "source": "data/rpc/sources/act3815.html",
+  "corrections": [
+    {
+      "article": "12",
+      "field": "text",
+      "from": "irresponsbile",
+      "to": "irresponsible"
+    },
+    {
+      "article": "21",
+      "field": "text",
+      "from": "be imposed. be punishable",
+      "to": "be punishable"
+    },
+    {
+      "article": "29",
+      "field": "text",
+      "from": "who nave undergone",
+      "to": "who have undergone"
+    },
+    {
+      "article": "67",
+      "field": "heading",
+      "from": "imposed token not",
+      "to": "imposed when not"
+    },
+    {
+      "article": "76",
+      "field": "text",
+      "from": "From 6 years and 1 From 6 years and day to 12 years.",
+      "to": "From 6 years and 1 day to 12 years."
+    },
+    {
+      "article": "80",
+      "field": "text",
+      "from": "shall I commit",
+      "to": "shall commit"
+    },
+    {
+      "article": "80",
+      "field": "text",
+      "from": "htm",
+      "to": "him"
+    },
+    {
+      "article": "95",
+      "field": "text",
+      "from": ", tional pardon shall incur",
+      "to": " shall incur"
+    },
+    {
+      "article": "130",
+      "field": "heading",
+      "from": "ivithout",
+      "to": "without"
+    },
+    {
+      "article": "150",
+      "field": "text",
+      "from": "200 mittee, and refusal to to 1,000",
+      "to": "200 to 1,000"
+    },
+    {
+      "article": "179",
+      "field": "text",
+      "from": "penalty ot arresto",
+      "to": "penalty of arresto"
+    },
+    {
+      "article": "187",
+      "field": "heading",
+      "from": "ohter",
+      "to": "other"
+    },
+    {
+      "article": "197",
+      "field": "text",
+      "from": "both,contes shall",
+      "to": "both, shall"
+    },
+    {
+      "article": "216",
+      "field": "text",
+      "from": "sjhatl",
+      "to": "shall"
+    },
+    {
+      "article": "219",
+      "field": "heading",
+      "from": "accounts accounts",
+      "to": "accounts"
+    },
+    {
+      "article": "230",
+      "field": "text",
+      "from": "pri-vate",
+      "to": "private"
+    },
+    {
+      "article": "237",
+      "field": "text",
+      "from": " : and a fine",
+      "to": ": and a fine"
+    },
+    {
+      "article": "242",
+      "field": "text",
+      "from": "isfor distiualifici decided",
+      "to": "is decided"
+    },
+    {
+      "article": "252",
+      "field": "text",
+      "from": "arres-to",
+      "to": "arresto"
+    },
+    {
+      "article": "252",
+      "field": "text",
+      "from": "aftray",
+      "to": "affray"
+    },
+    {
+      "article": "265",
+      "field": "text",
+      "from": "inj uries",
+      "to": "injuries"
+    },
+    {
+      "article": "266",
+      "field": "text",
+      "from": "inj uries",
+      "to": "injuries"
+    },
+    {
+      "article": "271",
+      "field": "text",
+      "from": "500 pesos r shall",
+      "to": "500 pesos shall"
+    },
+    {
+      "article": "279",
+      "field": "text",
+      "from": "imposition ot the",
+      "to": "imposition of the"
+    },
+    {
+      "article": "294",
+      "field": "text",
+      "from": "commisison",
+      "to": "commission"
+    },
+    {
+      "article": "295",
+      "field": "text",
+      "from": "penalites",
+      "to": "penalties"
+    },
+    {
+      "article": "295",
+      "field": "text",
+      "from": "by .entering",
+      "to": "by entering"
+    },
+    {
+      "article": "300",
+      "field": "text",
+      "from": "mentioned m the next",
+      "to": "mentioned in the next"
+    },
+    {
+      "article": "303",
+      "field": "heading",
+      "from": "uninhabitted",
+      "to": "uninhabited"
+    },
+    {
+      "article": "315",
+      "field": "text",
+      "from": "medium and.maximum",
+      "to": "medium and maximum"
+    },
+    {
+      "article": "323",
+      "field": "text",
+      "from": "clearly v exclude",
+      "to": "clearly exclude"
+    },
+    {
+      "article": "325",
+      "field": "text",
+      "from": "bave",
+      "to": "have"
+    },
+    {
+      "article": "333",
+      "field": "text",
+      "from": "inter-course",
+      "to": "intercourse"
+    },
+    {
+      "article": "334",
+      "field": "text",
+      "from": "her in .any other",
+      "to": "her in any other"
+    },
+    {
+      "article": "352",
+      "field": "text",
+      "from": "sect, ny. or civil",
+      "to": "sect, or civil"
+    },
+    {
+      "article": "357",
+      "field": "text",
+      "from": "underthe",
+      "to": "under the"
+    },
+    {
+      "article": "365",
+      "field": "text",
+      "from": "1aшphi1",
+      "to": ""
+    },
+    {
+      "article": "366",
+      "field": "heading",
+      "from": "latvs",
+      "to": "laws"
+    }
+  ]
+}
