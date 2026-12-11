@@ -1,0 +1,202 @@
+{
+  "findings": [
+    {
+      "id": "penalty-periods-tile",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "For reclusion temporal, prision mayor, prision correccional, destierro and arresto menor, the three periods of Art. 76 cover the Art. 27 range with no gap and no overlap.",
+      "articles": [
+        "rpc.art27",
+        "rpc.art76"
+      ],
+      "names": [
+        "PhLaw.Penalty.tiles_of_ne_arrestoMayor",
+        "PhLaw.Penalty.periods_cover",
+        "PhLaw.Penalty.periods_disjoint"
+      ],
+      "file": "PhLaw/Penalty/Theorems.lean",
+      "quotes": []
+    },
+    {
+      "id": "penalty-arresto-mayor-minimum-starts-early",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Art. 76 gives the minimum period of arresto mayor as 'From 1 to 2 months', which starts one day before the range of Art. 27 ('one month and one day'). The same row's 'entirety' column says 'From 1 month and 1 day to 6 months', so the row contradicts itself. Day 30 is also the last day of arresto menor. Read as written, the periods do not tile the range.",
+      "articles": [
+        "rpc.art27",
+        "rpc.art76"
+      ],
+      "names": [
+        "PhLaw.Penalty.arrestoMayor_period_outside_range",
+        "PhLaw.Penalty.arrestoMayor_tiles_fails",
+        "PhLaw.Penalty.arrestoMayor_other_joints",
+        "PhLaw.Penalty.arrestoMayor_day30_in_arrestoMenor"
+      ],
+      "file": "PhLaw/Penalty/Theorems.lean",
+      "quotes": []
+    },
+    {
+      "id": "penalty-ranges-adjacent",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "The Art. 27 ranges of reclusion temporal, prision mayor, prision correccional, arresto mayor and arresto menor join day after day, and destierro has the range of prision correccional.",
+      "articles": [
+        "rpc.art27"
+      ],
+      "names": [
+        "PhLaw.Penalty.ranges_adjacent",
+        "PhLaw.Penalty.range_destierro_eq_prisionCorreccional"
+      ],
+      "file": "PhLaw/Penalty/Theorems.lean",
+      "quotes": []
+    },
+    {
+      "id": "penalty-lower-degree-lighter",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "The penalty one degree lower under Arts. 61 and 71 is always strictly lower on the Art. 71 scale, and follows the graduated scales.",
+      "articles": [
+        "rpc.art61",
+        "rpc.art71"
+      ],
+      "names": [
+        "PhLaw.Penalty.lowerDegree_lighter",
+        "PhLaw.Penalty.lowerDegree_follows_scale1",
+        "PhLaw.Penalty.lowerDegree_follows_scale2",
+        "PhLaw.Penalty.lowerDegree_rule5_analogy_example",
+        "PhLaw.Penalty.lowerDegree_rule5_analogy_shape"
+      ],
+      "file": "PhLaw/Penalty/Theorems.lean",
+      "quotes": []
+    },
+    {
+      "id": "penalty-art63-gap",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Art. 63 has no rule for exactly the cases of two or more aggravating circumstances with no mitigating one: rule 1 says 'only one aggravating circumstance'.",
+      "articles": [
+        "rpc.art63"
+      ],
+      "names": [
+        "PhLaw.Penalty.art63_gap",
+        "PhLaw.Penalty.applyPair_two_aggravating"
+      ],
+      "file": "PhLaw/Penalty/Theorems.lean",
+      "quotes": []
+    },
+    {
+      "id": "penalty-art64-application",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Under Art. 64, equal numbers of aggravating and mitigating circumstances give the medium period, aggravating ones never raise the penalty above its maximum period, and rules 1 to 5 cover every pair of counts.",
+      "articles": [
+        "rpc.art64"
+      ],
+      "names": [
+        "PhLaw.Penalty.apply_div_equal",
+        "PhLaw.Penalty.apply_div_aggravated",
+        "PhLaw.Penalty.apply_div_mitigated",
+        "PhLaw.Penalty.apply_div_rule5",
+        "PhLaw.Penalty.apply_div_offset_not_rule5",
+        "PhLaw.Penalty.apply_div_not_heavier",
+        "PhLaw.Penalty.apply_spanning_example",
+        "PhLaw.Penalty.art64_total"
+      ],
+      "file": "PhLaw/Penalty/Theorems.lean",
+      "quotes": []
+    },
+    {
+      "id": "penalty-threefold-cap",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Total time served under the Art. 70 three-fold rule never exceeds 40 years, three times the longest penalty, or the sum. Two perpetual penalties give 40 years.",
+      "articles": [
+        "rpc.art70"
+      ],
+      "names": [
+        "PhLaw.Penalty.threeFold_le_cap",
+        "PhLaw.Penalty.threeFold_le_sum",
+        "PhLaw.Penalty.threeFold_le_three_longest",
+        "PhLaw.Penalty.threeFold_one_perpetual",
+        "PhLaw.Penalty.threeFold_two_perpetual"
+      ],
+      "file": "PhLaw/Penalty/Theorems.lean",
+      "quotes": []
+    },
+    {
+      "id": "penalty-destierro-scale-order",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "The Art. 70 scale of severity ranks destierro below arresto menor, while scale no. 1 of Art. 71 ranks it above.",
+      "articles": [
+        "rpc.art70",
+        "rpc.art71"
+      ],
+      "names": [
+        "PhLaw.Penalty.destierro_order_differs"
+      ],
+      "file": "PhLaw/Penalty/Theorems.lean",
+      "quotes": []
+    },
+    {
+      "id": "penalty-lower-degree-not-shorter",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "The degree below arresto mayor on Art. 71 scale 1 is destierro, whose Art. 27 range is far longer than that of arresto mayor, so a lower degree is not a shorter penalty.",
+      "articles": [
+        "rpc.art27",
+        "rpc.art61",
+        "rpc.art71"
+      ],
+      "names": [
+        "PhLaw.Penalty.lowerDegree_arrestoMayor_longer"
+      ],
+      "file": "PhLaw/Penalty/Theorems.lean",
+      "quotes": []
+    },
+    {
+      "id": "penalty-threefold-most-severe",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Art. 70 caps the total at three times the 'most severe' penalty. For arresto mayor of 6 months plus destierro of 6 years, the Art. 70 scale reading (arresto mayor) caps it at 18 months and the length reading (destierro) at the full 6 years and 6 months.",
+      "articles": [
+        "rpc.art70"
+      ],
+      "names": [
+        "PhLaw.Penalty.threeFold_most_severe_readings"
+      ],
+      "file": "PhLaw/Penalty/Theorems.lean",
+      "quotes": []
+    }
+  ]
+}

@@ -3,3 +3,7 @@ import PhLaw.Kernel
 import PhLaw.Kernel.Article
 import PhLaw.Kernel.Cite
 import PhLaw.Kernel.Text
+import PhLaw.Penalty
+import PhLaw.Penalty.Basic
+import PhLaw.Penalty.Degree
+import PhLaw.Penalty.Theorems
