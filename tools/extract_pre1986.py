@@ -369,6 +369,9 @@ CONFIG: dict[str, dict] = {
         "299": {"partial": [{"at": 0, "old": 9}]},
     },
     "ra47": {"80": {"partial": [{"at": 0, "old": 1}]}},
+    # RA 373 quotes only the first paragraph of Art. 295. The RA 12 sentence on the
+    # leader of the band stays (user decision at the replay gate, 2026-12-11).
+    "ra373": {"295": {"partial": [{"at": 0, "old": 1}]}},
     "ra384": {
         "365": {"paras": (4, 5), "partial": [{"at": "In the imposition of these penalties", "old": 1}]}
     },

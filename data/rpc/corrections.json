@@ -2,6 +2,13 @@
   "source": "data/rpc/sources/act3815.html",
   "corrections": [
     {
+      "article": "2",
+      "field": "text",
+      "from": "shall be enforced not within",
+      "to": "shall be enforced not only within",
+      "source": "corpusjuris-act3815"
+    },
+    {
       "article": "12",
       "field": "text",
       "from": "irresponsbile",

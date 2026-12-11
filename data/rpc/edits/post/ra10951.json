@@ -5,7 +5,7 @@
       "op": "replace",
       "article": "9",
       "heading": "Grave felonies, less grave felonies and light felonies.",
-      "text": "Grave felonies are those to which the law attaches the capital punishment or penalties which in any of their periods are afflictive, in accordance with Article 25 of this Code.\nLess grave felonies are those which the law punishes with penalties which in their maximum period are correctional in accordance with abovementioned article.\nLight felonies are those infractions of law for the commission of which the penalty of arresto menor or a fine not exceeding Forty thousand pesos (₱40,000) or both is provided."
+      "text": "Grave felonies are those to which the law attaches the capital punishment or penalties which in any of their periods are afflictive, in accordance with Article 25 of this Code.\nLess grave felonies are those which the law punishes with penalties which in their maximum period are correctional in accordance with the abovementioned article.\nLight felonies are those infractions of law for the commission of which the penalty of arresto menor or a fine not exceeding Forty thousand pesos (₱40,000) or both is provided."
     },
     {
       "op": "replace",
@@ -77,7 +77,7 @@
       "op": "replace",
       "article": "148",
       "heading": "Direct assaults.",
-      "text": "Any persons who, without a public uprising, shall employ force or intimidation for the attainment of any of the purposes enumerated in defining the crimes of rebellion and sedition, or shall attack, employ force, or seriously intimidate or resist any person in authority or any of his agents, while engaged in the performance of official duties, or on occasion of such performance, shall suffer the penalty of prisión correccional in its medium and maximum periods and a fine not exceeding Two hundred thousand pesos (₱200,000), when the assault is committed with a weapon or when the offender is a public officer or employee, or when the offender lays hands upon a person in authority. If none of these circumstances be present, the penalty of prisión correccional in its minimum period and a fine not exceeding One hundred thousand pesos (₱100,000) shall be imposed."
+      "text": "Any person or persons who, without a public uprising, shall employ force or intimidation for the attainment of any of the purposes enumerated in defining the crimes of rebellion and sedition, or shall attack, employ force, or seriously intimidate or resist any person in authority or any of his agents, while engaged in the performance of official duties, or on occasion of such performance, shall suffer the penalty of prisión correccional in its medium and maximum periods and a fine not exceeding Two hundred thousand pesos (₱200,000), when the assault is committed with a weapon or when the offender is a public officer or employee, or when the offender lays hands upon a person in authority. If none of these circumstances be present, the penalty of prisión correccional in its minimum period and a fine not exceeding One hundred thousand pesos (₱100,000) shall be imposed."
     },
     {
       "op": "replace",
@@ -317,7 +317,7 @@
       "op": "replace",
       "article": "236",
       "heading": "Anticipation of duties of a public office.",
-      "text": "Any person who shall assume the performance of the duties and powers of any public office or employment without first being sworn in or having given the bond required by law, shall be suspended from such office or employment until he shall have complied with the respective formalities and shall be fined from Forty thousand pesos (₱40,000) to One hundred thousand pesos (₱100,000)."
+      "text": "Any person who shall assume the performance of the duties and powers of any public officer or employment without first being sworn in or having given the bond required by law, shall be suspended from such office or employment until he shall have complied with the respective formalities and shall be fined from Forty thousand pesos (₱40,000) to One hundred thousand pesos (₱100,000)."
     },
     {
       "op": "replace",
@@ -401,7 +401,7 @@
       "op": "replace",
       "article": "278",
       "heading": "Exploitation of minors.",
-      "text": "The penalty of prisión correccional in its minimum and medium periods and a fine not exceeding One hundred thousand pesos (₱100,000) shall be imposed upon:\n1. Any person who shall cause any boy or girl under sixteen (16) years of age to perform any dangerous feat of balancing, physical strength, or contortion.\n2. Any person who, being an acrobat, gymnast, rope-walker, diver, wild-animal tamer or circus manager or engaged in a similar calling, shall employ in exhibitions of these kinds children under sixteen (16) years of age who are not his children or descendants.\n3. Any person engaged in any of the callings enumerated in the next preceding paragraph who shall employ any descendant of his under twelve years (12) years of age in such dangerous exhibitions.\n4. Any ascendant, guardian, teacher or person entrusted in any capacity with the care of a child under sixteen (16) Years of age, who shall deliver such child gratuitously to any person following any of the callings enumerated in paragraph 2 hereof, or to any habitual vagrant or beggar.\nIf the delivery shall have been made in consideration of any price, compensation, or promise, the penalty shall in every case be imposed in its maximum period.\nIn either case, the guardian or curator convicted shall also be removed from office as guardian or curator; and in the case of the parents of the child, they may be deprived, temporarily or perpetually, in the discretion of the court, of their parental authority.\n5. Any person who shall induce any child under sixteen (16) years of age to abandon the home of its ascendants, guardians, curators or teachers to follow any person engaged in any of the callings mentioned in paragraph 2 hereof, or to accompany any habitual vagrant or beggar."
+      "text": "The penalty of prisión correccional in its minimum and medium periods and a fine not exceeding One hundred thousand pesos (₱100,000) shall be imposed upon:\n1. Any person who shall cause any boy or girl under sixteen (16) years of age to perform any dangerous feat of balancing, physical strength, or contortion.\n2. Any person who, being an acrobat, gymnast, rope-walker, diver, wild-animal tamer or circus manager or engaged in a similar calling, shall employ in exhibitions of these kinds children under sixteen (16) years of age who are not his children or descendants.\n3. Any person engaged in any of the callings enumerated in the next preceding paragraph who shall employ any descendant of his under twelve (12) years of age in such dangerous exhibitions.\n4. Any ascendant, guardian, teacher or person entrusted in any capacity with the care of a child under sixteen (16) Years of age, who shall deliver such child gratuitously to any person following any of the callings enumerated in paragraph 2 hereof, or to any habitual vagrant or beggar.\nIf the delivery shall have been made in consideration of any price, compensation, or promise, the penalty shall in every case be imposed in its maximum period.\nIn either case, the guardian or curator convicted shall also be removed from office as guardian or curator; and in the case of the parents of the child, they may be deprived, temporarily or perpetually, in the discretion of the court, of their parental authority.\n5. Any person who shall induce any child under sixteen (16) years of age to abandon the home of its ascendants, guardians, curators or teachers to follow any person engaged in any of the callings mentioned in paragraph 2 hereof, or to accompany any habitual vagrant or beggar."
     },
     {
       "op": "replace",
@@ -597,6 +597,12 @@
       "source": "elib-ra10951"
     },
     {
+      "article": "9",
+      "from": "in accordance with abovementioned article",
+      "to": "in accordance with the abovementioned article",
+      "source": "og-ra10951"
+    },
+    {
       "article": "26",
       "from": "if it exceeds One million two hundred thousand (₱1,200,000)",
       "to": "if it exceeds One million two hundred thousand pesos (₱1,200,000)",
@@ -668,6 +674,12 @@
       "from": "Mere members said associations",
       "to": "Mere members of said associations",
       "source": "elib-ra10951"
+    },
+    {
+      "article": "148",
+      "from": "Any persons who, without a public uprising",
+      "to": "Any person or persons who, without a public uprising",
+      "source": "og-ra10951"
     },
     {
       "article": "148",
@@ -839,7 +851,8 @@
     {
       "article": "236",
       "from": "public or employment",
-      "to": "public office or employment"
+      "to": "public officer or employment",
+      "source": "og-ra10951"
     },
     {
       "article": "237",
@@ -872,6 +885,12 @@
       "article": "277",
       "from": "having charge off the rearing",
       "to": "having charge of the rearing"
+    },
+    {
+      "article": "278",
+      "from": "under twelve years (12) years of age",
+      "to": "under twelve (12) years of age",
+      "source": "og-ra10951"
     },
     {
       "article": "288",

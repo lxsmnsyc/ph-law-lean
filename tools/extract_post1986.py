@@ -362,11 +362,14 @@ def extract_ra10951() -> Law:
 
 
 SRC = "elib-ra10951"
+# The signed copy in the Official Gazette (a scan, read by eye). It settles words where the
+# Lawphil and E-Library pages disagree with each other or with the text in force.
+OG = "og-ra10951"
 
 RA10951_FIXES: dict[str, list[tuple]] = {
     # Fixes without a source are single-word or punctuation errors of the Lawphil page.
     # Fixes with SRC take the word of the E-Library copy where the 1930 text agrees with it.
-    "9": [("Less gave felonies", "Less grave felonies"), ("infractions of law or the commission", "infractions of law for the commission", SRC)],
+    "9": [("Less gave felonies", "Less grave felonies"), ("infractions of law or the commission", "infractions of law for the commission", SRC), ("in accordance with abovementioned article", "in accordance with the abovementioned article", OG)],
     "26": [("if it exceeds One million two hundred thousand (₱1,200,000)", "if it exceeds One million two hundred thousand pesos (₱1,200,000)", SRC)],
     "114": [("who commits act of treason", "who commits acts of treason", SRC)],
     "115": [("a fire not exceeding", "a fine not exceeding"), ("(₱1,000.000)", "(₱1,000,000)")],
@@ -375,10 +378,10 @@ RA10951_FIXES: dict[str, list[tuple]] = {
     "142": [("The penally of", "The penalty of")],
     "144": [("subcommittees. Constitutional Commissions", "subcommittees, Constitutional Commissions")],
     "147": [("some purposed contrary", "some purpose contrary", SRC), ("Mere members said associations", "Mere members of said associations", SRC)],
-    "148": [("person in authority of any of his agents", "person in authority or any of his agents")],
+    "148": [("Any persons who, without a public uprising", "Any person or persons who, without a public uprising", OG), ("person in authority of any of his agents", "person in authority or any of his agents")],
     "149": [("One hundred thousand (₱100,000) shall be imposed upon any person who shall make use", "One hundred thousand pesos (₱100,000) shall be imposed upon any person who shall make use", SRC)],
-    "153": [("provisions of Article 131 and 132", "provisions of Articles 131 and 132", SRC), ("caused by more three (3) persons", "caused by more than three (3) persons", SRC), ("The penalty of arresto mayor and a fine not to exceed Forty thousand", "The penalty of arresto menor and a fine not to exceed Forty thousand", SRC), ("upon these person who", "upon these persons who", SRC)],
     "150": [("any person who shall induce disobedience", "any person who shall restrain another from attending as a witness, or who shall induce disobedience", SRC)],
+    "153": [("provisions of Article 131 and 132", "provisions of Articles 131 and 132", SRC), ("caused by more three (3) persons", "caused by more than three (3) persons", SRC), ("The penalty of arresto mayor and a fine not to exceed Forty thousand", "The penalty of arresto menor and a fine not to exceed Forty thousand", SRC), ("upon these person who", "upon these persons who", SRC)],
     "154": [("extol an, act", "extol any act")],
     "163": [("Any person who make, imports", "Any person who makes, imports", SRC)],
     "166": [("false or forced obligation or notes", "false or forged obligations or notes", SRC), ("falsified or altered documents is a circulating", "falsified or altered document is a circulating", SRC), ("3. By arresto mayor in its medium period", "3. By prision mayor in its medium period", SRC)],
@@ -396,12 +399,13 @@ RA10951_FIXES: dict[str, list[tuple]] = {
     "231": [("issue with all the legal formalities", "issued with all the legal formalities", SRC)],
     "233": [("in tits medium period", "in its medium period")],
     "235": [("or damage.", "or damage caused.", SRC)],
-    "236": [("public or employment", "public office or employment")],
+    "236": [("public or employment", "public officer or employment", OG)],
     "237": [("suffer the penalties prisión correccional", "suffer the penalties of prisión correccional", SRC)],
     "242": [("question of\njurisdiction", "question of jurisdiction")],
     "266": [("without causing any injury.’", "without causing any injury."), ("from one (1) days to nine (9) days", "from one (1) to nine (9) days", SRC)],
     "268": [("therein.\"The same penalty", "therein.\nThe same penalty")],
     "277": [("having charge off the rearing", "having charge of the rearing")],
+    "278": [("under twelve years (12) years of age", "under twelve (12) years of age", OG)],
     "288": [("heading", "by means of tokens.", "by means of tokens).", SRC)],
     "290": [("guardians, or person entrusted", "guardians, or persons entrusted", SRC)],
     "299": [("broken or forced upon outside", "broken or forced open outside", SRC)],

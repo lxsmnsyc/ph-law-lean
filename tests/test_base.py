@@ -50,7 +50,8 @@ def test_corrections_occur_once(raw_articles):
     assert fixes
     by_id = {a["id"]: a for a in raw_articles}
     for fix in fixes:
-        assert set(fix) == {"article", "field", "from", "to"}, fix
+        # `source` names the saved page the fix comes from (edit-format v2.1).
+        assert {"article", "field", "from", "to"} <= set(fix) <= {"article", "field", "from", "to", "source"}, fix
         assert fix["field"] in ("heading", "text"), fix
         assert fix["from"] != fix["to"], fix
         assert by_id[fix["article"]][fix["field"]].count(fix["from"]) == 1, fix
