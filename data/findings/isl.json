@@ -1,0 +1,276 @@
+{
+  "findings": [
+    {
+      "id": "isl-minimum-below-maximum",
+      "instrument": [
+        "rpc",
+        "act4103"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "For reclusion temporal, prision mayor and prision correccional, when circumstances leave the penalty in one of its periods, the minimum range of Sec. 1 lies wholly below the maximum range, so every minimum is at most every maximum.",
+      "articles": [
+        "act4103.sec1",
+        "rpc.art61",
+        "rpc.art64",
+        "rpc.art71"
+      ],
+      "names": [
+        "PhLaw.Isl.minimum_range_below_maximum_range",
+        "PhLaw.Isl.apply_div_period",
+        "PhLaw.Isl.two_period_minimum_range_below_maximum_range",
+        "PhLaw.Isl.sec1_maximum",
+        "PhLaw.Isl.sec1_minimum"
+      ],
+      "file": "PhLaw/Isl.lean",
+      "quotes": [
+        {
+          "article": "act4103.sec1",
+          "text": "the maximum term of which shall be that which, in view of the attending circumstances, could be properly imposed under the rules of the said Code"
+        },
+        {
+          "article": "act4103.sec1",
+          "text": "to a minimum which shall be within the range of the penalty next lower to that prescribed by the Code for the offense"
+        }
+      ]
+    },
+    {
+      "id": "isl-rule5-minimum-range-covers-maximum",
+      "instrument": [
+        "rpc",
+        "act4103"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "When two mitigating circumstances and no aggravating one lower the penalty (Art. 64, rule 5), the minimum range of Sec. 1 covers the maximum's period. The model takes the maximum range to be the whole lower penalty, where the text puts the maximum in the period the court deems applicable. So the minimum range reaches above some maximums: for prision mayor, 6 years is a possible minimum and 6 months and 1 day a possible maximum. The model admits only pairs with minimum at most maximum.",
+      "articles": [
+        "act4103.sec1",
+        "rpc.art64"
+      ],
+      "names": [
+        "PhLaw.Isl.rule5_minimum_range_covers_maximum_range",
+        "PhLaw.Isl.rule5_minimum_range_reaches_above_maximum",
+        "PhLaw.Isl.sec1_maximum",
+        "PhLaw.Isl.sec1_minimum"
+      ],
+      "file": "PhLaw/Isl.lean",
+      "quotes": [
+        {
+          "article": "act4103.sec1",
+          "text": "the maximum term of which shall be that which, in view of the attending circumstances, could be properly imposed under the rules of the said Code"
+        },
+        {
+          "article": "act4103.sec1",
+          "text": "to a minimum which shall be within the range of the penalty next lower to that prescribed by the Code for the offense"
+        }
+      ]
+    },
+    {
+      "id": "isl-arresto-mayor-no-minimum",
+      "instrument": [
+        "rpc",
+        "act4103"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Sec. 1 gives arresto mayor no minimum: its next lower penalty on the Art. 71 scale is destierro, which is not imprisonment. In any case every maximum for arresto mayor is at most one year, and Sec. 2 excludes it.",
+      "articles": [
+        "act4103.sec1",
+        "act4103.sec2",
+        "rpc.art71"
+      ],
+      "names": [
+        "PhLaw.Isl.arrestoMayor_no_minimum",
+        "PhLaw.Isl.arrestoMayor_not_admitted",
+        "PhLaw.Isl.arrestoMayor_maximum_within_one_year",
+        "PhLaw.Isl.arrestoMayor_never_applies",
+        "PhLaw.Isl.sec1_minimum",
+        "PhLaw.Isl.sec2_one_year"
+      ],
+      "file": "PhLaw/Isl.lean",
+      "quotes": [
+        {
+          "article": "act4103.sec1",
+          "text": "in imposing a prison sentence for an offense punished by the Revised Penal Code, or its amendments"
+        },
+        {
+          "article": "act4103.sec1",
+          "text": "to a minimum which shall be within the range of the penalty next lower to that prescribed by the Code for the offense"
+        },
+        {
+          "article": "act4103.sec2",
+          "text": "to those whose maximum term of imprisonment does not exceed one year"
+        }
+      ]
+    },
+    {
+      "id": "isl-two-period-lower-degree-gap",
+      "instrument": [
+        "rpc",
+        "act4103"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "The model's lowerDegree gives a penalty of two periods a next lower degree of three periods, so Sec. 1's minimum range for two-period penalties differs from settled practice (Corpuz v. People, 2014, en banc). Estafa under Art. 315, first paragraph (prision correccional maximum to prision mayor minimum): the model starts the minimum range at 4 months and 1 day, practice takes prision correccional minimum and medium (6 months and 1 day). Theft (prision correccional minimum and medium): the model takes all of arresto mayor, practice arresto mayor medium and maximum. Art. 61 rules 4 and 5 call for a two-period lower degree. The cause is in the penalty model, not in Sec. 1.",
+      "articles": [
+        "act4103.sec1",
+        "rpc.art61",
+        "rpc.art309",
+        "rpc.art315"
+      ],
+      "names": [
+        "PhLaw.Isl.two_period_lowerDegree_differs",
+        "PhLaw.Isl.sec1_minimum"
+      ],
+      "file": "PhLaw/Isl.lean",
+      "quotes": [
+        {
+          "article": "act4103.sec1",
+          "text": "to a minimum which shall be within the range of the penalty next lower to that prescribed by the Code for the offense"
+        }
+      ]
+    },
+    {
+      "id": "isl-sec2-excluded-penalties",
+      "instrument": [
+        "rpc",
+        "act4103"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Sec. 2 excludes offenses punished with death or life imprisonment. In the model these are the indivisible penalties and pairs of them: death, reclusion perpetua and reclusion perpetua to death. The model gives them no span, so Sec. 1 gives them no maximum range.",
+      "articles": [
+        "act4103.sec2",
+        "rpc.art25",
+        "rpc.art27"
+      ],
+      "names": [
+        "PhLaw.Isl.excluded_iff",
+        "PhLaw.Isl.excludedPenalties_excluded",
+        "PhLaw.Isl.excluded_no_maxRange",
+        "PhLaw.Isl.sec2_death_life"
+      ],
+      "file": "PhLaw/Isl.lean",
+      "quotes": [
+        {
+          "article": "act4103.sec2",
+          "text": "offenses punished with death penalty or life imprisonment"
+        }
+      ]
+    },
+    {
+      "id": "isl-life-imprisonment-is-not-a-code-penalty",
+      "instrument": [
+        "rpc",
+        "act4103"
+      ],
+      "category": "reference",
+      "proof": "read",
+      "statement": "Sec. 2 names 'life imprisonment', a penalty the Revised Penal Code does not list in Art. 25, which has reclusion perpetua. The model reads life imprisonment as reclusion perpetua. This is a reading, not a proof.",
+      "articles": [
+        "act4103.sec2",
+        "rpc.art25"
+      ],
+      "names": [
+        "PhLaw.Isl.sec2_death_life"
+      ],
+      "file": "PhLaw/Isl.lean",
+      "quotes": [
+        {
+          "article": "act4103.sec2",
+          "text": "offenses punished with death penalty or life imprisonment"
+        }
+      ]
+    },
+    {
+      "id": "isl-sec2-offender-clauses",
+      "instrument": [
+        "rpc",
+        "act4103"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Each other clause of Sec. 2 bars the Act by itself: treason, misprision and its kin, piracy, habitual delinquents, escape, violation of a conditional pardon, a maximum term of one year or less, and a final judgment before the Act. A clean offender is barred only by the penalty and the one-year clause.",
+      "articles": [
+        "act4103.sec2"
+      ],
+      "names": [
+        "PhLaw.Isl.applies_clean",
+        "PhLaw.Isl.not_applies_treason",
+        "PhLaw.Isl.not_applies_misprision",
+        "PhLaw.Isl.not_applies_piracy",
+        "PhLaw.Isl.not_applies_habitual",
+        "PhLaw.Isl.not_applies_escaped",
+        "PhLaw.Isl.not_applies_pardon",
+        "PhLaw.Isl.not_applies_one_year",
+        "PhLaw.Isl.not_applies_final",
+        "PhLaw.Isl.sec2_treason",
+        "PhLaw.Isl.sec2_misprision",
+        "PhLaw.Isl.sec2_piracy",
+        "PhLaw.Isl.sec2_habitual",
+        "PhLaw.Isl.sec2_escaped",
+        "PhLaw.Isl.sec2_pardon",
+        "PhLaw.Isl.sec2_one_year",
+        "PhLaw.Isl.sec2_final"
+      ],
+      "file": "PhLaw/Isl.lean",
+      "quotes": [
+        {
+          "article": "act4103.sec2",
+          "text": "to those convicted of treason, conspiracy or proposal to commit treason"
+        },
+        {
+          "article": "act4103.sec2",
+          "text": "to those convicted of misprision of treason, rebellion, sedition or espionage"
+        },
+        {
+          "article": "act4103.sec2",
+          "text": "to those convicted of piracy"
+        },
+        {
+          "article": "act4103.sec2",
+          "text": "to those who are habitual delinquents"
+        },
+        {
+          "article": "act4103.sec2",
+          "text": "to those who shall have escaped from confinement or evaded sentence"
+        },
+        {
+          "article": "act4103.sec2",
+          "text": "to those who having been granted conditional pardon by the Chief Executive shall have violated the terms thereof"
+        },
+        {
+          "article": "act4103.sec2",
+          "text": "to those whose maximum term of imprisonment does not exceed one year"
+        },
+        {
+          "article": "act4103.sec2",
+          "text": "nor to those already sentenced by final judgment at the time of approval of this Act"
+        }
+      ]
+    },
+    {
+      "id": "isl-sec1-scope",
+      "instrument": [
+        "rpc",
+        "act4103"
+      ],
+      "category": "model",
+      "proof": "read",
+      "statement": "Sec. 1 covers a prison sentence for an offense punished by the Revised Penal Code or its amendments. The model gives no maximum for banishment (destierro) or for the other non-prison penalties.",
+      "articles": [
+        "act4103.sec1"
+      ],
+      "names": [
+        "PhLaw.Isl.sec1_prison_sentence"
+      ],
+      "file": "PhLaw/Isl.lean",
+      "quotes": [
+        {
+          "article": "act4103.sec1",
+          "text": "in imposing a prison sentence for an offense punished by the Revised Penal Code, or its amendments"
+        }
+      ]
+    }
+  ]
+}

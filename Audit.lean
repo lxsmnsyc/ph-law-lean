@@ -23,6 +23,7 @@ import PhLaw.Const.Part19Art16
 import PhLaw.Const.Part20Art17
 import PhLaw.Const.Part21Art18
 import PhLaw.Const.Part22Ordinance
+import PhLaw.Isl
 import PhLaw.Kernel
 import PhLaw.Kernel.Article
 import PhLaw.Kernel.Cite
@@ -36,6 +37,40 @@ import PhLaw.Statutes.Cites
 import PhLaw.Statutes.Ra9344
 import PhLaw.Statutes.Ra9346
 
+#print axioms PhLaw.Isl.minimum_range_below_maximum_range
+#print axioms PhLaw.Isl.apply_div_period
+#print axioms PhLaw.Isl.two_period_minimum_range_below_maximum_range
+#print axioms PhLaw.Isl.sec1_maximum
+#print axioms PhLaw.Isl.sec1_minimum
+#print axioms PhLaw.Isl.rule5_minimum_range_covers_maximum_range
+#print axioms PhLaw.Isl.rule5_minimum_range_reaches_above_maximum
+#print axioms PhLaw.Isl.arrestoMayor_no_minimum
+#print axioms PhLaw.Isl.arrestoMayor_not_admitted
+#print axioms PhLaw.Isl.arrestoMayor_maximum_within_one_year
+#print axioms PhLaw.Isl.arrestoMayor_never_applies
+#print axioms PhLaw.Isl.sec2_one_year
+#print axioms PhLaw.Isl.two_period_lowerDegree_differs
+#print axioms PhLaw.Isl.excluded_iff
+#print axioms PhLaw.Isl.excludedPenalties_excluded
+#print axioms PhLaw.Isl.excluded_no_maxRange
+#print axioms PhLaw.Isl.sec2_death_life
+#print axioms PhLaw.Isl.applies_clean
+#print axioms PhLaw.Isl.not_applies_treason
+#print axioms PhLaw.Isl.not_applies_misprision
+#print axioms PhLaw.Isl.not_applies_piracy
+#print axioms PhLaw.Isl.not_applies_habitual
+#print axioms PhLaw.Isl.not_applies_escaped
+#print axioms PhLaw.Isl.not_applies_pardon
+#print axioms PhLaw.Isl.not_applies_one_year
+#print axioms PhLaw.Isl.not_applies_final
+#print axioms PhLaw.Isl.sec2_treason
+#print axioms PhLaw.Isl.sec2_misprision
+#print axioms PhLaw.Isl.sec2_piracy
+#print axioms PhLaw.Isl.sec2_habitual
+#print axioms PhLaw.Isl.sec2_escaped
+#print axioms PhLaw.Isl.sec2_pardon
+#print axioms PhLaw.Isl.sec2_final
+#print axioms PhLaw.Isl.sec1_prison_sentence
 #print axioms PhLaw.Penalty.tiles_of_ne_arrestoMayor
 #print axioms PhLaw.Penalty.periods_cover
 #print axioms PhLaw.Penalty.periods_disjoint
