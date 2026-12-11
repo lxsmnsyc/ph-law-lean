@@ -1,0 +1,50 @@
+---
+name: edit-format
+version: 1
+status: draft
+audience: internal
+defined_by: scaffold
+---
+
+# Contract: edit-format
+
+## Purpose
+
+How one amending law's changes to the text are stored. Written by `corpus-base`, `edits-pre1986` (into `data/rpc/edits/pre/`) and `edits-post1986` (into `data/rpc/edits/post/`). Read by `replay` and `gen-lean`.
+
+## Interface
+
+`data/rpc/versions/1932-01-01.json` (the 1930 text in force on its effectivity date) and every later version:
+
+```json
+{ "date": "1932-01-01", "articles": [ { "id": "266", "heading": "Slight physical injuries and maltreatment.", "text": "..." } ] }
+```
+
+`data/rpc/edits/{pre,post}/<law id>.json`:
+
+```json
+{ "law": "ra8353", "edits": [
+  { "op": "replace", "article": "266", "heading": "<optional, when the law changes it>", "text": "<full new text>" },
+  { "op": "insert", "article": "266-A", "after": "266", "heading": "...", "text": "..." },
+  { "op": "repeal", "article": "335" }
+],
+  "corrections": [ { "article": "266-A", "from": "inj uries", "to": "injuries" } ] }
+```
+
+## Behavior
+
+- Article ids are the article number as a string, with suffixes as printed: `"266-A"`, `"171-bis"` normalized to lower case `bis`.
+- `replace` carries the whole new article text, because amending laws say "is hereby amended to read as follows".
+- `replace` on an article whose text is `null` restores it. `insert` is only for ids that never existed.
+- `corrections` lists OCR fixes made to the law's text, so `replay` can trace them. Each `from` occurs once in the source page.
+- `repeal` keeps the article in the list with `text: null` in later versions, so its history stays.
+- An amending law that changes only words inside an article (rare) is stored as `replace` with the whole resulting text. `log.md` records the words changed.
+- Text is UTF-8, NFC, paragraphs joined by `\n`.
+
+## Contract tests
+
+`tests/test_edit_format.py` (written by `scaffold`) validates every file in `data/rpc/edits/` and `data/rpc/versions/`.
+
+## Changes
+
+- v1: initial.
