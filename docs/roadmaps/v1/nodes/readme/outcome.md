@@ -40,3 +40,7 @@
 ## Size
 
 - Estimated M, actual M. Risk estimated low, measured low.
+
+## Gate decision (2026-12-12)
+
+The maintainer accepted one `check_prose.py README.md` error as a false positive: "additional" is the statute's own word, quoted from Art. 58 in finding `art58-or-for-of`. The four warnings also come from quoted statements.
