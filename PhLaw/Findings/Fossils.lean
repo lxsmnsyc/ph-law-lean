@@ -64,11 +64,21 @@ cite art294_death : rpc.art294 at 2026-01-01 says "The penalty of reclusion perp
 cite art320_death : rpc.art320 at 2026-01-01 says "the mandatory penalty of death shall be imposed"
 cite art326A_death : rpc.art326A at 2026-01-01 says "the court shall impose the death penalty"
 
+cite art9_capital : rpc.art9 at 2026-01-01 says "those to which the law attaches the capital punishment"
+cite art82_execution : rpc.art82 at 2026-01-01 says "The court shall designate a working day for the execution"
+cite art84_execution : rpc.art84 at 2026-01-01 says "The execution shall take place in the penitentiary of Bilibid"
+cite art153_executed : rpc.art153 at 2026-01-01 says "the body of a person who has been legally executed"
+
 /-- The 23 articles whose text today names death as a penalty. Each has a `cite`
 above. The list came from a text search of the latest version for the phrases
 "death penalty", "penalty of death", "death sentence", "to death",
 "punishable by death", "penalty shall be death", "that of death" and "Death".
-Lean does not prove that the search missed none. -/
+Lean does not prove that the search missed none.
+
+Left out on purpose: Art. 9 ("the law attaches the capital punishment", a
+definition), Arts. 82 and 84 (how a death sentence is carried out) and Art. 153
+("has been legally executed"). They cite `art9_capital`, `art82_execution`,
+`art84_execution` and `art153_executed` below. -/
 def deathArticles : List Article := [
   rpc.art25, rpc.art40, rpc.art47, rpc.art70, rpc.art71, rpc.art74, rpc.art81,
   rpc.art83, rpc.art85, rpc.art90, rpc.art92, rpc.art114, rpc.art120, rpc.art123,
@@ -124,9 +134,15 @@ theorem ra7659_restores_death : lawAt rpc.art47 (date! 1993-12-31) = some "ra765
 
 cite ra9344_fifteen_exempt : ra9344.sec6 says "A child fifteen (15) years of age or under at the time of the commission of the offense shall be exempt from criminal liability"
 cite ra9344_above_fifteen : ra9344.sec6 says "A child above fifteen (15) years but below eighteen (18) years of age shall likewise be exempt from criminal liability"
+cite ra9344_discernment : ra9344.sec6 says "unless he/she has acted with discernment, in which case, such child shall be subjected to the appropriate proceedings in accordance with this Act"
+cite ra9344_civil_kept : ra9344.sec6 says "does not include exemption from civil liability, which shall be enforced in accordance with existing laws"
 cite art12_under_nine : rpc.art12 at 2026-01-01 says "2. A person under nine years of age."
 cite art12_nine_to_fifteen : rpc.art12 at 2026-01-01 says "3. A person over nine years of age and under fifteen, unless he has acted with discernment"
+cite art13_mitigating : rpc.art13 at 2026-01-01 says "The following are mitigating circumstances:"
 cite art13_minor : rpc.art13 at 2026-01-01 says "That the offender is under eighteen years of age or over seventy years"
+cite art13_art80 : rpc.art13 at 2026-01-01 says "he shall be proceeded against in accordance with the provisions of article 80"
+cite art68_art80 : rpc.art68 at 2026-01-01 says "paragraph next to the last of article 80 of this Code"
+cite art80_repealed : rpc.art80 at 2026-01-01 is repealed
 cite art68_fifteen_eighteen : rpc.art68 at 2026-01-01 says "Upon a person over fifteen and under eighteen years of age the penalty next lower than that prescribed by law shall be imposed"
 cite art68_fifteen : rpc.art68 at 2026-01-01 says "Upon a person under fifteen but over nine years of age, who is not exempted from liability"
 cite art101_nine_fifteen : rpc.art101 at 2026-01-01 says "by a person under nine years of age, or by one over nine but under fifteen years of age"
@@ -179,7 +195,7 @@ cite const_national_government : const.art10.sec1 says "provinces, cities, munic
 
 theorem art222_never_amended : rpc.art222.history.length = 1 := by decide +kernel
 
--- "National Assembly": the legislature of 1935 to 1946. The 1987 Constitution vests it in Congress.
+-- "National Assembly": the phrase first appears in Art. 145 on 1938-04-22 (CA 264). The 1987 Constitution vests legislative power in Congress.
 cite const_congress : const.art6.sec1 says "The legislative power shall be vested in the Congress of the Philippines"
 cite art145_assembly_1938 : rpc.art145 at 1938-04-22 says "any member of the National Assembly"
 cite art145_assembly : rpc.art145 at 2026-01-01 says "any member of the National Assembly"
@@ -191,11 +207,13 @@ theorem art145_assembly_from_ca264 :
     lawAt rpc.art145 (date! 2026-01-01) = some "ca264" ∧
     hasAt rpc.art145 (date! 1938-04-21) (text! "National Assembly") = false := by decide +kernel
 
--- "United States": allegiance owed and a government to protect. Outside the code, the Constitution speaks of "the Filipino people".
+-- "United States": allegiance owed, a government to protect and a government whose property sedition may take. Outside the code, the Constitution speaks of "the Filipino people".
 cite art116_allegiance : rpc.art116 at 2026-01-01 says "Every person owing allegiance to the United States"
 cite art116_allegiance_1932 : rpc.art116 at 1932-01-01 says "Every person owing allegiance to the United States"
 cite art307_army_1932 : rpc.art307 at 1932-01-01 says "forces of the United States Army"
 cite art307_army : rpc.art307 at 2026-01-01 says "forces of the United States Army"
+cite art139_us_1932 : rpc.art139 at 1932-01-01 says "or the Government of the United States"
+cite art139_us : rpc.art139 at 2026-01-01 says "or the Government of the United States"
 cite const_sovereign : const.art2.sec1 says "Sovereignty resides in the people"
 
 -- "Court of First Instance": the trial court before the Regional Trial Courts.

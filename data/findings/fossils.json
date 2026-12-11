@@ -8,7 +8,7 @@
       ],
       "category": "fossil",
       "proof": "lean",
-      "statement": "Twenty-three articles of the code (Arts. 25, 40, 47, 70, 71, 74, 81, 83, 85, 90, 92, 114, 120, 123, 180, 211-A, 246, 248, 266-B, 267, 294, 320 and 326-A) still name death as a penalty in their text on 2026-01-01, and the theorem counts them. RA 9346 Sec. 1 prohibits the imposition of the penalty of death and says RA 7659 and all other laws are repealed or amended accordingly insofar as they impose it. No version of any article in the code was made by RA 9346. Reading: RA 9346 Sec. 1 is read as overriding the wording of these articles without amending it, so the text stays in the code and the penalty stays prohibited. The list came from a text search of the latest version for eight phrases; Lean proves that each listed article contains its quote and that the list has 23 distinct articles, not that no other article names death. For Art. 114 the finding history-death-text-through-constitution has its earlier text. Art. 81 and RA 8177 are in history-art81-lethal-injection-after-ra9346.",
+      "statement": "Twenty-three articles of the code (Arts. 25, 40, 47, 70, 71, 74, 81, 83, 85, 90, 92, 114, 120, 123, 180, 211-A, 246, 248, 266-B, 267, 294, 320 and 326-A) still name death as a penalty in their text on 2026-01-01, and the theorem counts them. RA 9346 Sec. 1 prohibits the imposition of the penalty of death and says RA 7659 and all other laws are repealed or amended accordingly insofar as they impose it. The repo's history records no RA 9346 version of any article, so the \"amended accordingly\" effect is not in the text. Reading: RA 9346 Sec. 1 is read as overriding the wording of these articles, so the text stays in the code and the penalty stays prohibited. The list came from a text search of the latest version for eight phrases; Lean proves that each listed article contains its quote and that the list has 23 distinct articles, not that no other article names death. Four borderline articles are left out. Art. 9 (\"the law attaches the capital punishment\") is a definition. Arts. 82 and 84 say how a death sentence is carried out. Art. 153 (\"has been legally executed\") fixes a penalty for burying with pomp. None names death as a penalty. For Art. 114 the finding history-death-text-through-constitution has its earlier text. Art. 81 and RA 8177 are in history-art81-lethal-injection-after-ra9346.",
       "articles": [
         "rpc.art25",
         "rpc.art40",
@@ -33,6 +33,10 @@
         "rpc.art294",
         "rpc.art320",
         "rpc.art326A",
+        "rpc.art9",
+        "rpc.art82",
+        "rpc.art84",
+        "rpc.art153",
         "ra9346.sec1"
       ],
       "names": [
@@ -61,6 +65,10 @@
         "PhLaw.Findings.Fossils.art294_death",
         "PhLaw.Findings.Fossils.art320_death",
         "PhLaw.Findings.Fossils.art326A_death",
+        "PhLaw.Findings.Fossils.art9_capital",
+        "PhLaw.Findings.Fossils.art82_execution",
+        "PhLaw.Findings.Fossils.art84_execution",
+        "PhLaw.Findings.Fossils.art153_executed",
         "PhLaw.Findings.Fossils.death_in_force_count",
         "PhLaw.Findings.Fossils.death_in_force_distinct",
         "PhLaw.Findings.Fossils.ra9346_edits_no_article"
@@ -189,6 +197,26 @@
           "article": "rpc.art326A",
           "at": "2026-01-01",
           "text": "the court shall impose the death penalty"
+        },
+        {
+          "article": "rpc.art9",
+          "at": "2026-01-01",
+          "text": "those to which the law attaches the capital punishment"
+        },
+        {
+          "article": "rpc.art82",
+          "at": "2026-01-01",
+          "text": "The court shall designate a working day for the execution"
+        },
+        {
+          "article": "rpc.art84",
+          "at": "2026-01-01",
+          "text": "The execution shall take place in the penitentiary of Bilibid"
+        },
+        {
+          "article": "rpc.art153",
+          "at": "2026-01-01",
+          "text": "the body of a person who has been legally executed"
         }
       ]
     },
@@ -347,7 +375,7 @@
       ],
       "category": "contradiction",
       "proof": "lean",
-      "statement": "Art. 68 applies to a person under fifteen but over nine who is not exempted from liability, and Art. 101 speaks of a person under nine or one over nine but under fifteen. Art. 68 gives a person over fifteen and under eighteen the penalty next lower, and Art. 13(2) makes being under eighteen a mitigating circumstance. RA 9344 Sec. 6 exempts every child fifteen or under, and exempts a child above fifteen and below eighteen unless he or she acted with discernment, in which case the child goes to \"appropriate proceedings in accordance with this Act\". Reading: RA 9344 Sec. 6 is read as replacing the penalty rules of Art. 68 and the minority rule of Art. 13(2) for those ages, so there is no longer a person under fifteen who is liable under Art. 68. If a reader keeps Arts. 13(2) and 68(2) for discerning children, only the Art. 68 first paragraph and Art. 101 clash. These four articles have one version each, from 1932.",
+      "statement": "Art. 13(2) makes being under eighteen a mitigating circumstance, under the lead-in \"The following are mitigating circumstances:\", and sends a minor to Art. 80. Art. 68 gives a person under fifteen but over nine who is not exempted from liability a discretionary penalty, and a person over fifteen and under eighteen the penalty next lower. Art. 68 applies only to a minor whose case comes under \"article 80 of this Code\", and Art. 80 is repealed in the latest version. RA 9344 Sec. 6 exempts every child fifteen or under, and exempts a child above fifteen and below eighteen \"unless he/she has acted with discernment, in which case, such child shall be subjected to the appropriate proceedings in accordance with this Act\". Reading: RA 9344 Sec. 6 is read as replacing the penalty rules of Art. 68 and the minority rule of Art. 13(2) for those ages, so there is no longer a person under fifteen who is liable under Art. 68. If a reader keeps Arts. 13(2) and 68(2) for discerning children, only the Art. 68 first paragraph clashes. Art. 101 is not part of the clash. It is the civil liability rule, and its age band (under nine, or over nine but under fifteen) is a leftover because RA 9344 Sec. 6 says \"does not include exemption from civil liability, which shall be enforced in accordance with existing laws\". Arts. 12, 13, 68 and 101 have one version each, from 1932.",
       "articles": [
         "rpc.art13",
         "rpc.art68",
@@ -357,9 +385,15 @@
       "names": [
         "PhLaw.Findings.Fossils.ra9344_fifteen_exempt",
         "PhLaw.Findings.Fossils.ra9344_above_fifteen",
+        "PhLaw.Findings.Fossils.ra9344_discernment",
+        "PhLaw.Findings.Fossils.ra9344_civil_kept",
+        "PhLaw.Findings.Fossils.art13_mitigating",
         "PhLaw.Findings.Fossils.art13_minor",
+        "PhLaw.Findings.Fossils.art13_art80",
         "PhLaw.Findings.Fossils.art68_fifteen",
         "PhLaw.Findings.Fossils.art68_fifteen_eighteen",
+        "PhLaw.Findings.Fossils.art68_art80",
+        "PhLaw.Findings.Fossils.art80_repealed",
         "PhLaw.Findings.Fossils.art101_nine_fifteen",
         "PhLaw.Findings.Fossils.age_articles_never_amended"
       ],
@@ -374,9 +408,27 @@
           "text": "A child above fifteen (15) years but below eighteen (18) years of age shall likewise be exempt from criminal liability"
         },
         {
+          "article": "ra9344.sec6",
+          "text": "unless he/she has acted with discernment, in which case, such child shall be subjected to the appropriate proceedings in accordance with this Act"
+        },
+        {
+          "article": "ra9344.sec6",
+          "text": "does not include exemption from civil liability, which shall be enforced in accordance with existing laws"
+        },
+        {
+          "article": "rpc.art13",
+          "at": "2026-01-01",
+          "text": "The following are mitigating circumstances:"
+        },
+        {
           "article": "rpc.art13",
           "at": "2026-01-01",
           "text": "That the offender is under eighteen years of age or over seventy years"
+        },
+        {
+          "article": "rpc.art13",
+          "at": "2026-01-01",
+          "text": "he shall be proceeded against in accordance with the provisions of article 80"
         },
         {
           "article": "rpc.art68",
@@ -387,6 +439,11 @@
           "article": "rpc.art68",
           "at": "2026-01-01",
           "text": "Upon a person over fifteen and under eighteen years of age the penalty next lower than that prescribed by law shall be imposed"
+        },
+        {
+          "article": "rpc.art68",
+          "at": "2026-01-01",
+          "text": "paragraph next to the last of article 80 of this Code"
         },
         {
           "article": "rpc.art101",
@@ -569,7 +626,7 @@
       ],
       "category": "fossil",
       "proof": "lean",
-      "statement": "Art. 145 punishes force, intimidation, threats or fraud against \"any member of the National Assembly\". CA 264 wrote these words on 1938-04-22 and no later law touched the article. The Constitution of 1987 vests legislative power in the Congress of the Philippines. Reading: the National Assembly is the legislature of 1935 to 1946 and no longer exists. The Constitution cite shows who holds legislative power now.",
+      "statement": "Art. 145 punishes force, intimidation, threats or fraud against \"any member of the National Assembly\". The phrase first appears in the text on 1938-04-22, written by CA 264, and no later law touched the article. The Constitution of 1987 vests legislative power in the Congress of the Philippines. Reading: the National Assembly no longer exists and Congress now holds legislative power. Who sat in the National Assembly, and when, is a reading from outside the repo.",
       "articles": [
         "rpc.art145",
         "const.art6.sec1"
@@ -599,16 +656,17 @@
       ]
     },
     {
-      "id": "fossil-united-states-arts116-307",
+      "id": "fossil-united-states-arts116-139-307",
       "instrument": [
         "rpc",
         "const"
       ],
       "category": "fossil",
       "proof": "lean",
-      "statement": "Art. 116 punishes a person \"owing allegiance to the United States\" and Art. 307 speaks of \"the forces of the United States Army\" acting in aid of the Government. Both are in the 1932 original text. The Constitution says \"Sovereignty resides in the people\". Reading: allegiance to the United States and its army aiding the Philippine Government belong to the period before independence. The finding does not claim that no allegiance can be owed to it.",
+      "statement": "Art. 116 punishes a person \"owing allegiance to the United States\", Art. 139 lists \"the Government of the United States\" among the owners of property that sedition may take, and Art. 307 speaks of \"the forces of the United States Army\" acting in aid of the Government. All three are in the 1932 original text. The Constitution says \"Sovereignty resides in the people\". Reading: allegiance to the United States, its government as a victim of sedition and its army aiding the Philippine Government belong to the period before independence. The finding does not claim that no allegiance can be owed to it.",
       "articles": [
         "rpc.art116",
+        "rpc.art139",
         "rpc.art307",
         "const.art2.sec1"
       ],
@@ -617,6 +675,8 @@
         "PhLaw.Findings.Fossils.art116_allegiance",
         "PhLaw.Findings.Fossils.art307_army_1932",
         "PhLaw.Findings.Fossils.art307_army",
+        "PhLaw.Findings.Fossils.art139_us_1932",
+        "PhLaw.Findings.Fossils.art139_us",
         "PhLaw.Findings.Fossils.const_sovereign"
       ],
       "file": "PhLaw/Findings/Fossils.lean",
@@ -642,6 +702,16 @@
           "text": "forces of the United States Army"
         },
         {
+          "article": "rpc.art139",
+          "at": "1932-01-01",
+          "text": "or the Government of the United States"
+        },
+        {
+          "article": "rpc.art139",
+          "at": "2026-01-01",
+          "text": "or the Government of the United States"
+        },
+        {
           "article": "const.art2.sec1",
           "text": "Sovereignty resides in the people"
         }
@@ -655,7 +725,7 @@
       ],
       "category": "fossil",
       "proof": "lean",
-      "statement": "Art. 360 says that in one case an action for libel shall be filed in \"the Court of First Instance of the City of Manila\", and the 1932 original text of Art. 360 already named the Court of First Instance of the province. RA 4363 wrote the city wording that is in force today. The cited Constitution text vests the courts below the Supreme Court in \"such lower courts as may be established by law\". Reading: the Courts of First Instance were replaced by the Regional Trial Courts; that comes from outside the repo (BP 129 is not in it), so Lean proves only that Art. 360 still uses the old name.",
+      "statement": "Art. 360 names the Court of First Instance several times, among them \"the Court of First Instance of the City of Manila\" for a libel action where the offended party is a public officer with an office in Manila. The 1932 original text of Art. 360 already named the Court of First Instance of the province. RA 4363 wrote the city wording that is in force today. The cited Constitution text vests the courts below the Supreme Court in \"such lower courts as may be established by law\". Reading: the Courts of First Instance were replaced by the Regional Trial Courts; that comes from outside the repo (BP 129 is not in it), so Lean proves only that Art. 360 still uses the old name.",
       "articles": [
         "rpc.art360",
         "const.art8.sec1"
