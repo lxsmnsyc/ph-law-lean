@@ -1,7 +1,7 @@
 ---
 id: audit
 title: Axiom audit over every theorem
-status: active
+status: done
 priority: must
 type: chore
 milestone: v1

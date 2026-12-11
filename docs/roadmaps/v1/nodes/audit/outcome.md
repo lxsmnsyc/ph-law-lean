@@ -34,3 +34,7 @@
 
 - Estimated S, actual S.
 - Risk estimated low, measured low.
+
+## Landed
+
+- Commit `8b006e8` on `main`, 2026-12-11.
