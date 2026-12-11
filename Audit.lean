@@ -25,6 +25,7 @@ import PhLaw.Const.Part21Art18
 import PhLaw.Const.Part22Ordinance
 import PhLaw.Findings.History
 import PhLaw.Findings.ReadingBook1
+import PhLaw.Findings.ReadingBook2b
 import PhLaw.Isl
 import PhLaw.Kernel
 import PhLaw.Kernel.Article
@@ -257,6 +258,48 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Findings.ReadingBook1.art70_correctional_spelling_3
 #print axioms PhLaw.Findings.ReadingBook1.art84_may_authorized_1
 #print axioms PhLaw.Findings.ReadingBook1.art88a_in_the_discretion_1
+#print axioms PhLaw.Findings.ReadingBook2b.a251_correctional
+#print axioms PhLaw.Findings.ReadingBook2b.a258_correctional
+#print axioms PhLaw.Findings.ReadingBook2b.a321_correctional
+#print axioms PhLaw.Findings.ReadingBook2b.a326_correctional
+#print axioms PhLaw.Findings.ReadingBook2b.art258_both_spellings
+#print axioms PhLaw.Findings.ReadingBook2b.art321_both_spellings
+#print axioms PhLaw.Findings.ReadingBook2b.a274_semicolon
+#print axioms PhLaw.Findings.ReadingBook2b.a300_garbled
+#print axioms PhLaw.Findings.ReadingBook2b.a303_missing_in
+#print axioms PhLaw.Findings.ReadingBook2b.a306_missing_or
+#print axioms PhLaw.Findings.ReadingBook2b.a320_or_for_of
+#print axioms PhLaw.Findings.ReadingBook2b.a326b_defendants
+#print axioms PhLaw.Findings.ReadingBook2b.a361_stray_period
+#print axioms PhLaw.Findings.ReadingBook2b.a337_offender_have
+#print axioms PhLaw.Findings.ReadingBook2b.a360_the_chapter
+#print axioms PhLaw.Findings.ReadingBook2b.a360_this_chapter
+#print axioms PhLaw.Findings.ReadingBook2b.a278_capital_years
+#print axioms PhLaw.Findings.ReadingBook2b.a278_lower_years
+#print axioms PhLaw.Findings.ReadingBook2b.a365_less_grave
+#print axioms PhLaw.Findings.ReadingBook2b.a365_less_serious
+#print axioms PhLaw.Findings.ReadingBook2b.a9_less_grave
+#print axioms PhLaw.Findings.ReadingBook2b.art9_no_less_serious_felony
+#print axioms PhLaw.Findings.ReadingBook2b.a266a_this_act
+#print axioms PhLaw.Findings.ReadingBook2b.art266A_no_this_code
+#print axioms PhLaw.Findings.ReadingBook2b.a266a_this_act_2022
+#print axioms PhLaw.Findings.ReadingBook2b.art266A_no_this_act_before_2022
+#print axioms PhLaw.Findings.ReadingBook2b.a336_preceding
+#print axioms PhLaw.Findings.ReadingBook2b.art335_empty
+#print axioms PhLaw.Findings.ReadingBook2b.a271_two_preceding
+#print axioms PhLaw.Findings.ReadingBook2b.a269_unlawful_arrest
+#print axioms PhLaw.Findings.ReadingBook2b.art269_no_minor
+#print axioms PhLaw.Findings.ReadingBook2b.a321_3a
+#print axioms PhLaw.Findings.ReadingBook2b.a321_2d
+#print axioms PhLaw.Findings.ReadingBook2b.a321_4b
+#print axioms PhLaw.Findings.ReadingBook2b.a321_8
+#print axioms PhLaw.Findings.ReadingBook2b.a321_pen3
+#print axioms PhLaw.Findings.ReadingBook2b.a321_pen4
+#print axioms PhLaw.Findings.ReadingBook2b.a321_pen8
+#print axioms PhLaw.Findings.ReadingBook2b.a344_rape
+#print axioms PhLaw.Findings.ReadingBook2b.a344_pardon
+#print axioms PhLaw.Findings.ReadingBook2b.a266c_forgiveness
+#print axioms PhLaw.Findings.ReadingBook2b.a266c_marriage
 #print axioms PhLaw.rpc.replay_ok
 #print axioms PhLaw.rpc.history_ok
 #print axioms PhLaw.rpc.listed_ok
