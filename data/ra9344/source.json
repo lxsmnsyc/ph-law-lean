@@ -1,0 +1,81 @@
+{
+  "corrections": [
+    {
+      "article": "sec4",
+      "from": "(e) \"Child\" refers",
+      "to": "(c) \"Child\" refers"
+    },
+    {
+      "article": "sec4",
+      "from": "(I) \"Intervention\"",
+      "to": "(l) \"Intervention\""
+    },
+    {
+      "article": "sec4",
+      "from": "(0) \"Offense\"",
+      "to": "(o) \"Offense\""
+    },
+    {
+      "article": "sec4",
+      "from": "Initial Contact With-the Child",
+      "to": "Initial Contact With the Child"
+    },
+    {
+      "article": "sec51",
+      "from": "A child\nin conflict",
+      "to": "A child in conflict"
+    },
+    {
+      "article": "sec7",
+      "from": "fiied",
+      "to": "filed"
+    },
+    {
+      "article": "sec7",
+      "from": "ofAge",
+      "to": "of Age"
+    },
+    {
+      "article": "sec21",
+      "from": "PA0",
+      "to": "PAO"
+    },
+    {
+      "article": "sec24",
+      "from": "1evels",
+      "to": "levels"
+    },
+    {
+      "article": "sec38",
+      "from": "chcumstances",
+      "to": "circumstances"
+    },
+    {
+      "article": "sec43",
+      "from": "Confedentiality",
+      "to": "Confidentiality"
+    },
+    {
+      "article": "sec70",
+      "from": "dfected",
+      "to": "affected"
+    }
+  ],
+  "date": "2013-10-03",
+  "law": "ra9344",
+  "sources": [
+    {
+      "file": "sources/ra9344.html",
+      "name": "ra9344",
+      "sha256": "82e2dab49682a4311722d56061ad286358f231439ec02ad2cb5183e8be958d4b",
+      "url": "https://lawphil.net/statutes/repacts/ra2006/ra_9344_2006.html"
+    },
+    {
+      "file": "sources/ra10630.html",
+      "name": "ra10630",
+      "sha256": "0ea038048378b6a1371b43adc9f53db012bc5e6c53b3fa432303cf66fb33b911",
+      "url": "https://lawphil.net/statutes/repacts/ra2013/ra_10630_2013.html"
+    }
+  ],
+  "title": "Republic Act No. 9344 as amended by Republic Act No. 10630"
+}

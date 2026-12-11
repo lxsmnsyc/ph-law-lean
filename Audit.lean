@@ -7,6 +7,10 @@ import PhLaw.Penalty
 import PhLaw.Penalty.Basic
 import PhLaw.Penalty.Degree
 import PhLaw.Penalty.Theorems
+import PhLaw.Statutes.Act4103
+import PhLaw.Statutes.Cites
+import PhLaw.Statutes.Ra9344
+import PhLaw.Statutes.Ra9346
 
 #print axioms PhLaw.Penalty.tiles_of_ne_arrestoMayor
 #print axioms PhLaw.Penalty.periods_cover

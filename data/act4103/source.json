@@ -1,0 +1,26 @@
+{
+  "corrections": [],
+  "date": "1965-06-19",
+  "law": "act4103",
+  "sources": [
+    {
+      "file": "sources/act4103.html",
+      "name": "act4103",
+      "sha256": "95b8e559359b74d33cecd98152e30d6ecea989ef07898c785c6195916a0b3b22",
+      "url": "https://lawphil.net/statutes/acts/act1933/act_4103_1933.html"
+    },
+    {
+      "file": "sources/act4225.html",
+      "name": "act4225",
+      "sha256": "481dd78f987815f0e8ee69404e957a61bfa094218a26e27c55a05e9ed5c36656",
+      "url": "https://lawphil.net/statutes/acts/act1935/act_4225_1935.html"
+    },
+    {
+      "file": "sources/ra4203.html",
+      "name": "ra4203",
+      "sha256": "09d57909d23f0742a0676a2f4608d57120f8b6261ae4a2e49c31042c7292614b",
+      "url": "https://lawphil.net/statutes/repacts/ra1965/ra_4203_1965.html"
+    }
+  ],
+  "title": "Act No. 4103 as amended by Act No. 4225 and Republic Act No. 4203"
+}
