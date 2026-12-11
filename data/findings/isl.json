@@ -104,14 +104,14 @@
       ]
     },
     {
-      "id": "isl-two-period-lower-degree-gap",
+      "id": "isl-two-period-lower-degree",
       "instrument": [
         "rpc",
         "act4103"
       ],
       "category": "model",
       "proof": "lean",
-      "statement": "The model's lowerDegree gives a penalty of two periods a next lower degree of three periods, so Sec. 1's minimum range for two-period penalties differs from settled practice (Corpuz v. People, 2014, en banc). Estafa under Art. 315, first paragraph (prision correccional maximum to prision mayor minimum): the model starts the minimum range at 4 months and 1 day, practice takes prision correccional minimum and medium (6 months and 1 day). Theft (prision correccional minimum and medium): the model takes all of arresto mayor, practice arresto mayor medium and maximum. Art. 61 rules 4 and 5 call for a two-period lower degree. The cause is in the penalty model, not in Sec. 1.",
+      "statement": "For a penalty of two periods, Sec. 1's minimum range is the two periods right below it, per Art. 61 rules 4 and 5. This matches settled practice (Corpuz v. People, 2014, en banc). Estafa under Art. 315, first paragraph (prision correccional maximum to prision mayor minimum): prision correccional minimum and medium, from 6 months and 1 day. Theft (prision correccional minimum and medium): arresto mayor medium and maximum, from 2 months and 1 day.",
       "articles": [
         "act4103.sec1",
         "rpc.art61",
@@ -119,7 +119,8 @@
         "rpc.art315"
       ],
       "names": [
-        "PhLaw.Isl.two_period_lowerDegree_differs",
+        "PhLaw.Isl.two_period_lowerDegree_matches_practice",
+        "PhLaw.Penalty.lowerDegree_two_periods",
         "PhLaw.Isl.sec1_minimum"
       ],
       "file": "PhLaw/Isl.lean",

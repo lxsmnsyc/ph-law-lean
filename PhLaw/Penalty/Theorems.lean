@@ -143,13 +143,40 @@ theorem lowerDegree_follows_scale2 :
 
 theorem lowerDegree_fine : lowerDegree (.fine 5000) = none := by decide
 
+/-- Art. 61, rules 4 and 5: a penalty of two periods lowers to the two periods right
+below it on the scale, when both are periods of a divisible penalty. -/
+theorem lowerDegree_two_periods {p : Penalty} {h : Nat} (hp : toRungs p = some (h, h + 1))
+    (hh : 2 ≤ h) (hn : h + 3 ≤ 19) : lowerDegree p = ofRungs (h + 2) (h + 3) := by
+  have h17 : h ≤ 17 := by omega
+  simp [lowerDegree, hp, h17, hh]
+
+/-- Art. 61, rule 4: estafa (Art. 315, first paragraph), prision correccional maximum to
+prision mayor minimum, lowers to prision correccional minimum and medium. -/
+theorem lowerDegree_rule4_estafa :
+    lowerDegree (.spanning (.prisionMayor, .minimum) (.prisionCorreccional, .maximum))
+      = some (.divPeriods .prisionCorreccional .minimum .medium) := by
+  decide
+
+/-- Art. 61, rule 5 (by analogy): theft (Art. 309), prision correccional minimum and
+medium, lowers to arresto mayor medium and maximum. -/
+theorem lowerDegree_rule5_theft :
+    lowerDegree (.divPeriods .prisionCorreccional .minimum .medium)
+      = some (.divPeriods .arrestoMayor .medium .maximum) := by
+  decide
+
+/-- Art. 61, rule 1: "reclusion perpetua to death" lowers to the whole of reclusion
+temporal, not to two of its periods. -/
+theorem lowerDegree_indivPair_rule1 :
+    lowerDegree (.indivPair .reclusionPerpetua .death) = some (.div .reclusionTemporal) := by
+  decide
+
 /-- Art. 61, rule 5 (by analogy): prision mayor in its medium and maximum periods is two
 periods of one penalty, which none of rules 1 to 4 names. The model lowers it by the
-rule 4 pattern: the minimum period of prision mayor and the maximum and medium periods
-of prision correccional. -/
+rule 4 pattern to the two periods below: the minimum period of prision mayor and the
+maximum period of prision correccional. -/
 theorem lowerDegree_rule5_analogy_example :
     lowerDegree (.divPeriods .prisionMayor .medium .maximum)
-      = some (.spanning (.prisionMayor, .minimum) (.prisionCorreccional, .medium)) := by
+      = some (.spanning (.prisionMayor, .minimum) (.prisionCorreccional, .maximum)) := by
   decide
 
 /-- Art. 61, rule 5 (by analogy): the maximum period of reclusion temporal alone is

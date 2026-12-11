@@ -75,6 +75,10 @@
         "PhLaw.Penalty.lowerDegree_lighter",
         "PhLaw.Penalty.lowerDegree_follows_scale1",
         "PhLaw.Penalty.lowerDegree_follows_scale2",
+        "PhLaw.Penalty.lowerDegree_two_periods",
+        "PhLaw.Penalty.lowerDegree_rule4_estafa",
+        "PhLaw.Penalty.lowerDegree_rule5_theft",
+        "PhLaw.Penalty.lowerDegree_indivPair_rule1",
         "PhLaw.Penalty.lowerDegree_rule5_analogy_example",
         "PhLaw.Penalty.lowerDegree_rule5_analogy_shape"
       ],

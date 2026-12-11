@@ -1,6 +1,6 @@
 ---
 name: penalty-model
-version: 2
+version: 3
 status: draft
 audience: internal
 defined_by: penalty-model
@@ -31,7 +31,7 @@ def range : Divisible → Days × Days            -- Art. 27
 def period : Divisible → Period → Days × Days  -- Art. 76 table
 def scale1 : List Penalty                      -- Art. 71 scale 1, as data
 def scale2 : List Penalty                      -- Art. 71 scale 2, as data
-def lowerDegree : Penalty → Option Penalty     -- one step down its scale; Art. 61 for compound penalties
+def lowerDegree : Penalty → Option Penalty     -- one step down its scale; Art. 61 for compound penalties (two periods lower to two periods)
 def apply : Penalty → (aggravating mitigating : Nat) → Penalty  -- Art. 64
 def threeFold : List Days → Days               -- Art. 70
 end PhLaw.Penalty
@@ -49,3 +49,4 @@ end PhLaw.Penalty
 
 - v1: initial.
 - v2: constructors for Art. 61 blocks, indivisible pairs, censure, disqualifications and suspension. `scale1` and `scale2` end with `fine 0`. A `match` on `Penalty` needs a wildcard case. From the `penalty-model` change request.
+- v3: `lowerDegree` of a penalty of two periods returns the two periods below it (Art. 61 rules 4 and 5), not three. From the `isl` change request.

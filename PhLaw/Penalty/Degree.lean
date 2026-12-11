@@ -7,9 +7,11 @@ Every penalty of scale 1 sits on a numbered ladder of 22 rungs: death 0,
 reclusion perpetua 1, then the three periods of each divisible penalty
 (heaviest period first, 3 rungs each, rungs 2 to 19), public censure 20, fine 21.
 A divisible penalty with periods is a block of consecutive rungs. The penalty
-next lower in degree (Art. 61, rules 1 to 4; rule 5 by analogy for blocks of other widths) is the block that starts at the rung
-after the lightest rung of the given penalty. It is one rung wide when that
-rung is not a period, and three rungs wide otherwise.
+next lower in degree (Art. 61, rules 1 to 4; rule 5 by analogy for other blocks)
+is the block that starts at the rung after the lightest rung of the given penalty.
+It is one rung wide when that rung is not a period, two rungs wide when the given
+penalty is two periods (rule 4, and rule 5 for two periods of one penalty), and
+three rungs wide otherwise.
 -/
 
 namespace PhLaw.Penalty
@@ -93,13 +95,19 @@ def ofRung2 : Nat → Option Penalty
   | _ => none
 
 /-- Art. 61 and Art. 71: the penalty one degree lower, or `none` when the
-scale ends or the result is not one penalty of this model. Fines are lowered
-by Art. 75, which this model leaves out. -/
+scale ends or the result is not one penalty of this model. A penalty of two
+periods lowers to the two periods below it (Art. 61 rule 4, and rule 5 by analogy
+for two periods of one penalty). A pair of indivisible penalties is not two periods:
+it lowers to the whole next divisible penalty (rule 1). Other blocks of periods lower
+to three periods. At the bottom of the scale, arresto menor medium and maximum lowers
+to `none` on purpose: rungs 19 and 20 are arresto menor minimum and public censure,
+which form no one penalty of this model. Fines are lowered by Art. 75, which this
+model leaves out. -/
 def lowerDegree (p : Penalty) : Option Penalty :=
   match toRungs p with
-  | some (_, l) =>
+  | some (h, l) =>
     let n := l + 1
-    ofRungs n (if 2 ≤ n ∧ n ≤ 19 then n + 2 else n)
+    ofRungs n (if 2 ≤ n ∧ n ≤ 19 then (if 2 ≤ h ∧ l = h + 1 then n + 1 else n + 2) else n)
   | none =>
     match toRung2 p with
     | some r => ofRung2 (r + 1)

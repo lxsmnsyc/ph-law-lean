@@ -49,7 +49,8 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Isl.arrestoMayor_maximum_within_one_year
 #print axioms PhLaw.Isl.arrestoMayor_never_applies
 #print axioms PhLaw.Isl.sec2_one_year
-#print axioms PhLaw.Isl.two_period_lowerDegree_differs
+#print axioms PhLaw.Isl.two_period_lowerDegree_matches_practice
+#print axioms PhLaw.Penalty.lowerDegree_two_periods
 #print axioms PhLaw.Isl.excluded_iff
 #print axioms PhLaw.Isl.excludedPenalties_excluded
 #print axioms PhLaw.Isl.excluded_no_maxRange
@@ -83,6 +84,9 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Penalty.lowerDegree_lighter
 #print axioms PhLaw.Penalty.lowerDegree_follows_scale1
 #print axioms PhLaw.Penalty.lowerDegree_follows_scale2
+#print axioms PhLaw.Penalty.lowerDegree_rule4_estafa
+#print axioms PhLaw.Penalty.lowerDegree_rule5_theft
+#print axioms PhLaw.Penalty.lowerDegree_indivPair_rule1
 #print axioms PhLaw.Penalty.lowerDegree_rule5_analogy_example
 #print axioms PhLaw.Penalty.lowerDegree_rule5_analogy_shape
 #print axioms PhLaw.Penalty.art63_gap

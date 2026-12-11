@@ -69,8 +69,8 @@ def maxRange (prescribed : Penalty) (aggravating mitigating : Nat) : Option Span
 /-- Sec. 1: the range of the minimum term. It is the whole span of the penalty one
 degree lower than the prescribed one, whatever the circumstances. When that penalty is
 banishment (destierro) there is no minimum, because Sec. 1 speaks of a prison sentence.
-For a prescribed penalty of two periods, `lowerDegree` gives a block of three periods;
-this is the model's choice and differs from settled practice (see the findings). -/
+For a prescribed penalty of two periods, `lowerDegree` gives the two periods below it
+(Art. 61 rules 4 and 5). -/
 def minRange (prescribed : Penalty) : Option Span :=
   (lowerDegree prescribed).bind fun q => if isBanishment q then none else span q
 
@@ -313,11 +313,11 @@ theorem two_period_minimum_range_below_maximum_range (a m : Nat) (x y : Days) :
       InSpan (maxRange (.spanning (.prisionMayor, .minimum) (.prisionCorreccional, .maximum)) a m) y
         → x.n ≤ y.n) := by
   have t1 : minRange (.divPeriods .prisionCorreccional .minimum .medium)
-      = some (days 0 1 1, days 0 6 0) := by decide
+      = some (days 0 2 1, days 0 6 0) := by decide
   have t2 : maxRange (.divPeriods .prisionCorreccional .minimum .medium) a m
       = some (days 0 6 1, days 4 2 0) := by simp [maxRange, apply, isBanishment, span]
   have t3 : minRange (.spanning (.prisionMayor, .minimum) (.prisionCorreccional, .maximum))
-      = some (days 0 4 1, days 4 2 0) := by decide
+      = some (days 0 6 1, days 4 2 0) := by decide
   have t4 : maxRange (.spanning (.prisionMayor, .minimum) (.prisionCorreccional, .maximum)) a m
       = some (days 4 2 1, days 8 0 0) := by
     simp [maxRange, apply, isBanishment, span, slot, periodIdx, divIdx, days]
@@ -339,18 +339,17 @@ theorem two_period_minimum_range_below_maximum_range (a m : Nat) (x y : Days) :
     simp at u l'
     omega
 
-/-- The model's minimum range for two-period penalties is not the one settled practice
-uses. For estafa (prision correccional maximum to prision mayor minimum), the model gives
-arresto mayor maximum to prision correccional medium (starting 4 months and 1 day), while
-practice takes prision correccional minimum and medium (starting 6 months and 1 day). For
-theft (prision correccional minimum and medium) the model gives all of arresto mayor
-(starting 1 month and 1 day), while practice takes arresto mayor medium and maximum
-(starting 2 months and 1 day). -/
-theorem two_period_lowerDegree_differs :
+/-- The minimum range for two-period penalties is the one settled practice uses
+(Corpuz v. People, 2014, en banc), since `lowerDegree` follows Art. 61 rules 4 and 5.
+For estafa (prision correccional maximum to prision mayor minimum) it is prision
+correccional minimum and medium, starting at 6 months and 1 day. For theft (prision
+correccional minimum and medium) it is arresto mayor medium and maximum, starting at
+2 months and 1 day. -/
+theorem two_period_lowerDegree_matches_practice :
     minRange (.spanning (.prisionMayor, .minimum) (.prisionCorreccional, .maximum))
-      ≠ some ((period .prisionCorreccional .minimum).1, (period .prisionCorreccional .medium).2)
+      = some ((period .prisionCorreccional .minimum).1, (period .prisionCorreccional .medium).2)
     ∧ minRange (.divPeriods .prisionCorreccional .minimum .medium)
-      ≠ some ((period .arrestoMayor .medium).1, (period .arrestoMayor .maximum).2) := by
+      = some ((period .arrestoMayor .medium).1, (period .arrestoMayor .maximum).2) := by
   decide
 
 /-! ## Worked examples
@@ -372,30 +371,29 @@ example : Applies {} (.div .reclusionTemporal) (days 12 1 0) := by
 /-- Theft (Art. 309): prision correccional in its minimum and medium periods, no
 circumstances. Art. 65 is not modelled, so the maximum range is the whole span of
 the prescribed penalty (6 months and 1 day to 4 years and 2 months). The minimum
-range is the model's: all of arresto mayor (1 month and 1 day to 6 months). Settled
-practice is arresto mayor medium and maximum, see `two_period_lowerDegree_differs`. -/
+range is arresto mayor medium and maximum (2 months and 1 day to 6 months), see
+`two_period_lowerDegree_matches_practice`. -/
 example : maxRange (.divPeriods .prisionCorreccional .minimum .medium) 0 0
     = some (days 0 6 1, days 4 2 0) := by decide
 example : minRange (.divPeriods .prisionCorreccional .minimum .medium)
-    = some (days 0 1 1, days 0 6 0) := by decide
+    = some (days 0 2 1, days 0 6 0) := by decide
 example : Admits (.divPeriods .prisionCorreccional .minimum .medium) 0 0
     ⟨days 0 3 0, days 2 4 0⟩ :=
-  ⟨⟨days 0 1 1, days 0 6 0, by decide, by decide, by decide⟩,
+  ⟨⟨days 0 2 1, days 0 6 0, by decide, by decide, by decide⟩,
    ⟨days 0 6 1, days 4 2 0, by decide, by decide, by decide⟩, by decide⟩
 
 /-- Estafa (Art. 315, first paragraph): prision correccional in its maximum period to
 prision mayor in its minimum period, no circumstances. The maximum range is the
-whole span (4 years, 2 months and 1 day to 8 years). The minimum
-range is the model's: arresto mayor maximum to prision correccional medium, 4 months and
-1 day to 4 years and 2 months. Settled practice is prision correccional minimum and medium,
-see `two_period_lowerDegree_differs`. -/
+whole span (4 years, 2 months and 1 day to 8 years). The minimum range is prision
+correccional minimum and medium, 6 months and 1 day to 4 years and 2 months, see
+`two_period_lowerDegree_matches_practice`. -/
 example : maxRange (.spanning (.prisionMayor, .minimum) (.prisionCorreccional, .maximum)) 0 0
     = some (days 4 2 1, days 8 0 0) := by decide
 example : minRange (.spanning (.prisionMayor, .minimum) (.prisionCorreccional, .maximum))
-    = some (days 0 4 1, days 4 2 0) := by decide
+    = some (days 0 6 1, days 4 2 0) := by decide
 example : Admits (.spanning (.prisionMayor, .minimum) (.prisionCorreccional, .maximum)) 0 0
     ⟨days 2 0 0, days 6 0 0⟩ :=
-  ⟨⟨days 0 4 1, days 4 2 0, by decide, by decide, by decide⟩,
+  ⟨⟨days 0 6 1, days 4 2 0, by decide, by decide, by decide⟩,
    ⟨days 4 2 1, days 8 0 0, by decide, by decide, by decide⟩, by decide⟩
 
 end PhLaw.Isl
