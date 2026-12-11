@@ -40,7 +40,7 @@ How a reader of the Lean code names an article on a date and quotes it. Used by 
 - **Follows**: chiLEAN's `cite ... at <date> says`, with ISO dates instead of `20260416`.
 - **Why each part**:
   - `rpc.art<id>`: one Lean constant per article. Suffixes join the number: `art266A`, `art171bis`.
-  - `<instrument>.`: the instrument id from `GOAL.md` (`rpc`, `const`, `ra9346`). Sections are `sec<N>`, and Constitution sections are `const.art<N>.sec<M>`.
+  - `<instrument>.`: the instrument id from `GOAL.md` (`rpc`, `const`, `ra9346`). Sections are `sec<N>`, and Constitution sections are `const.art<N>.sec<M>`. Art. IX has parts A to D, so its sections are `const.art9A.sec<M>` to `const.art9D.sec<M>`. Art. I has no numbered section and is `const.art1.sec1`.
   - `at <date>`: the RPC has many versions. Outside laws have one version and take no date.
   - `is repealed`: proves an article had no text on a date, used for timeline findings.
   - `⊨[date]`: the decidable proposition behind `cite`, for theorems that combine quotes.
@@ -98,7 +98,7 @@ register_instrument "rpc" [art1, art2, ...]
 
 ## Dump
 
-`lake exe dump <instrument> [--at <date>]` prints the instrument as JSON in the `edit-format` version shape (`{date, articles: [{id, heading, text}]}`) to stdout, keys sorted, UTF-8, trailing newline. `--at` is required for instruments with history and rejected for one-version instruments. Owned by `kernel`. Round-trip tests in every generator node compare this output with the data file byte for byte.
+`lake exe dump <instrument> [--at <date>]` prints the instrument as JSON in the `edit-format` version shape (`{date, articles: [{id, heading, text}]}`) to stdout, keys sorted, UTF-8, trailing newline. `--at` is required for instruments with history and rejected for one-version instruments. A one-version instrument prints `{"articles": [...]}` with no `date`. Each entry is `{heading, id, text}`, with `heading` an empty string when the provision has none. JSON is indented 2 spaces, keys sorted, `ensure_ascii` off. Source URLs and hashes live in `data/<id>/source.json`, never in the file `dump` must match. Owned by `kernel`. Round-trip tests in every generator node compare this output with the data file byte for byte.
 
 ## Behavior
 
