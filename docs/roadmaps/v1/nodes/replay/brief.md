@@ -1,7 +1,7 @@
 ---
 id: replay
 title: Rebuild every dated version
-status: todo
+status: active
 priority: must
 type: feature
 gate: true

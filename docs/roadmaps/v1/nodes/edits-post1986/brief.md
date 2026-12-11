@@ -1,7 +1,7 @@
 ---
 id: edits-post1986
 title: Extract edits, laws effective on or after 1986-02-25 (EOs, RAs)
-status: active
+status: done
 priority: must
 type: feature
 milestone: v1

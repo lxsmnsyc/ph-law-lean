@@ -82,3 +82,7 @@ Nothing is missing. The six restores that depend on pre-1986 laws (Arts. 125, 14
 
 - Estimated M, actual M.
 - Risk estimated medium, measured medium. The text is copied, but RA 10951 has 97 articles from one page with transcription defects, and the restores depend on pre-1986 work.
+
+## Landed
+
+- On `main`, 2026-12-11, after two review rounds. Arbiter for Lawphil vs E-Library differences: the text in force just before the law. Art. 236 "office" comes from that text, not from either page.
