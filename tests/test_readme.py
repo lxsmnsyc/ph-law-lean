@@ -27,3 +27,20 @@ def test_every_finding_listed_once():
         for f in load_json(path)["findings"]:
             entry = f"- **{f['id']}** ("
             assert text.count(entry) == 1, f"{f['id']} appears {text.count(entry)} times"
+
+
+def test_entry_has_kind_and_existing_link():
+    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    for path in sorted((ROOT / "data" / "findings").glob("*.json")):
+        for f in load_json(path)["findings"]:
+            kind = "Lean" if f["proof"] == "lean" else "Read"
+            entry = f"- **{f['id']}** ({kind}, [{f['file']}]({f['file']}))"
+            assert entry in text, f"{f['id']}: kind or link is wrong"
+            assert (ROOT / f["file"]).exists(), f"{f['id']}: {f['file']} does not exist"
+
+
+def test_missing_closing_marker_fails():
+    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    broken = text.replace("<!-- /readme:findings-typo -->", "", 1)
+    with pytest.raises(SystemExit):
+        readme_tool.render(broken)
