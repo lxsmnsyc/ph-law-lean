@@ -102,3 +102,7 @@ Method: a scan of every parsed word against the macOS word lists (`/usr/share/di
 
 - Estimated M, actual M.
 - Risk estimated medium, measured medium. The first pass dropped Art. 25's scale and Art. 76's table, so structure outside plain paragraphs needed a review.
+
+## Landed
+
+- Commit `ac16fba` on `main`, 2026-12-11.
