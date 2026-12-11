@@ -13,14 +13,16 @@
         "act4103.sec1",
         "rpc.art61",
         "rpc.art64",
-        "rpc.art71"
+        "rpc.art71",
+        "rpc.art249"
       ],
       "names": [
         "PhLaw.Isl.minimum_range_below_maximum_range",
         "PhLaw.Isl.apply_div_period",
         "PhLaw.Isl.two_period_minimum_range_below_maximum_range",
         "PhLaw.Isl.sec1_maximum",
-        "PhLaw.Isl.sec1_minimum"
+        "PhLaw.Isl.sec1_minimum",
+        "PhLaw.Isl.art249_reclusion_temporal"
       ],
       "file": "PhLaw/Isl.lean",
       "quotes": [
@@ -31,6 +33,11 @@
         {
           "article": "act4103.sec1",
           "text": "to a minimum which shall be within the range of the penalty next lower to that prescribed by the Code for the offense"
+        },
+        {
+          "article": "rpc.art249",
+          "at": "2026-01-01",
+          "text": "shall be deemed guilty of homicide and be punished by reclusion temporal"
         }
       ]
     },
@@ -124,7 +131,9 @@
         "PhLaw.Isl.sec1_minimum",
         "PhLaw.Isl.art309_theft_correccional_min_med",
         "PhLaw.Isl.art315_estafa_correccional_max_to_mayor_min",
-        "PhLaw.Penalty.Cites.art61_rule4_periods"
+        "PhLaw.Penalty.Cites.art61_rule4_periods",
+        "PhLaw.Isl.art309_theft_1933",
+        "PhLaw.Isl.art315_estafa_1933"
       ],
       "file": "PhLaw/Isl.lean",
       "quotes": [
@@ -146,6 +155,16 @@
           "article": "rpc.art61",
           "at": "2026-01-01",
           "text": "the penalty next lower in degree shall be composed of the period immediately following the minimum prescribed"
+        },
+        {
+          "article": "rpc.art309",
+          "at": "1933-01-01",
+          "text": "The penalty of prision correccional in its minimum and medium periods, if the value of the property stolen is more than"
+        },
+        {
+          "article": "rpc.art315",
+          "at": "1933-01-01",
+          "text": "The penalty of prision correccional in its maximum period to prision mayor in its minimum period, if the amount of the fraud is over"
         }
       ]
     },

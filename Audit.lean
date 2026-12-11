@@ -67,6 +67,7 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Isl.two_period_minimum_range_below_maximum_range
 #print axioms PhLaw.Isl.sec1_maximum
 #print axioms PhLaw.Isl.sec1_minimum
+#print axioms PhLaw.Isl.art249_reclusion_temporal
 #print axioms PhLaw.Isl.rule5_minimum_range_covers_maximum_range
 #print axioms PhLaw.Isl.rule5_minimum_range_reaches_above_maximum
 #print axioms PhLaw.Isl.arrestoMayor_no_minimum
@@ -79,6 +80,8 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Isl.art309_theft_correccional_min_med
 #print axioms PhLaw.Isl.art315_estafa_correccional_max_to_mayor_min
 #print axioms PhLaw.Penalty.Cites.art61_rule4_periods
+#print axioms PhLaw.Isl.art309_theft_1933
+#print axioms PhLaw.Isl.art315_estafa_1933
 #print axioms PhLaw.Isl.excluded_iff
 #print axioms PhLaw.Isl.excludedPenalties_excluded
 #print axioms PhLaw.Isl.excluded_no_maxRange

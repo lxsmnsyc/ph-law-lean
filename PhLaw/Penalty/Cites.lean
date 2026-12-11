@@ -1,4 +1,4 @@
-import PhLaw.Rpc
+import PhLaw.Rpc.Book1.Title03
 
 /-!
 # Article text behind the penalty model

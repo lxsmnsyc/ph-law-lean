@@ -326,7 +326,7 @@
       ],
       "category": "model",
       "proof": "lean",
-      "statement": "Under Art. 64, equal numbers of aggravating and mitigating circumstances give the medium period, aggravating ones never raise the penalty above its maximum period, and rules 1 to 5 cover every pair of counts.",
+      "statement": "Art. 64 rule 1 gives the medium period when there are no circumstances. Rule 4 says only that the court offsets circumstances 'according to their relative weight'. The model reads that as count against count, so equal numbers give the medium period; this is a reading, not the text. Aggravating circumstances never raise the penalty above its maximum period (rule 6). The model's rules 1 to 6 cover every pair of counts. Rule 7 (the extent within a period) is not modelled.",
       "articles": [
         "rpc.art64"
       ],
