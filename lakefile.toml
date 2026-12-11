@@ -1,0 +1,16 @@
+name = "ph-law-lean"
+version = "0.1.0"
+defaultTargets = ["PhLaw", "PhLawTest"]
+
+[[lean_lib]]
+name = "PhLaw"
+globs = ["PhLaw.+"]
+
+[[lean_lib]]
+name = "PhLawTest"
+globs = ["PhLawTest.+"]
+
+# Not a default target: PhLaw/Dump.lean is written by a later node.
+[[lean_exe]]
+name = "dump"
+root = "PhLaw.Dump"

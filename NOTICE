@@ -1,0 +1,12 @@
+Statute text
+
+The statute text in data/ is a work of the Philippine government. It has no
+copyright (Republic Act No. 8293, Sec. 176). The code is under the MIT license
+in LICENSE. This repository is not an official edition and gives no legal advice.
+
+Prior art
+
+- maria-rcks/chiLEAN (https://github.com/maria-rcks/chiLEAN)
+- Kuberwastaken/leanvidhan (https://github.com/Kuberwastaken/leanvidhan)
+
+Both projects were read for ideas. No code was taken from either.
