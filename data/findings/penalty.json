@@ -15,10 +15,71 @@
       "names": [
         "PhLaw.Penalty.tiles_of_ne_arrestoMayor",
         "PhLaw.Penalty.periods_cover",
-        "PhLaw.Penalty.periods_disjoint"
+        "PhLaw.Penalty.periods_disjoint",
+        "PhLaw.Penalty.Cites.art27_reclusion_temporal",
+        "PhLaw.Penalty.Cites.art27_prision_mayor",
+        "PhLaw.Penalty.Cites.art27_prision_correccional",
+        "PhLaw.Penalty.Cites.art27_arresto_mayor",
+        "PhLaw.Penalty.Cites.art27_arresto_menor",
+        "PhLaw.Penalty.Cites.art76_reclusion_temporal",
+        "PhLaw.Penalty.Cites.art76_prision_mayor",
+        "PhLaw.Penalty.Cites.art76_prision_correccional",
+        "PhLaw.Penalty.Cites.art76_arresto_mayor",
+        "PhLaw.Penalty.Cites.art76_arresto_menor"
       ],
       "file": "PhLaw/Penalty/Theorems.lean",
-      "quotes": []
+      "quotes": [
+        {
+          "article": "rpc.art27",
+          "at": "2026-01-01",
+          "text": "The penalty of reclusion temporal shall be from twelve years and one day to twenty years."
+        },
+        {
+          "article": "rpc.art27",
+          "at": "2026-01-01",
+          "text": "shall be from six years and one day to twelve years"
+        },
+        {
+          "article": "rpc.art27",
+          "at": "2026-01-01",
+          "text": "shall be from six months and one day to six years"
+        },
+        {
+          "article": "rpc.art27",
+          "at": "2026-01-01",
+          "text": "shall be from one month and one day to six months"
+        },
+        {
+          "article": "rpc.art27",
+          "at": "2026-01-01",
+          "text": "shall be from one day to thirty days"
+        },
+        {
+          "article": "rpc.art76",
+          "at": "2026-01-01",
+          "text": "Reclusion temporal | From 12 years and 1 day to 20 years. | From 12 years and 1 day to 14 years and 8 months. | From 14 years, 8 months and 1 day to 17 years and 4 months | From 17 years, 4 months and 1 day to 20 years."
+        },
+        {
+          "article": "rpc.art76",
+          "at": "2026-01-01",
+          "text": "Prision mayor, absolute disqualification and special temporary disqualification. | From 6 years and 1 day to 12 years. | From 6 years and 1 day to 8 years. | From 8 years and 1 day to 10 years. | From 10 years and 1 day to 12 years."
+        },
+        {
+          "article": "rpc.art76",
+          "at": "2026-01-01",
+          "text": "Prision correccional, suspension and destierro | From 6 months and 1 day to 6 years. | From 6 months and 1 day to 2 years and 4 months. | From 2 years, 4 months and 1 day to 4 years and 2 months. | From 4 years, 2 months and 1 day to 6 years."
+        },
+        {
+          "article": "rpc.art76",
+          "at": "2026-01-01",
+          "text": "Arresto mayor | From 1 month and 1 day to 6 months. | From 1 to 2 months. | From 2 months and 1 day to 4 months. | From 4 months and 1 day to 6 months."
+        },
+        {
+          "article": "rpc.art76",
+          "at": "2026-01-01",
+          "text": "Arresto menor | From 1 to 30 days. | From 1 to 10 days. | From 11 to 20 days. | From 21 to 30 days."
+        }
+      ]
     },
     {
       "id": "penalty-arresto-mayor-minimum-starts-early",
@@ -36,10 +97,29 @@
         "PhLaw.Penalty.arrestoMayor_period_outside_range",
         "PhLaw.Penalty.arrestoMayor_tiles_fails",
         "PhLaw.Penalty.arrestoMayor_other_joints",
-        "PhLaw.Penalty.arrestoMayor_day30_in_arrestoMenor"
+        "PhLaw.Penalty.arrestoMayor_day30_in_arrestoMenor",
+        "PhLaw.Penalty.Cites.art27_arresto_mayor",
+        "PhLaw.Penalty.Cites.art76_arresto_mayor",
+        "PhLaw.Penalty.Cites.art76_arresto_mayor_minimum"
       ],
       "file": "PhLaw/Penalty/Theorems.lean",
-      "quotes": []
+      "quotes": [
+        {
+          "article": "rpc.art27",
+          "at": "2026-01-01",
+          "text": "shall be from one month and one day to six months"
+        },
+        {
+          "article": "rpc.art76",
+          "at": "2026-01-01",
+          "text": "Arresto mayor | From 1 month and 1 day to 6 months. | From 1 to 2 months. | From 2 months and 1 day to 4 months. | From 4 months and 1 day to 6 months."
+        },
+        {
+          "article": "rpc.art76",
+          "at": "2026-01-01",
+          "text": "From 1 to 2 months."
+        }
+      ]
     },
     {
       "id": "penalty-ranges-adjacent",
@@ -50,14 +130,106 @@
       "proof": "lean",
       "statement": "The Art. 27 ranges of reclusion temporal, prision mayor, prision correccional, arresto mayor and arresto menor join day after day, and destierro has the range of prision correccional.",
       "articles": [
+        "rpc.art25",
         "rpc.art27"
       ],
       "names": [
         "PhLaw.Penalty.ranges_adjacent",
-        "PhLaw.Penalty.range_destierro_eq_prisionCorreccional"
+        "PhLaw.Penalty.range_destierro_eq_prisionCorreccional",
+        "PhLaw.Penalty.Cites.art25_reclusion_perpetua",
+        "PhLaw.Penalty.Cites.art25_reclusion_temporal",
+        "PhLaw.Penalty.Cites.art25_prision_mayor",
+        "PhLaw.Penalty.Cites.art25_prision_correccional",
+        "PhLaw.Penalty.Cites.art25_arresto_mayor",
+        "PhLaw.Penalty.Cites.art25_destierro",
+        "PhLaw.Penalty.Cites.art25_arresto_menor",
+        "PhLaw.Penalty.Cites.art25_public_censure",
+        "PhLaw.Penalty.Cites.art25_fine",
+        "PhLaw.Penalty.Cites.art27_reclusion_perpetua",
+        "PhLaw.Penalty.Cites.art27_reclusion_temporal",
+        "PhLaw.Penalty.Cites.art27_prision_mayor",
+        "PhLaw.Penalty.Cites.art27_prision_correccional",
+        "PhLaw.Penalty.Cites.art27_arresto_mayor",
+        "PhLaw.Penalty.Cites.art27_arresto_menor"
       ],
       "file": "PhLaw/Penalty/Theorems.lean",
-      "quotes": []
+      "quotes": [
+        {
+          "article": "rpc.art25",
+          "at": "2026-01-01",
+          "text": "Reclusion perpetua,"
+        },
+        {
+          "article": "rpc.art25",
+          "at": "2026-01-01",
+          "text": "Reclusion temporal,"
+        },
+        {
+          "article": "rpc.art25",
+          "at": "2026-01-01",
+          "text": "Prision mayor."
+        },
+        {
+          "article": "rpc.art25",
+          "at": "2026-01-01",
+          "text": "Prision correccional,"
+        },
+        {
+          "article": "rpc.art25",
+          "at": "2026-01-01",
+          "text": "Arresto mayor,"
+        },
+        {
+          "article": "rpc.art25",
+          "at": "2026-01-01",
+          "text": "Destierro."
+        },
+        {
+          "article": "rpc.art25",
+          "at": "2026-01-01",
+          "text": "Arresto menor,"
+        },
+        {
+          "article": "rpc.art25",
+          "at": "2026-01-01",
+          "text": "Public censure."
+        },
+        {
+          "article": "rpc.art25",
+          "at": "2026-01-01",
+          "text": "Fine, and"
+        },
+        {
+          "article": "rpc.art27",
+          "at": "2026-01-01",
+          "text": "The penalty of reclusion perpetua shall be from twenty years and one day to forty years."
+        },
+        {
+          "article": "rpc.art27",
+          "at": "2026-01-01",
+          "text": "The penalty of reclusion temporal shall be from twelve years and one day to twenty years."
+        },
+        {
+          "article": "rpc.art27",
+          "at": "2026-01-01",
+          "text": "shall be from six years and one day to twelve years"
+        },
+        {
+          "article": "rpc.art27",
+          "at": "2026-01-01",
+          "text": "shall be from six months and one day to six years"
+        },
+        {
+          "article": "rpc.art27",
+          "at": "2026-01-01",
+          "text": "shall be from one month and one day to six months"
+        },
+        {
+          "article": "rpc.art27",
+          "at": "2026-01-01",
+          "text": "shall be from one day to thirty days"
+        }
+      ]
     },
     {
       "id": "penalty-lower-degree-lighter",
@@ -80,10 +252,35 @@
         "PhLaw.Penalty.lowerDegree_rule5_theft",
         "PhLaw.Penalty.lowerDegree_indivPair_rule1",
         "PhLaw.Penalty.lowerDegree_rule5_analogy_example",
-        "PhLaw.Penalty.lowerDegree_rule5_analogy_shape"
+        "PhLaw.Penalty.lowerDegree_rule5_analogy_shape",
+        "PhLaw.Penalty.Cites.art61_single_indivisible",
+        "PhLaw.Penalty.Cites.art61_rule4_periods",
+        "PhLaw.Penalty.Cites.art71_scale1",
+        "PhLaw.Penalty.Cites.art71_scale2"
       ],
       "file": "PhLaw/Penalty/Theorems.lean",
-      "quotes": []
+      "quotes": [
+        {
+          "article": "rpc.art61",
+          "at": "2026-01-01",
+          "text": "the penalty next lower in degree shall be that immediately following that indivisible penalty in the respective graduated scale prescribed in article seventy-one of this Code"
+        },
+        {
+          "article": "rpc.art61",
+          "at": "2026-01-01",
+          "text": "the penalty next lower in degree shall be composed of the period immediately following the minimum prescribed"
+        },
+        {
+          "article": "rpc.art71",
+          "at": "2026-01-01",
+          "text": "SCALE NO. 1\n1. Death,\n2. Reclusion perpetua,\n3. Reclusion temporal,\n4. Prision mayor,\n5. Prision correccional,\n6. Arresto mayor,\n7. Destierro,\n8. Arresto menor,\n9. Public censure,\n10. Fine."
+        },
+        {
+          "article": "rpc.art71",
+          "at": "2026-01-01",
+          "text": "SCALE NO. 2\n1. Perpetual absolute disqualification,\n2. Temporary absolute disqualification,\n3. Suspension from public office, the right to vote and be voted for, and the right to follow a profession or calling,\n4. Public censure,\n5. Fine."
+        }
+      ]
     },
     {
       "id": "penalty-art63-gap",
@@ -98,10 +295,29 @@
       ],
       "names": [
         "PhLaw.Penalty.art63_gap",
-        "PhLaw.Penalty.applyPair_two_aggravating"
+        "PhLaw.Penalty.applyPair_two_aggravating",
+        "PhLaw.Penalty.Cites.art63_single",
+        "PhLaw.Penalty.Cites.art63_one_aggravating",
+        "PhLaw.Penalty.Cites.art63_neither"
       ],
       "file": "PhLaw/Penalty/Theorems.lean",
-      "quotes": []
+      "quotes": [
+        {
+          "article": "rpc.art63",
+          "at": "2026-01-01",
+          "text": "it shall be applied by the courts regardless of any mitigating or aggravating circumstances"
+        },
+        {
+          "article": "rpc.art63",
+          "at": "2026-01-01",
+          "text": "When in the commission of the deed there is present only one aggravating circumstance, the greater penalty shall be applied."
+        },
+        {
+          "article": "rpc.art63",
+          "at": "2026-01-01",
+          "text": "When there are neither mitigating nor aggravating circumstances in the commission of the deed, the lesser penalty shall be applied."
+        }
+      ]
     },
     {
       "id": "penalty-art64-application",
@@ -110,7 +326,7 @@
       ],
       "category": "model",
       "proof": "lean",
-      "statement": "Under Art. 64, equal numbers of aggravating and mitigating circumstances give the medium period, aggravating ones never raise the penalty above its maximum period, and rules 1 to 5 cover every pair of counts.",
+      "statement": "Art. 64 rule 1 gives the medium period when there are no circumstances. Rule 4 says only that the court offsets circumstances 'according to their relative weight'. The model reads that as count against count, so equal numbers give the medium period; this is a reading, not the text. Aggravating circumstances never raise the penalty above its maximum period (rule 6). The model's rules 1 to 6 cover every pair of counts. Rule 7 (the extent within a period) is not modelled.",
       "articles": [
         "rpc.art64"
       ],
@@ -122,10 +338,47 @@
         "PhLaw.Penalty.apply_div_offset_not_rule5",
         "PhLaw.Penalty.apply_div_not_heavier",
         "PhLaw.Penalty.apply_spanning_example",
-        "PhLaw.Penalty.art64_total"
+        "PhLaw.Penalty.art64_total",
+        "PhLaw.Penalty.Cites.art64_medium",
+        "PhLaw.Penalty.Cites.art64_minimum",
+        "PhLaw.Penalty.Cites.art64_maximum",
+        "PhLaw.Penalty.Cites.art64_offset",
+        "PhLaw.Penalty.Cites.art64_next_lower",
+        "PhLaw.Penalty.Cites.art64_not_greater"
       ],
       "file": "PhLaw/Penalty/Theorems.lean",
-      "quotes": []
+      "quotes": [
+        {
+          "article": "rpc.art64",
+          "at": "2026-01-01",
+          "text": "they shall impose the penalty prescribed by law in its medium period"
+        },
+        {
+          "article": "rpc.art64",
+          "at": "2026-01-01",
+          "text": "they shall impose the penalty in its minimum period"
+        },
+        {
+          "article": "rpc.art64",
+          "at": "2026-01-01",
+          "text": "they shall impose the penalty in its maximum period"
+        },
+        {
+          "article": "rpc.art64",
+          "at": "2026-01-01",
+          "text": "the court shall reasonably offset those of one class against the other according to their relative weight"
+        },
+        {
+          "article": "rpc.art64",
+          "at": "2026-01-01",
+          "text": "the court shall impose the penalty next lower to that prescribed by law"
+        },
+        {
+          "article": "rpc.art64",
+          "at": "2026-01-01",
+          "text": "the courts shall not impose a greater penalty than that prescribed by law, in its maximum period"
+        }
+      ]
     },
     {
       "id": "penalty-threefold-cap",
@@ -143,10 +396,29 @@
         "PhLaw.Penalty.threeFold_le_sum",
         "PhLaw.Penalty.threeFold_le_three_longest",
         "PhLaw.Penalty.threeFold_one_perpetual",
-        "PhLaw.Penalty.threeFold_two_perpetual"
+        "PhLaw.Penalty.threeFold_two_perpetual",
+        "PhLaw.Penalty.Cites.art70_threefold",
+        "PhLaw.Penalty.Cites.art70_forty",
+        "PhLaw.Penalty.Cites.art70_perpetual_thirty"
       ],
       "file": "PhLaw/Penalty/Theorems.lean",
-      "quotes": []
+      "quotes": [
+        {
+          "article": "rpc.art70",
+          "at": "2026-01-01",
+          "text": "the maximum duration of the convict's sentence shall not be more than threefold the length of time corresponding to the most severe of the penalties imposed upon him"
+        },
+        {
+          "article": "rpc.art70",
+          "at": "2026-01-01",
+          "text": "Such maximum period shall in no case exceed forty years."
+        },
+        {
+          "article": "rpc.art70",
+          "at": "2026-01-01",
+          "text": "the duration of perpetual penalties (pena perpetua) shall be computed at thirty years"
+        }
+      ]
     },
     {
       "id": "penalty-destierro-scale-order",
@@ -161,10 +433,23 @@
         "rpc.art71"
       ],
       "names": [
-        "PhLaw.Penalty.destierro_order_differs"
+        "PhLaw.Penalty.destierro_order_differs",
+        "PhLaw.Penalty.Cites.art70_scale",
+        "PhLaw.Penalty.Cites.art71_scale1"
       ],
       "file": "PhLaw/Penalty/Theorems.lean",
-      "quotes": []
+      "quotes": [
+        {
+          "article": "rpc.art70",
+          "at": "2026-01-01",
+          "text": "Death,\nReclusion perpetua,\nReclusion temporal,\nPrision mayor,\nPrision correctional,\nArresto mayor,\nArresto menor,\nDestierro,\nPerpetual absolute disqualification,\nTemporary absolute disqualification,\nSuspension from public office, the right to vote and be voted for, the right to follow profession or calling, and\nPublic censure."
+        },
+        {
+          "article": "rpc.art71",
+          "at": "2026-01-01",
+          "text": "SCALE NO. 1\n1. Death,\n2. Reclusion perpetua,\n3. Reclusion temporal,\n4. Prision mayor,\n5. Prision correccional,\n6. Arresto mayor,\n7. Destierro,\n8. Arresto menor,\n9. Public censure,\n10. Fine."
+        }
+      ]
     },
     {
       "id": "penalty-lower-degree-not-shorter",
@@ -180,10 +465,35 @@
         "rpc.art71"
       ],
       "names": [
-        "PhLaw.Penalty.lowerDegree_arrestoMayor_longer"
+        "PhLaw.Penalty.lowerDegree_arrestoMayor_longer",
+        "PhLaw.Penalty.Cites.art27_arresto_mayor",
+        "PhLaw.Penalty.Cites.art27_prision_correccional",
+        "PhLaw.Penalty.Cites.art71_scale1",
+        "PhLaw.Penalty.Cites.art61_single_indivisible"
       ],
       "file": "PhLaw/Penalty/Theorems.lean",
-      "quotes": []
+      "quotes": [
+        {
+          "article": "rpc.art27",
+          "at": "2026-01-01",
+          "text": "shall be from one month and one day to six months"
+        },
+        {
+          "article": "rpc.art27",
+          "at": "2026-01-01",
+          "text": "shall be from six months and one day to six years"
+        },
+        {
+          "article": "rpc.art71",
+          "at": "2026-01-01",
+          "text": "SCALE NO. 1\n1. Death,\n2. Reclusion perpetua,\n3. Reclusion temporal,\n4. Prision mayor,\n5. Prision correccional,\n6. Arresto mayor,\n7. Destierro,\n8. Arresto menor,\n9. Public censure,\n10. Fine."
+        },
+        {
+          "article": "rpc.art61",
+          "at": "2026-01-01",
+          "text": "the penalty next lower in degree shall be that immediately following that indivisible penalty in the respective graduated scale prescribed in article seventy-one of this Code"
+        }
+      ]
     },
     {
       "id": "penalty-threefold-most-severe",
@@ -197,10 +507,23 @@
         "rpc.art70"
       ],
       "names": [
-        "PhLaw.Penalty.threeFold_most_severe_readings"
+        "PhLaw.Penalty.threeFold_most_severe_readings",
+        "PhLaw.Penalty.Cites.art70_threefold",
+        "PhLaw.Penalty.Cites.art70_scale"
       ],
       "file": "PhLaw/Penalty/Theorems.lean",
-      "quotes": []
+      "quotes": [
+        {
+          "article": "rpc.art70",
+          "at": "2026-01-01",
+          "text": "the maximum duration of the convict's sentence shall not be more than threefold the length of time corresponding to the most severe of the penalties imposed upon him"
+        },
+        {
+          "article": "rpc.art70",
+          "at": "2026-01-01",
+          "text": "Death,\nReclusion perpetua,\nReclusion temporal,\nPrision mayor,\nPrision correctional,\nArresto mayor,\nArresto menor,\nDestierro,\nPerpetual absolute disqualification,\nTemporary absolute disqualification,\nSuspension from public office, the right to vote and be voted for, the right to follow profession or calling, and\nPublic censure."
+        }
+      ]
     }
   ]
 }

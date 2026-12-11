@@ -30,6 +30,7 @@ import PhLaw.Kernel.Cite
 import PhLaw.Kernel.Text
 import PhLaw.Penalty
 import PhLaw.Penalty.Basic
+import PhLaw.Penalty.Cites
 import PhLaw.Penalty.Degree
 import PhLaw.Penalty.Theorems
 import PhLaw.Rpc
@@ -66,6 +67,7 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Isl.two_period_minimum_range_below_maximum_range
 #print axioms PhLaw.Isl.sec1_maximum
 #print axioms PhLaw.Isl.sec1_minimum
+#print axioms PhLaw.Isl.art249_reclusion_temporal
 #print axioms PhLaw.Isl.rule5_minimum_range_covers_maximum_range
 #print axioms PhLaw.Isl.rule5_minimum_range_reaches_above_maximum
 #print axioms PhLaw.Isl.arrestoMayor_no_minimum
@@ -75,6 +77,11 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Isl.sec2_one_year
 #print axioms PhLaw.Isl.two_period_lowerDegree_matches_practice
 #print axioms PhLaw.Penalty.lowerDegree_two_periods
+#print axioms PhLaw.Isl.art309_theft_correccional_min_med
+#print axioms PhLaw.Isl.art315_estafa_correccional_max_to_mayor_min
+#print axioms PhLaw.Penalty.Cites.art61_rule4_periods
+#print axioms PhLaw.Isl.art309_theft_1933
+#print axioms PhLaw.Isl.art315_estafa_1933
 #print axioms PhLaw.Isl.excluded_iff
 #print axioms PhLaw.Isl.excludedPenalties_excluded
 #print axioms PhLaw.Isl.excluded_no_maxRange
@@ -99,12 +106,33 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Penalty.tiles_of_ne_arrestoMayor
 #print axioms PhLaw.Penalty.periods_cover
 #print axioms PhLaw.Penalty.periods_disjoint
+#print axioms PhLaw.Penalty.Cites.art27_reclusion_temporal
+#print axioms PhLaw.Penalty.Cites.art27_prision_mayor
+#print axioms PhLaw.Penalty.Cites.art27_prision_correccional
+#print axioms PhLaw.Penalty.Cites.art27_arresto_mayor
+#print axioms PhLaw.Penalty.Cites.art27_arresto_menor
+#print axioms PhLaw.Penalty.Cites.art76_reclusion_temporal
+#print axioms PhLaw.Penalty.Cites.art76_prision_mayor
+#print axioms PhLaw.Penalty.Cites.art76_prision_correccional
+#print axioms PhLaw.Penalty.Cites.art76_arresto_mayor
+#print axioms PhLaw.Penalty.Cites.art76_arresto_menor
 #print axioms PhLaw.Penalty.arrestoMayor_period_outside_range
 #print axioms PhLaw.Penalty.arrestoMayor_tiles_fails
 #print axioms PhLaw.Penalty.arrestoMayor_other_joints
 #print axioms PhLaw.Penalty.arrestoMayor_day30_in_arrestoMenor
+#print axioms PhLaw.Penalty.Cites.art76_arresto_mayor_minimum
 #print axioms PhLaw.Penalty.ranges_adjacent
 #print axioms PhLaw.Penalty.range_destierro_eq_prisionCorreccional
+#print axioms PhLaw.Penalty.Cites.art25_reclusion_perpetua
+#print axioms PhLaw.Penalty.Cites.art25_reclusion_temporal
+#print axioms PhLaw.Penalty.Cites.art25_prision_mayor
+#print axioms PhLaw.Penalty.Cites.art25_prision_correccional
+#print axioms PhLaw.Penalty.Cites.art25_arresto_mayor
+#print axioms PhLaw.Penalty.Cites.art25_destierro
+#print axioms PhLaw.Penalty.Cites.art25_arresto_menor
+#print axioms PhLaw.Penalty.Cites.art25_public_censure
+#print axioms PhLaw.Penalty.Cites.art25_fine
+#print axioms PhLaw.Penalty.Cites.art27_reclusion_perpetua
 #print axioms PhLaw.Penalty.lowerDegree_lighter
 #print axioms PhLaw.Penalty.lowerDegree_follows_scale1
 #print axioms PhLaw.Penalty.lowerDegree_follows_scale2
@@ -113,8 +141,14 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Penalty.lowerDegree_indivPair_rule1
 #print axioms PhLaw.Penalty.lowerDegree_rule5_analogy_example
 #print axioms PhLaw.Penalty.lowerDegree_rule5_analogy_shape
+#print axioms PhLaw.Penalty.Cites.art61_single_indivisible
+#print axioms PhLaw.Penalty.Cites.art71_scale1
+#print axioms PhLaw.Penalty.Cites.art71_scale2
 #print axioms PhLaw.Penalty.art63_gap
 #print axioms PhLaw.Penalty.applyPair_two_aggravating
+#print axioms PhLaw.Penalty.Cites.art63_single
+#print axioms PhLaw.Penalty.Cites.art63_one_aggravating
+#print axioms PhLaw.Penalty.Cites.art63_neither
 #print axioms PhLaw.Penalty.apply_div_equal
 #print axioms PhLaw.Penalty.apply_div_aggravated
 #print axioms PhLaw.Penalty.apply_div_mitigated
@@ -123,12 +157,22 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Penalty.apply_div_not_heavier
 #print axioms PhLaw.Penalty.apply_spanning_example
 #print axioms PhLaw.Penalty.art64_total
+#print axioms PhLaw.Penalty.Cites.art64_medium
+#print axioms PhLaw.Penalty.Cites.art64_minimum
+#print axioms PhLaw.Penalty.Cites.art64_maximum
+#print axioms PhLaw.Penalty.Cites.art64_offset
+#print axioms PhLaw.Penalty.Cites.art64_next_lower
+#print axioms PhLaw.Penalty.Cites.art64_not_greater
 #print axioms PhLaw.Penalty.threeFold_le_cap
 #print axioms PhLaw.Penalty.threeFold_le_sum
 #print axioms PhLaw.Penalty.threeFold_le_three_longest
 #print axioms PhLaw.Penalty.threeFold_one_perpetual
 #print axioms PhLaw.Penalty.threeFold_two_perpetual
+#print axioms PhLaw.Penalty.Cites.art70_threefold
+#print axioms PhLaw.Penalty.Cites.art70_forty
+#print axioms PhLaw.Penalty.Cites.art70_perpetual_thirty
 #print axioms PhLaw.Penalty.destierro_order_differs
+#print axioms PhLaw.Penalty.Cites.art70_scale
 #print axioms PhLaw.Penalty.lowerDegree_arrestoMayor_longer
 #print axioms PhLaw.Penalty.threeFold_most_severe_readings
 #print axioms PhLaw.rpc.replay_ok

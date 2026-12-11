@@ -30,6 +30,7 @@ import PhLaw.Kernel.Cite
 import PhLaw.Kernel.Text
 import PhLaw.Penalty
 import PhLaw.Penalty.Basic
+import PhLaw.Penalty.Cites
 import PhLaw.Penalty.Degree
 import PhLaw.Penalty.Theorems
 import PhLaw.Rpc

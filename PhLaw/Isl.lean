@@ -1,3 +1,5 @@
+import PhLaw.Rpc.Book2.Title08
+import PhLaw.Rpc.Book2.Title10
 import PhLaw.Penalty
 import PhLaw.Statutes.Act4103
 
@@ -351,6 +353,19 @@ theorem two_period_lowerDegree_matches_practice :
     ∧ minRange (.divPeriods .prisionCorreccional .minimum .medium)
       = some ((period .arrestoMayor .medium).1, (period .arrestoMayor .maximum).2) := by
   decide
+
+/-! ## The penalties of the worked examples
+
+Today's text of Arts. 309 and 315 (RA 10951 changed the peso amounts, not the penalty
+words) and the same words the examples use. Art. 249 is read at the same date. The 1933 cites check
+that the 1930 shapes of Arts. 309 and 315 have the same penalty words. -/
+
+cite art249_reclusion_temporal : rpc.art249 at 2026-01-01 says "shall be deemed guilty of homicide and be punished by reclusion temporal"
+cite art309_theft_correccional_min_med : rpc.art309 at 2026-01-01 says "The penalty of prisión correccional in its minimum and medium periods, if the value of the property stolen is more than Twenty thousand pesos"
+cite art315_estafa_correccional_max_to_mayor_min : rpc.art315 at 2026-01-01 says "The penalty of prisión correccional in its maximum period to prisión mayor in its minimum period, if the amount of the fraud is over Two million four hundred thousand pesos"
+
+cite art309_theft_1933 : rpc.art309 at 1933-01-01 says "The penalty of prision correccional in its minimum and medium periods, if the value of the property stolen is more than"
+cite art315_estafa_1933 : rpc.art315 at 1933-01-01 says "The penalty of prision correccional in its maximum period to prision mayor in its minimum period, if the amount of the fraud is over"
 
 /-! ## Worked examples
 
