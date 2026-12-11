@@ -23,6 +23,7 @@ import PhLaw.Const.Part19Art16
 import PhLaw.Const.Part20Art17
 import PhLaw.Const.Part21Art18
 import PhLaw.Const.Part22Ordinance
+import PhLaw.Findings.History
 import PhLaw.Isl
 import PhLaw.Kernel
 import PhLaw.Kernel.Article
@@ -62,6 +63,57 @@ import PhLaw.Statutes.Cites
 import PhLaw.Statutes.Ra9344
 import PhLaw.Statutes.Ra9346
 
+#print axioms PhLaw.Findings.History.art142_most_versions
+#print axioms PhLaw.Findings.History.art142_only_article_with_nine
+#print axioms PhLaw.Findings.History.treason_before_const
+#print axioms PhLaw.Findings.History.treason_after_const
+#print axioms PhLaw.Findings.History.treason_ra7659
+#print axioms PhLaw.Findings.History.murder_before_ra7659
+#print axioms PhLaw.Findings.History.murder_ra7659
+#print axioms PhLaw.Findings.History.treason_today
+#print axioms PhLaw.Findings.History.art211A_absent_before
+#print axioms PhLaw.Findings.History.art114_same_through_const
+#print axioms PhLaw.Findings.History.const_art3_sec19
+#print axioms PhLaw.Findings.History.art211A_first_day
+#print axioms PhLaw.Findings.History.art81_ra8177
+#print axioms PhLaw.Findings.History.art81_today
+#print axioms PhLaw.Findings.History.ra9346_repeals_ra8177
+#print axioms PhLaw.Findings.History.art81_unchanged_since_ra8177
+#print axioms PhLaw.Findings.History.art125_pd1404_1986
+#print axioms PhLaw.Findings.History.art125_pd1404_after_eo59
+#print axioms PhLaw.Findings.History.art125_pd1404_eve
+#print axioms PhLaw.Findings.History.art125_same_across_eo59
+#print axioms PhLaw.Findings.History.art125_eo191_removes_pd1404
+#print axioms PhLaw.Findings.History.art125_ra1083_text
+#print axioms PhLaw.Findings.History.art125_pd1404_first_day
+#print axioms PhLaw.Findings.History.art125_eo191_restores_ra1083
+#print axioms PhLaw.Findings.History.vagrants_before
+#print axioms PhLaw.Findings.History.vagrants_ra10158_kept_prostitutes
+#print axioms PhLaw.Findings.History.art202_repealed_ra11862
+#print axioms PhLaw.Findings.History.art202_before_ra11862
+#print axioms PhLaw.Findings.History.ra10158_drops_vagrants
+#print axioms PhLaw.Findings.History.art335_last_day
+#print axioms PhLaw.Findings.History.art335_gone
+#print axioms PhLaw.Findings.History.art266A_not_yet
+#print axioms PhLaw.Findings.History.art266A_first_day
+#print axioms PhLaw.Findings.History.age12_1932
+#print axioms PhLaw.Findings.History.age12_1993
+#print axioms PhLaw.Findings.History.age12_266A
+#print axioms PhLaw.Findings.History.age16_266A
+#print axioms PhLaw.Findings.History.seduction12
+#print axioms PhLaw.Findings.History.seduction16
+#print axioms PhLaw.Findings.History.ra11648_moves_age
+#print axioms PhLaw.Findings.History.age12_266A_first_day
+#print axioms PhLaw.Findings.History.seduction12_1932
+#print axioms PhLaw.Findings.History.simple_seduction12
+#print axioms PhLaw.Findings.History.simple_seduction16
+#print axioms PhLaw.Findings.History.art138_pd942_penalty
+#print axioms PhLaw.Findings.History.art138_pd970_penalty
+#print axioms PhLaw.Findings.History.art138_before_pd970
+#print axioms PhLaw.Findings.History.art142_pd970_penalty
+#print axioms PhLaw.Findings.History.art142_pd942_penalty
+#print axioms PhLaw.Findings.History.pd970_second_penalty_span
+#print axioms PhLaw.Findings.History.pd970_not_an_increase
 #print axioms PhLaw.Isl.minimum_range_below_maximum_range
 #print axioms PhLaw.Isl.apply_div_period
 #print axioms PhLaw.Isl.two_period_minimum_range_below_maximum_range
