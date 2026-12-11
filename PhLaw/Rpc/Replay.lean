@@ -3,6 +3,9 @@ import PhLaw.Kernel
 /-
 The replay model for the Revised Penal Code.
 
+Hand-written, not generated: `tools/gen_lean.py` deletes only files that carry
+its header, so it leaves this file alone.
+
 The code's state on a date is one `Option Text` per article, in the order of
 the latest version. `none` means the article is repealed or not yet inserted.
 Edits name an article by its position in that list (`Nat`), never by its

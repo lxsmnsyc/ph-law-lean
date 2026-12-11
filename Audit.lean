@@ -132,3 +132,5 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Penalty.lowerDegree_arrestoMayor_longer
 #print axioms PhLaw.Penalty.threeFold_most_severe_readings
 #print axioms PhLaw.rpc.replay_ok
+#print axioms PhLaw.rpc.history_ok
+#print axioms PhLaw.rpc.listed_ok
