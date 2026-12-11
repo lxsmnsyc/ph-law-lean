@@ -1,0 +1,84 @@
+{
+  "source": "https://lawphil.net/consti/cons1987.html",
+  "html": [
+    {
+      "from": "<br /><nd private sectors, to form unions, associations, or societies for purposes not contrary to law shall not be abridged. </p>\n<p><b>Section 3.</b></p>",
+      "to": "</p>\n<p><b>Section 3.</b></p>",
+      "reason": "Stray fragment of Art. III Sec. 8 inside Sec. 2 after a broken tag. Sec. 8 has the full text."
+    },
+    {
+      "from": "</p></l\n<li><p align=\"justify\">The right of the family to a family living wage",
+      "to": "</p></li>\n<li><p align=\"justify\">The right of the family to a family living wage",
+      "reason": "Art. XV Sec. 3: a truncated </li> swallowed the next <li>, so item (3) lost its marker and the next item was numbered (3) instead of (4)."
+    }
+  ],
+  "text": [
+    {
+      "id": "art18.sec7",
+      "from": "Article V1 of",
+      "to": "Article VI of",
+      "reason": "Digit 1 for letter I."
+    },
+    {
+      "id": "art7.sec10",
+      "from": "Article V1 of",
+      "to": "Article VI of",
+      "all": true,
+      "reason": "Digit 1 for letter I. Two occurrences."
+    },
+    {
+      "id": "art18.sec23",
+      "from": "Article XV1 of",
+      "to": "Article XVI of",
+      "reason": "Digit 1 for letter I."
+    },
+    {
+      "id": "art11.sec8",
+      "from": "Article 1X-A of",
+      "to": "Article IX-A of",
+      "reason": "Digit 1 for letter I."
+    },
+    {
+      "id": "art12.sec2",
+      "from": "as may provided by law",
+      "to": "as may be provided by law",
+      "reason": "Dropped word 'be'."
+    },
+    {
+      "id": "art12.sec2",
+      "from": "the nations marine wealth",
+      "to": "the nation's marine wealth",
+      "reason": "Apostrophe lost."
+    },
+    {
+      "id": "art9C.sec3",
+      "from": "pre- proclamation",
+      "to": "pre-proclamation",
+      "reason": "Stray space after hyphen."
+    },
+    {
+      "id": "art9D.sec2",
+      "from": "post- audit",
+      "to": "post-audit",
+      "reason": "Stray space after hyphen."
+    },
+    {
+      "id": "art14.sec4",
+      "from": "this sub section",
+      "to": "this subsection",
+      "reason": "Split word."
+    },
+    {
+      "id": "ordinance.sec1",
+      "from": "Quirino 2- A",
+      "to": "Quirino 2-A",
+      "reason": "Stray space after hyphen. The neighbours read Quirino 2-B."
+    },
+    {
+      "id": "ordinance.sec1",
+      "from": "Daan- bantayan",
+      "to": "Daan-bantayan",
+      "reason": "Stray space after hyphen."
+    }
+  ]
+}
