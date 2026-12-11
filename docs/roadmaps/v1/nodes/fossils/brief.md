@@ -1,7 +1,7 @@
 ---
 id: fossils
 title: Text the outside laws and later amendments left behind
-status: todo
+status: active
 priority: must
 type: feature
 milestone: v1

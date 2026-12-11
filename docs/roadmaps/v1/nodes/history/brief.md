@@ -1,7 +1,7 @@
 ---
 id: history
 title: Timeline findings across versions
-status: todo
+status: active
 priority: should
 type: feature
 milestone: v1
