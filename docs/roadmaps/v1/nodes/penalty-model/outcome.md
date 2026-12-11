@@ -88,3 +88,7 @@ The Art. 70 and Art. 71 texts of CA 217 and the Art. 27 text of RA 7659 come fro
 
 - Estimated M, actual M.
 - Risk estimated medium, measured medium. The model is sound, but the legal reading choices (offset by count, longest as most severe) may need the maintainer's view.
+
+## Landed
+
+- Phase 1 (model and theorems) landed as commit `7e1abaa`, 2026-12-11. The `cite`s moved to node `penalty-cites`.

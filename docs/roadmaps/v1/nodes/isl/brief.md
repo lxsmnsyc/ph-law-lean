@@ -1,7 +1,7 @@
 ---
 id: isl
 title: Indeterminate Sentence Law over the penalty model
-status: todo
+status: active
 priority: must
 type: feature
 milestone: v1
