@@ -1,0 +1,480 @@
+{
+  "findings": [
+    {
+      "id": "typo-correctional-spelling",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "lean",
+      "statement": "Arts. 251, 258, 321 and 326 write \"prision correctional\" where the penalty is prision correccional, and Arts. 258 and 321 use both spellings in one article.",
+      "articles": [
+        "rpc.art251",
+        "rpc.art258",
+        "rpc.art321",
+        "rpc.art326"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2b.a251_correctional",
+        "PhLaw.Findings.ReadingBook2b.a258_correctional",
+        "PhLaw.Findings.ReadingBook2b.a321_correctional",
+        "PhLaw.Findings.ReadingBook2b.a326_correctional",
+        "PhLaw.Findings.ReadingBook2b.art258_both_spellings",
+        "PhLaw.Findings.ReadingBook2b.art321_both_spellings"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2b.lean",
+      "quotes": [
+        {
+          "article": "rpc.art251",
+          "at": "2026-01-01",
+          "text": "prision correctional in its medium and maximum periods"
+        },
+        {
+          "article": "rpc.art258",
+          "at": "2026-01-01",
+          "text": "prision correctional in its medium and maximum periods"
+        },
+        {
+          "article": "rpc.art321",
+          "at": "2026-01-01",
+          "text": "prision correctional in its medium and maximum periods"
+        },
+        {
+          "article": "rpc.art326",
+          "at": "2026-01-01",
+          "text": "to prision correctional in its minimum period"
+        }
+      ]
+    },
+    {
+      "id": "typo-art274-semicolon",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 274 has a semicolon inside the penalty phrase \"arresto mayor; in its maximum period\".",
+      "articles": [
+        "rpc.art274"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2b.a274_semicolon"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2b.lean",
+      "quotes": [
+        {
+          "article": "rpc.art274",
+          "at": "2026-01-01",
+          "text": "The penalty of arresto mayor; in its maximum period to prision correccional in its minimum period"
+        }
+      ]
+    },
+    {
+      "id": "typo-art300-garbled",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 300 has the stray words \"to a band,\" in its first sentence, which also says \"by a band\" twice.",
+      "articles": [
+        "rpc.art300"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2b.a300_garbled"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2b.lean",
+      "quotes": [
+        {
+          "article": "rpc.art300",
+          "at": "2026-01-01",
+          "text": "The robbery mentioned in the next preceding article, to a band, if committed in an uninhabited place and by a band"
+        }
+      ]
+    },
+    {
+      "id": "typo-art303-missing-in",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 303 reads \"the cases enumerated articles 299 and 302\", with no word between \"enumerated\" and \"articles\".",
+      "articles": [
+        "rpc.art303"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2b.a303_missing_in"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2b.lean",
+      "quotes": [
+        {
+          "article": "rpc.art303",
+          "at": "2026-01-01",
+          "text": "In the cases enumerated articles 299 and 302"
+        }
+      ]
+    },
+    {
+      "id": "typo-art306-missing-or",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 306 lists \"to obtain ransom, for any other purpose\" with no \"or\" before the last purpose.",
+      "articles": [
+        "rpc.art306"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2b.a306_missing_or"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2b.lean",
+      "quotes": [
+        {
+          "article": "rpc.art306",
+          "at": "2026-01-01",
+          "text": "or to obtain ransom, for any other purpose to be attained by means of force and violence"
+        }
+      ]
+    },
+    {
+      "id": "typo-art320-or-for-of",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 320 says \"the commission or another violation of law\" where \"of\" is meant.",
+      "articles": [
+        "rpc.art320"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2b.a320_or_for_of"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2b.lean",
+      "quotes": [
+        {
+          "article": "rpc.art320",
+          "at": "2026-01-01",
+          "text": "the burning merely constitutes an overt act in the commission or another violation of law"
+        }
+      ]
+    },
+    {
+      "id": "typo-art326b-defendants",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 326-B writes \"the defendants business\" with no apostrophe.",
+      "articles": [
+        "rpc.art326B"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2b.a326b_defendants"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2b.lean",
+      "quotes": [
+        {
+          "article": "rpc.art326B",
+          "at": "2026-01-01",
+          "text": "necessary in the course of the defendants business"
+        }
+      ]
+    },
+    {
+      "id": "typo-art361-stray-period",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 361 has a stray period inside a sentence: \"libelous is. true\".",
+      "articles": [
+        "rpc.art361"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2b.a361_stray_period"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2b.lean",
+      "quotes": [
+        {
+          "article": "rpc.art361",
+          "at": "2026-01-01",
+          "text": "the matter charged as libelous is. true"
+        }
+      ]
+    },
+    {
+      "id": "typo-art337-offender-have",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 337 says \"the offender have carnal knowledge\", with a plural verb for a singular subject.",
+      "articles": [
+        "rpc.art337"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2b.a337_offender_have"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2b.lean",
+      "quotes": [
+        {
+          "article": "rpc.art337",
+          "at": "2026-01-01",
+          "text": "seduction is committed when the offender have carnal knowledge of any of the persons"
+        }
+      ]
+    },
+    {
+      "id": "typo-art360-the-chapter",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 360 says \"as provided for in the chapter\" where \"this chapter\" is meant, as the paragraph before it says.",
+      "articles": [
+        "rpc.art360"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2b.a360_the_chapter",
+        "PhLaw.Findings.ReadingBook2b.a360_this_chapter"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2b.lean",
+      "quotes": [
+        {
+          "article": "rpc.art360",
+          "at": "2026-01-01",
+          "text": "as provided for in the chapter shall be conducted"
+        },
+        {
+          "article": "rpc.art360",
+          "at": "2026-01-01",
+          "text": "as provided for in this chapter, shall be filed"
+        }
+      ]
+    },
+    {
+      "id": "typo-art278-capital-years",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 278(4) writes \"Years\" with a capital letter, unlike \"years\" in items 1, 2 and 5.",
+      "articles": [
+        "rpc.art278"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2b.a278_capital_years",
+        "PhLaw.Findings.ReadingBook2b.a278_lower_years"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2b.lean",
+      "quotes": [
+        {
+          "article": "rpc.art278",
+          "at": "2026-01-01",
+          "text": "under sixteen (16) Years of age"
+        },
+        {
+          "article": "rpc.art278",
+          "at": "2026-01-01",
+          "text": "under sixteen (16) years of age to perform"
+        }
+      ]
+    },
+    {
+      "id": "typo-art365-less-serious-felony",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "lean",
+      "statement": "Art. 365 names a \"less serious felony\" in its second paragraph, but Art. 9 defines \"less grave felonies\" and Art. 365's first paragraph uses \"less grave felony\".",
+      "articles": [
+        "rpc.art365",
+        "rpc.art9"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2b.a365_less_grave",
+        "PhLaw.Findings.ReadingBook2b.a365_less_serious",
+        "PhLaw.Findings.ReadingBook2b.a9_less_grave",
+        "PhLaw.Findings.ReadingBook2b.art9_no_less_serious_felony"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2b.lean",
+      "quotes": [
+        {
+          "article": "rpc.art365",
+          "at": "2026-01-01",
+          "text": "if it would have constituted a less grave felony"
+        },
+        {
+          "article": "rpc.art365",
+          "at": "2026-01-01",
+          "text": "if it would have constituted a less serious felony"
+        },
+        {
+          "article": "rpc.art9",
+          "at": "2026-01-01",
+          "text": "Less grave felonies are those which the law punishes"
+        }
+      ]
+    },
+    {
+      "id": "reference-art266a-this-act",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Art. 266-A defines \"non-abusive\" and \"non-exploitative\" \"as used in this Act\", but the text sits in the Code, and the article never says \"this Code\". Reading: \"This Act\" is read as a leftover from the amending law, RA 11648; the Code itself has no defined term \"this Act\".",
+      "articles": [
+        "rpc.art266A"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2b.a266a_this_act",
+        "PhLaw.Findings.ReadingBook2b.art266A_no_this_code"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2b.lean",
+      "quotes": [
+        {
+          "article": "rpc.art266A",
+          "at": "2026-01-01",
+          "text": "As used in this Act, non-abusive shall mean"
+        }
+      ]
+    },
+    {
+      "id": "reference-art336-repealed-art335",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Art. 336 punishes acts of lasciviousness \"under any of the circumstances mentioned in the preceding article\", and the preceding article, Art. 335, has no text today. Reading: \"The preceding article\" is read as Art. 335, the article numbered before 336.",
+      "articles": [
+        "rpc.art335",
+        "rpc.art336"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2b.a336_preceding",
+        "PhLaw.Findings.ReadingBook2b.art335_empty"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2b.lean",
+      "quotes": [
+        {
+          "article": "rpc.art336",
+          "at": "2026-01-01",
+          "text": "under any of the circumstances mentioned in the preceding article"
+        }
+      ]
+    },
+    {
+      "id": "reference-art271-two-preceding-articles",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Art. 271's second paragraph covers crimes in \"the two preceding articles\", which are Art. 270 and Art. 269, and Art. 269 (unlawful arrest) never mentions a minor. Reading: \"The two preceding articles\" is read as Arts. 269 and 270, the two numbered before 271. The finding claims only that Art. 269 has no word \"minor\"; it does not claim a parent cannot arrest a child.",
+      "articles": [
+        "rpc.art269",
+        "rpc.art271"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2b.a271_two_preceding",
+        "PhLaw.Findings.ReadingBook2b.a269_unlawful_arrest",
+        "PhLaw.Findings.ReadingBook2b.art269_no_minor"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2b.lean",
+      "quotes": [
+        {
+          "article": "rpc.art271",
+          "at": "2026-01-01",
+          "text": "If the person committing any of the crimes covered by the two (2) preceding articles shall be the father or the mother of the minor"
+        },
+        {
+          "article": "rpc.art269",
+          "at": "2026-01-01",
+          "text": "shall arrest or detain another for the purpose of delivering him to the proper authorities"
+        }
+      ]
+    },
+    {
+      "id": "contradiction-art321-arson-small-damage",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "contradiction",
+      "proof": "read",
+      "statement": "For grain fields, pasture lands or forests burned with damage of 200 pesos or less, Art. 321 gives three penalties: prision mayor (3a, damage up to 6,000 pesos in cases (c) and (d)), prision correccional in its maximum period to prision mayor in its medium period (4b), and arresto mayor with a fine (8). Reading: \"Damage caused\" in subdivisions 3(a) and 4(b) and \"value of such property\" in subdivision 8 are read as one amount in pesos; \"planting\" in 2(d) and \"plantations\" in 8 are read as the same thing.",
+      "articles": [
+        "rpc.art321"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2b.a321_3a",
+        "PhLaw.Findings.ReadingBook2b.a321_2d",
+        "PhLaw.Findings.ReadingBook2b.a321_4b",
+        "PhLaw.Findings.ReadingBook2b.a321_8"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2b.lean",
+      "quotes": [
+        {
+          "article": "rpc.art321",
+          "at": "2026-01-01",
+          "text": "(a), (c) and (d) in the next preceding subdivision does not exceed 6,000 pesos"
+        },
+        {
+          "article": "rpc.art321",
+          "at": "2026-01-01",
+          "text": "(d) If grain fields, pasture lands, forests, or planting are set on fire, and the damage caused exceeds 6,000 pesos"
+        },
+        {
+          "article": "rpc.art321",
+          "at": "2026-01-01",
+          "text": "paragraphs (c) and (d) of subdivision 2 of this article does not exceed 200 pesos"
+        },
+        {
+          "article": "rpc.art321",
+          "at": "2026-01-01",
+          "text": "the property burned consist of grain fields, pasture lands, forests, or plantations when the value of such property does not exceed 200 pesos"
+        }
+      ]
+    },
+    {
+      "id": "contradiction-art344-pardon-vs-art266c",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "contradiction",
+      "proof": "read",
+      "statement": "Art. 344 bars a prosecution for rape when the offender was expressly pardoned by the offended party, parents, grandparents or guardian, but Art. 266-C, titled \"Effect of Pardon\", gives only the husband and wife case and a valid marriage as ways to end a rape action. Reading: Art. 266-C is read as the complete list of pardons that end a rape action. The text of 266-C does not say it is exclusive; if it is not, the two articles agree.",
+      "articles": [
+        "rpc.art266C",
+        "rpc.art344"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2b.a344_pardon",
+        "PhLaw.Findings.ReadingBook2b.a266c_forgiveness"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2b.lean",
+      "quotes": [
+        {
+          "article": "rpc.art344",
+          "at": "2026-01-01",
+          "text": "nor, in any case, if the offender has been expressly pardoned by the above named persons"
+        },
+        {
+          "article": "rpc.art266C",
+          "at": "2026-01-01",
+          "text": "In case it is the legal husband who is the offender, the subsequent forgiveness by the wife as the offended party shall extinguish the criminal action or the penalty"
+        }
+      ]
+    }
+  ]
+}
