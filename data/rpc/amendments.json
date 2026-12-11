@@ -1,0 +1,2231 @@
+{
+  "laws": [
+    {
+      "id": "act3999",
+      "title": "An Act Amending Article Three Hundred and Twenty-Nine of the Revised Penal Code of the Philippine Islands",
+      "kind": "Act",
+      "number": "3999",
+      "approved": "1932-12-05",
+      "effective": "1932-12-05",
+      "changes": [
+        {
+          "article": "329",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/acts/act1932/act_3999_1932.html",
+      "sha256": "bb95a9befdc59136bb67d6ebec82ba8f136bc6d3d79d9028811e82646513e972",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "act4000",
+      "title": "An Act to Amend Article Forty-Eight of Act Numbered Thirty-Eight Hundred and Fifteen",
+      "kind": "Act",
+      "number": "4000",
+      "approved": "1932-12-05",
+      "effective": "1932-12-05",
+      "changes": [
+        {
+          "article": "48",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/acts/act1932/act_4000_1932.html",
+      "sha256": "9e2b55e9a1719e3c1a3627dd1e9fd4a87647d0ae05509c258ac3036247afd162",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "act4117",
+      "title": "An Act to Amend the First Paragraph of Article Eighty of the Revised Penal Code",
+      "kind": "Act",
+      "number": "4117",
+      "approved": "1933-12-07",
+      "effective": "1933-12-07",
+      "changes": [
+        {
+          "article": "80",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/acts/act1933/act_4117_1933.html",
+      "sha256": "0e6b5bbd5c43c6b33019fe66f7595bc9bf0fa2ba0a677729a87ce060ba02bd81",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ca52",
+      "title": "An Act Amending Article One Hundred and Fifty of the Revised Penal Code",
+      "kind": "CA",
+      "number": "52",
+      "approved": "1936-10-16",
+      "effective": "1936-10-16",
+      "changes": [
+        {
+          "article": "150",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/comacts/ca1936/ca_52_1936.html",
+      "sha256": "48574e1a579fff434fcf64c99febab0ee246a3f0092d30cd91f1af73b2b980f7",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ca157",
+      "title": "An Act Amending Article Three Hundred and Fifteen, Paragraph Two, of the Revised Penal Code",
+      "kind": "CA",
+      "number": "157",
+      "approved": "1936-11-09",
+      "effective": "1936-11-09",
+      "changes": [
+        {
+          "article": "315",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/comacts/ca1936/ca_157_1936.html",
+      "sha256": "52b1daad479d16d5f75b25c1990036b83423f391c9ca3547e53d216e6679c8ea",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause; enacted without executive approval; adds subsection (e) to paragraph 2"
+    },
+    {
+      "id": "ca202",
+      "title": "An Act Amending Articles One Hundred and Thirty-Nine, One Hundred and Forty-Two and One Hundred and Fifty-Four of the Revised Penal Code",
+      "kind": "CA",
+      "number": "202",
+      "approved": "1936-11-18",
+      "effective": "1936-11-18",
+      "changes": [
+        {
+          "article": "139",
+          "action": "amend"
+        },
+        {
+          "article": "142",
+          "action": "amend"
+        },
+        {
+          "article": "154",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/comacts/ca1936/ca_202_1936.html",
+      "sha256": "f7974e35ce2733f4d8dd8464c15a23ca5d0729f09d6cb48782bd6b1336a6f1da",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ca217",
+      "title": "An Act to Amend Articles Sixty-One, Seventy and Seventy-One of the Revised Penal Code",
+      "kind": "CA",
+      "number": "217",
+      "approved": "1936-11-24",
+      "effective": "1936-11-24",
+      "changes": [
+        {
+          "article": "61",
+          "action": "amend"
+        },
+        {
+          "article": "70",
+          "action": "amend"
+        },
+        {
+          "article": "71",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/comacts/ca1936/ca_217_1936.html",
+      "sha256": "1c163786cb05893789008a001927fe5aa75c1b2033af7e33e06a6f45417a584e",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ca99",
+      "title": "An Act to Amend Article Eighty of Act Numbered Thirty-Eight Hundred and Fifteen, as Amended by Act Numbered Forty-One Hundred and Seventeen",
+      "kind": "CA",
+      "number": "99",
+      "approved": "1936-10-27",
+      "effective": "1937-01-01",
+      "changes": [
+        {
+          "article": "80",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/comacts/ca1936/ca_99_1936.html",
+      "sha256": "bc079a84bb29f5cf7d58bd8563e9cd1668579fd9161a8f964241cdd487a188fd",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; Sec. 2 sets effect on January 1, 1937"
+    },
+    {
+      "id": "ca235",
+      "title": "An Act to Amend Article One Hundred and Ninety-Five of the Revised Penal Code",
+      "kind": "CA",
+      "number": "235",
+      "approved": "1937-09-16",
+      "effective": "1937-09-16",
+      "changes": [
+        {
+          "article": "195",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/comacts/ca1937/ca_235_1937.html",
+      "sha256": "ce2d292800069ca9d4f633824da1616be63d40879d927690e64cff998a07d9ea",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ca264",
+      "title": "An Act to Amend Articles One Hundred and Forty-Three, One Hundred and Forty-Four, and One Hundred and Forty-Five of the Revised Penal Code",
+      "kind": "CA",
+      "number": "264",
+      "approved": "1938-04-22",
+      "effective": "1938-04-22",
+      "changes": [
+        {
+          "article": "143",
+          "action": "amend"
+        },
+        {
+          "article": "144",
+          "action": "amend"
+        },
+        {
+          "article": "145",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/comacts/ca1938/ca_264_1938.html",
+      "sha256": "485cfa001c076b0b32f9aea2cb99eccb4bfd9a61c5ab73227e5e559733456525",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ca273",
+      "title": "An Act to Impose a More Severe Penalty for the Crime of Theft of Large Cattle",
+      "kind": "CA",
+      "number": "273",
+      "approved": "1938-06-03",
+      "effective": "1938-06-03",
+      "changes": [
+        {
+          "article": "310",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/comacts/ca1938/ca_273_1938.html",
+      "sha256": "b2a3d92c0bec89b567612588368533931d07d034d93d6749e5ebf352bab8891d",
+      "evidence": "found by cited as an amending law by CA 417; confirmed on the Lawphil page; effective on approval per its own clause; title does not name the code; found because CA 417 cites it"
+    },
+    {
+      "id": "ca417",
+      "title": "An Act Increasing the Penalty for Robbery or Theft of Mail Matter, by Amending Articles Three Hundred Two, and Three Hundred Ten, as Amended, of the Revised Penal Code",
+      "kind": "CA",
+      "number": "417",
+      "approved": "1939-05-22",
+      "effective": "1939-05-22",
+      "changes": [
+        {
+          "article": "302",
+          "action": "amend"
+        },
+        {
+          "article": "310",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/comacts/ca1939/ca_417_1939.html",
+      "sha256": "bd5a17630cc7e4c95bdc0353e4aa81452851c620b8301d043463d2ba89715f5f",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ca578",
+      "title": "An Act to Amend Article One Hundred Fifty-Two of the Revised Penal Code",
+      "kind": "CA",
+      "number": "578",
+      "approved": "1940-06-08",
+      "effective": "1940-06-08",
+      "changes": [
+        {
+          "article": "152",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/comacts/ca1940/ca_578_1940.html",
+      "sha256": "ce96f95b45c1fd2204d8a11cff452ebb0f6ff76a8acb150110cdb1be3296cee6",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause; enacted without executive approval"
+    },
+    {
+      "id": "eo44",
+      "title": "Amending Article 114 of the Revised Penal Code Defining and Punishing the Crime of Treason",
+      "kind": "EO",
+      "number": "44",
+      "approved": "1945-05-31",
+      "effective": "1945-05-31",
+      "changes": [
+        {
+          "article": "114",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/executive/execord/eo1945/eo_44_1945.html",
+      "sha256": "5ece6d5f46ea5a71d59502702f8fe7d1603b29bec7601371a7b3682b1dabe301",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; no effectivity clause; `effective` is the signing date"
+    },
+    {
+      "id": "ra12",
+      "title": "An Act Amending Articles One Hundred Forty-Six, Two Hundred Ninety-Five, Two Hundred Ninety-Six and Three Hundred Six of the Revised Penal Code",
+      "kind": "RA",
+      "number": "12",
+      "approved": "1946-09-05",
+      "effective": "1946-09-05",
+      "changes": [
+        {
+          "article": "146",
+          "action": "amend"
+        },
+        {
+          "article": "295",
+          "action": "amend"
+        },
+        {
+          "article": "296",
+          "action": "amend"
+        },
+        {
+          "article": "306",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1946/ra_12_1946.html",
+      "sha256": "0c7e74c65d89d12938ab82c5cef54d8cf5609e643356c6cef43610a84dee9a6b",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra18",
+      "title": "An Act to Amend Articles Sixty-Two, Two Hundred and Sixty-Seven, Two Hundred and Sixty-Eight, Two Hundred and Seventy, Two Hundred and Seventy-One, Two Hundred and Ninety-Four, and Two Hundred and Ninety-Nine of the Revised Penal Code",
+      "kind": "RA",
+      "number": "18",
+      "approved": "1946-09-25",
+      "effective": "1946-09-25",
+      "changes": [
+        {
+          "article": "62",
+          "action": "amend"
+        },
+        {
+          "article": "267",
+          "action": "amend"
+        },
+        {
+          "article": "268",
+          "action": "amend"
+        },
+        {
+          "article": "270",
+          "action": "amend"
+        },
+        {
+          "article": "271",
+          "action": "amend"
+        },
+        {
+          "article": "294",
+          "action": "amend"
+        },
+        {
+          "article": "299",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1946/ra_18_1946.html",
+      "sha256": "e82b32ead9bd0b7b102a08bbfedd51d9ee1b1cfc6a3f733f869fad5ea85b3147",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra47",
+      "title": "An Act to Amend Article Eighty of the Revised Penal Code, as Amended",
+      "kind": "RA",
+      "number": "47",
+      "approved": "1946-10-03",
+      "effective": "1946-10-03",
+      "changes": [
+        {
+          "article": "80",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1946/ra_47_1946.html",
+      "sha256": "524d3b2483de02f4153c45ff9578d274c78bf66a9b94913c06ea3618a84b3430",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra120",
+      "title": "An Act Amending Article Three Hundred and Ten of the Revised Penal Code, as Amended",
+      "kind": "RA",
+      "number": "120",
+      "approved": "1947-06-07",
+      "effective": "1947-06-07",
+      "changes": [
+        {
+          "article": "310",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1947/ra_120_1947.html",
+      "sha256": "e8292e71808d2eafcf9def9802f7a6bdf9a786ae30139500c7569a2eff8e46a9",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra172",
+      "title": "An Act to Amend Articles One Hundred Eighty-Eight and One Hundred Eighty-Nine of the Revised Penal Code",
+      "kind": "RA",
+      "number": "172",
+      "approved": "1947-06-20",
+      "effective": "1947-06-20",
+      "changes": [
+        {
+          "article": "188",
+          "action": "amend"
+        },
+        {
+          "article": "189",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1947/ra_172_1947.html",
+      "sha256": "d372e73ad9cd9134a09931ed48714fb8a800a9269c2b1063eee680bec63e0640",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra373",
+      "title": "An Act Increasing the Penalty in Certain Cases of Robbery, by Amending Article Two Hundred Ninety-Five of the Revised Penal Code",
+      "kind": "RA",
+      "number": "373",
+      "approved": "1949-06-14",
+      "effective": "1949-06-14",
+      "changes": [
+        {
+          "article": "295",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1949/ra_373_1949.html",
+      "sha256": "96e0b1b091b0098b226c931ab11d79ee0abe6efdecd4df75d03b278e9fc79b57",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra379",
+      "title": "An Act to Amend Article One Hundred and Seventy-Seven of the Revised Penal Code",
+      "kind": "RA",
+      "number": "379",
+      "approved": "1949-06-14",
+      "effective": "1949-06-14",
+      "changes": [
+        {
+          "article": "177",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1949/ra_379_1949.html",
+      "sha256": "607ed4a35746aa4d8fadc0ce37ca86b02f282d9ccfb885ec00337b3e6d8edef4",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra384",
+      "title": "An Act to Amend the Fifth Paragraph of Article Three Hundred and Sixty-Five of the Revised Penal Code",
+      "kind": "RA",
+      "number": "384",
+      "approved": "1949-06-17",
+      "effective": "1949-06-17",
+      "changes": [
+        {
+          "article": "365",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1949/ra_384_1949.html",
+      "sha256": "c0d65a190bf27082c9be62b09931f7ed77f87647a4e620a1d19e083e1daa3bba",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra1060",
+      "title": "An Act Increasing the Penalty for the Crime of Malversation of Public Funds or Property, by Amending Article Two Hundred Seventeen of the Revised Penal Code",
+      "kind": "RA",
+      "number": "1060",
+      "approved": "1954-06-12",
+      "effective": "1954-06-12",
+      "changes": [
+        {
+          "article": "217",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1954/ra_1060_1954.html",
+      "sha256": "3624b37015f818f5bcca564966afd293836c204ce3912755daf38e3f5eeda967",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra1083",
+      "title": "An Act to Amend Article One Hundred and Twenty-Five of the Revised Penal Code as Amended, by Extending the Period of Legal Detention in Certain Cases",
+      "kind": "RA",
+      "number": "1083",
+      "approved": "1954-06-15",
+      "effective": "1954-06-15",
+      "changes": [
+        {
+          "article": "125",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1954/ra_1083_1954.html",
+      "sha256": "ef6da7cf5a273b66be4074d29ed3055084690f9b403a1e2e20adca392427f00c",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra1084",
+      "title": "An Act to Amend Section Two Hundred and Sixty-Seven of the Revised Penal Code",
+      "kind": "RA",
+      "number": "1084",
+      "approved": "1954-06-15",
+      "effective": "1954-06-15",
+      "changes": [
+        {
+          "article": "267",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1954/ra_1084_1954.html",
+      "sha256": "b2750c4e646c3e7f36a459bde4dde49bf2518abfd717527014b2be68757337c8",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause; the law says \"Section\" for Article 267"
+    },
+    {
+      "id": "ra1289",
+      "title": "An Act to Amend Article Three Hundred Sixty of the Revised Penal Code by Amending the Third Paragraph Thereof",
+      "kind": "RA",
+      "number": "1289",
+      "approved": "1955-06-15",
+      "effective": "1955-06-15",
+      "changes": [
+        {
+          "article": "360",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1955/ra_1289_1955.html",
+      "sha256": "e61526041736119ff07fed764041dd1a597b37557fc0a6a800fbc74dc13a04cc",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra1790",
+      "title": "An Act to Amend Article Three Hundred and Sixty-Five of the Revised Penal Code",
+      "kind": "RA",
+      "number": "1790",
+      "approved": "1957-06-21",
+      "effective": "1957-06-21",
+      "changes": [
+        {
+          "article": "365",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1957/ra_1790_1957.html",
+      "sha256": "962f28aa81f4625c8bbf5c4191bee7d8c917be304d952ec9d0d4c346804ddf5f",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra1956",
+      "title": "An Act Amending Article One Hundred and Eighty-Six of the Revised Penal Code, Concerning Monopolies and Combinations in Restraint of Trade",
+      "kind": "RA",
+      "number": "1956",
+      "approved": "1957-06-22",
+      "effective": "1957-06-22",
+      "changes": [
+        {
+          "article": "186",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1957/ra_1956_1957.html",
+      "sha256": "b18150fbff4707d5f9253dcc11c77e7de32f01c181d049fb9e8f038b650dd5b3",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra1978",
+      "title": "An Act to Amend Article One Hundred Fifty-Two of the Revised Penal Code, as Amended",
+      "kind": "RA",
+      "number": "1978",
+      "approved": "1957-06-22",
+      "effective": "1957-06-22",
+      "changes": [
+        {
+          "article": "152",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1957/ra_1978_1957.html",
+      "sha256": "5ddb4d1d966c30b7f678e089855504f54bb58fb0f33688c02a2452b402ce563e",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra2060",
+      "title": "An Act Amending Article One Hundred and Ninety of the Revised Penal Code, so as to Include Marihuana and Similar Drugs Among the Prohibited Drugs",
+      "kind": "RA",
+      "number": "2060",
+      "approved": "1958-06-13",
+      "effective": "1958-06-13",
+      "changes": [
+        {
+          "article": "190",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1958/ra_2060_1958.html",
+      "sha256": "f30b13093ec5e272712a56e406625360a458cec93ffcdffb788e55899bda39dc",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra2632",
+      "title": "An Act to Amend Article Three Hundred and Thirty-Five of the Revised Penal Code",
+      "kind": "RA",
+      "number": "2632",
+      "approved": "1960-06-18",
+      "effective": "1960-06-18",
+      "changes": [
+        {
+          "article": "335",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1960/ra_2632_1960.html",
+      "sha256": "cb467d19b778e893830826eb3038e432d334b8ce42c45c568c4f10a436c366ea",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra4111",
+      "title": "An Act to Amend Further Article Three Hundred and Thirty-Five of the Revised Penal Code",
+      "kind": "RA",
+      "number": "4111",
+      "approved": "1964-06-20",
+      "effective": "1964-06-20",
+      "changes": [
+        {
+          "article": "335",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1964/ra_4111_1964.html",
+      "sha256": "48238b81471ea4d530c81b60bf5de75c69403506e7dea2c5788820c74342345a",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra4202",
+      "title": "An Act to Amend Article One Hundred Sixty-Three of the Revised Penal Code",
+      "kind": "RA",
+      "number": "4202",
+      "approved": "1965-06-19",
+      "effective": "1965-06-19",
+      "changes": [
+        {
+          "article": "163",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1965/ra_4202_1965.html",
+      "sha256": "615f2de241f05bde6a117e8389b1dfe07a1d8acbb0ec5c5ea164a2b020b77964",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra4363",
+      "title": "An Act to Further Amend Article Three Hundred Sixty of the Revised Penal Code",
+      "kind": "RA",
+      "number": "4363",
+      "approved": "1965-06-19",
+      "effective": "1965-06-19",
+      "changes": [
+        {
+          "article": "360",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1965/ra_4363_1965.html",
+      "sha256": "d9ea7cd8dcecdd90b873650bdfec3bfe1752682177f29dc883281972209c9226",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; takes effect only if newspapermen organize a Philippine Press Council within thirty days of approval; the page does not say when or whether that happened; `effective` is the approval date"
+    },
+    {
+      "id": "ra4661",
+      "title": "An Act Shortening the Prescriptive Period for Libel and Other Similar Offenses, Amending for the Purpose Article Ninety of the Revised Penal Code",
+      "kind": "RA",
+      "number": "4661",
+      "approved": "1966-06-18",
+      "effective": "1966-06-18",
+      "changes": [
+        {
+          "article": "90",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1966/ra_4661_1966.html",
+      "sha256": "ef99b7230fd598840cc452f5bce7d671c7aa6cfd768f1cb1bce42a4c38477b08",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra4885",
+      "title": "An Act to Amend Section Two, Paragraph (d), Article Three Hundred Fifteen of the Revised Penal Code",
+      "kind": "RA",
+      "number": "4885",
+      "approved": "1967-06-17",
+      "effective": "1967-06-17",
+      "changes": [
+        {
+          "article": "315",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1967/ra_4885_1967.html",
+      "sha256": "90427f5c6ac043ac8f6462634e5da91a64413cce725c251dbda31deb76e6e2bb",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra5438",
+      "title": "An Act Amending Subparagraph Twenty of Article Fourteen of the Revised Penal Code",
+      "kind": "RA",
+      "number": "5438",
+      "approved": "1968-09-09",
+      "effective": "1968-09-09",
+      "changes": [
+        {
+          "article": "14",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1968/ra_5438_1968.html",
+      "sha256": "aa814a540239129a899437efb4a0584e8f40a8c9a554ff5a6ba8ad4047bb4865",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "ra5465",
+      "title": "An Act Amending Article 39 of Act No. 3815 (Revised Penal Code) Increasing the Rate Per Day of Subsidiary Penalty From Two Pesos and Fifty Centavos to Eight Pesos",
+      "kind": "RA",
+      "number": "5465",
+      "approved": "1969-04-21",
+      "effective": "1969-04-21",
+      "changes": [
+        {
+          "article": "39",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1969/ra_5465_1969.html",
+      "sha256": "664190e43843a0657c0118f67d0f433a113c780e053638771143337c9f95c817",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause; lapsed into law without executive signature"
+    },
+    {
+      "id": "ra5467",
+      "title": "An Act to Amend Articles Three Hundred Twenty-One and Three Hundred Twenty-Six of Act Numbered Thirty-Eight Hundred and Fifteen (Re: Other Forms of Arson)",
+      "kind": "RA",
+      "number": "5467",
+      "approved": "1969-05-12",
+      "effective": "1969-05-12",
+      "changes": [
+        {
+          "article": "321",
+          "action": "amend"
+        },
+        {
+          "article": "326",
+          "action": "amend"
+        },
+        {
+          "article": "326-A",
+          "action": "insert"
+        },
+        {
+          "article": "326-B",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1969/ra_5467_1969.html",
+      "sha256": "a4ee0569f9f8e81623fbbf67b591e94de487f3665996787d89df26ff98f81062",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause; Sec. 2 rewrites Art. 326 and adds Arts. 326-A and 326-B, which the 1930 text lacks"
+    },
+    {
+      "id": "ra6127",
+      "title": "An Act Amending Article 29 of the Revised Penal Code",
+      "kind": "RA",
+      "number": "6127",
+      "approved": "1970-06-17",
+      "effective": "1970-06-17",
+      "changes": [
+        {
+          "article": "29",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1970/ra_6127_1970.html",
+      "sha256": "409bcbf23443f20d81954e9c42c89da14e1ca6649fae615d88434669353061e4",
+      "evidence": "found by cited as an amending law by BP 85 and ChanRobles and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause; not in Lawphil's title index, page found by URL"
+    },
+    {
+      "id": "ra6425",
+      "title": "The Dangerous Drugs Act of 1972",
+      "kind": "RA",
+      "number": "6425",
+      "approved": "1972-03-30",
+      "effective": "1972-03-30",
+      "changes": [
+        {
+          "article": "190",
+          "action": "repeal"
+        },
+        {
+          "article": "191",
+          "action": "repeal"
+        },
+        {
+          "article": "192",
+          "action": "repeal"
+        },
+        {
+          "article": "193",
+          "action": "repeal"
+        },
+        {
+          "article": "194",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1972/ra_6425_1972.html",
+      "sha256": "0849cfa50a2b9e4c3eb967055f29b544e3ed5bd6f470cf79ce950c6ee41a61be",
+      "evidence": "found by known repeal of Arts. 190 to 194, checked on the page; confirmed on the Lawphil page; effective on approval per its own clause; Sec. 42 expressly repeals Arts. 190 to 194; the page heading says April 4, 1972, its signature block says approved March 30, 1972"
+    },
+    {
+      "id": "pd38",
+      "title": "Amending Articles 135, 136, 137, 138, 140, 142, 177, 178 and 179 of the Revised Penal Code",
+      "kind": "PD",
+      "number": "38",
+      "approved": "1972-11-07",
+      "effective": "1972-11-07",
+      "changes": [
+        {
+          "article": "135",
+          "action": "amend"
+        },
+        {
+          "article": "136",
+          "action": "amend"
+        },
+        {
+          "article": "137",
+          "action": "amend"
+        },
+        {
+          "article": "138",
+          "action": "amend"
+        },
+        {
+          "article": "140",
+          "action": "amend"
+        },
+        {
+          "article": "142",
+          "action": "amend"
+        },
+        {
+          "article": "177",
+          "action": "amend"
+        },
+        {
+          "article": "178",
+          "action": "amend"
+        },
+        {
+          "article": "179",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1972/pd_38_1972.html",
+      "sha256": "64a311ba342f165d29af2829b11adc538b8c4dcb223ca048b771a01534f5e3bd",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; takes effect immediately; repealed by EO 187"
+    },
+    {
+      "id": "pd299",
+      "title": "Amending Article One Hundred Fifty-Two of Act Numbered Thirty Eight Hundred and Fifteen, as Amended",
+      "kind": "PD",
+      "number": "299",
+      "approved": "1973-09-19",
+      "effective": "1973-09-19",
+      "changes": [
+        {
+          "article": "152",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1973/pd_299_1973.html",
+      "sha256": "94112d6327bf28b0719fbf6512c33a3c681f03c9c7a89d359352f4b9340c3d46",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; takes effect immediately"
+    },
+    {
+      "id": "pd483",
+      "title": "Penalizing Betting, Game-Fixing or Point Shaving and Machinations in Sports Contests",
+      "kind": "PD",
+      "number": "483",
+      "approved": "1974-06-13",
+      "effective": "1974-06-13",
+      "changes": [
+        {
+          "article": "197",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1974/pd_483_1974.html",
+      "sha256": "d779476798cf988a8fd616ec5badef573253007068780f46589419bce70490d6",
+      "evidence": "found by full-text sweep of Lawphil pages whose titles name crimes or penalties; confirmed on the Lawphil page; takes effect upon publication in a newspaper; publication date not found; `effective` is the signing date; Sec. 5 names \"Article 197 of Act No. 3815\" as its own item before the catch-all, so it is an express repeal under amendment-list v2"
+    },
+    {
+      "id": "pd767",
+      "title": "Amending Article 294(2) of the Revised Penal Code",
+      "kind": "PD",
+      "number": "767",
+      "approved": "1975-08-15",
+      "effective": "1975-08-15",
+      "changes": [
+        {
+          "article": "294",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1975/pd_767_1975.html",
+      "sha256": "9893e86c58228f8ad8ee401db356eba17e5a74cb9e3ce16ff2cd0f76dbeb90d0",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; takes effect immediately"
+    },
+    {
+      "id": "pd942",
+      "title": "Amending the Provisions of the Revised Penal Code on Crimes Against Public Order",
+      "kind": "PD",
+      "number": "942",
+      "approved": "1976-06-10",
+      "effective": "1976-06-10",
+      "changes": [
+        {
+          "article": "135",
+          "action": "amend"
+        },
+        {
+          "article": "136",
+          "action": "amend"
+        },
+        {
+          "article": "137",
+          "action": "amend"
+        },
+        {
+          "article": "138",
+          "action": "amend"
+        },
+        {
+          "article": "140",
+          "action": "amend"
+        },
+        {
+          "article": "141",
+          "action": "amend"
+        },
+        {
+          "article": "142",
+          "action": "amend"
+        },
+        {
+          "article": "142-A",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1976/pd_942_1976.html",
+      "sha256": "06af5c7d5a92d66cb7a64c88dc65e85f0ad76667ce51779b13c70af874a8e8df",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; takes effect upon promulgation; adds Art. 142-A after Art. 142; repealed by EO 187"
+    },
+    {
+      "id": "pd960",
+      "title": "Amending Article 201 of the Revised Penal Code and for Other Purposes",
+      "kind": "PD",
+      "number": "960",
+      "approved": "1976-07-14",
+      "effective": "1976-07-14",
+      "changes": [
+        {
+          "article": "201",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1976/pd_960_1976.html",
+      "sha256": "5895112666bf3cbe3270d98ccba95a66e49698076e54e6472746552f896a862b",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effectivity clause runs from publication; publication date not found; `effective` is the approval date"
+    },
+    {
+      "id": "pd969",
+      "title": "Amending Certain Provisions of Presidential Decree No. 960 Which Amended Article 201 of the Revised Penal Code",
+      "kind": "PD",
+      "number": "969",
+      "approved": "1976-07-24",
+      "effective": "1976-07-24",
+      "changes": [
+        {
+          "article": "201",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1976/pd_969_1976.html",
+      "sha256": "196c87e4400f0028c6e84693330abf32ef4555d3a194f11ad6c127b7524c92f5",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effectivity clause runs from publication; publication date not found; `effective` is the approval date"
+    },
+    {
+      "id": "pd970",
+      "title": "Amending Articles 138 and 142 of the Revised Penal Code and for Other Purposes",
+      "kind": "PD",
+      "number": "970",
+      "approved": "1976-07-24",
+      "effective": "1976-07-24",
+      "changes": [
+        {
+          "article": "138",
+          "action": "amend"
+        },
+        {
+          "article": "142",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1976/pd_970_1976.html",
+      "sha256": "970a66d1d5a8602525a0a2f264bad916289c5d7d24b3337b9772bf4d5c29efc5",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effectivity clause runs from publication; publication date not found; `effective` is the approval date; Sec. 1 raises the penalties of Arts. 138 and 142 and lists four acts, but gives no full new text of either article; repealed by EO 187"
+    },
+    {
+      "id": "pd1179",
+      "title": "Amending Certain Provisions of Chapter Three, Title Eight of Presidential Decree Numbered Six Hundred and Three Otherwise Known as the Child and Youth Welfare Code and for Other Purposes",
+      "kind": "PD",
+      "number": "1179",
+      "approved": "1977-08-15",
+      "effective": "1977-08-15",
+      "changes": [
+        {
+          "article": "80",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1977/pd_1179_1977.html",
+      "sha256": "23012a821625af02dc28f03b03d6eb3488e68d74d3d6d4432f2f809cfeb3d909",
+      "evidence": "found by full-text sweep for repealing clauses that name an article, over 3,734 Lawphil pages; confirmed on the Lawphil page; takes effect immediately; its new PD 603 Art. 189 says \"The provisions of Article 80 of the Revised Penal Code are hereby repealed by the provisions of this Chapter\", an express repeal under amendment-list v2; PD 603 (1974) had only said Art. 80 is \"deemed modified\""
+    },
+    {
+      "id": "pd1404",
+      "title": "Further Amending Article 125 of the Revised Penal Code, as Amended",
+      "kind": "PD",
+      "number": "1404",
+      "approved": "1978-06-09",
+      "effective": "1978-06-09",
+      "changes": [
+        {
+          "article": "125",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1978/pd_1404_1978.html",
+      "sha256": "d0384fc46f11ade213dcbf46ddcdc33452f1aa07df6e3695c738c9c024ddcd39",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; takes effect immediately; repealed by EO 59"
+    },
+    {
+      "id": "bp71",
+      "title": "An Act Further Amending Article 310 of the Revised Penal Code",
+      "kind": "BP",
+      "number": "71",
+      "approved": "1980-05-01",
+      "effective": "1980-05-01",
+      "changes": [
+        {
+          "article": "310",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/bataspam/bp1980/bp_71_1980.html",
+      "sha256": "7f262c7434ccbefd6b52477b749b710bb3f2378295c6b20bec745df8cd955f09",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause; Lawphil's index row has no link, page found by URL"
+    },
+    {
+      "id": "bp85",
+      "title": "An Act Authorizing the Release of Any Offender or Accused Who Has Undergone Preventive Imprisonment Equal to or More than the Possible Maximum Imprisonment to Which He May Be Sentenced by Amending the Revised Penal Code",
+      "kind": "BP",
+      "number": "85",
+      "approved": "1980-09-20",
+      "effective": "1980-09-20",
+      "changes": [
+        {
+          "article": "29",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/bataspam/bp1980/bp_85_1980.html",
+      "sha256": "5eba35fece80efe4fb97443eb22af3b3b5bb436f5be58da072cc2987a00041f6",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "pd1744",
+      "title": "Amending Article Three Hundred and Twenty of the Revised Penal Code Provisions on Arson",
+      "kind": "PD",
+      "number": "1744",
+      "approved": "1980-11-11",
+      "effective": "1980-11-11",
+      "changes": [
+        {
+          "article": "320",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1980/pd_1744_1980.html",
+      "sha256": "5eee3965aafb3b9d1ae1c61d80fb0149848b63ff308a2cba91a73dd75d03e99d",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; takes effect immediately; Sec. 2 repeals inconsistent parts of Arts. 320 to 322 by implication only, not counted"
+    },
+    {
+      "id": "bp92",
+      "title": "An Act Modifying the Definition of the Crime of Corruption of Minors and Increasing the Penalty Therefor, Amending for the Purpose Article Three Hundred Forty of the Revised Penal Code",
+      "kind": "BP",
+      "number": "92",
+      "approved": "1980-12-24",
+      "effective": "1980-12-24",
+      "changes": [
+        {
+          "article": "340",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/bataspam/bp1980/bp_92_1980.html",
+      "sha256": "543fb4fb60bc95fda5a31d1ed7a96d2e6c70dd00e599cf5db20bb98a290cf04a",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "pd1834",
+      "title": "Increasing the Penalties for the Crime of Rebellion, Sedition, and Related Crimes, and Amending for This Purpose Articles 135, 136, 140, 141, 142, 143, 144, 146 and 147 of the Revised Penal Code and Adding Section 142-B Thereto",
+      "kind": "PD",
+      "number": "1834",
+      "approved": "1981-01-16",
+      "effective": "1981-01-16",
+      "changes": [
+        {
+          "article": "135",
+          "action": "amend"
+        },
+        {
+          "article": "136",
+          "action": "amend"
+        },
+        {
+          "article": "138",
+          "action": "amend"
+        },
+        {
+          "article": "140",
+          "action": "amend"
+        },
+        {
+          "article": "141",
+          "action": "amend"
+        },
+        {
+          "article": "142",
+          "action": "amend"
+        },
+        {
+          "article": "142-B",
+          "action": "insert"
+        },
+        {
+          "article": "143",
+          "action": "amend"
+        },
+        {
+          "article": "144",
+          "action": "amend"
+        },
+        {
+          "article": "146",
+          "action": "amend"
+        },
+        {
+          "article": "147",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1981/pd_1834_1981.html",
+      "sha256": "618da5d1e9eec546fcc4e875e6fd07f72e4ebe73ee453149a1bb05870df6cbd2",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; takes effect immediately; body also amends Art. 138, which the title omits; adds Art. 142-B after Art. 142-A; repealed by EO 187"
+    },
+    {
+      "id": "bp186",
+      "title": "An Act Increasing the Penalty for White Slave Trade, Amending for the Purpose Article 341 of the Revised Penal Code",
+      "kind": "BP",
+      "number": "186",
+      "approved": "1982-03-16",
+      "effective": "1982-03-16",
+      "changes": [
+        {
+          "article": "341",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/bataspam/bp1982/bp_186_1982.html",
+      "sha256": "e1467a7ad7384599e926d9418c87d3bca2b2c597aaa66a73b42c25d7e7c89ef5",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause"
+    },
+    {
+      "id": "pd1974",
+      "title": "Amending Presidential Decree No. 1834",
+      "kind": "PD",
+      "number": "1974",
+      "approved": "1985-05-02",
+      "effective": "1985-05-02",
+      "changes": [
+        {
+          "article": "136",
+          "action": "amend"
+        },
+        {
+          "article": "138",
+          "action": "amend"
+        },
+        {
+          "article": "141",
+          "action": "amend"
+        },
+        {
+          "article": "142",
+          "action": "amend"
+        },
+        {
+          "article": "142-B",
+          "action": "amend"
+        },
+        {
+          "article": "143",
+          "action": "amend"
+        },
+        {
+          "article": "144",
+          "action": "amend"
+        },
+        {
+          "article": "146",
+          "action": "amend"
+        },
+        {
+          "article": "147",
+          "action": "amend"
+        }
+      ],
+      "source": "https://chanrobles.com/presidentialdecreeno1974.htm",
+      "sha256": "7d41d768d4c20362855f5620e1bc75e01ed09e867a2d8fe15bcfaf62a8217831",
+      "evidence": "found by named in the title of EO 187; confirmed on the ChanRobles page; ChanRobles page, because Lawphil has no PD after 1912; effectivity clause runs from publication; publication date not found; `effective` is the approval date; rewrites the articles that PD 1834 set; repealed by EO 187"
+    },
+    {
+      "id": "bp871",
+      "title": "An Act Amending Articles Two Hundred Ten and Two Hundred Eleven of the Revised Penal Code, as Amended, to Increase the Penalty for the Offense of Bribery",
+      "kind": "BP",
+      "number": "871",
+      "approved": "1985-05-29",
+      "effective": "1985-05-29",
+      "changes": [
+        {
+          "article": "210",
+          "action": "amend"
+        },
+        {
+          "article": "211",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/bataspam/bp1985/bp_871_1985.html",
+      "sha256": "f9f7c571ff7fb9700d926d24f6b18ed1cb6beae93e6f0caeb76efa5059a118d7",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; effective on approval per its own clause; ChanRobles cites \"BP 872\" for these articles, but BP 872 is an energy law"
+    },
+    {
+      "id": "bp873",
+      "title": "An Act Amending Article 152 of the Revised Penal Code by Considering Lawyers as Persons in Authority When in the Performance of Their Duties or on the Occasion Thereof",
+      "kind": "BP",
+      "number": "873",
+      "approved": "1985-06-12",
+      "effective": "1985-06-12",
+      "changes": [
+        {
+          "article": "152",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/bataspam/bp1985/bp_873_1985.html",
+      "sha256": "3f78af164e4a5276462e3394b706eeaa5ce3b7773a61293924f14a143742818a",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; takes effect thirty days after publication in the Official Gazette, which the page does not date; `effective` is the approval date"
+    },
+    {
+      "id": "pd1996",
+      "title": "Further Amending Presidential Decree No. 1834, as Amended",
+      "kind": "PD",
+      "number": "1996",
+      "approved": "1985-11-05",
+      "effective": "1985-11-05",
+      "changes": [
+        {
+          "article": "135",
+          "action": "amend"
+        },
+        {
+          "article": "140",
+          "action": "amend"
+        },
+        {
+          "article": "142-B",
+          "action": "amend"
+        },
+        {
+          "article": "146",
+          "action": "amend"
+        }
+      ],
+      "source": "https://www.chanrobles.com/presidentialdecreeno1996.htm",
+      "sha256": "048493c6091d972e426c3c5a3eca21d6c5923d649993f4920a6be6beea6fb8d0",
+      "evidence": "found by named in the title of EO 187; confirmed on the ChanRobles page; ChanRobles page, because Lawphil has no PD after 1912; effectivity clause runs from publication; publication date not found; `effective` is the approval date; repealed by EO 187"
+    },
+    {
+      "id": "eo62",
+      "title": "Increasing the Penalties Provided for by Article 235 of Act No. 3815, as Amended, the Revised Penal Code, on the Maltreatment of Prisoners",
+      "kind": "EO",
+      "number": "62",
+      "approved": "1986-11-07",
+      "effective": "1986-11-24",
+      "changes": [
+        {
+          "article": "235",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/executive/execord/eo1986/eo_62_1986.html",
+      "sha256": "06dbd22a1d890eb02e8548fa154f68622500cc7cf7a7fe4357556c779c22534c",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; takes effect immediately; published in 82 OG No. 47, 5520 (November 24, 1986) per Supreme Court E-Library publication line (saved as elib-eo62.html); `effective` is the OG issue date"
+    },
+    {
+      "id": "eo191",
+      "title": "Modifying Executive Order No. 59",
+      "kind": "EO",
+      "number": "191",
+      "approved": "1987-06-10",
+      "effective": "1987-06-10",
+      "changes": [
+        {
+          "article": "125",
+          "action": "restore"
+        }
+      ],
+      "source": "https://lawphil.net/executive/execord/eo1987/eo_191_1987.html",
+      "sha256": "85c5b4d598d64453181c9e245775d6810c10125b7b00aed445877f3f19c88250",
+      "evidence": "found by cited by EO 214 as amending EO 59; confirmed on the Lawphil page; takes effect immediately; publication date not found; `effective` is the signing date; Sec. 1 adds to EO 59: \"Article 125 of the Revised Penal Code is hereby expressly revived, without the amendments under Presidential Decree No. 1404\"; the revived text is the RA 1083 text"
+    },
+    {
+      "id": "eo187",
+      "title": "Repealing Presidential Decrees Nos. 38, 942, 970, 1735, 1834, 1974, and 1996 and Articles 142-A and 142-B of the Revised Penal Code and Restoring Articles 135, 136, 137, 138, 140, 141, 143, 144, 146, 147, 177, 178, and 179 to Full Force and Effect as They Existed Before Said Amendatory Decrees",
+      "kind": "EO",
+      "number": "187",
+      "approved": "1987-06-05",
+      "effective": "1987-06-15",
+      "changes": [
+        {
+          "article": "142-A",
+          "action": "repeal"
+        },
+        {
+          "article": "142-B",
+          "action": "repeal"
+        },
+        {
+          "article": "135",
+          "action": "restore"
+        },
+        {
+          "article": "136",
+          "action": "restore"
+        },
+        {
+          "article": "137",
+          "action": "restore"
+        },
+        {
+          "article": "138",
+          "action": "restore"
+        },
+        {
+          "article": "140",
+          "action": "restore"
+        },
+        {
+          "article": "141",
+          "action": "restore"
+        },
+        {
+          "article": "142",
+          "action": "restore"
+        },
+        {
+          "article": "143",
+          "action": "restore"
+        },
+        {
+          "article": "144",
+          "action": "restore"
+        },
+        {
+          "article": "146",
+          "action": "restore"
+        },
+        {
+          "article": "147",
+          "action": "restore"
+        },
+        {
+          "article": "177",
+          "action": "restore"
+        },
+        {
+          "article": "178",
+          "action": "restore"
+        },
+        {
+          "article": "179",
+          "action": "restore"
+        }
+      ],
+      "source": "https://lawphil.net/executive/execord/eo1987/eo_187_1987.html",
+      "sha256": "693f0f2c774627637929cbf258381773deee8972d8bb3abf04849183bf1941af",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; takes effect immediately; published in 83 OG No. 24, 2812 (June 15, 1987) per Supreme Court E-Library publication line (saved as elib-eo187.html); `effective` is the OG issue date; Sec. 2: \"Articles 135, 136, 137, 138, 140, 141, 142, 143, 144, 146, 177, 178, and 179 of the Revised Penal Code are hereby restored to full force and effect as they existed before the said amendatory decrees\"; the title reads \"Restoring Articles 135, 136, 137, 138, 140, 141, 143, 144, 146, 147, 177, 178, and 179\"; the title restores Art. 147 and not 142, Sec. 2 restores Art. 142 and not 147; both are listed because the law's own words restore each"
+    },
+    {
+      "id": "eo214",
+      "title": "Further Amending Article 29 of the Revised Penal Code, as Amended",
+      "kind": "EO",
+      "number": "214",
+      "approved": "1987-07-10",
+      "effective": "1987-07-28",
+      "changes": [
+        {
+          "article": "29",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/executive/execord/eo1987/eo_214_1987.html",
+      "sha256": "8856d05bab5c08b87f9c2d1638697e0aef70b10d8c72eeb31ad884fc86d51c20",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; no effectivity clause, so Civil Code Art. 2 applies (fifteen days after publication); no effectivity clause, so Civil Code Art. 2 applies; published in 83 OG No. 28, 3220-E Supp. (July 13, 1987) per Supreme Court E-Library publication line (saved as elib-eo214.html); effective fifteen days later"
+    },
+    {
+      "id": "eo272",
+      "title": "Further Amending Article 125 of the Revised Penal Code, as Amended",
+      "kind": "EO",
+      "number": "272",
+      "approved": "1987-07-25",
+      "effective": "1987-09-02",
+      "changes": [
+        {
+          "article": "125",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/executive/execord/eo1987/eo_272_1987.html",
+      "sha256": "9bdc859546c656f51bbd1cb4d1eaafd7c2a368ba254c6009c0013fe914c5cd5a",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; takes effect thirty days after publication in the Official Gazette; takes effect thirty days after OG publication; published in 83 OG No. 31, 3528-85 Supp. (August 3, 1987) per Supreme Court E-Library publication line (saved as elib-eo272.html)"
+    },
+    {
+      "id": "ra6968",
+      "title": "An Act Punishing the Crime of Coup d'Etat by Amending Articles 134, 135 and 136 of Chapter One, Title Three of Act Numbered Thirty-Eight Hundred and Fifteen, Otherwise Known as the Revised Penal Code, and for Other Purposes",
+      "kind": "RA",
+      "number": "6968",
+      "approved": "1990-10-24",
+      "effective": "1990-10-26",
+      "changes": [
+        {
+          "article": "134",
+          "action": "amend"
+        },
+        {
+          "article": "134-A",
+          "action": "insert"
+        },
+        {
+          "article": "135",
+          "action": "amend"
+        },
+        {
+          "article": "136",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1990/ra_6968_1990.html",
+      "sha256": "838003a8651b6d2f3c46d18a3e4e1f39cd4de4f6c55e862fdff1da0a5b9ec228",
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; takes effect on approval and publication; takes effect on approval and publication in two newspapers; published in Malaya and Philippine Times Journal on October 26, 1990 per Legaldex (https://legaldex.com/laws/coup-detat-law), a secondary source; OG 86 No. 52, 9864 (December 24, 1990) per the Senate record; Sec. 1 also renames the heading of Book Two, Title Three, Chapter One"
+    },
+    {
+      "id": "ra7659",
+      "title": "An Act to Impose the Death Penalty on Certain Heinous Crimes, Amending for That Purpose the Revised Penal Laws, as Amended, Other Special Penal Laws, and for Other Purposes",
+      "kind": "RA",
+      "number": "7659",
+      "approved": "1993-12-13",
+      "effective": "1993-12-31",
+      "changes": [
+        {
+          "article": "27",
+          "action": "amend"
+        },
+        {
+          "article": "47",
+          "action": "amend"
+        },
+        {
+          "article": "62",
+          "action": "amend"
+        },
+        {
+          "article": "81",
+          "action": "amend"
+        },
+        {
+          "article": "83",
+          "action": "amend"
+        },
+        {
+          "article": "114",
+          "action": "amend"
+        },
+        {
+          "article": "122",
+          "action": "amend"
+        },
+        {
+          "article": "123",
+          "action": "amend"
+        },
+        {
+          "article": "211-A",
+          "action": "insert"
+        },
+        {
+          "article": "246",
+          "action": "amend"
+        },
+        {
+          "article": "248",
+          "action": "amend"
+        },
+        {
+          "article": "255",
+          "action": "amend"
+        },
+        {
+          "article": "267",
+          "action": "amend"
+        },
+        {
+          "article": "294",
+          "action": "amend"
+        },
+        {
+          "article": "320",
+          "action": "amend"
+        },
+        {
+          "article": "335",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1993/ra_7659_1993.html",
+      "sha256": "bc9816648aacf9e7a884801118d570beb41176d3f290d3eed8f1f406b59c3bbc",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; Sec. 28: fifteen days after publication; published in Malaya, Bulletin and Journal on December 16, 1993 and in 90 OG No. 3, 311 (January 17, 1994) per the Senate and E-Library records; People v. Simon (G.R. No. 93028, 1994) states it took effect on December 31, 1993; Sec. 3 also rewrites the heading of Book Two, Title One, Chapter One, Section Three"
+    },
+    {
+      "id": "ra7890",
+      "title": "An Act Amending Article 286, Section Three, Chapter Two, Title Nine of Act No. 3815, as Amended",
+      "kind": "RA",
+      "number": "7890",
+      "approved": "1995-02-20",
+      "effective": "1995-05-08",
+      "changes": [
+        {
+          "article": "286",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1995/ra_7890_1995.html",
+      "sha256": "3e6857994fdcf0d18952284b9621d577f135dfad6e60f3c10244378a34662775",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; takes effect upon approval, but publication is still required after Tanada v. Tuvera; takes effect upon approval, but publication is still required after Tanada v. Tuvera; published in 91 OG No. 19, 2848 (May 8, 1995), the only publication found, per Supreme Court E-Library publication line (saved as elib-ra7890.html)"
+    },
+    {
+      "id": "ra8177",
+      "title": "An Act Designating Death by Lethal Injection as the Method of Carrying Out Capital Punishment, Amending for the Purpose Article 81 of the Revised Penal Code, as Amended by Section 24 of Republic Act No. 7659",
+      "kind": "RA",
+      "number": "8177",
+      "approved": "1996-03-20",
+      "effective": "1996-03-20",
+      "changes": [
+        {
+          "article": "81",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1996/ra_8177_1996.html",
+      "sha256": "1a95cd98e963c62b4c938cd12a22342527b97449a47d5dcf5149ff91d5e4286b",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; fifteen days after publication in the OG or two newspapers, whichever comes earlier; the E-Library (saved as elib-ra8177.html) lists only Manila Times, March 23, 1996, and the Senate record gives 92 OG No. 16, 2323 (April 15, 1996), so the date is between 1996-04-07 and 1996-04-30; publication date not confirmed; `effective` is the approval date"
+    },
+    {
+      "id": "ra8353",
+      "title": "The Anti-Rape Law of 1997",
+      "kind": "RA",
+      "number": "8353",
+      "approved": "1997-09-30",
+      "effective": "1997-10-22",
+      "changes": [
+        {
+          "article": "266-A",
+          "action": "insert"
+        },
+        {
+          "article": "266-B",
+          "action": "insert"
+        },
+        {
+          "article": "266-C",
+          "action": "insert"
+        },
+        {
+          "article": "266-D",
+          "action": "insert"
+        },
+        {
+          "article": "335",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1997/ra_8353_1997.html",
+      "sha256": "75b591dcd3c230a8d1eedd68f4c426aac1a78c37f60e57ac83c41e37c71f1415",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; fifteen days after publication in two newspapers; published in Malaya and Manila Standard on October 7, 1997 per Supreme Court E-Library publication line (saved as elib-ra8353.html); Sec. 2 adds Chapter Three of Title Eight with Arts. 266-A to 266-D; Sec. 4 expressly repeals Art. 335 in the official text (ADB Legal Policy Repository copy, https://lpr.adb.org/sites/default/files/2024-05/philippines-ra-08353.pdf, saved as ra8353-adb.pdf); the Lawphil page's \"Article 336\" is a transcription error"
+    },
+    {
+      "id": "ra8293",
+      "title": "An Act Prescribing the Intellectual Property Code and Establishing the Intellectual Property Office, Providing for Its Powers and Functions, and for Other Purposes",
+      "kind": "RA",
+      "number": "8293",
+      "approved": "1997-06-06",
+      "effective": "1998-01-01",
+      "changes": [
+        {
+          "article": "188",
+          "action": "repeal"
+        },
+        {
+          "article": "189",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1997/ra_8293_1997.html",
+      "sha256": "9da8e412db30cb6cb76ec0713236d131589bd095262a90e471a9bc5b0323e52b",
+      "evidence": "found by full-text sweep of Lawphil pages whose titles name crimes or penalties; confirmed on the Lawphil page; Sec. 239.1 expressly repeals Arts. 188 and 189; Sec. 241 sets effect on January 1, 1998"
+    },
+    {
+      "id": "ra10159",
+      "title": "An Act Amending Article 39 of Act No. 3815, as Amended",
+      "kind": "RA",
+      "number": "10159",
+      "approved": "2012-04-10",
+      "effective": "2012-05-02",
+      "changes": [
+        {
+          "article": "39",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2012/ra_10159_2012.html",
+      "sha256": "10c371cd377eb970eccb2fa8b586a898a1d57a0438e30cc0ce207ea2629b862a",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; fifteen days after publication in the OG or two newspapers; published in Manila Bulletin and Philippine Star on April 17, 2012 per Supreme Court E-Library publication line (saved as elib-ra10159.html)"
+    },
+    {
+      "id": "ra10158",
+      "title": "An Act Decriminalizing Vagrancy, Amending for This Purpose Article 202 of Act No. 3815, as Amended",
+      "kind": "RA",
+      "number": "10158",
+      "approved": "2012-03-27",
+      "effective": "2012-05-29",
+      "changes": [
+        {
+          "article": "202",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2012/ra_10158_2012.html",
+      "sha256": "eaab90e05609c40ba06a998e1cbfd6409f24b987f14152ecf39232474a8b2270",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; fifteen days after publication in the OG or two newspapers; published in 108 OG No. 20, 2292 (May 14, 2012) per Supreme Court E-Library publication line (saved as elib-ra10158.html)"
+    },
+    {
+      "id": "ra10592",
+      "title": "An Act Amending Articles 29, 94, 97, 98 and 99 of Act No. 3815, as Amended",
+      "kind": "RA",
+      "number": "10592",
+      "approved": "2013-05-29",
+      "effective": "2013-06-22",
+      "changes": [
+        {
+          "article": "29",
+          "action": "amend"
+        },
+        {
+          "article": "94",
+          "action": "amend"
+        },
+        {
+          "article": "97",
+          "action": "amend"
+        },
+        {
+          "article": "98",
+          "action": "amend"
+        },
+        {
+          "article": "99",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2013/ra_10592_2013.html",
+      "sha256": "63c5e863450df6813faf7023f29ededfec85f55150488318e63296c908892bec",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; fifteen days after publication in the OG or two newspapers; published in Manila Bulletin and Philippine Star on June 7, 2013 per Supreme Court E-Library publication line (saved as elib-ra10592.html)"
+    },
+    {
+      "id": "ra10655",
+      "title": "An Act Repealing the Crime of Premature Marriage Under Article 351 of Act No. 3815",
+      "kind": "RA",
+      "number": "10655",
+      "approved": "2015-03-13",
+      "effective": "2015-04-10",
+      "changes": [
+        {
+          "article": "351",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2015/ra_10655_2015.html",
+      "sha256": "d1a37dbb945f735da12c3112690f9241410ab4005c21c3a66829298e58bf704b",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; fifteen days after publication in two newspapers; published in Manila Bulletin on March 26, 2015, the only newspaper the E-Library lists (saved as elib-ra10655.html); a second newspaper may have been later"
+    },
+    {
+      "id": "ra10667",
+      "title": "An Act Providing for a National Competition Policy Prohibiting Anti-Competitive Agreements, Abuse of Dominant Position and Anti-Competitive Mergers and Acquisitions, Establishing the Philippine Competition Commission and Appropriating Funds Therefor",
+      "kind": "RA",
+      "number": "10667",
+      "approved": "2015-07-21",
+      "effective": "2015-08-08",
+      "changes": [
+        {
+          "article": "186",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2015/ra_10667_2015.html",
+      "sha256": "3dd36abed39bfb09ec6e3608d4020e82fe40a7ef6cd9f2e9edb25f657d497ae1",
+      "evidence": "found by survey review (repealing clause of a law whose title is not about crimes); confirmed on the Lawphil page; Sec. 56: fifteen days after publication; publication date not found; the Philippine Competition Commission states the Act took effect on August 8, 2015 (https://www.wipo.int/wipolex/en/legislation/details/18400 and PCC press releases); Sec. 55(a) names \"Article 186 of Act No. 3815\" as its own item, an express repeal under amendment-list v2; Sec. 56: fifteen days after publication"
+    },
+    {
+      "id": "ra10951",
+      "title": "An Act Adjusting the Amount or the Value of Property on Which a Penalty Is Based, and the Fines Imposed Under the Revised Penal Code, Amending for the Purpose Act No. 3815",
+      "kind": "RA",
+      "number": "10951",
+      "approved": "2017-08-29",
+      "effective": "2017-09-16",
+      "changes": [
+        {
+          "article": "9",
+          "action": "amend"
+        },
+        {
+          "article": "26",
+          "action": "amend"
+        },
+        {
+          "article": "114",
+          "action": "amend"
+        },
+        {
+          "article": "115",
+          "action": "amend"
+        },
+        {
+          "article": "129",
+          "action": "amend"
+        },
+        {
+          "article": "136",
+          "action": "amend"
+        },
+        {
+          "article": "140",
+          "action": "amend"
+        },
+        {
+          "article": "141",
+          "action": "amend"
+        },
+        {
+          "article": "142",
+          "action": "amend"
+        },
+        {
+          "article": "143",
+          "action": "amend"
+        },
+        {
+          "article": "144",
+          "action": "amend"
+        },
+        {
+          "article": "147",
+          "action": "amend"
+        },
+        {
+          "article": "148",
+          "action": "amend"
+        },
+        {
+          "article": "149",
+          "action": "amend"
+        },
+        {
+          "article": "150",
+          "action": "amend"
+        },
+        {
+          "article": "151",
+          "action": "amend"
+        },
+        {
+          "article": "153",
+          "action": "amend"
+        },
+        {
+          "article": "154",
+          "action": "amend"
+        },
+        {
+          "article": "155",
+          "action": "amend"
+        },
+        {
+          "article": "163",
+          "action": "amend"
+        },
+        {
+          "article": "164",
+          "action": "amend"
+        },
+        {
+          "article": "166",
+          "action": "amend"
+        },
+        {
+          "article": "167",
+          "action": "amend"
+        },
+        {
+          "article": "170",
+          "action": "amend"
+        },
+        {
+          "article": "171",
+          "action": "amend"
+        },
+        {
+          "article": "172",
+          "action": "amend"
+        },
+        {
+          "article": "174",
+          "action": "amend"
+        },
+        {
+          "article": "176",
+          "action": "amend"
+        },
+        {
+          "article": "178",
+          "action": "amend"
+        },
+        {
+          "article": "180",
+          "action": "amend"
+        },
+        {
+          "article": "181",
+          "action": "amend"
+        },
+        {
+          "article": "182",
+          "action": "amend"
+        },
+        {
+          "article": "187",
+          "action": "amend"
+        },
+        {
+          "article": "201",
+          "action": "amend"
+        },
+        {
+          "article": "202",
+          "action": "amend"
+        },
+        {
+          "article": "209",
+          "action": "amend"
+        },
+        {
+          "article": "213",
+          "action": "amend"
+        },
+        {
+          "article": "215",
+          "action": "amend"
+        },
+        {
+          "article": "216",
+          "action": "amend"
+        },
+        {
+          "article": "217",
+          "action": "amend"
+        },
+        {
+          "article": "218",
+          "action": "amend"
+        },
+        {
+          "article": "219",
+          "action": "amend"
+        },
+        {
+          "article": "221",
+          "action": "amend"
+        },
+        {
+          "article": "226",
+          "action": "amend"
+        },
+        {
+          "article": "227",
+          "action": "amend"
+        },
+        {
+          "article": "228",
+          "action": "amend"
+        },
+        {
+          "article": "229",
+          "action": "amend"
+        },
+        {
+          "article": "230",
+          "action": "amend"
+        },
+        {
+          "article": "231",
+          "action": "amend"
+        },
+        {
+          "article": "233",
+          "action": "amend"
+        },
+        {
+          "article": "234",
+          "action": "amend"
+        },
+        {
+          "article": "235",
+          "action": "amend"
+        },
+        {
+          "article": "236",
+          "action": "amend"
+        },
+        {
+          "article": "237",
+          "action": "amend"
+        },
+        {
+          "article": "239",
+          "action": "amend"
+        },
+        {
+          "article": "242",
+          "action": "amend"
+        },
+        {
+          "article": "243",
+          "action": "amend"
+        },
+        {
+          "article": "244",
+          "action": "amend"
+        },
+        {
+          "article": "259",
+          "action": "amend"
+        },
+        {
+          "article": "265",
+          "action": "amend"
+        },
+        {
+          "article": "266",
+          "action": "amend"
+        },
+        {
+          "article": "268",
+          "action": "amend"
+        },
+        {
+          "article": "269",
+          "action": "amend"
+        },
+        {
+          "article": "271",
+          "action": "amend"
+        },
+        {
+          "article": "276",
+          "action": "amend"
+        },
+        {
+          "article": "277",
+          "action": "amend"
+        },
+        {
+          "article": "278",
+          "action": "amend"
+        },
+        {
+          "article": "280",
+          "action": "amend"
+        },
+        {
+          "article": "281",
+          "action": "amend"
+        },
+        {
+          "article": "282",
+          "action": "amend"
+        },
+        {
+          "article": "285",
+          "action": "amend"
+        },
+        {
+          "article": "286",
+          "action": "amend"
+        },
+        {
+          "article": "287",
+          "action": "amend"
+        },
+        {
+          "article": "288",
+          "action": "amend"
+        },
+        {
+          "article": "289",
+          "action": "amend"
+        },
+        {
+          "article": "290",
+          "action": "amend"
+        },
+        {
+          "article": "291",
+          "action": "amend"
+        },
+        {
+          "article": "292",
+          "action": "amend"
+        },
+        {
+          "article": "299",
+          "action": "amend"
+        },
+        {
+          "article": "302",
+          "action": "amend"
+        },
+        {
+          "article": "309",
+          "action": "amend"
+        },
+        {
+          "article": "311",
+          "action": "amend"
+        },
+        {
+          "article": "312",
+          "action": "amend"
+        },
+        {
+          "article": "313",
+          "action": "amend"
+        },
+        {
+          "article": "315",
+          "action": "amend"
+        },
+        {
+          "article": "318",
+          "action": "amend"
+        },
+        {
+          "article": "328",
+          "action": "amend"
+        },
+        {
+          "article": "329",
+          "action": "amend"
+        },
+        {
+          "article": "331",
+          "action": "amend"
+        },
+        {
+          "article": "347",
+          "action": "amend"
+        },
+        {
+          "article": "355",
+          "action": "amend"
+        },
+        {
+          "article": "356",
+          "action": "amend"
+        },
+        {
+          "article": "357",
+          "action": "amend"
+        },
+        {
+          "article": "358",
+          "action": "amend"
+        },
+        {
+          "article": "359",
+          "action": "amend"
+        },
+        {
+          "article": "364",
+          "action": "amend"
+        },
+        {
+          "article": "365",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2017/ra_10951_2017.html",
+      "sha256": "383946915506c0d8fac74dcc5ef98bcadd710e2a91f734126f4b7062171e55ba",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; fifteen days after publication in two newspapers; published in Manila Bulletin and Business Mirror on September 1, 2017 and in 113 OG No. 37, 6767 (September 11, 2017) per the Senate record (https://issuances-library.senate.gov.ph/legislative-issuance/republic-act-no-10951, 403 to curl, not saved); Secs. 1 to 97 each rewrite one article; Sec. 7 says \"Article of the same Act\" with no number, its text is Art. 140"
+    },
+    {
+      "id": "ra11362",
+      "title": "An Act Authorizing the Court to Require Community Service in Lieu of Imprisonment for the Penalties of Arresto Menor and Arresto Mayor, Amending for the Purpose Chapter 5, Title 3, Book I of Act No. 3815",
+      "kind": "RA",
+      "number": "11362",
+      "approved": "2019-08-08",
+      "effective": "2019-10-01",
+      "changes": [
+        {
+          "article": "88-a",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2019/ra_11362_2019.html",
+      "sha256": "3b0ee42361421c9176219e246bf53679a9a247f5ab55271a5a8de479c9e577c9",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; fifteen days after publication in the OG or a newspaper; published in 115 OG No. 37, 10254 (September 16, 2019) per Supreme Court E-Library publication line (saved as elib-ra11362.html); the law numbers the new article \"88a\"; written 88-a to fit the article id rule"
+    },
+    {
+      "id": "ra11594",
+      "title": "An Act Increasing the Penalties for Perjury, Amending for the Purpose Articles 183 and 184 of Act No. 3815, as Amended",
+      "kind": "RA",
+      "number": "11594",
+      "approved": "2021-10-29",
+      "effective": "2021-10-29",
+      "changes": [
+        {
+          "article": "183",
+          "action": "amend"
+        },
+        {
+          "article": "184",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2021/ra_11594_2021.html",
+      "sha256": "17883c7b60df0801cb479b13da660b49cf27c41c6f58d00c400958dd6929f252",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effectivity clause runs from publication; publication date not found; `effective` is the approval date"
+    },
+    {
+      "id": "ra11648",
+      "title": "An Act Providing for Stronger Protection Against Rape and Sexual Exploitation and Abuse, Increasing the Age for Determining the Commission of Statutory Rape, Amending for the Purpose Act No. 3815, as Amended",
+      "kind": "RA",
+      "number": "11648",
+      "approved": "2022-03-04",
+      "effective": "2022-03-23",
+      "changes": [
+        {
+          "article": "266-A",
+          "action": "amend"
+        },
+        {
+          "article": "337",
+          "action": "amend"
+        },
+        {
+          "article": "338",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2022/ra_11648_2022.html",
+      "sha256": "958561129fc3b7ac6fc569326371c5f69586c2655cbe12dc737099e86f964e3d",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; fifteen days after publication in the OG or a newspaper; published in Daily Tribune on March 8, 2022 per Supreme Court E-Library publication line (saved as elib-ra11648.html); Sec. 3 also amends RA 7610, not the code"
+    },
+    {
+      "id": "ra11862",
+      "title": "An Act Strengthening the Policies on Anti-Trafficking in Persons, Providing Penalties for Its Violations, and Appropriating Funds Therefor, Amending for the Purpose Republic Act No. 9208, as Amended, Otherwise Known as the \"Anti-Trafficking in Persons Act of 2003\", and Other Special Laws",
+      "kind": "RA",
+      "number": "11862",
+      "approved": "2022-06-23",
+      "effective": "2022-07-15",
+      "changes": [
+        {
+          "article": "202",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2022/ra_11862_2022.html",
+      "sha256": "869da7389a9bc39165a9edaa5f0f158c2bcf0e807fbd5c82158a85e1c614b820",
+      "evidence": "found by full-text sweep of Lawphil pages whose titles name crimes or penalties; confirmed on the Lawphil page; fifteen days after publication in the OG or a newspaper; published in Daily Tribune on June 30, 2022 per Supreme Court E-Library publication line (saved as elib-ra11862.html); Sec. 21 says Art. 202, as amended by RA 10158, \"is deemed repealed\"; the page gives approval on 23 June 2022, Lawphil's index row says 2022-06-02"
+    },
+    {
+      "id": "ra11926",
+      "title": "An Act Penalizing Wilful and Indiscriminate Discharge of Firearms, Amending for the Purpose Act No. 3815, as Amended",
+      "kind": "RA",
+      "number": "11926",
+      "approved": "2022-07-30",
+      "effective": "2022-08-23",
+      "changes": [
+        {
+          "article": "155",
+          "action": "amend"
+        },
+        {
+          "article": "254",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2022/ra_11926_2022.html",
+      "sha256": "b3fbf613029f6f1242c4af90b3235c832a4e72e4f734007f3e8114456ae1b52d",
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; fifteen days after publication in the OG or a newspaper; published in Daily Tribune on August 8, 2022 per Supreme Court E-Library publication line (saved as elib-ra11926.html); lapsed into law"
+    }
+  ]
+}
