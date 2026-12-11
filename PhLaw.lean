@@ -23,6 +23,7 @@ import PhLaw.Const.Part19Art16
 import PhLaw.Const.Part20Art17
 import PhLaw.Const.Part21Art18
 import PhLaw.Const.Part22Ordinance
+import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
 import PhLaw.Findings.ReadingBook1
 import PhLaw.Findings.ReadingBook2a

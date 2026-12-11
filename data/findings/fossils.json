@@ -1,0 +1,983 @@
+{
+  "findings": [
+    {
+      "id": "fossil-death-penalty-in-force",
+      "instrument": [
+        "rpc",
+        "ra9346"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Twenty-three articles of the code (Arts. 25, 40, 47, 70, 71, 74, 81, 83, 85, 90, 92, 114, 120, 123, 180, 211-A, 246, 248, 266-B, 267, 294, 320 and 326-A) still name death as a penalty in their text on 2026-01-01, and the theorem counts them. RA 9346 Sec. 1 prohibits the imposition of the penalty of death and says RA 7659 and all other laws are repealed or amended accordingly insofar as they impose it. The repo's history records no RA 9346 version of any article, so the \"amended accordingly\" effect is not in the text. Reading: RA 9346 Sec. 1 is read as overriding the wording of these articles, so the text stays in the code and the penalty stays prohibited. The list came from a text search of the latest version for eight phrases; Lean proves that each listed article contains its quote and that the list has 23 distinct articles, not that no other article names death. Four borderline articles are left out. Art. 9 (\"the law attaches the capital punishment\") is a definition. Arts. 82 and 84 say how a death sentence is carried out. Art. 153 (\"has been legally executed\") fixes a penalty for burying with pomp. None names death as a penalty. For Art. 114 the finding history-death-text-through-constitution has its earlier text. Art. 81 and RA 8177 are in history-art81-lethal-injection-after-ra9346.",
+      "articles": [
+        "rpc.art25",
+        "rpc.art40",
+        "rpc.art47",
+        "rpc.art70",
+        "rpc.art71",
+        "rpc.art74",
+        "rpc.art81",
+        "rpc.art83",
+        "rpc.art85",
+        "rpc.art90",
+        "rpc.art92",
+        "rpc.art114",
+        "rpc.art120",
+        "rpc.art123",
+        "rpc.art180",
+        "rpc.art211A",
+        "rpc.art246",
+        "rpc.art248",
+        "rpc.art266B",
+        "rpc.art267",
+        "rpc.art294",
+        "rpc.art320",
+        "rpc.art326A",
+        "rpc.art9",
+        "rpc.art82",
+        "rpc.art84",
+        "rpc.art153",
+        "ra9346.sec1"
+      ],
+      "names": [
+        "PhLaw.Findings.Fossils.ra9346_prohibits",
+        "PhLaw.Findings.Fossils.ra9346_amended_accordingly",
+        "PhLaw.Findings.Fossils.art25_scale",
+        "PhLaw.Findings.Fossils.art40_death",
+        "PhLaw.Findings.Fossils.art47_death",
+        "PhLaw.Findings.Fossils.art70_scale",
+        "PhLaw.Findings.Fossils.art71_scale",
+        "PhLaw.Findings.Fossils.art74_death",
+        "PhLaw.Findings.Fossils.art81_death",
+        "PhLaw.Findings.Fossils.art83_death",
+        "PhLaw.Findings.Fossils.art85_death",
+        "PhLaw.Findings.Fossils.art90_death",
+        "PhLaw.Findings.Fossils.art92_death",
+        "PhLaw.Findings.Fossils.art114_death",
+        "PhLaw.Findings.Fossils.art120_death",
+        "PhLaw.Findings.Fossils.art123_death",
+        "PhLaw.Findings.Fossils.art180_death",
+        "PhLaw.Findings.Fossils.art211A_death",
+        "PhLaw.Findings.Fossils.art246_death",
+        "PhLaw.Findings.Fossils.art248_death",
+        "PhLaw.Findings.Fossils.art266B_death",
+        "PhLaw.Findings.Fossils.art267_death",
+        "PhLaw.Findings.Fossils.art294_death",
+        "PhLaw.Findings.Fossils.art320_death",
+        "PhLaw.Findings.Fossils.art326A_death",
+        "PhLaw.Findings.Fossils.art9_capital",
+        "PhLaw.Findings.Fossils.art82_execution",
+        "PhLaw.Findings.Fossils.art84_execution",
+        "PhLaw.Findings.Fossils.art153_executed",
+        "PhLaw.Findings.Fossils.death_in_force_count",
+        "PhLaw.Findings.Fossils.death_in_force_distinct",
+        "PhLaw.Findings.Fossils.ra9346_edits_no_article"
+      ],
+      "file": "PhLaw/Findings/Fossils.lean",
+      "quotes": [
+        {
+          "article": "ra9346.sec1",
+          "text": "The imposition of the penalty of death is hereby prohibited"
+        },
+        {
+          "article": "ra9346.sec1",
+          "text": "insofar as they impose the death penalty are hereby repealed or amended accordingly"
+        },
+        {
+          "article": "rpc.art25",
+          "at": "2026-01-01",
+          "text": "Capital punishment:\nDeath."
+        },
+        {
+          "article": "rpc.art40",
+          "at": "2026-01-01",
+          "text": "The death penalty, when it is not executed by reason of commutation or pardon"
+        },
+        {
+          "article": "rpc.art47",
+          "at": "2026-01-01",
+          "text": "The death penalty shall be imposed in all cases in which it must be imposed under existing laws"
+        },
+        {
+          "article": "rpc.art70",
+          "at": "2026-01-01",
+          "text": "scale:\nDeath,\nReclusion perpetua"
+        },
+        {
+          "article": "rpc.art71",
+          "at": "2026-01-01",
+          "text": "1. Death,\n2. Reclusion perpetua"
+        },
+        {
+          "article": "rpc.art74",
+          "at": "2026-01-01",
+          "text": "should be that of death, the same penalty"
+        },
+        {
+          "article": "rpc.art81",
+          "at": "2026-01-01",
+          "text": "The death sentence shall be executed with preference to any other penalty"
+        },
+        {
+          "article": "rpc.art83",
+          "at": "2026-01-01",
+          "text": "The death sentence shall not be inflicted upon a woman while she is pregnant"
+        },
+        {
+          "article": "rpc.art85",
+          "at": "2026-01-01",
+          "text": "In no case shall the burial of the body of a person sentenced to death"
+        },
+        {
+          "article": "rpc.art90",
+          "at": "2026-01-01",
+          "text": "Crimes punishable by death, reclusion perpetua or reclusion temporal"
+        },
+        {
+          "article": "rpc.art92",
+          "at": "2026-01-01",
+          "text": "1. Death and reclusion perpetua, in twenty years"
+        },
+        {
+          "article": "rpc.art114",
+          "at": "2026-01-01",
+          "text": "shall be punished by reclusion perpetua to death"
+        },
+        {
+          "article": "rpc.art120",
+          "at": "2026-01-01",
+          "text": "the penalty of reclusion temporal to death"
+        },
+        {
+          "article": "rpc.art123",
+          "at": "2026-01-01",
+          "text": "The penalty of reclusion perpetua to death shall be imposed"
+        },
+        {
+          "article": "rpc.art180",
+          "at": "2026-01-01",
+          "text": "if the defendant in said case shall have been sentenced to death"
+        },
+        {
+          "article": "rpc.art211A",
+          "at": "2026-01-01",
+          "text": "he shall suffer the penalty of death"
+        },
+        {
+          "article": "rpc.art246",
+          "at": "2026-01-01",
+          "text": "shall be punished by the penalty of reclusion perpetua to death"
+        },
+        {
+          "article": "rpc.art248",
+          "at": "2026-01-01",
+          "text": "shall be punished by reclusion perpetua, to death if committed"
+        },
+        {
+          "article": "rpc.art266B",
+          "at": "2026-01-01",
+          "text": "homicide is committed, the penalty shall be death"
+        },
+        {
+          "article": "rpc.art267",
+          "at": "2026-01-01",
+          "text": "The penalty shall be death penalty where the kidnapping or detention was committed"
+        },
+        {
+          "article": "rpc.art294",
+          "at": "2026-01-01",
+          "text": "The penalty of reclusion perpetua to death, when by reason or on occasion of the robbery"
+        },
+        {
+          "article": "rpc.art320",
+          "at": "2026-01-01",
+          "text": "the mandatory penalty of death shall be imposed"
+        },
+        {
+          "article": "rpc.art326A",
+          "at": "2026-01-01",
+          "text": "the court shall impose the death penalty"
+        },
+        {
+          "article": "rpc.art9",
+          "at": "2026-01-01",
+          "text": "those to which the law attaches the capital punishment"
+        },
+        {
+          "article": "rpc.art82",
+          "at": "2026-01-01",
+          "text": "The court shall designate a working day for the execution"
+        },
+        {
+          "article": "rpc.art84",
+          "at": "2026-01-01",
+          "text": "The execution shall take place in the penitentiary of Bilibid"
+        },
+        {
+          "article": "rpc.art153",
+          "at": "2026-01-01",
+          "text": "the body of a person who has been legally executed"
+        }
+      ]
+    },
+    {
+      "id": "fossil-death-text-survives-constitution",
+      "instrument": [
+        "rpc",
+        "const"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Art. 3, Sec. 19 of the Constitution says that no death penalty shall be imposed unless Congress hereafter provides for it, and that any death penalty already imposed shall be reduced to reclusion perpetua. Art. 25 lists death and Art. 47 says the death penalty shall be imposed in all cases in which it must be imposed under existing laws, and Art. 248 says \"to death\", on 1987-02-02. Art. 25 and Art. 47 have these words on each of the code's amendment dates between 1987-02-02 and 1993-12-30, and the code has five such dates. Reading: the Constitution took effect on ratification, 1987-02-02 (the date comes from outside the repo; Sec. 27 of Art. XVIII is cited for \"take effect immediately upon its ratification\"). This finding compares wording only. It does not say whether Sec. 19 repealed the penalties. The finding history-death-text-through-constitution covers Art. 114 on the same dates.",
+      "articles": [
+        "rpc.art25",
+        "rpc.art47",
+        "rpc.art248",
+        "const.art3.sec19",
+        "const.art18.sec27"
+      ],
+      "names": [
+        "PhLaw.Findings.Fossils.const_takes_effect",
+        "PhLaw.Findings.Fossils.const_no_death",
+        "PhLaw.Findings.Fossils.const_reduce",
+        "PhLaw.Findings.Fossils.art25_in_1987",
+        "PhLaw.Findings.Fossils.art47_in_1987",
+        "PhLaw.Findings.Fossils.art248_in_1987",
+        "PhLaw.Findings.Fossils.art248_in_1993",
+        "PhLaw.Findings.Fossils.steps_between_const_and_ra7659",
+        "PhLaw.Findings.Fossils.death_never_removed_from_text"
+      ],
+      "file": "PhLaw/Findings/Fossils.lean",
+      "quotes": [
+        {
+          "article": "const.art18.sec27",
+          "text": "shall take effect immediately upon its ratification"
+        },
+        {
+          "article": "const.art3.sec19",
+          "text": "Neither shall death penalty be imposed, unless, for compelling reasons involving heinous crimes, the Congress hereafter provides for it"
+        },
+        {
+          "article": "const.art3.sec19",
+          "text": "Any death penalty already imposed shall be reduced to reclusion perpetua"
+        },
+        {
+          "article": "rpc.art25",
+          "at": "1987-02-02",
+          "text": "Capital punishment:\nDeath."
+        },
+        {
+          "article": "rpc.art47",
+          "at": "1987-02-02",
+          "text": "The death penalty shall be imposed in all cases in which it must be imposed under existing laws"
+        },
+        {
+          "article": "rpc.art248",
+          "at": "1987-02-02",
+          "text": "shall be punished by reclusion temporal in its maximum period to death"
+        },
+        {
+          "article": "rpc.art248",
+          "at": "1993-12-30",
+          "text": "shall be punished by reclusion temporal in its maximum period to death"
+        }
+      ]
+    },
+    {
+      "id": "fossil-ra7659-restores-death",
+      "instrument": [
+        "rpc",
+        "const"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "RA 7659 is the law that made the versions of Art. 47 and Art. 248 in force on 1993-12-31, and not the versions of 1993-12-30. Art. 47 on 1993-12-31 has the exception \"below eighteen (18) years of age at the time of the commission of the crime\" and Art. 248 reads \"reclusion perpetua, to death if committed\", where on 1993-12-30 it read \"reclusion temporal in its maximum period to death\". Art. 211-A has no text on 1993-12-30. Reading: RA 7659 is the law by which Congress \"hereafter provides\" for death under Art. 3, Sec. 19, which RA 9346 Sec. 1 calls the Death Penalty Law. Lean shows the text and the dates, not that RA 7659 satisfies the Constitution.",
+      "articles": [
+        "rpc.art47",
+        "rpc.art248",
+        "rpc.art211A",
+        "const.art3.sec19",
+        "ra9346.sec1"
+      ],
+      "names": [
+        "PhLaw.Findings.Fossils.art47_ra7659",
+        "PhLaw.Findings.Fossils.art248_ra7659",
+        "PhLaw.Findings.Fossils.art211A_absent_1993",
+        "PhLaw.Findings.Fossils.const_no_death",
+        "PhLaw.Findings.Fossils.ra9346_repeals_7659",
+        "PhLaw.Findings.Fossils.ra7659_restores_death"
+      ],
+      "file": "PhLaw/Findings/Fossils.lean",
+      "quotes": [
+        {
+          "article": "rpc.art47",
+          "at": "1993-12-31",
+          "text": "except when the guilty person is below eighteen (18) years of age at the time of the commission of the crime"
+        },
+        {
+          "article": "rpc.art248",
+          "at": "1993-12-31",
+          "text": "shall be punished by reclusion perpetua, to death if committed"
+        },
+        {
+          "article": "const.art3.sec19",
+          "text": "Neither shall death penalty be imposed, unless, for compelling reasons involving heinous crimes, the Congress hereafter provides for it"
+        },
+        {
+          "article": "ra9346.sec1",
+          "text": "Republic Act No. Seven Thousand Six Hundred Fifty-Nine (R.A. No. 7659), otherwise known as the Death Penalty Law"
+        }
+      ]
+    },
+    {
+      "id": "contradiction-art12-age-vs-ra9344-sec6",
+      "instrument": [
+        "rpc",
+        "ra9344"
+      ],
+      "category": "contradiction",
+      "proof": "lean",
+      "statement": "Art. 12 exempts a person under nine years of age and a person over nine and under fifteen unless he has acted with discernment. RA 9344 Sec. 6, as amended by RA 10630 in this repo's text, exempts a child fifteen years of age or under without any exception for discernment. Art. 12 has one version, from 1932, so no law changed its ages. Reading: RA 9344 Sec. 6 is read as overriding the discernment clause of Art. 12(3) for children from nine to fifteen, as the later law on the same subject. No version of any code article was made by RA 9344, RA 10630, RA 9346 or Act No. 4103, so the code text does not show the override.",
+      "articles": [
+        "rpc.art12",
+        "ra9344.sec6"
+      ],
+      "names": [
+        "PhLaw.Findings.Fossils.ra9344_fifteen_exempt",
+        "PhLaw.Findings.Fossils.art12_under_nine",
+        "PhLaw.Findings.Fossils.art12_nine_to_fifteen",
+        "PhLaw.Findings.Fossils.age_articles_never_amended",
+        "PhLaw.Findings.Fossils.outside_laws_edit_no_article"
+      ],
+      "file": "PhLaw/Findings/Fossils.lean",
+      "quotes": [
+        {
+          "article": "ra9344.sec6",
+          "text": "A child fifteen (15) years of age or under at the time of the commission of the offense shall be exempt from criminal liability"
+        },
+        {
+          "article": "rpc.art12",
+          "at": "2026-01-01",
+          "text": "2. A person under nine years of age."
+        },
+        {
+          "article": "rpc.art12",
+          "at": "2026-01-01",
+          "text": "3. A person over nine years of age and under fifteen, unless he has acted with discernment"
+        }
+      ]
+    },
+    {
+      "id": "contradiction-arts13-68-101-vs-ra9344-sec6",
+      "instrument": [
+        "rpc",
+        "ra9344"
+      ],
+      "category": "contradiction",
+      "proof": "lean",
+      "statement": "Art. 13(2) makes being under eighteen a mitigating circumstance, under the lead-in \"The following are mitigating circumstances:\", and sends a minor to Art. 80. Art. 68 gives a person under fifteen but over nine who is not exempted from liability a discretionary penalty, and a person over fifteen and under eighteen the penalty next lower. Art. 68 applies only to a minor whose case comes under \"article 80 of this Code\", and Art. 80 is repealed in the latest version. RA 9344 Sec. 6 exempts every child fifteen or under, and exempts a child above fifteen and below eighteen \"unless he/she has acted with discernment, in which case, such child shall be subjected to the appropriate proceedings in accordance with this Act\". Reading: RA 9344 Sec. 6 is read as replacing the penalty rules of Art. 68 and the minority rule of Art. 13(2) for those ages, so there is no longer a person under fifteen who is liable under Art. 68. If a reader keeps Arts. 13(2) and 68(2) for discerning children, only the Art. 68 first paragraph clashes. Art. 101 is not part of the clash. It is the civil liability rule, and its age band (under nine, or over nine but under fifteen) is a leftover because RA 9344 Sec. 6 says \"does not include exemption from civil liability, which shall be enforced in accordance with existing laws\". Arts. 12, 13, 68 and 101 have one version each, from 1932.",
+      "articles": [
+        "rpc.art13",
+        "rpc.art68",
+        "rpc.art101",
+        "ra9344.sec6"
+      ],
+      "names": [
+        "PhLaw.Findings.Fossils.ra9344_fifteen_exempt",
+        "PhLaw.Findings.Fossils.ra9344_above_fifteen",
+        "PhLaw.Findings.Fossils.ra9344_discernment",
+        "PhLaw.Findings.Fossils.ra9344_civil_kept",
+        "PhLaw.Findings.Fossils.art13_mitigating",
+        "PhLaw.Findings.Fossils.art13_minor",
+        "PhLaw.Findings.Fossils.art13_art80",
+        "PhLaw.Findings.Fossils.art68_fifteen",
+        "PhLaw.Findings.Fossils.art68_fifteen_eighteen",
+        "PhLaw.Findings.Fossils.art68_art80",
+        "PhLaw.Findings.Fossils.art80_repealed",
+        "PhLaw.Findings.Fossils.art101_nine_fifteen",
+        "PhLaw.Findings.Fossils.age_articles_never_amended"
+      ],
+      "file": "PhLaw/Findings/Fossils.lean",
+      "quotes": [
+        {
+          "article": "ra9344.sec6",
+          "text": "A child fifteen (15) years of age or under at the time of the commission of the offense shall be exempt from criminal liability"
+        },
+        {
+          "article": "ra9344.sec6",
+          "text": "A child above fifteen (15) years but below eighteen (18) years of age shall likewise be exempt from criminal liability"
+        },
+        {
+          "article": "ra9344.sec6",
+          "text": "unless he/she has acted with discernment, in which case, such child shall be subjected to the appropriate proceedings in accordance with this Act"
+        },
+        {
+          "article": "ra9344.sec6",
+          "text": "does not include exemption from civil liability, which shall be enforced in accordance with existing laws"
+        },
+        {
+          "article": "rpc.art13",
+          "at": "2026-01-01",
+          "text": "The following are mitigating circumstances:"
+        },
+        {
+          "article": "rpc.art13",
+          "at": "2026-01-01",
+          "text": "That the offender is under eighteen years of age or over seventy years"
+        },
+        {
+          "article": "rpc.art13",
+          "at": "2026-01-01",
+          "text": "he shall be proceeded against in accordance with the provisions of article 80"
+        },
+        {
+          "article": "rpc.art68",
+          "at": "2026-01-01",
+          "text": "Upon a person under fifteen but over nine years of age, who is not exempted from liability"
+        },
+        {
+          "article": "rpc.art68",
+          "at": "2026-01-01",
+          "text": "Upon a person over fifteen and under eighteen years of age the penalty next lower than that prescribed by law shall be imposed"
+        },
+        {
+          "article": "rpc.art68",
+          "at": "2026-01-01",
+          "text": "paragraph next to the last of article 80 of this Code"
+        },
+        {
+          "article": "rpc.art101",
+          "at": "2026-01-01",
+          "text": "by a person under nine years of age, or by one over nine but under fifteen years of age"
+        }
+      ]
+    },
+    {
+      "id": "fossil-arts342-343-age-twelve-after-ra11648",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Art. 342 ends with a rule for a female abducted \"under twelve years of age\" and Art. 343 punishes abduction of a virgin \"over twelve and under eighteen years of age\". Both articles have one version, from 1932. Art. 266-A had \"under twelve (12) years of age\" on 2022-03-22 and says \"under sixteen (16) years of age\" today. The finding history-age-of-consent-ra11648 gives the date, 2022-03-23, and the law, RA 11648. Reading: the age twelve in Arts. 342 and 343 is a leftover of the age that RA 11648 changed in Arts. 266-A, 337 and 338. The articles are about abduction, not rape, so the finding claims only that the ages differ.",
+      "articles": [
+        "rpc.art342",
+        "rpc.art343",
+        "rpc.art266A"
+      ],
+      "names": [
+        "PhLaw.Findings.Fossils.art342_twelve",
+        "PhLaw.Findings.Fossils.art343_twelve",
+        "PhLaw.Findings.Fossils.art266A_twelve_2022",
+        "PhLaw.Findings.Fossils.art266A_sixteen",
+        "PhLaw.Findings.Fossils.art342_343_never_amended"
+      ],
+      "file": "PhLaw/Findings/Fossils.lean",
+      "quotes": [
+        {
+          "article": "rpc.art342",
+          "at": "2026-01-01",
+          "text": "if the female abducted be under twelve years of age"
+        },
+        {
+          "article": "rpc.art343",
+          "at": "2026-01-01",
+          "text": "The abduction of a virgin over twelve and under eighteen years of age"
+        },
+        {
+          "article": "rpc.art266A",
+          "at": "2022-03-22",
+          "text": "When the offended party is under twelve (12) years of age or is demented"
+        },
+        {
+          "article": "rpc.art266A",
+          "at": "2026-01-01",
+          "text": "When the offended party is under sixteen (16) years of age or is demented"
+        }
+      ]
+    },
+    {
+      "id": "fossil-philippine-islands",
+      "instrument": [
+        "rpc",
+        "const"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Arts. 2, 116, 118, 127, 161, 196 and 203 say \"Philippine Islands\" (a coin or currency note of, the Government of, liable to involve, expel from, the Great Seal of, import into, public functions in). The phrase is in the 1932 original text of Art. 2 and every one of these seven articles has one version. The Constitution of 1987 names the territory \"the Philippine archipelago\" and the state \"the Republic of the Philippines\". Reading: \"Philippine Islands\" is the name of the country before independence and is replaced by \"Philippines\" in the Constitution. The reading comes from outside the repo; the Constitution cites show what name it uses, not that the other name is dead.",
+      "articles": [
+        "rpc.art2",
+        "rpc.art116",
+        "rpc.art118",
+        "rpc.art127",
+        "rpc.art161",
+        "rpc.art196",
+        "rpc.art203",
+        "const.art1.sec1",
+        "const.art10.sec1"
+      ],
+      "names": [
+        "PhLaw.Findings.Fossils.const_archipelago",
+        "PhLaw.Findings.Fossils.const_republic",
+        "PhLaw.Findings.Fossils.art2_islands_1932",
+        "PhLaw.Findings.Fossils.art2_islands",
+        "PhLaw.Findings.Fossils.art116_islands",
+        "PhLaw.Findings.Fossils.art118_islands",
+        "PhLaw.Findings.Fossils.art127_islands",
+        "PhLaw.Findings.Fossils.art161_islands",
+        "PhLaw.Findings.Fossils.art196_islands",
+        "PhLaw.Findings.Fossils.art203_islands",
+        "PhLaw.Findings.Fossils.islands_articles_never_amended"
+      ],
+      "file": "PhLaw/Findings/Fossils.lean",
+      "quotes": [
+        {
+          "article": "const.art1.sec1",
+          "text": "The national territory comprises the Philippine archipelago"
+        },
+        {
+          "article": "const.art10.sec1",
+          "text": "The territorial and political subdivisions of the Republic of the Philippines"
+        },
+        {
+          "article": "rpc.art2",
+          "at": "1932-01-01",
+          "text": "coin or currency note of the Philippine Islands"
+        },
+        {
+          "article": "rpc.art2",
+          "at": "2026-01-01",
+          "text": "coin or currency note of the Philippine Islands"
+        },
+        {
+          "article": "rpc.art116",
+          "at": "2026-01-01",
+          "text": "or the Government of the Philippine Islands"
+        },
+        {
+          "article": "rpc.art118",
+          "at": "2026-01-01",
+          "text": "liable to involve the Philippine Islands"
+        },
+        {
+          "article": "rpc.art127",
+          "at": "2026-01-01",
+          "text": "shall expel any person from the Philippine Islands"
+        },
+        {
+          "article": "rpc.art161",
+          "at": "2026-01-01",
+          "text": "forge the Great Seal of the Government of the Philippine Islands"
+        },
+        {
+          "article": "rpc.art196",
+          "at": "2026-01-01",
+          "text": "import into the Philippine Islands from any foreign place or port"
+        },
+        {
+          "article": "rpc.art203",
+          "at": "2026-01-01",
+          "text": "public functions in the Government of the Philippine Islands"
+        }
+      ]
+    },
+    {
+      "id": "fossil-insular-art222",
+      "instrument": [
+        "rpc",
+        "const"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Art. 222 says \"Insular, provincial or municipal funds\" and is in this form in the 1932 original text, with no later version. The Constitution lists \"provinces, cities, municipalities, and barangays\" as subdivisions. Reading: \"Insular\" names the national government under the pre-independence regime; the cited Constitution text shows the list of subdivisions, not that the word has no use.",
+      "articles": [
+        "rpc.art222",
+        "const.art10.sec1"
+      ],
+      "names": [
+        "PhLaw.Findings.Fossils.art222_insular_1932",
+        "PhLaw.Findings.Fossils.art222_insular",
+        "PhLaw.Findings.Fossils.const_national_government",
+        "PhLaw.Findings.Fossils.art222_never_amended"
+      ],
+      "file": "PhLaw/Findings/Fossils.lean",
+      "quotes": [
+        {
+          "article": "rpc.art222",
+          "at": "1932-01-01",
+          "text": "have charge of any Insular, provincial or municipal funds"
+        },
+        {
+          "article": "rpc.art222",
+          "at": "2026-01-01",
+          "text": "have charge of any Insular, provincial or municipal funds"
+        },
+        {
+          "article": "const.art10.sec1",
+          "text": "provinces, cities, municipalities, and barangays"
+        }
+      ]
+    },
+    {
+      "id": "fossil-national-assembly-art145",
+      "instrument": [
+        "rpc",
+        "const"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Art. 145 punishes force, intimidation, threats or fraud against \"any member of the National Assembly\". The phrase first appears in the text on 1938-04-22, written by CA 264, and no later law touched the article. The Constitution of 1987 vests legislative power in the Congress of the Philippines. Reading: the National Assembly no longer exists and Congress now holds legislative power. Who sat in the National Assembly, and when, is a reading from outside the repo.",
+      "articles": [
+        "rpc.art145",
+        "const.art6.sec1"
+      ],
+      "names": [
+        "PhLaw.Findings.Fossils.art145_assembly_1938",
+        "PhLaw.Findings.Fossils.art145_assembly",
+        "PhLaw.Findings.Fossils.const_congress",
+        "PhLaw.Findings.Fossils.art145_assembly_from_ca264"
+      ],
+      "file": "PhLaw/Findings/Fossils.lean",
+      "quotes": [
+        {
+          "article": "rpc.art145",
+          "at": "1938-04-22",
+          "text": "any member of the National Assembly"
+        },
+        {
+          "article": "rpc.art145",
+          "at": "2026-01-01",
+          "text": "any member of the National Assembly"
+        },
+        {
+          "article": "const.art6.sec1",
+          "text": "The legislative power shall be vested in the Congress of the Philippines"
+        }
+      ]
+    },
+    {
+      "id": "fossil-united-states-arts116-139-307",
+      "instrument": [
+        "rpc",
+        "const"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Art. 116 punishes a person \"owing allegiance to the United States\", Art. 139 lists \"the Government of the United States\" among the owners of property that sedition may take, and Art. 307 speaks of \"the forces of the United States Army\" acting in aid of the Government. All three are in the 1932 original text. The Constitution says \"Sovereignty resides in the people\". Reading: allegiance to the United States, its government as a victim of sedition and its army aiding the Philippine Government belong to the period before independence. The finding does not claim that no allegiance can be owed to it.",
+      "articles": [
+        "rpc.art116",
+        "rpc.art139",
+        "rpc.art307",
+        "const.art2.sec1"
+      ],
+      "names": [
+        "PhLaw.Findings.Fossils.art116_allegiance_1932",
+        "PhLaw.Findings.Fossils.art116_allegiance",
+        "PhLaw.Findings.Fossils.art307_army_1932",
+        "PhLaw.Findings.Fossils.art307_army",
+        "PhLaw.Findings.Fossils.art139_us_1932",
+        "PhLaw.Findings.Fossils.art139_us",
+        "PhLaw.Findings.Fossils.const_sovereign"
+      ],
+      "file": "PhLaw/Findings/Fossils.lean",
+      "quotes": [
+        {
+          "article": "rpc.art116",
+          "at": "1932-01-01",
+          "text": "Every person owing allegiance to the United States"
+        },
+        {
+          "article": "rpc.art116",
+          "at": "2026-01-01",
+          "text": "Every person owing allegiance to the United States"
+        },
+        {
+          "article": "rpc.art307",
+          "at": "1932-01-01",
+          "text": "forces of the United States Army"
+        },
+        {
+          "article": "rpc.art307",
+          "at": "2026-01-01",
+          "text": "forces of the United States Army"
+        },
+        {
+          "article": "rpc.art139",
+          "at": "1932-01-01",
+          "text": "or the Government of the United States"
+        },
+        {
+          "article": "rpc.art139",
+          "at": "2026-01-01",
+          "text": "or the Government of the United States"
+        },
+        {
+          "article": "const.art2.sec1",
+          "text": "Sovereignty resides in the people"
+        }
+      ]
+    },
+    {
+      "id": "fossil-court-of-first-instance-art360",
+      "instrument": [
+        "rpc",
+        "const"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Art. 360 names the Court of First Instance several times, among them \"the Court of First Instance of the City of Manila\" for a libel action where the offended party is a public officer with an office in Manila. The 1932 original text of Art. 360 already named the Court of First Instance of the province. RA 4363 wrote the city wording that is in force today. The cited Constitution text vests the courts below the Supreme Court in \"such lower courts as may be established by law\". Reading: the Courts of First Instance were replaced by the Regional Trial Courts; that comes from outside the repo (BP 129 is not in it), so Lean proves only that Art. 360 still uses the old name.",
+      "articles": [
+        "rpc.art360",
+        "const.art8.sec1"
+      ],
+      "names": [
+        "PhLaw.Findings.Fossils.art360_cfi_1932",
+        "PhLaw.Findings.Fossils.art360_cfi",
+        "PhLaw.Findings.Fossils.const_lower_courts",
+        "PhLaw.Findings.Fossils.art360_text_is_ra4363"
+      ],
+      "file": "PhLaw/Findings/Fossils.lean",
+      "quotes": [
+        {
+          "article": "rpc.art360",
+          "at": "1932-01-01",
+          "text": "with the Court of First Instance of the province wherein the libel was published"
+        },
+        {
+          "article": "rpc.art360",
+          "at": "2026-01-01",
+          "text": "filed in the Court of First Instance of the City of Manila"
+        },
+        {
+          "article": "const.art8.sec1",
+          "text": "in such lower courts as may be established by law"
+        }
+      ]
+    },
+    {
+      "id": "fossil-director-of-prisons-arts84-85",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Art. 81 puts execution of the death sentence under \"the Director of the Bureau of Corrections\". Arts. 84 and 85, on the same execution, name \"the Director of Prisons\". Arts. 84 and 85 have one version each, from 1932. RA 8177 made the current Art. 81. Reading: \"Director of Prisons\" and \"Director of the Bureau of Corrections\" are the same office under two names; the code does not say so. The three articles also regulate the execution that RA 9346 prohibits.",
+      "articles": [
+        "rpc.art81",
+        "rpc.art84",
+        "rpc.art85"
+      ],
+      "names": [
+        "PhLaw.Findings.Fossils.art81_bucor",
+        "PhLaw.Findings.Fossils.art84_prisons",
+        "PhLaw.Findings.Fossils.art85_prisons",
+        "PhLaw.Findings.Fossils.art84_85_never_amended",
+        "PhLaw.Findings.Fossils.art81_text_is_ra8177"
+      ],
+      "file": "PhLaw/Findings/Fossils.lean",
+      "quotes": [
+        {
+          "article": "rpc.art81",
+          "at": "2026-01-01",
+          "text": "under the authority of the Director of the Bureau of Corrections"
+        },
+        {
+          "article": "rpc.art84",
+          "at": "2026-01-01",
+          "text": "such persons as the Director of Prisons may authorized"
+        },
+        {
+          "article": "rpc.art85",
+          "at": "2026-01-01",
+          "text": "the Director of Prisons shall order the burial of the body"
+        }
+      ]
+    },
+    {
+      "id": "fossil-ra9346-act-4180",
+      "instrument": [
+        "ra9346",
+        "act4103"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "RA 9346 Sec. 3 says persons convicted of offenses punished with reclusion perpetua \"shall not be eligible for parole under Act No. 4180, otherwise known as the Indeterminate Sentence Law\". The Indeterminate Sentence Law in this repo is Act No. 4103; none of its twelve sections contains \"4180\". Reading: the number in RA 9346 Sec. 3 is a mistake for 4103, taken from the repo's identification of its stored text (data/act4103/source.json) as Act No. 4103. The Lean cites show the text, not the number of the Act. Act No. 4103 Sec. 3 names the Board of Pardons and Parole.",
+      "articles": [
+        "ra9346.sec3",
+        "act4103.sec1",
+        "act4103.sec3"
+      ],
+      "names": [
+        "PhLaw.Findings.Fossils.ra9346_wrong_number",
+        "PhLaw.Findings.Fossils.act4103_is_the_law",
+        "PhLaw.Findings.Fossils.act4103_board",
+        "PhLaw.Findings.Fossils.act4103_has_no_4180",
+        "PhLaw.Findings.Fossils.ra9346_sec3_has_4180"
+      ],
+      "file": "PhLaw/Findings/Fossils.lean",
+      "quotes": [
+        {
+          "article": "ra9346.sec3",
+          "text": "shall not be eligible for parole under Act No. 4180, otherwise known as the Indeterminate Sentence Law"
+        },
+        {
+          "article": "act4103.sec1",
+          "text": "indeterminate sentence the maximum term of which"
+        },
+        {
+          "article": "act4103.sec3",
+          "text": "Board of Pardons and Parole"
+        }
+      ]
+    },
+    {
+      "id": "fossil-peso-amounts-before-ra10951",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Ten articles still have peso amounts older than RA 10951 (effective 2017-09-16): Art. 59 (200 to 500 pesos, 1932), Art. 195 (200 pesos, CA 235, 1937-09-16), Art. 196 (200 to 2,000 pesos, 1932), Arts. 198 and 199 (200 pesos, 1932), Art. 272 (10,000 pesos, 1932), Art. 273 (500 pesos, 1932), Art. 321 (6,000 pesos, 1932), Art. 322 (50 pesos, 1932) and Art. 323 (25 pesos, 1932). Dated cites show the amount on 2026-01-01 and in the year given, no version of these articles was made by RA 10951, and eight of them have the text of 1932 today. This is a search result for the articles with a peso amount that RA 10951 did not edit; every other article with an amount has a version from RA 10951 or a later law.",
+      "articles": [
+        "rpc.art59",
+        "rpc.art195",
+        "rpc.art196",
+        "rpc.art198",
+        "rpc.art199",
+        "rpc.art272",
+        "rpc.art273",
+        "rpc.art321",
+        "rpc.art322",
+        "rpc.art323"
+      ],
+      "names": [
+        "PhLaw.Findings.Fossils.art59_pesos",
+        "PhLaw.Findings.Fossils.art195_pesos",
+        "PhLaw.Findings.Fossils.art196_pesos",
+        "PhLaw.Findings.Fossils.art198_pesos",
+        "PhLaw.Findings.Fossils.art199_pesos",
+        "PhLaw.Findings.Fossils.art272_pesos",
+        "PhLaw.Findings.Fossils.art273_pesos",
+        "PhLaw.Findings.Fossils.art321_pesos",
+        "PhLaw.Findings.Fossils.art322_pesos",
+        "PhLaw.Findings.Fossils.art323_pesos",
+        "PhLaw.Findings.Fossils.art59_pesos_1932",
+        "PhLaw.Findings.Fossils.art196_pesos_1932",
+        "PhLaw.Findings.Fossils.art198_pesos_1932",
+        "PhLaw.Findings.Fossils.art199_pesos_1932",
+        "PhLaw.Findings.Fossils.art272_pesos_1932",
+        "PhLaw.Findings.Fossils.art273_pesos_1932",
+        "PhLaw.Findings.Fossils.art321_pesos_1932",
+        "PhLaw.Findings.Fossils.art322_pesos_1932",
+        "PhLaw.Findings.Fossils.art323_pesos_1932",
+        "PhLaw.Findings.Fossils.art195_pesos_1937",
+        "PhLaw.Findings.Fossils.peso_articles_not_edited_by_ra10951",
+        "PhLaw.Findings.Fossils.peso_articles_same_as_1932",
+        "PhLaw.Findings.Fossils.art195_amounts_from_ca235"
+      ],
+      "file": "PhLaw/Findings/Fossils.lean",
+      "quotes": [
+        {
+          "article": "rpc.art59",
+          "at": "2026-01-01",
+          "text": "a fine ranging from 200 to 500 pesos"
+        },
+        {
+          "article": "rpc.art195",
+          "at": "2026-01-01",
+          "text": "a fine not exceeding two hundred pesos"
+        },
+        {
+          "article": "rpc.art196",
+          "at": "2026-01-01",
+          "text": "a fine ranging from 200 to 2,000 pesos"
+        },
+        {
+          "article": "rpc.art198",
+          "at": "2026-01-01",
+          "text": "a fine not exceeding 200 pesos"
+        },
+        {
+          "article": "rpc.art199",
+          "at": "2026-01-01",
+          "text": "a fine not exceeding 200 pesos"
+        },
+        {
+          "article": "rpc.art272",
+          "at": "2026-01-01",
+          "text": "a fine of not exceeding 10,000 pesos"
+        },
+        {
+          "article": "rpc.art273",
+          "at": "2026-01-01",
+          "text": "a fine not exceeding 500 pesos"
+        },
+        {
+          "article": "rpc.art321",
+          "at": "2026-01-01",
+          "text": "exceeds 6,000 pesos"
+        },
+        {
+          "article": "rpc.art322",
+          "at": "2026-01-01",
+          "text": "when the damage caused does not exceed 50 pesos"
+        },
+        {
+          "article": "rpc.art323",
+          "at": "2026-01-01",
+          "text": "does not exceed 25 pesos"
+        },
+        {
+          "article": "rpc.art59",
+          "at": "1932-01-01",
+          "text": "a fine ranging from 200 to 500 pesos"
+        },
+        {
+          "article": "rpc.art196",
+          "at": "1932-01-01",
+          "text": "a fine ranging from 200 to 2,000 pesos"
+        },
+        {
+          "article": "rpc.art198",
+          "at": "1932-01-01",
+          "text": "a fine not exceeding 200 pesos"
+        },
+        {
+          "article": "rpc.art199",
+          "at": "1932-01-01",
+          "text": "a fine not exceeding 200 pesos"
+        },
+        {
+          "article": "rpc.art272",
+          "at": "1932-01-01",
+          "text": "a fine of not exceeding 10,000 pesos"
+        },
+        {
+          "article": "rpc.art273",
+          "at": "1932-01-01",
+          "text": "a fine not exceeding 500 pesos"
+        },
+        {
+          "article": "rpc.art321",
+          "at": "1932-01-01",
+          "text": "exceeds 6,000 pesos"
+        },
+        {
+          "article": "rpc.art322",
+          "at": "1932-01-01",
+          "text": "when the damage caused does not exceed 50 pesos"
+        },
+        {
+          "article": "rpc.art323",
+          "at": "1932-01-01",
+          "text": "does not exceed 25 pesos"
+        },
+        {
+          "article": "rpc.art195",
+          "at": "1937-09-16",
+          "text": "a fine not exceeding two hundred pesos"
+        }
+      ]
+    }
+  ]
+}
