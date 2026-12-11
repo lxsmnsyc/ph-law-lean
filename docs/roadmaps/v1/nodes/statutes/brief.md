@@ -1,7 +1,7 @@
 ---
 id: statutes
 title: RA 9346, RA 9344 and Act No. 4103 as Lean texts
-status: active
+status: done
 priority: must
 type: feature
 milestone: v1
