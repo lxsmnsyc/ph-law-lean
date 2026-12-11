@@ -1,0 +1,418 @@
+{
+  "findings": [
+    {
+      "id": "fine-40000-light-or-correctional",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "contradiction",
+      "proof": "read",
+      "statement": "A fine of exactly P40,000 is a light felony under Art. 9 (not exceeding P40,000) and a correctional penalty under Art. 26 (not less than P40,000), which makes the felony less grave; this reads Art. 26's classes as the classes Art. 9 uses for fines.",
+      "articles": [
+        "rpc.art9",
+        "rpc.art26"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook1.fine_40000_light_or_correctional_1",
+        "PhLaw.Findings.ReadingBook1.fine_40000_light_or_correctional_2",
+        "PhLaw.Findings.ReadingBook1.fine_40000_light_or_correctional_3",
+        "PhLaw.Findings.ReadingBook1.fine_40000_light_or_correctional_4"
+      ],
+      "file": "PhLaw/Findings/ReadingBook1.lean",
+      "quotes": [
+        {
+          "article": "rpc.art9",
+          "at": "2026-01-01",
+          "text": "a fine not exceeding Forty thousand pesos (₱40,000)"
+        },
+        {
+          "article": "rpc.art9",
+          "at": "2026-01-01",
+          "text": "Less grave felonies are those which the law punishes with penalties which in their maximum period are correctional"
+        },
+        {
+          "article": "rpc.art26",
+          "at": "2026-01-01",
+          "text": "a correctional penalty, if it does not exceed One million two hundred thousand pesos (₱1,200,000) but is not less than Forty thousand pesos (₱40,000)"
+        },
+        {
+          "article": "rpc.art26",
+          "at": "2026-01-01",
+          "text": "a light penalty, if it be less than Forty thousand pesos (₱40,000)"
+        }
+      ]
+    },
+    {
+      "id": "art80-repealed-still-cited",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Arts. 12, 13, 24 and 68 refer to Art. 80, which has had no text since PD 1179 (1977-08-15); the cite of repeal proves Art. 80 is empty on 2026-01-01, and the 1977-08-14 cite shows it had text the day before.",
+      "articles": [
+        "rpc.art12",
+        "rpc.art13",
+        "rpc.art24",
+        "rpc.art68",
+        "rpc.art80"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook1.art80_repealed_still_cited_1",
+        "PhLaw.Findings.ReadingBook1.art80_repealed_still_cited_2",
+        "PhLaw.Findings.ReadingBook1.art80_repealed_still_cited_3",
+        "PhLaw.Findings.ReadingBook1.art80_repealed_still_cited_4",
+        "PhLaw.Findings.ReadingBook1.art80_repealed",
+        "PhLaw.Findings.ReadingBook1.art80_before_repeal"
+      ],
+      "file": "PhLaw/Findings/ReadingBook1.lean",
+      "quotes": [
+        {
+          "article": "rpc.art12",
+          "at": "2026-01-01",
+          "text": "in accordance with the provisions of article 80 of this Code"
+        },
+        {
+          "article": "rpc.art13",
+          "at": "2026-01-01",
+          "text": "in accordance with the provisions of article 80"
+        },
+        {
+          "article": "rpc.art24",
+          "at": "2026-01-01",
+          "text": "The commitment of a minor to any of the institutions mentioned in article 80"
+        },
+        {
+          "article": "rpc.art68",
+          "at": "2026-01-01",
+          "text": "the paragraph next to the last of article 80 of this Code"
+        }
+      ]
+    },
+    {
+      "id": "habitual-criminal-not-defined",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "reference",
+      "proof": "read",
+      "statement": "Art. 22 uses the term habitual criminal and sends the reader to rule 5 of Art. 62, which defines a habitual delinquent; the finding reads the two terms as one.",
+      "articles": [
+        "rpc.art22",
+        "rpc.art62"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook1.habitual_criminal_not_defined_1",
+        "PhLaw.Findings.ReadingBook1.habitual_criminal_not_defined_2"
+      ],
+      "file": "PhLaw/Findings/ReadingBook1.lean",
+      "quotes": [
+        {
+          "article": "rpc.art22",
+          "at": "2026-01-01",
+          "text": "who is not a habitual criminal, as this term is defined in rule 5 of article 62 of this Code"
+        },
+        {
+          "article": "rpc.art62",
+          "at": "2026-01-01",
+          "text": "a person shall be deemed to be a habitual delinquent"
+        }
+      ]
+    },
+    {
+      "id": "art29-this-act",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "reference",
+      "proof": "read",
+      "statement": "Art. 29 ends with \"this Act\" although the Code calls itself \"this Code\" in Arts. 1 and 10; no Act is defined for the phrase to point at.",
+      "articles": [
+        "rpc.art29",
+        "rpc.art1",
+        "rpc.art10"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook1.art29_this_act_1",
+        "PhLaw.Findings.ReadingBook1.art29_this_act_2",
+        "PhLaw.Findings.ReadingBook1.art29_this_act_3"
+      ],
+      "file": "PhLaw/Findings/ReadingBook1.lean",
+      "quotes": [
+        {
+          "article": "rpc.art29",
+          "at": "2026-01-01",
+          "text": "recidivists, habitual delinquents, escapees and persons charged with heinous crimes are excluded from the coverage of this Act"
+        },
+        {
+          "article": "rpc.art1",
+          "at": "2026-01-01",
+          "text": "This Code shall take effect"
+        },
+        {
+          "article": "rpc.art10",
+          "at": "2026-01-01",
+          "text": "This Code shall be supplementary to such laws"
+        }
+      ]
+    },
+    {
+      "id": "art58-or-for-of",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 58 says \"the additional penalty or absolute perpetual disqualification\"; the word \"or\" stands where \"of\" is meant.",
+      "articles": [
+        "rpc.art58"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook1.art58_or_for_of_1"
+      ],
+      "file": "PhLaw/Findings/ReadingBook1.lean",
+      "quotes": [
+        {
+          "article": "rpc.art58",
+          "at": "2026-01-01",
+          "text": "shall suffer the additional penalty or absolute perpetual disqualification"
+        }
+      ]
+    },
+    {
+      "id": "disqualification-word-order",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 25 names perpetual or temporary absolute disqualification, but Art. 58 writes \"absolute perpetual\" and \"absolute temporary\" and Art. 76 writes \"special temporary disqualification\".",
+      "articles": [
+        "rpc.art25",
+        "rpc.art58",
+        "rpc.art76"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook1.disqualification_word_order_1",
+        "PhLaw.Findings.ReadingBook1.disqualification_word_order_2",
+        "PhLaw.Findings.ReadingBook1.disqualification_word_order_3"
+      ],
+      "file": "PhLaw/Findings/ReadingBook1.lean",
+      "quotes": [
+        {
+          "article": "rpc.art25",
+          "at": "2026-01-01",
+          "text": "Perpetual or temporary absolute disqualification"
+        },
+        {
+          "article": "rpc.art58",
+          "at": "2026-01-01",
+          "text": "and that of absolute temporary disqualification"
+        },
+        {
+          "article": "rpc.art76",
+          "at": "2026-01-01",
+          "text": "Prision mayor, absolute disqualification and special temporary disqualification."
+        }
+      ]
+    },
+    {
+      "id": "art3-means-of-fault",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 3 says \"but also means of fault\"; the word \"by\" is missing before \"means\".",
+      "articles": [
+        "rpc.art3"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook1.art3_means_of_fault_1"
+      ],
+      "file": "PhLaw/Findings/ReadingBook1.lean",
+      "quotes": [
+        {
+          "article": "rpc.art3",
+          "at": "2026-01-01",
+          "text": "but also means of fault"
+        }
+      ]
+    },
+    {
+      "id": "art14-wrong-capital",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 14(21) writes \"the Wrong done\" with a capital W in the middle of a sentence.",
+      "articles": [
+        "rpc.art14"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook1.art14_wrong_capital_1"
+      ],
+      "file": "PhLaw/Findings/ReadingBook1.lean",
+      "quotes": [
+        {
+          "article": "rpc.art14",
+          "at": "2026-01-01",
+          "text": "That the Wrong done in the commission of the crime"
+        }
+      ]
+    },
+    {
+      "id": "art19-whenever-capital",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 19(3) writes \"or Whenever\" with a capital W in the middle of a sentence.",
+      "articles": [
+        "rpc.art19"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook1.art19_whenever_capital_1"
+      ],
+      "file": "PhLaw/Findings/ReadingBook1.lean",
+      "quotes": [
+        {
+          "article": "rpc.art19",
+          "at": "2026-01-01",
+          "text": "or Whenever the author of the crime"
+        }
+      ]
+    },
+    {
+      "id": "art29-lestierro",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 29 says \"is lestierro\"; the word is \"destierro\".",
+      "articles": [
+        "rpc.art29"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook1.art29_lestierro_1"
+      ],
+      "file": "PhLaw/Findings/ReadingBook1.lean",
+      "quotes": [
+        {
+          "article": "rpc.art29",
+          "at": "2026-01-01",
+          "text": "the maximum penalty to which the accused may be sentenced is lestierro"
+        }
+      ]
+    },
+    {
+      "id": "art39-fight-felony",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 39(2) says \"a fight felony\"; the word is \"light\".",
+      "articles": [
+        "rpc.art39"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook1.art39_fight_felony_1"
+      ],
+      "file": "PhLaw/Findings/ReadingBook1.lean",
+      "quotes": [
+        {
+          "article": "rpc.art39",
+          "at": "2026-01-01",
+          "text": "if for a fight felony"
+        }
+      ]
+    },
+    {
+      "id": "art70-correctional-spelling",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 70's scale spells \"Prision correctional\" where Art. 25 and Art. 71 spell \"Prision correccional\".",
+      "articles": [
+        "rpc.art70",
+        "rpc.art25",
+        "rpc.art71"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook1.art70_correctional_spelling_1",
+        "PhLaw.Findings.ReadingBook1.art70_correctional_spelling_2",
+        "PhLaw.Findings.ReadingBook1.art70_correctional_spelling_3"
+      ],
+      "file": "PhLaw/Findings/ReadingBook1.lean",
+      "quotes": [
+        {
+          "article": "rpc.art70",
+          "at": "2026-01-01",
+          "text": "Prision correctional,"
+        },
+        {
+          "article": "rpc.art25",
+          "at": "2026-01-01",
+          "text": "Prision correccional,"
+        },
+        {
+          "article": "rpc.art71",
+          "at": "2026-01-01",
+          "text": "5. Prision correccional,"
+        }
+      ]
+    },
+    {
+      "id": "art84-may-authorized",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 84 says \"may authorized\"; the verb should be \"authorize\".",
+      "articles": [
+        "rpc.art84"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook1.art84_may_authorized_1"
+      ],
+      "file": "PhLaw/Findings/ReadingBook1.lean",
+      "quotes": [
+        {
+          "article": "rpc.art84",
+          "at": "2026-01-01",
+          "text": "such persons as the Director of Prisons may authorized"
+        }
+      ]
+    },
+    {
+      "id": "art88a-in-the-discretion",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 88-A begins \"The court in the discretion may\"; a word such as \"its\" is missing.",
+      "articles": [
+        "rpc.art88a"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook1.art88a_in_the_discretion_1"
+      ],
+      "file": "PhLaw/Findings/ReadingBook1.lean",
+      "quotes": [
+        {
+          "article": "rpc.art88a",
+          "at": "2026-01-01",
+          "text": "The court in the discretion may"
+        }
+      ]
+    }
+  ]
+}
