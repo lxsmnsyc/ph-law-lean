@@ -1,7 +1,7 @@
 ---
 id: penalty-two-period
 title: Two-period next lower degree in the penalty model
-status: active
+status: done
 priority: must
 type: fix
 milestone: v1
