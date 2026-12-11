@@ -24,6 +24,7 @@ import PhLaw.Const.Part20Art17
 import PhLaw.Const.Part21Art18
 import PhLaw.Const.Part22Ordinance
 import PhLaw.Findings.History
+import PhLaw.Findings.ReadingBook1
 import PhLaw.Isl
 import PhLaw.Kernel
 import PhLaw.Kernel.Article
@@ -227,6 +228,35 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Penalty.Cites.art70_scale
 #print axioms PhLaw.Penalty.lowerDegree_arrestoMayor_longer
 #print axioms PhLaw.Penalty.threeFold_most_severe_readings
+#print axioms PhLaw.Findings.ReadingBook1.fine_40000_light_or_correctional_1
+#print axioms PhLaw.Findings.ReadingBook1.fine_40000_light_or_correctional_2
+#print axioms PhLaw.Findings.ReadingBook1.fine_40000_light_or_correctional_3
+#print axioms PhLaw.Findings.ReadingBook1.fine_40000_light_or_correctional_4
+#print axioms PhLaw.Findings.ReadingBook1.art80_repealed_still_cited_1
+#print axioms PhLaw.Findings.ReadingBook1.art80_repealed_still_cited_2
+#print axioms PhLaw.Findings.ReadingBook1.art80_repealed_still_cited_3
+#print axioms PhLaw.Findings.ReadingBook1.art80_repealed_still_cited_4
+#print axioms PhLaw.Findings.ReadingBook1.art80_repealed
+#print axioms PhLaw.Findings.ReadingBook1.art80_before_repeal
+#print axioms PhLaw.Findings.ReadingBook1.habitual_criminal_not_defined_1
+#print axioms PhLaw.Findings.ReadingBook1.habitual_criminal_not_defined_2
+#print axioms PhLaw.Findings.ReadingBook1.art29_this_act_1
+#print axioms PhLaw.Findings.ReadingBook1.art29_this_act_2
+#print axioms PhLaw.Findings.ReadingBook1.art29_this_act_3
+#print axioms PhLaw.Findings.ReadingBook1.art58_or_for_of_1
+#print axioms PhLaw.Findings.ReadingBook1.disqualification_word_order_1
+#print axioms PhLaw.Findings.ReadingBook1.disqualification_word_order_2
+#print axioms PhLaw.Findings.ReadingBook1.disqualification_word_order_3
+#print axioms PhLaw.Findings.ReadingBook1.art3_means_of_fault_1
+#print axioms PhLaw.Findings.ReadingBook1.art14_wrong_capital_1
+#print axioms PhLaw.Findings.ReadingBook1.art19_whenever_capital_1
+#print axioms PhLaw.Findings.ReadingBook1.art29_lestierro_1
+#print axioms PhLaw.Findings.ReadingBook1.art39_fight_felony_1
+#print axioms PhLaw.Findings.ReadingBook1.art70_correctional_spelling_1
+#print axioms PhLaw.Findings.ReadingBook1.art70_correctional_spelling_2
+#print axioms PhLaw.Findings.ReadingBook1.art70_correctional_spelling_3
+#print axioms PhLaw.Findings.ReadingBook1.art84_may_authorized_1
+#print axioms PhLaw.Findings.ReadingBook1.art88a_in_the_discretion_1
 #print axioms PhLaw.rpc.replay_ok
 #print axioms PhLaw.rpc.history_ok
 #print axioms PhLaw.rpc.listed_ok
