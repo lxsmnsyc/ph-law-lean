@@ -1,4 +1,4 @@
-"""README.md matches the output of `tools/readme.py`, and lists every finding once."""
+"""README.md and FINDINGS.md match `tools/readme.py`, and FINDINGS.md lists every finding once."""
 
 import importlib.util
 
@@ -16,13 +16,16 @@ def lean_built():
     """Overrides the conftest fixture: these tests read only JSON and Markdown."""
 
 
-def test_readme_not_stale():
-    text = (ROOT / "README.md").read_text(encoding="utf-8")
-    assert readme_tool.render(text) == text, "README.md is stale. Run: uv run python tools/readme.py"
+def test_docs_not_stale():
+    for path, blocks in readme_tool.render_blocks(readme_tool.load_findings()).items():
+        text = path.read_text(encoding="utf-8")
+        assert readme_tool.render(text, blocks, path.name) == text, (
+            f"{path.name} is stale. Run: uv run python tools/readme.py"
+        )
 
 
 def test_every_finding_listed_once():
-    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    text = (ROOT / "FINDINGS.md").read_text(encoding="utf-8")
     for path in sorted((ROOT / "data" / "findings").glob("*.json")):
         for f in load_json(path)["findings"]:
             entry = f"- **{f['id']}** ("
@@ -30,7 +33,7 @@ def test_every_finding_listed_once():
 
 
 def test_entry_has_kind_and_existing_link():
-    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    text = (ROOT / "FINDINGS.md").read_text(encoding="utf-8")
     for path in sorted((ROOT / "data" / "findings").glob("*.json")):
         for f in load_json(path)["findings"]:
             kind = "Lean" if f["proof"] == "lean" else "Read"
@@ -40,7 +43,8 @@ def test_entry_has_kind_and_existing_link():
 
 
 def test_missing_closing_marker_fails():
-    text = (ROOT / "README.md").read_text(encoding="utf-8")
-    broken = text.replace("<!-- /readme:findings-typo -->", "", 1)
+    path = readme_tool.FINDINGS
+    blocks = readme_tool.render_blocks(readme_tool.load_findings())[path]
+    broken = path.read_text(encoding="utf-8").replace("<!-- /readme:findings-typo -->", "", 1)
     with pytest.raises(SystemExit):
-        readme_tool.render(broken)
+        readme_tool.render(broken, blocks, path.name)

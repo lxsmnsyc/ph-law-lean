@@ -1,10 +1,10 @@
-"""Rewrites the generated blocks of README.md from data/.
+"""Rewrites the generated blocks of README.md and FINDINGS.md from data/.
 
 A block sits between `<!-- readme:NAME -->` and `<!-- /readme:NAME -->`.
 Text outside the blocks is hand prose and is kept as is.
 
-    uv run python tools/readme.py          # rewrite README.md
-    uv run python tools/readme.py --check  # exit 1 when README.md is stale
+    uv run python tools/readme.py          # rewrite both files
+    uv run python tools/readme.py --check  # exit 1 when either file is stale
 """
 
 import json
@@ -16,8 +16,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 README = ROOT / "README.md"
+FINDINGS = ROOT / "FINDINGS.md"
 
-# Categories with a fixed place in the README. A category not listed here
+# Categories with a fixed place in FINDINGS.md. A category not listed here
 # still needs its own `findings-<category>` block, or rendering fails.
 CATEGORY_ORDER = ["fossil", "contradiction", "model", "history", "reference", "typo"]
 KIND = {"lean": "Lean", "read": "Read"}
@@ -88,26 +89,29 @@ def render_history() -> str:
     ])
 
 
-def render_blocks(findings: list[dict]) -> dict[str, str]:
-    blocks = {"summary": render_summary(findings), "rpc-history": render_history()}
+def render_blocks(findings: list[dict]) -> dict[Path, dict[str, str]]:
+    """The blocks each file must hold, by file."""
+    summary = render_summary(findings)
+    findings_blocks = {"summary": summary}
     for cat in categories(findings):
-        blocks[f"findings-{cat}"] = render_category(findings, cat)
-    return blocks
+        findings_blocks[f"findings-{cat}"] = render_category(findings, cat)
+    return {
+        README: {"summary": summary, "rpc-history": render_history()},
+        FINDINGS: findings_blocks,
+    }
 
 
-def render(text: str) -> str:
-    """Returns `text` with every generated block rewritten."""
-    blocks = render_blocks(load_findings())
-    found = set(block_names(text))
-    missing = sorted(set(blocks) - found)
+def render(text: str, blocks: dict[str, str], name: str) -> str:
+    """Returns `text` with every generated block rewritten from `blocks`."""
+    missing = sorted(set(blocks) - set(block_names(text)))
     if missing:
-        raise SystemExit(f"README.md has no block for: {', '.join(missing)}")
+        raise SystemExit(f"{name} has no block for: {', '.join(missing)}")
 
     def replace(m: re.Match) -> str:
-        name = m.group(2)
-        if name not in blocks:
-            raise SystemExit(f"README.md has an unknown block: {name}")
-        return f"{m.group(1)}{blocks[name]}\n{m.group(4)}"
+        block = m.group(2)
+        if block not in blocks:
+            raise SystemExit(f"{name} has an unknown block: {block}")
+        return f"{m.group(1)}{blocks[block]}\n{m.group(4)}"
 
     return BLOCK.sub(replace, text)
 
@@ -117,15 +121,19 @@ def block_names(text: str) -> list[str]:
 
 
 def main(argv: list[str]) -> int:
-    old = README.read_text(encoding="utf-8")
-    new = render(old)
-    if "--check" in argv:
-        if new != old:
-            print("README.md is stale. Run: uv run python tools/readme.py", file=sys.stderr)
-            return 1
-        return 0
-    if new != old:
-        README.write_text(new, encoding="utf-8")
+    stale = []
+    for path, blocks in render_blocks(load_findings()).items():
+        old = path.read_text(encoding="utf-8")
+        new = render(old, blocks, path.name)
+        if new == old:
+            continue
+        if "--check" in argv:
+            stale.append(path.name)
+        else:
+            path.write_text(new, encoding="utf-8")
+    if stale:
+        print(f"{', '.join(stale)} stale. Run: uv run python tools/readme.py", file=sys.stderr)
+        return 1
     return 0
 
 
