@@ -1,7 +1,7 @@
 ---
 id: penalty-cites
 title: Cite the article text behind the penalty model
-status: active
+status: done
 priority: must
 type: feature
 milestone: v1
