@@ -1,6 +1,6 @@
 ---
 name: edit-format
-version: 2
+version: 2.1
 status: frozen
 audience: internal
 defined_by: scaffold
@@ -42,7 +42,7 @@ How one amending law's changes to the text are stored. Written by `corpus-base`,
 - Text is UTF-8, NFC, paragraphs joined by `\n`.
 - A table inside an article is one line per row, cells joined by ` | `. The header row comes first.
 - The Preliminary Article has id `"0"`. No other article uses `0`.
-- A correction may carry `"field": "heading"` when it fixes the heading. The default is `text`. A corrections file may carry a top-level `source` naming the page it corrects.
+- A correction may carry `"field": "heading"` when it fixes the heading. The default is `text`. A corrections file may carry a top-level `source` naming the page it corrects. A single correction may carry its own `source`: the saved page, by file stem under `data/rpc/sources/laws/`, that the corrected word comes from, when that is not the page being corrected.
 
 ## Contract tests
 
@@ -52,3 +52,4 @@ How one amending law's changes to the text are stored. Written by `corpus-base`,
 
 - v1: initial.
 - v2: table rows, id `0` for the Preliminary Article, `field` and `source` in corrections. Found while parsing the 1930 text.
+- v2.1: per-correction `source`, the page a fix comes from. Added for RA 10951 gaps filled from the E-Library copy.
