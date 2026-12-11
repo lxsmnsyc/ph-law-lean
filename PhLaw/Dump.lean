@@ -60,7 +60,19 @@ unsafe def dump (instrument : String) (when? : Option Date) : IO UInt32 := do
   -- The hand-written stub in PhLawTest is dumpable too. It is not part of PhLaw.
   let env ← try importModules #[{ module := `PhLaw }, { module := `PhLawTest.Stub }] {} 0 (loadExts := true)
     catch e => do IO.eprintln s!"dump: {e}"; importModules #[{ module := `PhLaw }] {} 0 (loadExts := true)
-  let entries := instrumentEntries env instrument
+  -- Imported entries arrive in module load order, which changes when any module
+  -- imports a single title. Order by module name, then by position in the module.
+  let modules := env.header.moduleNames
+  let mut keyed : Array (String × Nat × InstrumentEntry) := #[]
+  for e in instrumentEntries env instrument do
+    let m := match env.getModuleIdxFor? e.name with
+      | some i => (modules[i.toNat]!).toString
+      | none => ""
+    keyed := keyed.push (m, keyed.size, e)
+  let sorted := keyed.qsort fun (m₁, i₁, _) (m₂, i₂, _) => m₁ < m₂ || (m₁ == m₂ && i₁ < i₂)
+  let mut entries : Array InstrumentEntry := #[]
+  for (_, _, e) in sorted do
+    entries := entries.push e
   if entries.isEmpty then
     IO.eprintln s!"dump: no instrument named {instrument}. Registered: {instrumentNames env}"
     return 1
