@@ -80,13 +80,15 @@ Generators (`gen-lean`, `statutes`, `constitution-text`) emit only this shape, s
 import PhLaw.Kernel
 namespace PhLaw.rpc
 def art12 : Article := article "12" [
-  (date! 1932-01-01, some (text! "The following are exempt from criminal liability: ...")),
-  (date! 2006-05-20, some (text! "..."))]
+  version (date! 1932-01-01) "act3815" "Circumstances which exempt from criminal liability."
+    (some (text! "The following are exempt from criminal liability: ...")),
+  version (date! 2006-05-20) "ra9344" "Circumstances which exempt from criminal liability."
+    (some (text! "..."))]
 end PhLaw.rpc
 
 -- PhLaw/Const/Art3.lean (generated), one version, no history
 namespace PhLaw.const.art3
-def sec19 : Provision := provision "art3.sec19" (text! "(1) Excessive fines shall not be imposed, ...")
+def sec19 : Provision := provision "art3.sec19" "" (text! "(1) Excessive fines shall not be imposed, ...")
 end PhLaw.const.art3
 
 -- every generated module ends with
@@ -94,6 +96,7 @@ register_instrument "rpc" [art1, art2, ...]
 ```
 
 - String literals use Lean's escapes (`\"`, `\\`, `\n`). The generator writes UTF-8 and no other escapes.
+- `version <date> <law id> <heading> <text>`: the law id is the `amendment-list` id (`act3815` for the 1930 text). The heading is a plain `String`, not kernel-checked. `#history` prints date and law id per version, and `dump` prints the heading.
 - `register_instrument` adds the list to an environment extension that `dump` reads.
 
 ## Dump
@@ -121,5 +124,6 @@ register_instrument "rpc" [art1, art2, ...]
 ## Changes
 
 - v1: initial.
+- v1.1: `version` carries the law id and heading, `provision` carries a heading. Needed so `#history` lists laws (approved Design) and `dump` round-trips headings.
 - v1 frozen 2026-12-11 with the encoding and limits from `kernel-spike`. The Design section did not change.
 - v1 (draft edit, before freeze): added Generated form and Dump, moved the stub to `PhLawTest` after the plan review. The Design section did not change.
