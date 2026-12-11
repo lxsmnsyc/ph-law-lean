@@ -72,6 +72,8 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Findings.History.treason_today
 #print axioms PhLaw.Findings.History.art211A_absent_before
 #print axioms PhLaw.Findings.History.art114_same_through_const
+#print axioms PhLaw.Findings.History.const_art3_sec19
+#print axioms PhLaw.Findings.History.art211A_first_day
 #print axioms PhLaw.Findings.History.art81_ra8177
 #print axioms PhLaw.Findings.History.art81_today
 #print axioms PhLaw.Findings.History.ra9346_repeals_ra8177
@@ -81,6 +83,9 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Findings.History.art125_pd1404_eve
 #print axioms PhLaw.Findings.History.art125_same_across_eo59
 #print axioms PhLaw.Findings.History.art125_eo191_removes_pd1404
+#print axioms PhLaw.Findings.History.art125_ra1083_text
+#print axioms PhLaw.Findings.History.art125_pd1404_first_day
+#print axioms PhLaw.Findings.History.art125_eo191_restores_ra1083
 #print axioms PhLaw.Findings.History.vagrants_before
 #print axioms PhLaw.Findings.History.vagrants_ra10158_kept_prostitutes
 #print axioms PhLaw.Findings.History.art202_repealed_ra11862
@@ -97,6 +102,10 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Findings.History.seduction12
 #print axioms PhLaw.Findings.History.seduction16
 #print axioms PhLaw.Findings.History.ra11648_moves_age
+#print axioms PhLaw.Findings.History.age12_266A_first_day
+#print axioms PhLaw.Findings.History.seduction12_1932
+#print axioms PhLaw.Findings.History.simple_seduction12
+#print axioms PhLaw.Findings.History.simple_seduction16
 #print axioms PhLaw.Findings.History.art138_pd942_penalty
 #print axioms PhLaw.Findings.History.art138_pd970_penalty
 #print axioms PhLaw.Findings.History.art138_before_pd970

@@ -7,7 +7,7 @@
       ],
       "category": "history",
       "proof": "lean",
-      "statement": "Art. 142 has the most dated versions of any article, 9, and is the only one with 9. Art. 136 comes next with 8.",
+      "statement": "Among the code's articles, Art. 142 has the most dated versions, 9, and is the only article with 9. Art. 136 has 8. A dated version is a date on which a law touched the article, counting the 1932 text.",
       "articles": [
         "rpc.art142"
       ],
@@ -19,17 +19,19 @@
       "quotes": []
     },
     {
-      "id": "history-death-text-never-removed",
+      "id": "history-death-text-through-constitution",
       "instrument": [
-        "rpc"
+        "rpc",
+        "const"
       ],
       "category": "history",
       "proof": "lean",
-      "statement": "The 1987 Constitution took effect on 1987-02-02, yet Art. 114 reads the same on 1987-02-01 and 1993-12-30 and still says 'to death'. RA 7659 changed the lower bound to reclusion perpetua on 1993-12-31 and added Art. 211-A. The text never dropped the death penalty.",
+      "statement": "The text only. Art. 114 has the same text on 1987-02-01 and 1993-12-30 and says 'to death' on both, so the code's text did not change when the 1987 Constitution took effect on 1987-02-02. Art. 3, Sec. 19 of the Constitution bars the death penalty unless Congress provides for it. RA 7659 changed Art. 114 to 'reclusion perpetua to death' on 1993-12-31, and Art. 211-A has text from that day. The finding does not say whether the Constitution repealed those penalties. The proof covers 1987-02-01 to 1993-12-30 for Art. 114 only.",
       "articles": [
         "rpc.art114",
         "rpc.art248",
-        "rpc.art211A"
+        "rpc.art211A",
+        "const.art3.sec19"
       ],
       "names": [
         "PhLaw.Findings.History.treason_before_const",
@@ -39,7 +41,9 @@
         "PhLaw.Findings.History.murder_ra7659",
         "PhLaw.Findings.History.treason_today",
         "PhLaw.Findings.History.art211A_absent_before",
-        "PhLaw.Findings.History.art114_same_through_const"
+        "PhLaw.Findings.History.art114_same_through_const",
+        "PhLaw.Findings.History.const_art3_sec19",
+        "PhLaw.Findings.History.art211A_first_day"
       ],
       "file": "PhLaw/Findings/History.lean",
       "quotes": [
@@ -72,6 +76,15 @@
           "article": "rpc.art114",
           "at": "2026-01-01",
           "text": "reclusion perpetua to death"
+        },
+        {
+          "article": "rpc.art211A",
+          "at": "1993-12-31",
+          "text": "death"
+        },
+        {
+          "article": "const.art3.sec19",
+          "text": "Neither shall death penalty be imposed, unless, for compelling reasons involving heinous crimes, the Congress hereafter provides for it"
         }
       ]
     },
@@ -83,7 +96,7 @@
       ],
       "category": "history",
       "proof": "lean",
-      "statement": "Art. 81 has carried RA 8177's lethal injection text since 1996-03-20 and reads the same today, although RA 9346 repealed RA 8177 without amending the code.",
+      "statement": "Art. 81 has the same text on 1996-03-20 and 2026-01-01, with no textual amendment of Art. 81 between them, and that text says 'by lethal injection'. RA 9346 sec. 1 says it repeals RA 8177. Reading: RA 9346's repeal left Art. 81's wording in place. RA 8177's date, 1996-03-20, is its approval date standing in for the effective date.",
       "articles": [
         "rpc.art81",
         "ra9346.sec1"
@@ -119,7 +132,7 @@
       ],
       "category": "history",
       "proof": "lean",
-      "statement": "Art. 125 has the PD 1404 text from 1978-06-09. EO 59 repealed PD 1404 on 1986-11-10 and the text stays the same until EO 191 revives the RA 1083 text on 1987-06-10.",
+      "statement": "Art. 125 has the PD 1404 clause 'and to be visited by his immediate relatives' on 1978-06-09, 1986-11-09, 1986-11-24 and 1987-06-09, and on 1987-06-10 (EO 191) its text equals the 1978-06-08 text again. EO 59 (1986-11-10) is not modeled: the amendment list records no text change (repeal without express revival), so the text is the same on 1986-11-09 and 1987-06-09.",
       "articles": [
         "rpc.art125"
       ],
@@ -128,10 +141,23 @@
         "PhLaw.Findings.History.art125_pd1404_after_eo59",
         "PhLaw.Findings.History.art125_pd1404_eve",
         "PhLaw.Findings.History.art125_same_across_eo59",
-        "PhLaw.Findings.History.art125_eo191_removes_pd1404"
+        "PhLaw.Findings.History.art125_eo191_removes_pd1404",
+        "PhLaw.Findings.History.art125_ra1083_text",
+        "PhLaw.Findings.History.art125_pd1404_first_day",
+        "PhLaw.Findings.History.art125_eo191_restores_ra1083"
       ],
       "file": "PhLaw/Findings/History.lean",
       "quotes": [
+        {
+          "article": "rpc.art125",
+          "at": "1978-06-08",
+          "text": "The penalties provided in the next preceding article shall be imposed upon the public officer"
+        },
+        {
+          "article": "rpc.art125",
+          "at": "1978-06-09",
+          "text": "and to be visited by his immediate relatives"
+        },
         {
           "article": "rpc.art125",
           "at": "1986-11-09",
@@ -225,11 +251,12 @@
       ],
       "category": "history",
       "proof": "lean",
-      "statement": "The age in rape and qualified seduction was twelve from 1932 until 2022-03-22. RA 11648 made it sixteen on 2022-03-23.",
+      "statement": "The age in Art. 335 (rape, 1932), Art. 266-A (rape, 1997), Art. 337 (qualified seduction) and Art. 338 (simple seduction) is twelve up to 2022-03-22. RA 11648 makes it sixteen on 2022-03-23. Art. 266-A has twelve on its first day, 1997-10-22. Art. 337 and 338 have 'over twelve' in 1932 and 'sixteen' on 2022-03-23. The finding says nothing about age of consent in other laws.",
       "articles": [
         "rpc.art335",
         "rpc.art266A",
-        "rpc.art337"
+        "rpc.art337",
+        "rpc.art338"
       ],
       "names": [
         "PhLaw.Findings.History.age12_1932",
@@ -238,7 +265,11 @@
         "PhLaw.Findings.History.age16_266A",
         "PhLaw.Findings.History.seduction12",
         "PhLaw.Findings.History.seduction16",
-        "PhLaw.Findings.History.ra11648_moves_age"
+        "PhLaw.Findings.History.ra11648_moves_age",
+        "PhLaw.Findings.History.age12_266A_first_day",
+        "PhLaw.Findings.History.seduction12_1932",
+        "PhLaw.Findings.History.simple_seduction12",
+        "PhLaw.Findings.History.simple_seduction16"
       ],
       "file": "PhLaw/Findings/History.lean",
       "quotes": [
@@ -271,6 +302,26 @@
           "article": "rpc.art337",
           "at": "2022-03-23",
           "text": "sixteen and over but under eighteen years of age"
+        },
+        {
+          "article": "rpc.art266A",
+          "at": "1997-10-22",
+          "text": "under twelve (12) years of age or is demented"
+        },
+        {
+          "article": "rpc.art337",
+          "at": "1932-01-01",
+          "text": "over twelve years and under eighteen years of age"
+        },
+        {
+          "article": "rpc.art338",
+          "at": "2022-03-22",
+          "text": "over twelve but under eighteen years of age"
+        },
+        {
+          "article": "rpc.art338",
+          "at": "2022-03-23",
+          "text": "sixteen and over but under eighteen years of age"
         }
       ]
     },
@@ -281,7 +332,7 @@
       ],
       "category": "history",
       "proof": "lean",
-      "statement": "From 1976-07-24 to 1981-01-15 Arts. 138 and 142 each carry two penalties for overlapping acts, one from PD 942 and one from the PD 970 paragraph. PD 970 calls its penalty an increase, but prision mayor in any period is lighter than the minimum period of reclusion temporal that Art. 138 already carried.",
+      "statement": "Arts. 138 and 142 both contain a PD 970 paragraph (prision mayor or a fine of six to twelve thousand pesos) from 1976-07-24 to 1981-01-15. It is absent on 1976-07-23 and on 1981-01-16 (PD 1834). Reading: the PD 942 text of each article is the baseline, so the paragraph appended by PD 970 is a second penalty for acts that overlap with the first. PD 970 Sec. 1 says the articles are 'amended by increasing the penalties therein respectively prescribed' (the PD text is not in this repo's Lean). On the model's ladder, prision mayor in its maximum period is lighter than reclusion temporal in its minimum period, the PD 942 penalty of Art. 138, so for Art. 138 the second penalty is not an increase.",
       "articles": [
         "rpc.art138",
         "rpc.art142"
@@ -297,6 +348,11 @@
       ],
       "file": "PhLaw/Findings/History.lean",
       "quotes": [
+        {
+          "article": "rpc.art138",
+          "at": "1976-07-23",
+          "text": "The penalty of reclusion temporal in its minimum period shall be imposed upon any person who, without taking arms"
+        },
         {
           "article": "rpc.art138",
           "at": "1976-07-24",
