@@ -54,16 +54,23 @@ How a reader of the Lean code names an article on a date and quotes it. Used by 
 ```lean
 namespace PhLaw
 structure Version where
-  date : Date
-  text : Option Text            -- none when repealed or not yet inserted
+  date    : Date
+  law     : String              -- amendment-list id, `act3815` for the 1930 text
+  heading : String
+  text    : Option Text         -- none when repealed or not yet inserted
 structure Text where
   len : Nat                     -- byte length, stored because Nat.log2 is slow in the kernel
   val : Nat                     -- UTF-8 bytes as one base-256 number, little endian
 structure Article where
   id      : String              -- edit-format id, e.g. "266-A"
-  history : List (Date × Option Text)
+  history : List Version        -- dates strictly increasing, checked by register_instrument
+structure Provision where
+  id      : String
+  heading : String
+  text    : Text
 def Article.at (a : Article) (d : Date) : Option Text
 def ContainsAt (a : Article) (d : Date) (s : Text) : Prop   -- ∃ i, the bytes of s occur at offset i
+def ContainsIn (p : Provision) (s : Text) : Prop             -- same, for one-version instruments
 instance : Decidable (ContainsAt a d s)    -- full search, with a proved lemma that a hit gives an offset
 -- commands: cite <ident> : <term> [at <date>] says <str>
 --           cite <ident> : <term> at <date> is repealed
