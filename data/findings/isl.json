@@ -121,13 +121,31 @@
       "names": [
         "PhLaw.Isl.two_period_lowerDegree_matches_practice",
         "PhLaw.Penalty.lowerDegree_two_periods",
-        "PhLaw.Isl.sec1_minimum"
+        "PhLaw.Isl.sec1_minimum",
+        "PhLaw.Isl.art309_theft_correccional_min_med",
+        "PhLaw.Isl.art315_estafa_correccional_max_to_mayor_min",
+        "PhLaw.Penalty.Cites.art61_rule4_periods"
       ],
       "file": "PhLaw/Isl.lean",
       "quotes": [
         {
           "article": "act4103.sec1",
           "text": "to a minimum which shall be within the range of the penalty next lower to that prescribed by the Code for the offense"
+        },
+        {
+          "article": "rpc.art309",
+          "at": "2026-01-01",
+          "text": "The penalty of prisión correccional in its minimum and medium periods, if the value of the property stolen is more than Twenty thousand pesos"
+        },
+        {
+          "article": "rpc.art315",
+          "at": "2026-01-01",
+          "text": "The penalty of prisión correccional in its maximum period to prisión mayor in its minimum period, if the amount of the fraud is over Two million four hundred thousand pesos"
+        },
+        {
+          "article": "rpc.art61",
+          "at": "2026-01-01",
+          "text": "the penalty next lower in degree shall be composed of the period immediately following the minimum prescribed"
         }
       ]
     },
