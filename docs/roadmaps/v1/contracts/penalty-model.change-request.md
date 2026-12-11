@@ -14,3 +14,7 @@ Effect on `isl` (see `PhLaw.Isl.two_period_lowerDegree_differs`):
 Make `lowerDegree` return a block as wide as the given penalty when it spans two periods (rungs `l + 1` to `l + 2`, as in Art. 61 rule 4 for two periods of different penalties and rule 5 by analogy for two periods of one penalty). Keep the three-period block for a whole divisible penalty and the one-rung step for indivisible ones. The lowered penalty may still be banishment (destierro), which `isl` treats as having no minimum.
 
 `isl` adapts locally: it keeps the model's range, labels it so, and proves the difference.
+
+## Decision
+
+Accepted 2026-12-11. Node `penalty-two-period` makes the change and bumps the contract to v3. Affected: `isl` (drop the model label on two-period minimum ranges, restate `isl-two-period-lower-degree-gap`).

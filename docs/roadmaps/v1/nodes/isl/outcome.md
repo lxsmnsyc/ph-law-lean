@@ -51,3 +51,7 @@
 
 - Estimated M, actual M.
 - Risk estimated medium, measured medium. The reading choices above are the legal risk.
+
+## Landed
+
+- On `main`, 2026-12-11. Change request to `penalty-model` accepted as node `penalty-two-period`.
