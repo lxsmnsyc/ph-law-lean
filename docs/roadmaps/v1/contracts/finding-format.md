@@ -1,7 +1,7 @@
 ---
 name: finding-format
 version: 1
-status: draft
+status: frozen
 audience: internal
 defined_by: scaffold
 ---

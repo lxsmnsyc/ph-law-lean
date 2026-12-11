@@ -1,7 +1,7 @@
 ---
 id: scaffold
 title: Repo skeleton for Lean and Python
-status: active
+status: done
 priority: must
 type: chore
 milestone: v1

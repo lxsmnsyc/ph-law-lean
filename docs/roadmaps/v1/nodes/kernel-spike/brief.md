@@ -1,7 +1,7 @@
 ---
 id: kernel-spike
 title: Measure text encodings in the Lean kernel
-status: todo
+status: active
 priority: must
 type: spike
 spike: true

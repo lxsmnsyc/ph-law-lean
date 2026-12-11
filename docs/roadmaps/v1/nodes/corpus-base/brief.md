@@ -1,7 +1,7 @@
 ---
 id: corpus-base
 title: Parse the 1930 text
-status: todo
+status: active
 priority: must
 type: feature
 milestone: v1

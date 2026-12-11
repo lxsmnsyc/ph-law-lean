@@ -48,3 +48,7 @@
 
 - Estimated S, actual S.
 - Risk estimated low, measured low.
+
+## Landed
+
+- Commit `bf6018e` on `main`, 2026-12-11.
