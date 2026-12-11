@@ -23,6 +23,7 @@ import PhLaw.Const.Part19Art16
 import PhLaw.Const.Part20Art17
 import PhLaw.Const.Part21Art18
 import PhLaw.Const.Part22Ordinance
+import PhLaw.Findings.ReadingBook2a
 import PhLaw.Isl
 import PhLaw.Kernel
 import PhLaw.Kernel.Article
@@ -131,6 +132,48 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Penalty.destierro_order_differs
 #print axioms PhLaw.Penalty.lowerDegree_arrestoMayor_longer
 #print axioms PhLaw.Penalty.threeFold_most_severe_readings
+#print axioms PhLaw.Findings.ReadingBook2a.correctional_128
+#print axioms PhLaw.Findings.ReadingBook2a.correctional_145
+#print axioms PhLaw.Findings.ReadingBook2a.correctional_177
+#print axioms PhLaw.Findings.ReadingBook2a.correctional_195b
+#print axioms PhLaw.Findings.ReadingBook2a.correctional_195c
+#print axioms PhLaw.Findings.ReadingBook2a.correccional_25
+#print axioms PhLaw.Findings.ReadingBook2a.art128_both_spellings
+#print axioms PhLaw.Findings.ReadingBook2a.degree_195b
+#print axioms PhLaw.Findings.ReadingBook2a.degree_195c
+#print axioms PhLaw.Findings.ReadingBook2a.period_195a
+#print axioms PhLaw.Findings.ReadingBook2a.periods_76
+#print axioms PhLaw.Findings.ReadingBook2a.provided_that_is_183
+#print axioms PhLaw.Findings.ReadingBook2a.merit_of_service_174
+#print axioms PhLaw.Findings.ReadingBook2a.merit_or_service_174_2015
+#print axioms PhLaw.Findings.ReadingBook2a.capital_which_179
+#print axioms PhLaw.Findings.ReadingBook2a.prescribed_201
+#print axioms PhLaw.Findings.ReadingBook2a.missing_words_223
+#print axioms PhLaw.Findings.ReadingBook2a.coup_134a
+#print axioms PhLaw.Findings.ReadingBook2a.coup_135
+#print axioms PhLaw.Findings.ReadingBook2a.coup_136
+#print axioms PhLaw.Findings.ReadingBook2a.coup_136_2015
+#print axioms PhLaw.Findings.ReadingBook2a.or_semicolon_123
+#print axioms PhLaw.Findings.ReadingBook2a.semicolon_or_123_1990
+#print axioms PhLaw.Findings.ReadingBook2a.double_verb_217
+#print axioms PhLaw.Findings.ReadingBook2a.double_verb_217_2015
+#print axioms PhLaw.Findings.ReadingBook2a.art245_upon_1
+#print axioms PhLaw.Findings.ReadingBook2a.art245_any_warden_2
+#print axioms PhLaw.Findings.ReadingBook2a.temporary_special_25
+#print axioms PhLaw.Findings.ReadingBook2a.temporary_special_205
+#print axioms PhLaw.Findings.ReadingBook2a.special_temporary_76
+#print axioms PhLaw.Findings.ReadingBook2a.special_temporary_210
+#print axioms PhLaw.Findings.ReadingBook2a.special_temporary_237
+#print axioms PhLaw.Findings.ReadingBook2a.art25_no_special_temporary
+#print axioms PhLaw.Findings.ReadingBook2a.perpetual_226
+#print axioms PhLaw.Findings.ReadingBook2a.perpetual_special_226_2015
+#print axioms PhLaw.Findings.ReadingBook2a.perpetual_special_214
+#print axioms PhLaw.Findings.ReadingBook2a.art25_no_perpetual_disqualification
+#print axioms PhLaw.Findings.ReadingBook2a.habitual_criminal_160
+#print axioms PhLaw.Findings.ReadingBook2a.rule5_160
+#print axioms PhLaw.Findings.ReadingBook2a.rule5_62
+#print axioms PhLaw.Findings.ReadingBook2a.habitual_delinquent_62
+#print axioms PhLaw.Findings.ReadingBook2a.art62_no_habitual_criminal
 #print axioms PhLaw.rpc.replay_ok
 #print axioms PhLaw.rpc.history_ok
 #print axioms PhLaw.rpc.listed_ok

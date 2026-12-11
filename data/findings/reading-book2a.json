@@ -1,0 +1,487 @@
+{
+  "findings": [
+    {
+      "id": "book2a-correctional-spelling",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "lean",
+      "statement": "Arts. 128, 145, 177 and 195 write 'prision correctional' where the penalty is prision correccional, the spelling in the scale of Art. 25. Art. 128 uses both spellings in one article. Art. 128 has the spelling in the 1932 original text. Art. 195 got it on 1937-09-16 from CA 235, Art. 145 on 1938-04-22 from CA 264 and Art. 177 on 1949-06-14 from RA 379. The reading is that the word is a misspelling of the Art. 25 penalty and not a second penalty.",
+      "articles": [
+        "rpc.art128",
+        "rpc.art145",
+        "rpc.art177",
+        "rpc.art195",
+        "rpc.art25"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2a.correctional_128",
+        "PhLaw.Findings.ReadingBook2a.correctional_145",
+        "PhLaw.Findings.ReadingBook2a.correctional_177",
+        "PhLaw.Findings.ReadingBook2a.correctional_195b",
+        "PhLaw.Findings.ReadingBook2a.correctional_195c",
+        "PhLaw.Findings.ReadingBook2a.correccional_25",
+        "PhLaw.Findings.ReadingBook2a.art128_both_spellings"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2a.lean",
+      "quotes": [
+        {
+          "article": "rpc.art128",
+          "at": "2026-01-01",
+          "text": "the penalty shall be prision correctional in its medium and maximum periods"
+        },
+        {
+          "article": "rpc.art145",
+          "at": "2026-01-01",
+          "text": "the penalty of prision correctional shall be imposed upon any public officer or employee"
+        },
+        {
+          "article": "rpc.art177",
+          "at": "2026-01-01",
+          "text": "shall suffer the penalty of prision correctional in its minimum and medium periods"
+        },
+        {
+          "article": "rpc.art195",
+          "at": "2026-01-01",
+          "text": "(b) The penalty of prision correctional in its maximum degree"
+        },
+        {
+          "article": "rpc.art195",
+          "at": "2026-01-01",
+          "text": "(c) The penalty of prision correctional in its medium degree"
+        },
+        {
+          "article": "rpc.art25",
+          "at": "2026-01-01",
+          "text": "Prision correccional,"
+        }
+      ]
+    },
+    {
+      "id": "book2a-art195-degree-for-period",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 195 (b) and (c) set a penalty 'in its maximum degree' and 'in its medium degree', while Art. 195 (a) says 'in its maximum period' and Art. 76 divides a divisible penalty into three 'periods', the minimum, the medium and the maximum. The reading is that 'degree' is a slip for 'period'. The 'degree' wording comes from CA 235 (1937-09-16).",
+      "articles": [
+        "rpc.art195",
+        "rpc.art76"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2a.degree_195b",
+        "PhLaw.Findings.ReadingBook2a.degree_195c",
+        "PhLaw.Findings.ReadingBook2a.period_195a",
+        "PhLaw.Findings.ReadingBook2a.periods_76"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2a.lean",
+      "quotes": [
+        {
+          "article": "rpc.art195",
+          "at": "2026-01-01",
+          "text": "in its maximum degree shall be imposed upon the maintainer, conductor, or banker"
+        },
+        {
+          "article": "rpc.art195",
+          "at": "2026-01-01",
+          "text": "in its medium degree shall be imposed upon any person who shall, knowingly and without lawful purpose"
+        },
+        {
+          "article": "rpc.art195",
+          "at": "2026-01-01",
+          "text": "the culprit shall be punished by the penalty provided for in this article in its maximum period"
+        },
+        {
+          "article": "rpc.art76",
+          "at": "2026-01-01",
+          "text": "forming three periods, the minimum, the medium, and the maximum"
+        }
+      ]
+    },
+    {
+      "id": "book2a-art183-that-is",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 183 says 'Provided, That is the person responsible', where 'if' is meant. The words come from RA 11594 (2021-10-29), which amended Art. 183.",
+      "articles": [
+        "rpc.art183"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2a.provided_that_is_183"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2a.lean",
+      "quotes": [
+        {
+          "article": "rpc.art183",
+          "at": "2026-01-01",
+          "text": "Provided, That is the person responsible for the commission of this felony is a public officer or employee"
+        }
+      ]
+    },
+    {
+      "id": "book2a-art174-merit-of-service",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 174 (2) says 'certificate of merit of service', where 'merit or service' is meant, as the text before 2017 read. RA 10951 (2017-09-16) changed 'or' to 'of'.",
+      "articles": [
+        "rpc.art174"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2a.merit_of_service_174",
+        "PhLaw.Findings.ReadingBook2a.merit_or_service_174_2015"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2a.lean",
+      "quotes": [
+        {
+          "article": "rpc.art174",
+          "at": "2026-01-01",
+          "text": "shall issue a false certificate of merit of service, good conduct or similar circumstances"
+        },
+        {
+          "article": "rpc.art174",
+          "at": "2015-08-08",
+          "text": "shall issue a false certificate of merit or service, good conduct or similar circumstances"
+        }
+      ]
+    },
+    {
+      "id": "book2a-art179-capital-which",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 179 prints 'Which' with a capital W in the middle of a sentence. It is in the 1932 original text.",
+      "articles": [
+        "rpc.art179"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2a.capital_which_179"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2a.lean",
+      "quotes": [
+        {
+          "article": "rpc.art179",
+          "at": "2026-01-01",
+          "text": "to a class of persons of Which he is not a member"
+        }
+      ]
+    },
+    {
+      "id": "book2a-art201-prescribed",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 201 (2)(b) says the shows 'which are prescribed by virtue hereof', where 'proscribed' is meant. The reading is that the list that follows names what the article forbids, so 'prescribed' (ordered) is a slip for 'proscribed' (forbidden). The words come from PD 969 (1976-07-24).",
+      "articles": [
+        "rpc.art201"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2a.prescribed_201"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2a.lean",
+      "quotes": [
+        {
+          "article": "rpc.art201",
+          "at": "2026-01-01",
+          "text": "which are prescribed by virtue hereof, shall include those which"
+        }
+      ]
+    },
+    {
+      "id": "book2a-art223-prisoner-custody",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 223 says 'the escape of a prisoner custody or charge', with words missing before 'custody' (for example 'under his'). It is in the 1932 original text.",
+      "articles": [
+        "rpc.art223"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2a.missing_words_223"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2a.lean",
+      "quotes": [
+        {
+          "article": "rpc.art223",
+          "at": "2026-01-01",
+          "text": "shall consent to the escape of a prisoner custody or charge"
+        }
+      ]
+    },
+    {
+      "id": "book2a-coup-detat-spelling",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "The Code spells 'coup d'etat' two ways. Arts. 134-A and 135 write 'coup D′ÉTAT' with a prime sign and capitals, from RA 6968 (1990-10-26). Art. 136 had the same spelling from RA 6968 until RA 10951 (2017-09-16) respelled it 'coup d’etat' with a curly apostrophe.",
+      "articles": [
+        "rpc.art134A",
+        "rpc.art135",
+        "rpc.art136"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2a.coup_134a",
+        "PhLaw.Findings.ReadingBook2a.coup_135",
+        "PhLaw.Findings.ReadingBook2a.coup_136",
+        "PhLaw.Findings.ReadingBook2a.coup_136_2015"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2a.lean",
+      "quotes": [
+        {
+          "article": "rpc.art134A",
+          "at": "2026-01-01",
+          "text": "The crime of coup D′ÉTAT is a swift attack"
+        },
+        {
+          "article": "rpc.art135",
+          "at": "2026-01-01",
+          "text": "undertake a coup D′ÉTAT shall suffer the penalty of reclusion perpetua"
+        },
+        {
+          "article": "rpc.art136",
+          "at": "2026-01-01",
+          "text": "The conspiracy and proposal to commit coup d’etat shall be punished"
+        },
+        {
+          "article": "rpc.art136",
+          "at": "2015-08-08",
+          "text": "The conspiracy and proposal to commit coup D′ÉTAT shall be punished"
+        }
+      ]
+    },
+    {
+      "id": "book2a-art123-or-semicolon",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 123 (2) ends 'without means of saving themselves or;', with the semicolon after 'or'. Before RA 7659 (1993-12-31) the text read 'themselves; or'.",
+      "articles": [
+        "rpc.art123"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2a.or_semicolon_123",
+        "PhLaw.Findings.ReadingBook2a.semicolon_or_123_1990"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2a.lean",
+      "quotes": [
+        {
+          "article": "rpc.art123",
+          "at": "2026-01-01",
+          "text": "Whenever the pirates have abandoned their victims without means of saving themselves or;"
+        },
+        {
+          "article": "rpc.art123",
+          "at": "1993-12-30",
+          "text": "Whenever the pirates have abandoned their victims without means of saving themselves; or"
+        }
+      ]
+    },
+    {
+      "id": "book2a-art217-double-verb",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 217 says 'shall consent, through abandonment or negligence, shall permit', with two verbs for one act. The Art. 217 text before RA 10951 (2017-09-16) read 'shall take or misappropriate shall consent, or through abandonment or negligence, shall permit', with a different slip; RA 10951 produced the present words.",
+      "articles": [
+        "rpc.art217"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2a.double_verb_217",
+        "PhLaw.Findings.ReadingBook2a.double_verb_217_2015"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2a.lean",
+      "quotes": [
+        {
+          "article": "rpc.art217",
+          "at": "2026-01-01",
+          "text": "or shall take or misappropriate or shall consent, through abandonment or negligence, shall permit any other person to take such public funds or property"
+        },
+        {
+          "article": "rpc.art217",
+          "at": "2015-08-08",
+          "text": "or shall take or misappropriate shall consent, or through abandonment or negligence, shall permit any other person to take such public funds or property"
+        }
+      ]
+    },
+    {
+      "id": "book2a-art245-any-warden",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 245 (1) starts 'Upon any public officer' under the lead-in 'shall be imposed:', and (2) starts 'Any warden' with no 'Upon'. The reading is that (2) lacks the word 'Upon'. It is in the 1932 original text.",
+      "articles": [
+        "rpc.art245"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2a.art245_upon_1",
+        "PhLaw.Findings.ReadingBook2a.art245_any_warden_2"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2a.lean",
+      "quotes": [
+        {
+          "article": "rpc.art245",
+          "at": "2026-01-01",
+          "text": "1. Upon any public officer who shall solicit or make immoral or indecent advances to a woman interested in matters pending before such officer"
+        },
+        {
+          "article": "rpc.art245",
+          "at": "2026-01-01",
+          "text": "2. Any warden or other public officer directly charged with the care and custody of prisoners"
+        }
+      ]
+    },
+    {
+      "id": "book2a-special-temporary-disqualification",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Arts. 76, 210 and 237 name 'special temporary disqualification'. Art. 25 names 'Perpetual or temporary special disqualification' and the phrase 'special temporary disqualification' is not in Art. 25. Art. 205 uses the order of Art. 25. The reading is that the phrase means temporary special disqualification with its words swapped. All three articles have the phrase since the 1932 original text.",
+      "articles": [
+        "rpc.art25",
+        "rpc.art205",
+        "rpc.art76",
+        "rpc.art210",
+        "rpc.art237"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2a.temporary_special_25",
+        "PhLaw.Findings.ReadingBook2a.temporary_special_205",
+        "PhLaw.Findings.ReadingBook2a.special_temporary_76",
+        "PhLaw.Findings.ReadingBook2a.special_temporary_210",
+        "PhLaw.Findings.ReadingBook2a.special_temporary_237",
+        "PhLaw.Findings.ReadingBook2a.art25_no_special_temporary"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2a.lean",
+      "quotes": [
+        {
+          "article": "rpc.art25",
+          "at": "2026-01-01",
+          "text": "Perpetual or temporary special disqualification"
+        },
+        {
+          "article": "rpc.art205",
+          "at": "2026-01-01",
+          "text": "shall be punished by arresto mayor and temporary special disqualification"
+        },
+        {
+          "article": "rpc.art76",
+          "at": "2026-01-01",
+          "text": "Prision mayor, absolute disqualification and special temporary disqualification"
+        },
+        {
+          "article": "rpc.art210",
+          "at": "2026-01-01",
+          "text": "the culprit shall suffer the penalty of special temporary disqualification"
+        },
+        {
+          "article": "rpc.art237",
+          "at": "2026-01-01",
+          "text": "special temporary disqualification in its minimum period"
+        }
+      ]
+    },
+    {
+      "id": "book2a-art226-perpetual-disqualification",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Art. 226 ends with 'perpetual disqualification', a name Art. 25 does not have: its scale has perpetual or temporary absolute disqualification and perpetual or temporary special disqualification. Art. 214 says 'perpetual special disqualification' and so did Art. 226 until RA 10951 (2017-09-16). The reading is that Art. 226 means perpetual special disqualification, the match of 'temporary special disqualification' earlier in the same sentence.",
+      "articles": [
+        "rpc.art226",
+        "rpc.art214"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2a.perpetual_226",
+        "PhLaw.Findings.ReadingBook2a.perpetual_special_226_2015",
+        "PhLaw.Findings.ReadingBook2a.perpetual_special_214",
+        "PhLaw.Findings.ReadingBook2a.art25_no_perpetual_disqualification"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2a.lean",
+      "quotes": [
+        {
+          "article": "rpc.art226",
+          "at": "2026-01-01",
+          "text": "temporary special disqualification in its maximum period to perpetual disqualification shall be imposed"
+        },
+        {
+          "article": "rpc.art226",
+          "at": "2015-08-08",
+          "text": "temporary special disqualification in its maximum period to perpetual special disqualification shall be imposed"
+        },
+        {
+          "article": "rpc.art214",
+          "at": "2026-01-01",
+          "text": "temporary special disqualification in its maximum period to perpetual special disqualification shall be imposed"
+        }
+      ]
+    },
+    {
+      "id": "book2a-art160-habitual-criminal",
+      "instrument": [
+        "rpc"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Art. 160 exempts a convict 'who is not a habitual criminal' and starts with 'rule 5 of article 62'. Rule 5 of Art. 62 is the rule on habitual delinquency, and Art. 62 never says 'habitual criminal'. The reading is that 'habitual criminal' means the habitual delinquent of Art. 62. Art. 160 has had these words since the 1932 original text.",
+      "articles": [
+        "rpc.art160",
+        "rpc.art62"
+      ],
+      "names": [
+        "PhLaw.Findings.ReadingBook2a.habitual_criminal_160",
+        "PhLaw.Findings.ReadingBook2a.rule5_160",
+        "PhLaw.Findings.ReadingBook2a.rule5_62",
+        "PhLaw.Findings.ReadingBook2a.habitual_delinquent_62",
+        "PhLaw.Findings.ReadingBook2a.art62_no_habitual_criminal"
+      ],
+      "file": "PhLaw/Findings/ReadingBook2a.lean",
+      "quotes": [
+        {
+          "article": "rpc.art160",
+          "at": "2026-01-01",
+          "text": "who is not a habitual criminal"
+        },
+        {
+          "article": "rpc.art160",
+          "at": "2026-01-01",
+          "text": "Besides the provisions of rule 5 of article 62"
+        },
+        {
+          "article": "rpc.art62",
+          "at": "2026-01-01",
+          "text": "5. Habitual delinquency shall have the following effects"
+        },
+        {
+          "article": "rpc.art62",
+          "at": "2026-01-01",
+          "text": "a person shall be deemed to be a habitual delinquent"
+        }
+      ]
+    }
+  ]
+}
