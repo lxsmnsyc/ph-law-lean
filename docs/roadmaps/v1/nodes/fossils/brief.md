@@ -34,6 +34,7 @@ Prove, with dated `cite`s against the RPC text, the Constitution and the outside
 - [ ] Constitution against RPC: Art. III Sec. 13 (bail and reclusion perpetua), Sec. 19 (cruel punishment), Sec. 22 (ex post facto) against the RPC articles they touch. Each pair is a finding only when the wording conflicts.
 - [ ] Age: Art. 12 exemptions by age today, against the age in RA 9344 Sec. 6.
 - [ ] Offices and places that no longer exist ("Philippine Islands", "Insular", "Governor-General" and others found in the current text), each with a `cite`.
+- [ ] RA 9346 Sec. 3 names the Indeterminate Sentence Law as "Act No. 4180". The law is Act No. 4103. Cite both.
 - [ ] Peso amounts in force today older than RA 10951, listed with the article and the year of the amount.
 - [ ] `data/findings/fossils.json` lists each claim, its kind and its theorem name.
 
