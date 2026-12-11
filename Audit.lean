@@ -3,4 +3,40 @@ import PhLaw.Kernel
 import PhLaw.Kernel.Article
 import PhLaw.Kernel.Cite
 import PhLaw.Kernel.Text
+import PhLaw.Penalty
+import PhLaw.Penalty.Basic
+import PhLaw.Penalty.Degree
+import PhLaw.Penalty.Theorems
 
+#print axioms PhLaw.Penalty.tiles_of_ne_arrestoMayor
+#print axioms PhLaw.Penalty.periods_cover
+#print axioms PhLaw.Penalty.periods_disjoint
+#print axioms PhLaw.Penalty.arrestoMayor_period_outside_range
+#print axioms PhLaw.Penalty.arrestoMayor_tiles_fails
+#print axioms PhLaw.Penalty.arrestoMayor_other_joints
+#print axioms PhLaw.Penalty.arrestoMayor_day30_in_arrestoMenor
+#print axioms PhLaw.Penalty.ranges_adjacent
+#print axioms PhLaw.Penalty.range_destierro_eq_prisionCorreccional
+#print axioms PhLaw.Penalty.lowerDegree_lighter
+#print axioms PhLaw.Penalty.lowerDegree_follows_scale1
+#print axioms PhLaw.Penalty.lowerDegree_follows_scale2
+#print axioms PhLaw.Penalty.lowerDegree_rule5_analogy_example
+#print axioms PhLaw.Penalty.lowerDegree_rule5_analogy_shape
+#print axioms PhLaw.Penalty.art63_gap
+#print axioms PhLaw.Penalty.applyPair_two_aggravating
+#print axioms PhLaw.Penalty.apply_div_equal
+#print axioms PhLaw.Penalty.apply_div_aggravated
+#print axioms PhLaw.Penalty.apply_div_mitigated
+#print axioms PhLaw.Penalty.apply_div_rule5
+#print axioms PhLaw.Penalty.apply_div_offset_not_rule5
+#print axioms PhLaw.Penalty.apply_div_not_heavier
+#print axioms PhLaw.Penalty.apply_spanning_example
+#print axioms PhLaw.Penalty.art64_total
+#print axioms PhLaw.Penalty.threeFold_le_cap
+#print axioms PhLaw.Penalty.threeFold_le_sum
+#print axioms PhLaw.Penalty.threeFold_le_three_longest
+#print axioms PhLaw.Penalty.threeFold_one_perpetual
+#print axioms PhLaw.Penalty.threeFold_two_perpetual
+#print axioms PhLaw.Penalty.destierro_order_differs
+#print axioms PhLaw.Penalty.lowerDegree_arrestoMayor_longer
+#print axioms PhLaw.Penalty.threeFold_most_severe_readings
