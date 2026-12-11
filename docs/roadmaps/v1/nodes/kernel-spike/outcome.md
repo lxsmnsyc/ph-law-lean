@@ -134,3 +134,7 @@ Single kernel operations, 50 theorems per file, compared with 50 additions (0.27
 
 - Estimated S, actual S.
 - Risk estimated low, measured low.
+
+## Landed
+
+- Commit `feefe27` on `main`, 2026-12-11.
