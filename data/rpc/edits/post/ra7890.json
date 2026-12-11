@@ -1,0 +1,18 @@
+{
+  "law": "ra7890",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "286",
+      "heading": "Grave Coercions.",
+      "text": "The penalty of prision correccional and a fine not exceeding Six thousand pesos shall be imposed upon any person who, without any authority of law, shall by means of violence, threats or intimidation, prevent another from doing something not prohibited by law, or compel him to do something against his will, whether it be right or wrong.\nIf the coercion be committed in violation of the exercise of the right of suffrage, or for the purpose of compelling another to perform any religions act, or to prevent him from exercising such right or from so doing such act, the penalty next higher in degree shall be imposed."
+    }
+  ],
+  "corrections": [
+    {
+      "article": "286",
+      "from": "the penalty of prision correccional and a fine",
+      "to": "The penalty of prision correccional and a fine"
+    }
+  ]
+}

@@ -51,8 +51,10 @@ def test_version_file(path):
 def test_edit_file(path):
     assert path.parent.name in {"pre", "post"}, "edit files live in edits/pre or edits/post"
     data = load_json(path)
-    assert set(data) <= {"law", "edits", "corrections"}
+    assert set(data) <= {"law", "edits", "corrections", "source"}
     assert {"law", "edits"} <= set(data)
+    if "source" in data:
+        assert isinstance(data["source"], str) and data["source"], "top-level source must be a non-empty string"
     assert data["law"] == path.stem, "law id must equal the file name"
     assert data["edits"], "a law with no edits has no file"
     for edit in data["edits"]:
@@ -73,6 +75,9 @@ def test_edit_file(path):
             assert "heading" in edit, f"{where}: insert needs a heading"
     for fix in data.get("corrections", []):
         where = f"{path.name} correction {fix.get('article')!r}"
-        assert set(fix) == {"article", "from", "to"}, where
+        assert {"article", "from", "to"} <= set(fix) <= {"article", "from", "to", "field", "source"}, where
+        assert fix.get("field", "text") in {"text", "heading"}, where
+        if "source" in fix:
+            assert isinstance(fix["source"], str) and fix["source"], where
         check_id(fix["article"], where)
         assert fix["from"] and fix["from"] != fix["to"], where

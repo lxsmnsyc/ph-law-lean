@@ -1,0 +1,35 @@
+{
+  "law": "ra10592",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "29",
+      "heading": "Period of preventive imprisonment deducted from term of imprisonment.",
+      "text": "Offenders or accused who have undergone preventive imprisonment shall be credited in the service of their sentence consisting of deprivation of liberty, with the full time during which they have undergone preventive imprisonment if the detention prisoner agrees voluntarily in writing after being informed of the effects thereof and with the assistance of counsel to abide by the same disciplinary rules imposed upon convicted prisoners, except in the following cases:\n1. When they are recidivists, or have been convicted previously twice or more times of any crime; and\n2. When upon being summoned for the execution of their sentence they have failed to surrender voluntarily.\nIf the detention prisoner does not agree to abide by the same disciplinary rules imposed upon convicted prisoners, he shall do so in writing with the assistance of a counsel and shall be credited in the service of his sentence with four-fifths of the time during which he has undergone preventive imprisonment.\nCredit for preventive imprisonment for the penalty of reclusion perpetua shall be deducted from thirty (30) years.\nWhenever an accused has undergone preventive imprisonment for a period equal to the possible maximum imprisonment of the offense charged to which he may be sentenced and his case is not yet terminated, he shall be released immediately without prejudice to the continuation of the trial thereof or the proceeding on appeal, if the same is under review. Computation of preventive imprisonment for purposes of immediate release under this paragraph shall be the actual period of detention with good conduct time allowance: Provided, however, That if the accused is absent without justifiable cause at any stage of the trial, the court may motu proprio order the rearrest of the accused: Provided, finally, That recidivists, habitual delinquents, escapees and persons charged with heinous crimes are excluded from the coverage of this Act. In case the maximum penalty to which the accused may be sentenced is lestierro, he shall be released after thirty (30) days of preventive imprisonment."
+    },
+    {
+      "op": "replace",
+      "article": "94",
+      "heading": "Partial extinction of criminal liability.",
+      "text": "Criminal liability is extinguished partially:\n1. By conditional pardon;\n2. By commutation of the sentence; and\n3. For good conduct allowances which the culprit may earn while he is undergoing preventive imprisonment or serving his sentence."
+    },
+    {
+      "op": "replace",
+      "article": "97",
+      "heading": "Allowance for good conduct.",
+      "text": "The good conduct of any offender qualified for credit for preventive imprisonment pursuant to Article 29 of this Code, or of any convicted prisoner in any penal institution, rehabilitation or detention center or any other local jail shall entitle him to the following deductions from the period of his sentence:\n1. During the first two years of imprisonment, he shall be allowed a deduction of twenty days for each month of good behavior during detention;\n2. During the third to the fifth year, inclusive, of his imprisonment, he shall be allowed a reduction of twenty-three days for each month of good behavior during detention;\n3. During the following years until the tenth year, inclusive, of his imprisonment, he shall be allowed a deduction of twenty-five days for each month of good behavior during detention;\n4. During the eleventh and successive years of his imprisonment, he shall be allowed a deduction of thirty days for each month of good behavior during detention; and\n5. At any time during the period of imprisonment, he shall be allowed another deduction of fifteen days, in addition to numbers one to four hereof, for each month of study, teaching or mentoring service time rendered.\nAn appeal by the accused shall not deprive him of entitlement to the above allowances for good conduct."
+    },
+    {
+      "op": "replace",
+      "article": "98",
+      "heading": "Special time allowance for loyalty.",
+      "text": "A deduction of one fifth of the period of his sentence shall be granted to any prisoner who, having evaded his preventive imprisonment or the service of his sentence under the circumstances mentioned in Article 158 of this Code, gives himself up to the authorities within 48 hours following the issuance of a proclamation announcing the passing away of the calamity or catastrophe referred to in said article. A deduction of two-fifths of the period of his sentence shall be granted in case said prisoner chose to stay in the place of his confinement notwithstanding the existence of a calamity or catastrophe enumerated in Article 158 of this Code.\nThis Article shall apply to any prisoner whether undergoing preventive imprisonment or serving sentence."
+    },
+    {
+      "op": "replace",
+      "article": "99",
+      "heading": "Who grants time allowances.",
+      "text": "Whenever lawfully justified, the Director of the Bureau of Corrections, the Chief of the Bureau of Jail Management and Penology and/or the Warden of a provincial, district, municipal or city jail shall grant allowances for good conduct. Such allowances once granted shall not be revoked."
+    }
+  ]
+}

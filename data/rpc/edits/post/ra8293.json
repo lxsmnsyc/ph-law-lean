@@ -1,0 +1,13 @@
+{
+  "law": "ra8293",
+  "edits": [
+    {
+      "op": "repeal",
+      "article": "188"
+    },
+    {
+      "op": "repeal",
+      "article": "189"
+    }
+  ]
+}

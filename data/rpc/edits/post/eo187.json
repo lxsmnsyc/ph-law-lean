@@ -1,0 +1,97 @@
+{
+  "law": "eo187",
+  "edits": [
+    {
+      "op": "repeal",
+      "article": "142-A"
+    },
+    {
+      "op": "repeal",
+      "article": "142-B"
+    },
+    {
+      "op": "replace",
+      "article": "135",
+      "heading": "Penalty for rebellion or insurrection.",
+      "text": "Any person who promotes, maintains, or heads a rebellion or insurrection, or who, while holding any public office or employment takes part therein, engaging in war against the forces of the Government, destroying property or committing serious violence, exacting contributions or diverting public funds from the lawful purpose for which they have been appropriated, shall suffer the penalty of prision mayor and a fine not to exceed 20,000 pesos.\nAny person merely participating or executing the commands of others in a rebellion shall suffer the penalty of prision mayor in its minimum period.\nWhen the rebellion or insurrection shall be under the command of unknown leaders, any person who in fact directed the others, spoke for them, signed receipts and other documents issued in their name, or performed similar acts, on behalf of the rebels shall be deemed the leader of such rebellion."
+    },
+    {
+      "op": "replace",
+      "article": "136",
+      "heading": "Conspiracy and proposal to commit rebellion or insurrection.",
+      "text": "The conspiracy and proposal to commit rebellion or insurrection shall be punished, respectively, by prision correccional in its maximum period and a fine which shall not exceed 5,000 pesos, and by prision correccional in its medium period and a fine not exceeding 2,000 pesos."
+    },
+    {
+      "op": "replace",
+      "article": "137",
+      "heading": "Disloyalty of public officers or employees.",
+      "text": "The penalty of prision correccional in its minimum period shall be imposed upon public officers or employees who have failed to resist a rebellion by all the means in their power, or shall continue to discharge the duties of their offices under the control of the rebels or shall accept appointment to office under them."
+    },
+    {
+      "op": "replace",
+      "article": "138",
+      "heading": "Inciting to rebellion or insurrection.",
+      "text": "The penalty of prision mayor in its minimum period shall be imposed upon any person who, without taking arms or being in open hostility against the Government, shall incite others to the execution of any of the acts specified in article 134 of this Code, by means of speeches, proclamations, writings, emblems, banners or other representations tending to the same end."
+    },
+    {
+      "op": "replace",
+      "article": "140",
+      "heading": "Penalty for sedition.",
+      "text": "The leader of a sedition shall suffer the penalty of prision mayor in its minimum period and a fine not exceeding 10,000 pesos.\nOther persons participating therein shall suffer the penalty of prision correccional in its maximum period and a fine not exceeding 5,000 pesos."
+    },
+    {
+      "op": "replace",
+      "article": "141",
+      "heading": "Conspiracy to commit sedition.",
+      "text": "Persons conspiring to commit the crime of sedition shall be punished by prision correctional in its medium period and a fine not exceeding 2,000 pesos."
+    },
+    {
+      "op": "replace",
+      "article": "142",
+      "heading": "Inciting to sedition.",
+      "text": "The penalty of prision correctional in its maximum period and a fine not exceeding 2,000 pesos shall be imposed upon any person who, without taking any direct part in the crime of sedition, should incite others to the accomplishment of any of the acts which constitute sedition, by means of speeches, proclamations, writings, emblems, cartoons, banners, or other representations tending to the same end, or upon any person or persons who shall utter seditious words or speeches, write, publish, or circulate scurrilous libels against the Government of the United States or the Government of the Commonwealth of the Philippines, or any of the duly constituted authorities thereof, or which tend to disturb or obstruct any lawful officer in executing the functions of his office, or which tend to instigate others to cabal or meet together for unlawful purposes, or which suggest or incite rebellious conspiracies or riots, or which lead or tend to stir up the people against the lawful authorities or to disturb the peace of the community, the safety and order of the Government, or who shall knowingly conceal such evil practices."
+    },
+    {
+      "op": "replace",
+      "article": "143",
+      "heading": "Acts tending to prevent the meeting of the Assembly and similar bodies.",
+      "text": "The penalty of prision correcional or a fine ranging from 200 to 2,000 pesos, or both, shall be imposed upon any person who by force or fraud prevents the meeting of the National Assembly or of any of its committees or subcommittees, constitutional commissions or committees or divisions thereof, or of any provincial board or city or municipal council or board."
+    },
+    {
+      "op": "replace",
+      "article": "144",
+      "heading": "Disturbance of proceedings.",
+      "text": "The penalty of arresto mayor or a fine ranging from 200 to 1,000 pesos shall be imposed upon any person who disturbs the meetings of the National Assembly or of any of its committees or subcommittees, constitutional commissions or committees or divisions thereof, or of any provincial board or city or municipal council or board, or in the presence of any such bodies should behave in such manner as to interrupt its proceedings or to impair the respect due to it."
+    },
+    {
+      "op": "replace",
+      "article": "146",
+      "heading": "Illegal assemblies.",
+      "text": "The penalty of prision correccional in its maximum period to prision mayor in its medium period shall be imposed upon the organizers or leaders of any meeting attended by armed persons for the purpose of committing any of the crimes punishable under this Code, or of any meeting in which the audience is incited to the commission of the crime of treason, rebellion or insurrection, sedition or assault upon a person in authority or his agents. Persons merely present at such meeting shall suffer the penalty of arresto mayor, unless they are armed, in which case the penalty shall be prision correccional.\nIf any person present at the meeting carries an unlicensed firearm, it shall be presumed that the purpose of said meeting, insofar as he is concerned, is to commit acts punishable under this Code, and he shall be considered a leader or organizer of the meeting within the purview of the preceding paragraph.\nAs used in this article, the word \"meeting\" shall be understood to include a gathering or group, whether in a fixed place or moving."
+    },
+    {
+      "op": "replace",
+      "article": "147",
+      "heading": "Illegal associations.",
+      "text": "The penalty of prision correccional in its minimum and medium periods and a fine not exceeding 1,000 pesos shall be imposed upon the founders, directors, and presidents of associations totally or partially organized for the purpose of committing any of the crimes punishable under this Code or for some purpose contrary to public morals. Mere members of said associations shall suffer the penalty of arresto mayor."
+    },
+    {
+      "op": "replace",
+      "article": "177",
+      "heading": "Usurpation of authority or official functions.",
+      "text": "Any person who shall knowingly and falsely represent himself to be an officer, agent or representative of any department or agency of the Philippine Government or of any foreign government, or who, under pretense of official position, shall perform any act pertaining to any person in authority or public officer of the Philippine Government or of any foreign government, or any agency thereof, without being lawfully entitled to do so, shall suffer the penalty of prision correctional in its minimum and medium periods."
+    },
+    {
+      "op": "replace",
+      "article": "178",
+      "heading": "Using fictitious name and concealing true name.",
+      "text": "The penalty of arresto mayor and a fine not to exceed 500 pesos shall be imposed upon any person who shall publicly use a fictitious name for the purpose of concealing a crime, evading the execution of a judgment or causing damage.\nAny person who conceals his true name and other personal circumstances shall be punished by arresto menor or a fine not to exceed 200 pesos."
+    },
+    {
+      "op": "replace",
+      "article": "179",
+      "heading": "Illegal use of uniforms or insignia.",
+      "text": "The penalty of arresto mayor shall be imposed upon any person who shall publicly and improperly make use of insignia, uniforms or dress pertaining to an office not held by such person or to a class of persons of Which he is not a member."
+    }
+  ]
+}

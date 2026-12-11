@@ -1,0 +1,42 @@
+{
+  "law": "ra6968",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "134",
+      "heading": "Rebellion or insurrection – How committed.",
+      "text": "The crime of rebellion or insurrection is committed by rising and taking arms against the Government for the purpose of removing from the allegiance to said Government or its laws, the territory of the Republic of the Philippines or any part thereof, of any body of land, naval or other armed forces, or depriving the Chief Executive or the Legislature, wholly or partially, of any of their powers or prerogatives."
+    },
+    {
+      "op": "insert",
+      "article": "134-A",
+      "after": "134",
+      "heading": "Coup D′ÉTAT. – How committed.",
+      "text": "The crime of coup D′ÉTAT is a swift attack accompanied by violence, intimidation, threat, strategy or stealth, directed against duly constituted authorities of the Republic of the Philippines, or any military camp or installation, communications networks, public utilities or other facilities needed for the exercise and continued possession of power, singly or simultaneously carried out anywhere in the Philippines by any person or persons, belonging to the military or police or holding any public office or employment, with or without civilian support or participation, for the purpose of seizing or diminishing state power."
+    },
+    {
+      "op": "replace",
+      "article": "135",
+      "heading": "Penalty for rebellion, insurrection or coup D′ÉTAT.",
+      "text": "Any person who promotes, maintains or heads a rebellion or insurrection shall suffer the penalty of reclusion perpetua.\nAny person merely participating or executing the commands of others in a rebellion or insurrection shall suffer the penalty of reclusion temporal.\nAny person who leads or in any manner directs or commands others to undertake a coup D′ÉTAT shall suffer the penalty of reclusion perpetua.\nAny person in the government service who participates, or executes directions or commands of others in undertaking a coup D′ÉTAT shall suffer the penalty of reclusion temporal in its maximum period.\nAny person not in the government service who participates, or in any manner supports, finances, abets or aids in undertaking a coup D′ÉTAT shall suffer the penalty of prision mayor in its maximum period.\nWhen the rebellion, insurrection, or coup D′ÉTAT shall be under the command of unknown leaders, any person who in fact directed the others, spoke for them, signed receipts and other documents issued in their name, or performed similar acts, on behalf of the rebels shall be deemed a leader of such rebellion, insurrection, or coup D′ÉTAT."
+    },
+    {
+      "op": "replace",
+      "article": "136",
+      "heading": "Conspiracy and proposal to commit coup D′ÉTAT, rebellion or insurrection.",
+      "text": "The conspiracy and proposal to commit coup D′ÉTAT shall be punished by prision mayor in its minimum period and a fine which shall not exceed eight thousand pesos (P8,000.00).\nThe conspiracy and proposal to commit rebellion or insurrection shall be punished, respectively, by prision correccional in its maximum period and a fine which shall not exceed five thousand pesos (P5,000.00), and by prision correccional in its medium period and a fine not exceeding two thousand pesos (P2,000.00)."
+    }
+  ],
+  "corrections": [
+    {
+      "article": "134",
+      "from": "\"he crime of rebellion",
+      "to": "The crime of rebellion"
+    },
+    {
+      "article": "134",
+      "from": "prerogatives.\"",
+      "to": "prerogatives."
+    }
+  ]
+}

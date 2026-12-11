@@ -1,0 +1,71 @@
+{
+  "law": "ra8353",
+  "edits": [
+    {
+      "op": "insert",
+      "article": "266-A",
+      "after": "266",
+      "heading": "Rape: When And How Committed.",
+      "text": "Rape is committed:\n1) By a man who shall have carnal knowledge of a woman under any of the following circumstances:\na) Through force, threat, or intimidation;\nb) When the offended party is deprived of reason or otherwise unconscious;\nc) By means of fraudulent machination or grave abuse of authority; and\nd) When the offended party is under twelve (12) years of age or is demented, even though none of the circumstances mentioned above be present.\n2) By any person who, under any of the circumstances mentioned in paragraph 1 hereof, shall commit an act of sexual assault by inserting his penis into another person's mouth or anal orifice, or any instrument or object, into the genital or anal orifice of another person."
+    },
+    {
+      "op": "insert",
+      "article": "266-B",
+      "after": "266-A",
+      "heading": "Penalties.",
+      "text": "Rape under paragraph 1 of the next preceding article shall be punished by reclusion perpetua.\nWhenever the rape is committed with the use of a deadly weapon or by two or more persons, the penalty shall be reclusion perpetua to death.\nWhen by reason or on the occasion of the rape, the victim has become insane, the penalty shall become reclusion perpetua to death.\nWhen the rape is attempted and a homicide is committed by reason or on the occasion thereof, the penalty shall be reclusion perpetua to death.\nWhen by reason or on the occasion of the rape, homicide is committed, the penalty shall be death.\nThe death penalty shall also be imposed if the crime of rape is committed with any of the following aggravating/qualifying circumstances:\n1) When the victim is under eighteen (18) years of age and the offender is a parent, ascendant, step-parent, guardian, relative by consanguinity or affinity within the third civil degree, or the common-law spouse of the parent of the victim;\n2) When the victim is under the custody of the police or military authorities or any law enforcement or penal institution;\n3) When the rape is committed in full view of the spouse, parent, any of the children or other relatives within the third civil degree of consanguinity;\n4) When the victim is a religious engaged in legitimate religious vocation or calling and is personally known to be such by the offender before or at the time of the commission of the crime;\n5) When the victim is a child below seven (7) years old;\n6) When the offender knows that he is afflicted with the Human Immuno-Deficiency Virus (HIV)/Acquired Immune Deficiency Syndrome (AIDS) or any other sexually transmissible disease and the virus or disease is transmitted to the victim;\n7) When committed by any member of the Armed Forces of the Philippines or para-military units thereof or the Philippine National Police or any law enforcement agency or penal institution, when the offender took advantage of his position to facilitate the commission of the crime;\n8) When by reason or on the occasion of the rape, the victim has suffered permanent physical mutilation or disability;\n9) When the offender knew of the pregnancy of the offended party at the time of the commission of the crime; and\n10) When the offender knew of the mental disability, emotional disorder and/or physical handicap of the offended party at the time of the commission of the crime.\nRape under paragraph 2 of the next preceding article shall be punished by prision mayor.\nWhenever the rape is committed with the use of a deadly weapon or by two or more persons, the penalty shall be prision mayor to reclusion temporal.\nWhen by reason or on the occasion of the rape, the victim has become insane, the penalty shall be reclusion temporal.\nWhen the rape is attempted and a homicide is committed by reason or on the occasion thereof, the penalty shall be reclusion temporal to reclusion perpetua.\nWhen by reason or on the occasion of the rape, homicide is committed, the penalty shall be reclusion perpetua.\nReclusion temporal shall also be imposed if the rape is committed with any of the ten aggravating/ qualifying circumstances mentioned in this article."
+    },
+    {
+      "op": "insert",
+      "article": "266-C",
+      "after": "266-B",
+      "heading": "Effect of Pardon.",
+      "text": "The subsequent valid marriage between the offender and the offended party shall extinguish the criminal action or the penalty imposed.\nIn case it is the legal husband who is the offender, the subsequent forgiveness by the wife as the offended party shall extinguish the criminal action or the penalty: Provided, That the crime shall not be extinguished or the penalty shall not be abated if the marriage is void ab initio."
+    },
+    {
+      "op": "insert",
+      "article": "266-D",
+      "after": "266-C",
+      "heading": "Presumptions.",
+      "text": "Any physical overt act manifesting resistance against the act of rape in any degree from the offended party, or where the offended party is so situated as to render her/him incapable of giving valid consent, may be accepted as evidence in the prosecution of the acts punished under Article 266-A."
+    },
+    {
+      "op": "repeal",
+      "article": "335"
+    }
+  ],
+  "corrections": [
+    {
+      "article": "266-B",
+      "from": "Penalty.",
+      "to": "Penalties.",
+      "field": "heading",
+      "source": "elib-ra8353"
+    },
+    {
+      "article": "266-B",
+      "from": "l) When the victim is under eighteen",
+      "to": "1) When the victim is under eighteen"
+    },
+    {
+      "article": "266-B",
+      "from": "occasion ofthe rape, homicide is committed, the penalty shall be death",
+      "to": "occasion of the rape, homicide is committed, the penalty shall be death"
+    },
+    {
+      "article": "266-B",
+      "from": "occasion ofthe rape, homicide is committed, the penalty shall be reclusion perpetua",
+      "to": "occasion of the rape, homicide is committed, the penalty shall be reclusion perpetua"
+    },
+    {
+      "article": "266-B",
+      "from": "Reclusion temporal shall be imposed if the rape",
+      "to": "Reclusion temporal shall also be imposed if the rape"
+    },
+    {
+      "article": "266-C",
+      "from": "valid marriage between the offended party",
+      "to": "valid marriage between the offender and the offended party"
+    }
+  ]
+}
