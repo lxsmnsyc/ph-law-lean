@@ -1,7 +1,7 @@
 ---
 id: penalty-model
 title: Penalty scale, periods, degrees and the three-fold rule
-status: todo
+status: active
 priority: must
 type: feature
 milestone: v1

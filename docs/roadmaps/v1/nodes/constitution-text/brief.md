@@ -1,7 +1,7 @@
 ---
 id: constitution-text
 title: 1987 Constitution as a Lean text
-status: todo
+status: active
 priority: must
 type: feature
 milestone: v1
