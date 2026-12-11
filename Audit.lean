@@ -156,6 +156,8 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Findings.ReadingBook2b.art9_no_less_serious_felony
 #print axioms PhLaw.Findings.ReadingBook2b.a266a_this_act
 #print axioms PhLaw.Findings.ReadingBook2b.art266A_no_this_code
+#print axioms PhLaw.Findings.ReadingBook2b.a266a_this_act_2022
+#print axioms PhLaw.Findings.ReadingBook2b.art266A_no_this_act_before_2022
 #print axioms PhLaw.Findings.ReadingBook2b.a336_preceding
 #print axioms PhLaw.Findings.ReadingBook2b.art335_empty
 #print axioms PhLaw.Findings.ReadingBook2b.a271_two_preceding
@@ -165,8 +167,13 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Findings.ReadingBook2b.a321_2d
 #print axioms PhLaw.Findings.ReadingBook2b.a321_4b
 #print axioms PhLaw.Findings.ReadingBook2b.a321_8
+#print axioms PhLaw.Findings.ReadingBook2b.a321_pen3
+#print axioms PhLaw.Findings.ReadingBook2b.a321_pen4
+#print axioms PhLaw.Findings.ReadingBook2b.a321_pen8
+#print axioms PhLaw.Findings.ReadingBook2b.a344_rape
 #print axioms PhLaw.Findings.ReadingBook2b.a344_pardon
 #print axioms PhLaw.Findings.ReadingBook2b.a266c_forgiveness
+#print axioms PhLaw.Findings.ReadingBook2b.a266c_marriage
 #print axioms PhLaw.rpc.replay_ok
 #print axioms PhLaw.rpc.history_ok
 #print axioms PhLaw.rpc.listed_ok

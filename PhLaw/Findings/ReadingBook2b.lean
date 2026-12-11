@@ -89,6 +89,9 @@ theorem art9_no_less_serious_felony :
 /-! ### reference-art266a-this-act -/
 
 cite a266a_this_act : rpc.art266A at 2026-01-01 says "As used in this Act, non-abusive shall mean"
+cite a266a_this_act_2022 : rpc.art266A at 2022-03-23 says "As used in this Act, non-abusive shall mean"
+theorem art266A_no_this_act_before_2022 :
+    ¬ (rpc.art266A ⊨[2022-03-22] "this Act") := by decide +kernel
 theorem art266A_no_this_code :
     ¬ (rpc.art266A ⊨[2026-01-01] "this Code") := by decide +kernel
 
@@ -109,11 +112,16 @@ theorem art269_no_minor :
 cite a321_3a : rpc.art321 at 2026-01-01 says "(a), (c) and (d) in the next preceding subdivision does not exceed 6,000 pesos"
 cite a321_2d : rpc.art321 at 2026-01-01 says "(d) If grain fields, pasture lands, forests, or planting are set on fire, and the damage caused exceeds 6,000 pesos"
 cite a321_4b : rpc.art321 at 2026-01-01 says "paragraphs (c) and (d) of subdivision 2 of this article does not exceed 200 pesos"
+cite a321_pen3 : rpc.art321 at 2026-01-01 says "3. By prision mayor:"
+cite a321_pen4 : rpc.art321 at 2026-01-01 says "4. By prision correccional in its maximum period to prision mayor in its medium period:"
+cite a321_pen8 : rpc.art321 at 2026-01-01 says "8. The penalty of arresto mayor and a fine ranging from fifty to one hundred per centum of the damage caused"
 cite a321_8 : rpc.art321 at 2026-01-01 says "the property burned consist of grain fields, pasture lands, forests, or plantations when the value of such property does not exceed 200 pesos"
 
 /-! ### contradiction-art344-pardon-vs-art266c -/
 
+cite a344_rape : rpc.art344 at 2026-01-01 says "seduction, abduction, rape or acts of lasciviousness, shall not be prosecuted except upon a complaint filed by the offended party or her parents, grandparents, or guardian"
 cite a344_pardon : rpc.art344 at 2026-01-01 says "nor, in any case, if the offender has been expressly pardoned by the above named persons"
+cite a266c_marriage : rpc.art266C at 2026-01-01 says "The subsequent valid marriage between the offender and the offended party shall extinguish the criminal action or the penalty imposed"
 cite a266c_forgiveness : rpc.art266C at 2026-01-01 says "In case it is the legal husband who is the offender, the subsequent forgiveness by the wife as the offended party shall extinguish the criminal action or the penalty"
 
 end PhLaw.Findings.ReadingBook2b

@@ -41,6 +41,14 @@
 
 - Generate the Lean `cite`s and the JSON quotes from one list | the two cannot drift | `data/findings/` | yes (the Lean build fails on a changed quote)
 
+## Review fixes
+
+- Origins checked against `data/rpc/versions/*.json` and `amendments.json`: "prision correctional" in Arts. 251 and 258 since 1932-01-01, in Arts. 321 and 326 since RA 5467 (1969-05-12); Art. 326-B is RA 5467 text; Art. 320 PD 1744 (1980-11-11); Art. 360 RA 4363 (1965-06-19); Art. 337 RA 11648 (2022-03-23); Art. 278 RA 10951 (2017-09-16).
+- Art. 266-A "this Act" first appears on 2022-03-23 (RA 11648): new dated cite and theorem `art266A_no_this_act_before_2022` (2022-03-22 text lacks it). The "leftover" claim is dropped.
+- Art. 321 finding now cites the penalty lines of items 3, 4 and 8 (`a321_pen3`, `a321_pen4`, `a321_pen8`).
+- Art. 344 finding cites "rape" in Art. 344 and the marriage line of Art. 266-C, and names 266-C (RA 8353, 1997) as the later law. Art. 300, 271 and 365 statements reworded to claim only what the quotes and theorems show.
+- `Audit.lean` regenerated.
+
 ## Verification
 
 - `lake build PhLaw.Findings.ReadingBook2b`: see commit check below.

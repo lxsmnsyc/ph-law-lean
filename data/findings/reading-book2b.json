@@ -7,7 +7,7 @@
       ],
       "category": "typo",
       "proof": "lean",
-      "statement": "Arts. 251, 258, 321 and 326 write \"prision correctional\" where the penalty is prision correccional, and Arts. 258 and 321 use both spellings in one article.",
+      "statement": "Arts. 251, 258, 321 and 326 write \"prision correctional\" where the penalty is prision correccional, and Arts. 258 and 321 use both spellings in one article. Arts. 251 and 258 have the spelling in the 1932 original text. Arts. 321 and 326 got it on 1969-05-12 from RA 5467.",
       "articles": [
         "rpc.art251",
         "rpc.art258",
@@ -76,7 +76,7 @@
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "Art. 300 has the stray words \"to a band,\" in its first sentence, which also says \"by a band\" twice.",
+      "statement": "Art. 300 has the stray words \"to a band,\" in its first sentence, which repeat \"a band\" from \"by a band\".",
       "articles": [
         "rpc.art300"
       ],
@@ -145,7 +145,7 @@
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "Art. 320 says \"the commission or another violation of law\" where \"of\" is meant.",
+      "statement": "Art. 320 says \"the commission or another violation of law\" where \"of\" is meant. The typo is in the text from PD 1744 (1980-11-11).",
       "articles": [
         "rpc.art320"
       ],
@@ -168,7 +168,7 @@
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "Art. 326-B writes \"the defendants business\" with no apostrophe.",
+      "statement": "Art. 326-B writes \"the defendants business\" with no apostrophe. The text came with RA 5467 (1969-05-12), which added Art. 326-B.",
       "articles": [
         "rpc.art326B"
       ],
@@ -214,7 +214,7 @@
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "Art. 337 says \"the offender have carnal knowledge\", with a plural verb for a singular subject.",
+      "statement": "Art. 337 says \"the offender have carnal knowledge\", with a plural verb for a singular subject. The typo is in the text from RA 11648 (2022-03-23).",
       "articles": [
         "rpc.art337"
       ],
@@ -237,7 +237,7 @@
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "Art. 360 says \"as provided for in the chapter\" where \"this chapter\" is meant, as the paragraph before it says.",
+      "statement": "Art. 360 says \"as provided for in the chapter\" where \"this chapter\" is meant, as the paragraph before it says. The typo is in the text from RA 4363 (1965-06-19).",
       "articles": [
         "rpc.art360"
       ],
@@ -266,7 +266,7 @@
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "Art. 278(4) writes \"Years\" with a capital letter, unlike \"years\" in items 1, 2 and 5.",
+      "statement": "Art. 278(4) writes \"Years\" with a capital letter, unlike \"years\" in items 1, 2 and 5. The capital letter is in the text from RA 10951 (2017-09-16).",
       "articles": [
         "rpc.art278"
       ],
@@ -295,7 +295,7 @@
       ],
       "category": "typo",
       "proof": "lean",
-      "statement": "Art. 365 names a \"less serious felony\" in its second paragraph, but Art. 9 defines \"less grave felonies\" and Art. 365's first paragraph uses \"less grave felony\".",
+      "statement": "Art. 365's second paragraph says \"less serious felony\", its first paragraph says \"less grave felony\", and Art. 9 says \"Less grave felonies\" and does not contain the phrase \"less serious felony\".",
       "articles": [
         "rpc.art365",
         "rpc.art9"
@@ -332,19 +332,26 @@
       ],
       "category": "reference",
       "proof": "lean",
-      "statement": "Art. 266-A defines \"non-abusive\" and \"non-exploitative\" \"as used in this Act\", but the text sits in the Code, and the article never says \"this Code\". Reading: \"This Act\" is read as a leftover from the amending law, RA 11648; the Code itself has no defined term \"this Act\".",
+      "statement": "Art. 266-A defines \"non-abusive\" and \"non-exploitative\" \"as used in this Act\", but the text sits in the Code, and the article never says \"this Code\". The phrase \"As used in this Act\" first appears in the 2022-03-23 text (RA 11648); the text in force on 2022-03-22 does not have \"this Act\". Reading: \"This Act\" is read as a reference to the amending law, not to the Code, which has no defined term \"this Act\".",
       "articles": [
         "rpc.art266A"
       ],
       "names": [
         "PhLaw.Findings.ReadingBook2b.a266a_this_act",
-        "PhLaw.Findings.ReadingBook2b.art266A_no_this_code"
+        "PhLaw.Findings.ReadingBook2b.art266A_no_this_code",
+        "PhLaw.Findings.ReadingBook2b.a266a_this_act_2022",
+        "PhLaw.Findings.ReadingBook2b.art266A_no_this_act_before_2022"
       ],
       "file": "PhLaw/Findings/ReadingBook2b.lean",
       "quotes": [
         {
           "article": "rpc.art266A",
           "at": "2026-01-01",
+          "text": "As used in this Act, non-abusive shall mean"
+        },
+        {
+          "article": "rpc.art266A",
+          "at": "2022-03-23",
           "text": "As used in this Act, non-abusive shall mean"
         }
       ]
@@ -381,7 +388,7 @@
       ],
       "category": "reference",
       "proof": "lean",
-      "statement": "Art. 271's second paragraph covers crimes in \"the two preceding articles\", which are Art. 270 and Art. 269, and Art. 269 (unlawful arrest) never mentions a minor. Reading: \"The two preceding articles\" is read as Arts. 269 and 270, the two numbered before 271. The finding claims only that Art. 269 has no word \"minor\"; it does not claim a parent cannot arrest a child.",
+      "statement": "Art. 271's second paragraph covers crimes in \"the two preceding articles\", which are Art. 270 and Art. 269, and gives a lower penalty for the father or mother \"of the minor\". The word \"minor\" is not in Art. 269, which punishes an arrest to deliver a person to the authorities. Reading: \"The two preceding articles\" is read as Arts. 269 and 270, the two numbered before 271. The finding claims only that Art. 269 has no word \"minor\"; it does not claim a parent cannot arrest a child, or that Art. 270 has the same gap.",
       "articles": [
         "rpc.art269",
         "rpc.art271"
@@ -420,7 +427,10 @@
         "PhLaw.Findings.ReadingBook2b.a321_3a",
         "PhLaw.Findings.ReadingBook2b.a321_2d",
         "PhLaw.Findings.ReadingBook2b.a321_4b",
-        "PhLaw.Findings.ReadingBook2b.a321_8"
+        "PhLaw.Findings.ReadingBook2b.a321_8",
+        "PhLaw.Findings.ReadingBook2b.a321_pen3",
+        "PhLaw.Findings.ReadingBook2b.a321_pen4",
+        "PhLaw.Findings.ReadingBook2b.a321_pen8"
       ],
       "file": "PhLaw/Findings/ReadingBook2b.lean",
       "quotes": [
@@ -443,6 +453,21 @@
           "article": "rpc.art321",
           "at": "2026-01-01",
           "text": "the property burned consist of grain fields, pasture lands, forests, or plantations when the value of such property does not exceed 200 pesos"
+        },
+        {
+          "article": "rpc.art321",
+          "at": "2026-01-01",
+          "text": "3. By prision mayor:"
+        },
+        {
+          "article": "rpc.art321",
+          "at": "2026-01-01",
+          "text": "4. By prision correccional in its maximum period to prision mayor in its medium period:"
+        },
+        {
+          "article": "rpc.art321",
+          "at": "2026-01-01",
+          "text": "8. The penalty of arresto mayor and a fine ranging from fifty to one hundred per centum of the damage caused"
         }
       ]
     },
@@ -453,17 +478,24 @@
       ],
       "category": "contradiction",
       "proof": "read",
-      "statement": "Art. 344 bars a prosecution for rape when the offender was expressly pardoned by the offended party, parents, grandparents or guardian, but Art. 266-C, titled \"Effect of Pardon\", gives only the husband and wife case and a valid marriage as ways to end a rape action. Reading: Art. 266-C is read as the complete list of pardons that end a rape action. The text of 266-C does not say it is exclusive; if it is not, the two articles agree.",
+      "statement": "Art. 344 bars a prosecution for seduction, abduction, rape or acts of lasciviousness when the offender was expressly pardoned by the offended party, parents, grandparents or guardian. Art. 266-C, titled \"Effect of Pardon\" and added later by RA 8353 (1997), gives only a valid marriage and, for a husband offender, the wife's forgiveness as ways to end the action. Reading: Art. 266-C is read as the rule for rape, the crime of Art. 266-A, and as the complete list of pardons that end a rape action. The text of 266-C does not say \"rape\" or that it is exclusive; if it is not, the two articles agree.",
       "articles": [
         "rpc.art266C",
         "rpc.art344"
       ],
       "names": [
+        "PhLaw.Findings.ReadingBook2b.a344_rape",
         "PhLaw.Findings.ReadingBook2b.a344_pardon",
-        "PhLaw.Findings.ReadingBook2b.a266c_forgiveness"
+        "PhLaw.Findings.ReadingBook2b.a266c_forgiveness",
+        "PhLaw.Findings.ReadingBook2b.a266c_marriage"
       ],
       "file": "PhLaw/Findings/ReadingBook2b.lean",
       "quotes": [
+        {
+          "article": "rpc.art344",
+          "at": "2026-01-01",
+          "text": "seduction, abduction, rape or acts of lasciviousness, shall not be prosecuted except upon a complaint filed by the offended party or her parents, grandparents, or guardian"
+        },
         {
           "article": "rpc.art344",
           "at": "2026-01-01",
@@ -473,6 +505,11 @@
           "article": "rpc.art266C",
           "at": "2026-01-01",
           "text": "In case it is the legal husband who is the offender, the subsequent forgiveness by the wife as the offended party shall extinguish the criminal action or the penalty"
+        },
+        {
+          "article": "rpc.art266C",
+          "at": "2026-01-01",
+          "text": "The subsequent valid marriage between the offender and the offended party shall extinguish the criminal action or the penalty imposed"
         }
       ]
     }
