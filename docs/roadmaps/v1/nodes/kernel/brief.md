@@ -1,7 +1,7 @@
 ---
 id: kernel
 title: "Dated text, cite, #quote and #history"
-status: active
+status: done
 priority: must
 type: feature
 milestone: v1

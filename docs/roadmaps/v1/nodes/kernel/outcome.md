@@ -105,3 +105,7 @@ theorem t : rpc.art12 ⊨[2026-01-01] "fifteen" := by decide +kernel
 
 - Estimated M, actual M.
 - Risk estimated medium, measured low.
+
+## Landed
+
+- Commit `a8a9fa5` (rebased) on `main`, 2026-12-11.

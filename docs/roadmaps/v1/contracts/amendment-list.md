@@ -1,6 +1,6 @@
 ---
 name: amendment-list
-version: 2
+version: 3
 status: draft
 audience: internal
 defined_by: amendments-survey
@@ -35,11 +35,12 @@ The complete list of laws that changed the text of Act No. 3815. Read by `edits-
 - A law that only changes how the code applies, without changing its text, is not listed here.
 - Express repeal: a repealing clause that names an article as its own item (for example "Article 197 of Act No. 3815") is a `repeal`, even when a catch-all about inconsistent laws follows.
 - Implied repeal: a clause that repeals named articles only "insofar as inconsistent" (for example PD 1602 Sec. 3 on Arts. 195 to 199) is not listed. It becomes a finding instead.
-- Restore: when a law expressly repeals an earlier amending law, each article that law amended gets a `restore` entry. The restored text is the version before the repealed law.
+- Restore: only when a law expressly restores or revives an article's earlier text (for example EO 187, EO 191). Repealing an amending law or a repealing law does not by itself bring back the earlier text (Administrative Code of 1987, Book I, Sec. 14). The user decided this on 2026-12-11. Such a repeal with no express revival is not listed. It becomes a finding when the text still in force comes from a repealed law.
 - Headings of Books, Titles and Chapters are not modeled. A law that changes only those (Act No. 4116) is not listed.
 - `effective` comes from the law's own effectivity clause and its publication date. For a law effective after publication, find the publication date (Official Gazette, Supreme Court decisions, the law's own record) for every law approved after 1986-01-01 and every article amended twice within one year. When it cannot be found, use `approved` and say so in `evidence`.
 
 ## Changes
 
 - v1: initial.
+- v3: restore only on express revival (user decision 2026-12-11).
 - v2: changes as objects, rules for express and implied repeal, restore, headings, and publication dates. From the survey review.
