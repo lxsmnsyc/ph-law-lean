@@ -1,7 +1,7 @@
 ---
 id: amendments-survey
 title: List every law that changed the text
-status: active
+status: done
 priority: must
 type: spike
 spike: true

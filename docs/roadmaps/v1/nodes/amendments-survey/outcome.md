@@ -262,3 +262,7 @@ Not in the list. Each changes how the code applies, not its text.
 
 - Estimated M, actual M.
 - Risk estimated medium, measured medium. The list matches three source types and a 3,734-page full-text sweep. The open questions are legal readings, and a few effective dates rest on secondary sources.
+
+## Landed
+
+- Commit `40bbb18` on `main`, 2026-12-11. User approved the list at the gate the same day.
