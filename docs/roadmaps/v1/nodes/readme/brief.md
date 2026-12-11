@@ -1,7 +1,7 @@
 ---
 id: readme
 title: README with the findings
-status: active
+status: done
 priority: must
 type: docs
 gate: true
