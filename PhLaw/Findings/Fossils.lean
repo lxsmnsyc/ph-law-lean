@@ -171,7 +171,7 @@ theorem art342_343_never_amended : rpc.art342.history.length = 1 ∧ rpc.art343.
 
 /-! ## 4. Offices and places that no longer exist -/
 
--- "Philippine Islands": the name of the country before 1946. The Constitution says "Philippine archipelago" and "the Philippines".
+-- "Philippine Islands": the old name of the country (a reading from outside the repo). The Constitution says "Philippine archipelago" and "the Philippines".
 cite const_archipelago : const.art1.sec1 says "The national territory comprises the Philippine archipelago"
 cite const_republic : const.art10.sec1 says "The territorial and political subdivisions of the Republic of the Philippines"
 cite art2_islands_1932 : rpc.art2 at 1932-01-01 says "coin or currency note of the Philippine Islands"
@@ -188,7 +188,7 @@ theorem islands_articles_never_amended :
     [rpc.art2, rpc.art116, rpc.art118, rpc.art127, rpc.art161, rpc.art196, rpc.art203].all
       (fun a => decide (a.history.length = 1)) = true := by decide +kernel
 
--- "Insular": the Insular Government, the name of the national government before 1935.
+-- "Insular": the Insular Government, an old name of the national government (a reading from outside the repo).
 cite art222_insular_1932 : rpc.art222 at 1932-01-01 says "have charge of any Insular, provincial or municipal funds"
 cite art222_insular : rpc.art222 at 2026-01-01 says "have charge of any Insular, provincial or municipal funds"
 cite const_national_government : const.art10.sec1 says "provinces, cities, municipalities, and barangays"

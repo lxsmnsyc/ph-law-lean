@@ -87,6 +87,10 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Findings.Fossils.art294_death
 #print axioms PhLaw.Findings.Fossils.art320_death
 #print axioms PhLaw.Findings.Fossils.art326A_death
+#print axioms PhLaw.Findings.Fossils.art9_capital
+#print axioms PhLaw.Findings.Fossils.art82_execution
+#print axioms PhLaw.Findings.Fossils.art84_execution
+#print axioms PhLaw.Findings.Fossils.art153_executed
 #print axioms PhLaw.Findings.Fossils.death_in_force_count
 #print axioms PhLaw.Findings.Fossils.death_in_force_distinct
 #print axioms PhLaw.Findings.Fossils.ra9346_edits_no_article
@@ -110,9 +114,15 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Findings.Fossils.age_articles_never_amended
 #print axioms PhLaw.Findings.Fossils.outside_laws_edit_no_article
 #print axioms PhLaw.Findings.Fossils.ra9344_above_fifteen
+#print axioms PhLaw.Findings.Fossils.ra9344_discernment
+#print axioms PhLaw.Findings.Fossils.ra9344_civil_kept
+#print axioms PhLaw.Findings.Fossils.art13_mitigating
 #print axioms PhLaw.Findings.Fossils.art13_minor
+#print axioms PhLaw.Findings.Fossils.art13_art80
 #print axioms PhLaw.Findings.Fossils.art68_fifteen
 #print axioms PhLaw.Findings.Fossils.art68_fifteen_eighteen
+#print axioms PhLaw.Findings.Fossils.art68_art80
+#print axioms PhLaw.Findings.Fossils.art80_repealed
 #print axioms PhLaw.Findings.Fossils.art101_nine_fifteen
 #print axioms PhLaw.Findings.Fossils.art342_twelve
 #print axioms PhLaw.Findings.Fossils.art343_twelve
@@ -142,6 +152,8 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.Findings.Fossils.art116_allegiance
 #print axioms PhLaw.Findings.Fossils.art307_army_1932
 #print axioms PhLaw.Findings.Fossils.art307_army
+#print axioms PhLaw.Findings.Fossils.art139_us_1932
+#print axioms PhLaw.Findings.Fossils.art139_us
 #print axioms PhLaw.Findings.Fossils.const_sovereign
 #print axioms PhLaw.Findings.Fossils.art360_cfi_1932
 #print axioms PhLaw.Findings.Fossils.art360_cfi
