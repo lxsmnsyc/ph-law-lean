@@ -108,3 +108,7 @@ Found by checking the open RA 10951 items against the Official Gazette scan. The
 
 - Estimated M, actual M.
 - Risk estimated medium, measured medium. No current consolidated edition exists online, so the comparison covers pre-2002 text, and the RA 10951 text was checked only at the open spots.
+
+## Landed
+
+- On `main`, 2026-12-11. Gate passed: the user ruled on Arts. 2, 295, 27, 62, 135, 210, 321 and PD 970. Art. 135 kept: Lawphil, the Supreme Court E-Library and ChanRobles copies of RA 6968 agree; only consolidated editions swap the penalties.
