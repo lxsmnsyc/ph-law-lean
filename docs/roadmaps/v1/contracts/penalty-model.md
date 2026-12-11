@@ -1,6 +1,6 @@
 ---
 name: penalty-model
-version: 1
+version: 2
 status: draft
 audience: internal
 defined_by: penalty-model
@@ -23,6 +23,9 @@ inductive Penalty
   | div (p : Divisible) | indiv (p : Indivisible)
   | fine (pesos : Nat)
   | divPeriods (p : Divisible) (lo hi : Period)  -- e.g. prision mayor in its medium and maximum periods
+  | spanning (heavy light : Divisible × Period)  -- Art. 61 blocks across two penalties
+  | indivPair (lesser greater : Indivisible)     -- e.g. reclusion perpetua to death
+  | censure | perpetualAbsoluteDisqualification | temporaryAbsoluteDisqualification | suspension
 structure Days where n : Nat                   -- durations counted in days, 1 month = 30, 1 year = 360
 def range : Divisible → Days × Days            -- Art. 27
 def period : Divisible → Period → Days × Days  -- Art. 76 table
@@ -45,3 +48,4 @@ end PhLaw.Penalty
 ## Changes
 
 - v1: initial.
+- v2: constructors for Art. 61 blocks, indivisible pairs, censure, disqualifications and suspension. `scale1` and `scale2` end with `fine 0`. A `match` on `Penalty` needs a wildcard case. From the `penalty-model` change request.
