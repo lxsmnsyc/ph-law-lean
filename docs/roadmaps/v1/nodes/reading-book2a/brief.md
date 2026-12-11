@@ -1,7 +1,7 @@
 ---
 id: reading-book2a
 title: Reading findings, Book Two, Arts. 114 to 245
-status: todo
+status: active
 priority: must
 type: feature
 milestone: v1
