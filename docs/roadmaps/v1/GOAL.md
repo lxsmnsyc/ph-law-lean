@@ -1,5 +1,5 @@
 ---
-milestones: [v1, constitution, site]
+milestones: [v1, constitution, site, tax, labor, civil, mercantile, special-penal, local-gov, remedial]
 run: parallel
 review: auto
 merge:
@@ -40,7 +40,7 @@ Adding an instrument adds a folder, a generator run and a Lean namespace. It cha
 - must: needed for milestone `v1`: text and full history in Lean, `cite`, the penalty model, the three outside laws, the fossil findings, the reading findings, the audit, the README.
 - should: history findings (articles changed most, repeal and restore cycles), mutation tests.
 - could: a `bill` language for proposed amendments.
-- later: the Constitution's own findings (milestone `constitution`: martial law, Art. XVII vote counts, spent transitory provisions, reading), the static site (milestone `site`), special penal laws beyond the three, other areas such as tax.
+- later: the Constitution's own findings (milestone `constitution`: martial law, Art. XVII vote counts, spent transitory provisions, reading), the static site (milestone `site`), and other areas of law, one milestone each: `tax` (NIRC), `labor`, `civil` (Civil Code, Family Code), `mercantile`, `special-penal`, `local-gov`, `remedial` (Rules of Court). All of them wait on `instrument-pipeline`.
 
 ## Constraints
 
@@ -49,7 +49,7 @@ Adding an instrument adds a folder, a generator run and a Lean namespace. It cha
 - `PhLaw.lean` (by `tools/gen_root.py`) and `Audit.lean` (by `tools/audit_axioms.py`) are generated and edited by several nodes. Any node may commit them regenerated. It is not split: a merge conflict there is resolved by running `tools/gen_root.py` again.
 - Python tools run with `uv`. Generated Lean and JSON files are committed.
 - English text only. The 1930 code was also enacted in Spanish. The README says so and does not claim the English text controls.
-- The repo stays local. No remote and no push until the user asks. Nodes land as local commits on `main`. A node that `plan.py` would send to the maintainer as a pull request stays on its branch, and the user reviews it there.
+- The repo is public at https://github.com/lxsmnsyc/ph-law-lean (since 2026-12-12). It has no CI workflows, so checks run locally. Nodes land as commits on `main`. A node that `plan.py` would send to the maintainer as a pull request stays on its branch, and the user reviews it there.
 - License: MIT for code. Statute text is a government work with no copyright (RA 8293, Sec. 176).
 
 ## Non-goals
