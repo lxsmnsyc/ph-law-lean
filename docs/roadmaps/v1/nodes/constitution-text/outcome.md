@@ -78,3 +78,7 @@ The generator numbers each `<ol>` item `(1)`, `(2)`, and `(a)` for `<ol type=a>`
 ## Size
 
 - Estimated M, actual M. Risk estimated low, measured low.
+
+## Landed
+
+- Commit `840f698` on `main`, 2026-12-11.
