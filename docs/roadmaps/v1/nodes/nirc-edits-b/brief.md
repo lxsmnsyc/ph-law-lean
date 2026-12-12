@@ -1,7 +1,8 @@
 ---
 id: nirc-edits-b
 title: Extract NIRC edits, TRAIN to 2021
-status: active
+status: done
+spent: 200000  # review and fix rounds; worker usage not recorded
 priority: should
 type: feature
 story: nirc-history
