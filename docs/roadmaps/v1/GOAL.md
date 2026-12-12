@@ -1,5 +1,5 @@
 ---
-milestones: [v1, constitution, site, tax, labor, civil, mercantile, special-penal, local-gov, remedial]
+milestones: [v1, constitution, tax, labor, civil, mercantile, special-penal, local-gov, remedial]
 run: parallel
 review: auto
 merge:
@@ -40,7 +40,7 @@ Adding an instrument adds a folder, a generator run and a Lean namespace. It cha
 - must: needed for milestone `v1`: text and full history in Lean, `cite`, the penalty model, the three outside laws, the fossil findings, the reading findings, the audit, the README.
 - should: history findings (articles changed most, repeal and restore cycles), mutation tests.
 - could: a `bill` language for proposed amendments.
-- later: the Constitution's own findings (milestone `constitution`: martial law, Art. XVII vote counts, spent transitory provisions, reading), the static site (milestone `site`), and other areas of law, one milestone each: `tax` (NIRC), `labor`, `civil` (Civil Code, Family Code), `mercantile`, `special-penal`, `local-gov`, `remedial` (Rules of Court). All of them wait on `instrument-pipeline`.
+- later: the Constitution's own findings (milestone `constitution`: martial law, Art. XVII vote counts, spent transitory provisions, reading), and other areas of law, one milestone each: `tax` (NIRC), `labor`, `civil` (Civil Code, Family Code), `mercantile`, `special-penal`, `local-gov`, `remedial` (Rules of Court). All of them wait on `instrument-pipeline`.
 
 ## Constraints
 
