@@ -51,6 +51,17 @@ bash tools/audit.sh  # no sorry, no native_decide, no custom axioms
 
 After a findings file changes, run `uv run python tools/readme.py` to rebuild the generated blocks in this file and in FINDINGS.md.
 
+## Check a bill
+
+A proposed amendment is a JSON file in `data/rpc/bills/`: the same `edits` as an amending law, with `"bill"` in place of `"law"` (see `examplefine.json`). The two files there are examples, not real bills.
+
+```sh
+uv run python tools/bill.py data/rpc/bills/examplerepeal.json          # report
+uv run python tools/bill.py data/rpc/bills/examplefine.json --lean     # also writes PhLaw/Bills/Examplefine.lean
+```
+
+The report says whether every edit applies to today's text, which `Article <n>` or `Art. <n>` mentions the bill leaves pointing to a repealed or missing article, and which penalties and fines each replaced article names before and after. Exit code 0 means the bill applies and breaks no reference. `--lean` writes a theorem that the bill applies, which `lake build` checks by `decide +kernel`. Effects through other articles, such as "one degree lower than Art. 248", are not followed. Mentions written in words ("article seventy-one") and relative ones ("the next preceding article") are not found.
+
 ## Limits
 
 - No lawyer reviewed the readings.

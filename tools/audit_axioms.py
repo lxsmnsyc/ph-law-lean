@@ -61,6 +61,18 @@ def read_names() -> list[str]:
         for name in MUTATION_THEOREMS:
             if name not in seen:
                 names.append(name)
+    for name in bill_theorems():
+        if name not in seen:
+            names.append(name)
+    return names
+
+
+def bill_theorems() -> list[str]:
+    """`PhLaw.bills.<id>_applies` for each PhLaw/Bills/*.lean module (written by tools/bill.py)."""
+    names = []
+    for path in sorted((ROOT / "PhLaw" / "Bills").glob("*.lean")):
+        text = path.read_text(encoding="utf-8")
+        names += [f"PhLaw.bills.{m}" for m in re.findall(r"^theorem (\w+_applies)\b", text, re.M)]
     return names
 
 

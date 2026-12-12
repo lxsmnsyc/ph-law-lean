@@ -2,6 +2,8 @@
 import PhLaw.Act4103
 import PhLaw.Act4103.Edits
 import PhLaw.Act4103.Main
+import PhLaw.Bills.Examplefine
+import PhLaw.Bills.Examplerepeal
 import PhLaw.Const
 import PhLaw.Const.Part00Preamble
 import PhLaw.Const.Part01Art1

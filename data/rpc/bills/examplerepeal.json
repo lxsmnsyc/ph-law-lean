@@ -1,0 +1,7 @@
+{
+  "bill": "examplerepeal",
+  "title": "EXAMPLE, not a real bill: repeals Art. 246 (parricide), which other articles cite",
+  "edits": [
+    { "op": "repeal", "article": "246" }
+  ]
+}

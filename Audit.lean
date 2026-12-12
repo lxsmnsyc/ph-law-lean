@@ -2,6 +2,8 @@
 import PhLaw.Act4103
 import PhLaw.Act4103.Edits
 import PhLaw.Act4103.Main
+import PhLaw.Bills.Examplefine
+import PhLaw.Bills.Examplerepeal
 import PhLaw.Const
 import PhLaw.Const.Part00Preamble
 import PhLaw.Const.Part01Art1
@@ -509,3 +511,5 @@ import PhLawTest.Mutation
 #print axioms PhLawTest.mutation.stepLaws_eq
 #print axioms PhLawTest.mutation.direct_drop_first
 #print axioms PhLawTest.mutation.direct_date_first
+#print axioms PhLaw.bills.examplefine_applies
+#print axioms PhLaw.bills.examplerepeal_applies
