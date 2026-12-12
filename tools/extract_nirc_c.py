@@ -19,7 +19,7 @@ import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "data/nirc/sources"
-OUT = ROOT / "data/nirc/edits/c"
+OUT = ROOT / "data/nirc/printed/c"
 
 LAWS = ["ra11976", "ra12023", "ra12066", "ra12079", "ra12214", "ra12235", "ra12253", "ra12316"]
 

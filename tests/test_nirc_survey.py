@@ -1,6 +1,7 @@
 """Contract `amendment-list` for data/nirc/amendments.json and its saved source pages."""
 
 import hashlib
+import pathlib
 import re
 import subprocess
 import sys
@@ -205,6 +206,20 @@ def test_effective_date_has_a_source():
             assert re.search(r"publication date not (found|confirmed)", evidence), law["id"]
 
 
+def correction_sources() -> set[str]:
+    """The second copies that the as-printed edit files name as their `source`."""
+    out = set()
+    for path in (DATA / "nirc" / "printed").rglob("*.json"):
+        data = load_json(path)
+        if isinstance(data, dict):
+            if isinstance(data.get("source"), str):
+                out.add(data["source"])  # a law read from a second copy names it at the top of its file
+            for correction in data.get("corrections", []):
+                if correction.get("source"):
+                    out.add(correction["source"])
+    return out
+
+
 def test_sums_file_matches_pages():
     sums = SOURCES / "SHA256SUMS"
     assert sums.exists()
@@ -216,7 +231,8 @@ def test_sums_file_matches_pages():
         assert page.exists(), name
         assert hashlib.sha256(page.read_bytes()).hexdigest() == digest, name
         # ra8424.html is written by nirc-base; every other page must be a listed law
-        assert name in listed or name == "ra8424.html", f"{name} is saved but not listed"
+        # a saved second copy of a page is allowed when a correction in data/nirc/printed/ names it as its `source`
+        assert name in listed or name == "ra8424.html" or pathlib.Path(name).stem in correction_sources(), f"{name} is saved but not listed"
     for name in listed:
         assert f"  {name}\n" in sums.read_text(), f"{name} missing from SHA256SUMS"
 

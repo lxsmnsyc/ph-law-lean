@@ -23,7 +23,7 @@ import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 NIRC = ROOT / "data/nirc"
-OUT = NIRC / "edits/b"
+OUT = NIRC / "printed/b"
 
 LAWS = ["ra10963", "ra11213", "ra11256", "ra11346", "ra11467", "ra11534", "ra11590", "ra11635"]
 MARK = "x x x"

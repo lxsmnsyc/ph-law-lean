@@ -1,4 +1,4 @@
-"""NIRC edits of era b (RA 10963 to RA 11635): data/nirc/edits/b/*.json.
+"""NIRC edits of era b (RA 10963 to RA 11635): data/nirc/printed/b/*.json.
 
 Checks the `edit-format` shape (plus the `partial` and `note` fields agreed for
 the NIRC eras), that edits and the listed `changes` match one to one, that each
@@ -22,7 +22,7 @@ import extract_nirc_b  # noqa: E402
 import replay  # noqa: E402
 
 LAWS = extract_nirc_b.LAWS
-EDITS = DATA / "nirc" / "edits" / "b"
+EDITS = DATA / "nirc" / "printed" / "b"
 ARTICLE_ID = re.compile(r"^\d+(-([A-Z]|[a-z]+))*$")
 MARK = "x x x"
 
@@ -336,7 +336,7 @@ def test_corrections_with_a_source_have_a_saved_copy(law_id):
     """A correction that points at another copy names a saved file listed in SHA256SUMS with its hash."""
     import hashlib
 
-    folder = EDITS / "sources"
+    folder = DATA / "nirc" / "sources"
     sums = {}
     if (folder / "SHA256SUMS").is_file():
         for row in (folder / "SHA256SUMS").read_text(encoding="utf-8").splitlines():

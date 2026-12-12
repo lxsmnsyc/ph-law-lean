@@ -1,0 +1,564 @@
+{
+  "decisions": [
+    {
+      "law": "ra9294",
+      "section": "27",
+      "prev_lines": 34,
+      "block": {"0": false},
+      "why": "The law prints the heading of (D) and then paragraph (3) only (its note says so). The heading line is a path to (3), not a new (D), so (D)(1), (D)(2), (D)(4) and (D)(5) stay and only (D)(3) is replaced."
+    },
+    {
+      "law": "ra9337",
+      "section": "34",
+      "prev_lines": 125,
+      "block": {"11": false},
+      "why": "The law prints the chapeau, (A) and (B)(1) only (its note says later paragraphs are not printed). The printed (B) is a path to (B)(1), so the running (B)(2) and the rest of (B) stay and only (B)(1) is replaced. The running (B)(1) rate lines (41%, 39%, 38%) are continuation lines of the old (B)(1) and go with it."
+    },
+    {
+      "law": "ra10351",
+      "section": "288",
+      "prev_lines": 22,
+      "block": {"8": true},
+      "drops": [[12, 14]],
+      "why": "Wording: the law says 'Section 288, subsections (B) and (C) of the National Internal Revenue Code of 1997, as amended by Republic Act No. 9334, is hereby further amended to read as follows'. The law prints (B) in full, with its paragraphs (1) to (6), and prints (C) with a new opening paragraph. For (C) it prints no (1) and (2): the old (C)(1), (C)(2) and the earmarking paragraph (5-year allocation of 2005 revenue) are replaced with the new (C) text, as the law replaces (C) as a whole. (A), (D) and (E) are not printed and stay."
+    },
+    {
+      "law": "ra9648",
+      "section": "199",
+      "prev_lines": 15,
+      "keep_tail": true,
+      "why": "The law prints the chapeau, a mark, and paragraph (e) only, and no closing mark. It amends (e); paragraphs (f) to (n) are not repealed, so they stay."
+    },
+    {
+      "law": "ra10021",
+      "section": "6",
+      "prev_lines": 18,
+      "keep_tail": true,
+      "why": "The law prints (F) in full and stops. (G) and (H) are not repealed, so they stay."
+    },
+    {
+      "law": "ra10653",
+      "section": "32",
+      "prev_lines": 40,
+      "keep_tail": true,
+      "why": "The law prints down to (B)(7)(e)(iv) and stops. (f), (g) and (h) are not repealed, so they stay."
+    },
+    {
+      "law": "ra10963",
+      "section": "6",
+      "prev_lines": 31,
+      "keep_tail": true,
+      "why": "The law prints (A) to (E) and stops. (F) to (H) are not repealed, so they stay."
+    },
+    {
+      "law": "ra10378",
+      "section": "109",
+      "prev_lines": 25,
+      "match": {"0": 0},
+      "why": "Wording: the law says 'Section 109 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. The law opens with 'The following shall be exempt from the value-added tax:' and no '(1) Subject to the provisions of subsection (2) hereof'. The words differ from running line 0, so the rule found no match, but the law prints the lead-in of the exemption list there, so the printed line replaces running line 0. The closing Subsection (2) is kept by the final mark. Lead for nirc-findings: after this law the lead-in has no (1) label while Subsection (2) still refers to Subsection (1)."
+    },
+    {
+      "law": "ra10963",
+      "section": "32",
+      "prev_lines": 40,
+      "keep_tail": true,
+      "why": "The law prints down to (B)(7)(e)(iv) and stops. (f), (g) and (h) are not repealed, so they stay."
+    },
+    {
+      "law": "ra11467",
+      "section": "109",
+      "prev_lines": 32,
+      "keep_tail": true,
+      "why": "The law prints Subsection (1) to (BB) and stops. Subsection (2) is not repealed, so it stays."
+    },
+    {
+      "law": "ra11467",
+      "section": "263",
+      "prev_lines": 8,
+      "keep_tail": true,
+      "why": "The law prints the opening paragraph, (a) and the mark for (b), and stops. (c), (d) and the three closing paragraphs are not repealed, so they stay."
+    },
+    {
+      "law": "ra11534",
+      "section": "25",
+      "prev_lines": 13,
+      "keep_tail": true,
+      "why": "The law prints (A)(1) to (A)(3) with marks and stops. (B) to (F) are not repealed, so they stay."
+    },
+    {
+      "law": "ra11256",
+      "section": "32",
+      "prev_lines": 40,
+      "match": {"5": null},
+      "keep": {"4": [[26, 39]]},
+      "why": "The law adds (B)(7)(i) on gold sales after the running (B)(7)(h). The running line 29, '(i) The recipient was selected...', is a sub-paragraph of (c), not a match for the new (i), so the new paragraph matches nothing. The mark before it keeps (B)(7)(a) to (h)."
+    },
+    {
+      "law": "ra10963",
+      "section": "34",
+      "prev_lines": 122,
+      "keep_before": {"6": true},
+      "why": "After the new (L) the law prints 'Notwithstanding the provisions of the preceding Subsections,' with no mark for (M). That sentence is the closing paragraph of the running (M) (Premium Payments on Health and/or Hospitalization Insurance, running line 120), and the law does not repeal (M), so (M) stays before it. The mark before (L) keeps (A)(1)(a) to (K)."
+    },
+    {
+      "law": "ra10963",
+      "section": "86",
+      "prev_lines": 37,
+      "only_pinned": true,
+      "match": {"0": 0, "19": 22},
+      "keep_before": {"19": false},
+      "keep_tail": false,
+      "why": "Drops running lines 29 to 36 after the last printed line. Wording: the law says 'Section 86 of the NIRC, as amended, is hereby further amended to read as follows' and prints the whole section anew, through (D)(2)(b) on the credit limits; running lines 29 to 36 are the old (B)(3), (C), (D) and (E) that the printed (4), (C), (D)(1), (D)(2)(a) and (D)(2)(b) replace, relettered, so nothing is left after the last printed paragraph. The law prints new (A)(1) to (A)(8), the old (A) paragraphs relettered and moved, and so on. The one mark is under '(3) Property Previously Taxed -' in (B). It stands for the body of the running (B)(2) Property Previously Taxed (running line 22 with its percentage lines and closing paragraph, lines 22 to 28): the law moves that paragraph to (B)(3) and prints only its new label. So the only matches are the opening paragraph (line 0) and printed line 19 with running line 22; every other running line is replaced by the printed text, and nothing else is kept."
+    },
+    {
+      "law": "ra10963",
+      "section": "106",
+      "prev_lines": 30,
+      "match": {"8": 13, "9": 14},
+      "keep_before": {"1": false, "10": false, "18": false},
+      "why": "Wording: the law says 'Section 106 of the NIRC, as amended, is hereby further amended to read as follows'. The law is 'amended to read as follows'. Printed (3) and (4) are running (2) and (3) relettered (the sale of gold, running (4), is left out), so they are pinned to running lines 13 and 14, not to the same labels. The law prints (A) with the flat 12% rate and no conditions, so running lines 1 and 2 (the (i) and (ii) conditions for raising the rate, from RA 9337) go. It prints the whole of (A)(2)(a) and reletters the list: running line 15 (the sale of gold to the BSP, (a)(4)) and line 18 ((b) Foreign Currency Denominated Sale) are not in the printed text and no mark stands for them, so they go. The mark after (A) keeps (A)(1) with its list and closing paragraph; the closing mark keeps (B) to (E)."
+    },
+    {
+      "law": "ra10963",
+      "section": "107",
+      "prev_lines": 4,
+      "keep_before": {"1": false},
+      "why": "Wording: the law says 'Section 107 of the NIRC, as amended, is hereby further amended to read as follows'. The law prints (A) with the flat 12% rate and no conditions, so running lines 1 and 2 (the (i) and (ii) conditions for raising the rate, from RA 9337) go. No mark stands for them. The closing mark keeps the rest of (B)."
+    },
+    {
+      "law": "ra10963",
+      "section": "114",
+      "prev_lines": 5,
+      "keep_tail": true,
+      "why": "The law prints (A), (B) as a mark, and the first paragraph of (C), then stops. The closing paragraph of (C) (remittance of the VAT withheld within ten days) is not repealed, so it stays."
+    },
+    {
+      "law": "ra10963",
+      "section": "145",
+      "prev_lines": 48,
+      "keep_before": {"14": false},
+      "keep_tail": true,
+      "why": "Wording: the law says 'Section 145 of the NIRC, as amended, is hereby further amended to read as follows'. The law prints (A) as a mark, then (B) and (C) with the new rates for 2018 to 2023. The running rate schedule of (C) for 2013 to 2016 (running lines 16 to 26) is replaced by the printed schedule and no mark stands for it, so it goes; the old (B) rate lines are replaced by the printed lines. The law stops after the paragraph on yearly increases in (C). The paragraphs after it (packing, suggested net retail price, price survey, export, penalties; running lines 29 to 47) are not repealed, so they stay."
+    },
+    {
+      "law": "ra10963",
+      "section": "151",
+      "prev_lines": 17,
+      "match": {"1": 1},
+      "keep_before": {"8": false},
+      "why": "Wording: the law says 'Section 151 of the NIRC, as amended,is hereby further amended to read as follows'. The law prints (A)(3)(a) as one line, 'Copper and other metallic minerals, four percent (4%); and', in place of the running (a) with its sub-paragraphs (i) to (iii) (running lines 6 to 8), and no mark stands for them, so they go. The mark before (a) keeps the lead-in of (A)(3); the closing marks keep (A)(4)'s closing paragraph and (B)."
+    },
+    {
+      "law": "ra11467",
+      "section": "141",
+      "prev_lines": 26,
+      "keep_before": {"14": false},
+      "why": "Wording: the law says 'Title VI, Chapter III, Excise Tax on Alcohol Products, of the National Internal Revenue Code (NIRC) of 1997, as amended, is hereby further amended to read as follows'. The law prints the whole rate schedule anew, (A) 2020 to (E) 2024, in place of the running (a) 2013 and (b) 2015 schedules, which it does not mark. The running header '(b) Effective on January 1, 2015' (running line 4) is one of those old schedule lines and goes with the rest. The closing mark keeps what follows the last printed paragraph."
+    },
+    {
+      "law": "ra11467",
+      "section": "142",
+      "prev_lines": 23,
+      "keep_before": {"1": false},
+      "why": "Wording: the law says 'Title VI, Chapter III, Excise Tax on Alcohol Products, of the National Internal Revenue Code (NIRC) of 1997, as amended, is hereby further amended to read as follows'. The law prints a new opening paragraph with the 2020 rates in place of the running opening paragraph and its 2013 rate list and definitions (running lines 0 to 17), then the paragraph on manufacturers and importers, then a closing mark. No mark stands for running lines 0 to 17, which the new opening paragraph supersedes (the rate and the net-retail-price rules are replaced), so they go. The running line 18 is the printed paragraph; the closing mark keeps the penalty paragraphs."
+    },
+    {
+      "law": "ra11467",
+      "section": "143",
+      "prev_lines": 32,
+      "keep_before": {"1": false, "6": false, "7": false},
+      "why": "Wording: the law says 'Title VI, Chapter III, Excise Tax on Alcohol Products, of the National Internal Revenue Code (NIRC) of 1997, as amended, is hereby further amended to read as follows'. The law replaces the net-retail-price rate schedule of 2013 to 2016 (running lines 1 to 13) with one flat rate per year for 2020 to 2024, and prints no mark for the schedule or for the paragraphs that belong to it (the micro-brewery rule, the classification of fermented liquors by net retail price, the definitions of 'suggested net retail price' and 'net retail price', the price survey; running lines 15 to 26). It prints the paragraph on yearly increases, then the brewers' and importers' paragraph and the penalty paragraph, then a closing mark. Those unmarked running lines go, as the law prints the section without them; the closing mark keeps the remaining penalty paragraphs."
+    },
+    {
+      "law": "ra11467",
+      "section": "144",
+      "prev_lines": 49,
+      "match": {"16": 25},
+      "keep_before": {"28": [[38, 40]]},
+      "keep": {"34": [[42, 48]]},
+      "why": "Wording: the law says 'Section 144 of the National Internal Revenue Code of 1997, as amended by Republic Act No. 11346, is hereby amended to read as follows'. The printed (C)(1) 'Nicotine Salt or Salt Nicotine' takes the place of the running (C)(1), the cartridge, refill and pod table, with its table lines (running line 25 is pinned, the labels agree but the subject changes): the law is 'amended to read as follows' and reprints (C)(1) and (C)(2) with new rates by liquid type, so the old table and the old (2) 5% increase paragraph go with it. The law prints (B) and (C) with new text. In (B) a mark keeps the three penalty paragraphs (misdeclaration, corporations, persons liable) that lead to 'If the offender is not a citizen of the Philippines', and the packing, export and import paragraphs of (B) (running lines 10 to 12) are not printed or marked, so they go. In (C) the law prints no mark before 'If the offender is not a citizen of the Philippines', but that paragraph needs the penalty paragraphs before it, so the same three paragraphs of (C) (running lines 38 to 40) are kept; the paragraphs before them (running lines 33 to 37: the 5% increase line, package labelling, export, import and the 30-day registration) are not printed or marked and go, as in (B). This is the least certain choice in the section: see the lead in the outcome."
+    },
+    {
+      "law": "ra11467",
+      "section": "265",
+      "prev_lines": 8,
+      "match": {"1": 1},
+      "join": {"1": "alone"},
+      "keep_tail": true,
+      "why": "The law prints the bare label '(a)' where every other paragraph reads 'x x x'; the saved page and the law's layout show the mark was left out. The printed text is kept, and the running text of (a) stays after it, as a join, because nothing in the law repeals or replaces (a). The law prints only the first proviso (the Fifty million peso proviso) and no 'Provided, finally' line, so the last running line, the finally-proviso, stays: nothing in the law removes it. See the lead in the outcome."
+    },
+    {
+      "law": "ra11467",
+      "section": "288-A",
+      "prev_lines": 26,
+      "match": {"2": 3, "3": 4, "4": 5, "5": null, "7": 21, "8": 22, "9": 23, "10": null},
+      "keep": {"1": [[1, 2]], "6": [[6, 20]], "11": [[24, 24]]},
+      "why": "The law prints (A) and a mark, (B) in full with new (1) to (3), a mark, (D) in full with new (1) to (3), a mark, and the second proviso. The first mark keeps (A)(1) and (A)(2) (running lines 1 and 2). The second mark stands for (C) with all its sub-paragraphs (running lines 6 to 20), which the law neither prints nor repeals. The third mark stands for the first proviso, the one on the DBM (running line 24), which sits between the end of (D) and the printed 'Provided, further'. The printed (B)(1), (B)(2), (D)(1) and (D)(2) replace the running paragraphs with the same labels; the printed (B)(3) and (D)(3) are new."
+    },
+    {
+      "law": "ra11534",
+      "section": "27",
+      "prev_lines": 34,
+      "keep_before": {"4": false, "9": [[24, 24]]},
+      "why": "Wording: the law says 'Section 27 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. The law prints (A) with the 25% rate and a new proviso, then the fiscal-year paragraphs, then (B). The running lines 3 to 13 (the President's power to change the rate, its conditions, and the gross income tax option and its definitions) are not printed and no mark stands for them, so they go: the law replaces (A) and prints none of them. In (D) the law prints '(D) ... - x x x', a bare mark and (4); running (D)(5), the capital gains from lands and buildings, has no mark of its own after (4) (running line 24). The law does not repeal it and prints no replacement. The plain rule would drop it, but the heading mark '(D) ... - x x x' reads as standing for the rest of (D) that is not printed, so it stays after (4). This is a judgement: see the lead in the outcome."
+    },
+    {
+      "law": "ra11534",
+      "section": "28",
+      "prev_lines": 35,
+      "keep_before": {"0": true, "5": true},
+      "continue": {"2": true},
+      "keep_tail": false,
+      "why": "Wording: the law says 'Section 28 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. The saved text starts at '(1) In General.' and does not print the '(A) Tax on Resident Foreign Corporations.' heading line (the saved page goes from 'SEC. 28. Rates of Income Tax on Foreign Corporations. -' straight to '(1) In General.', with no '(A)' line; the printed (B) heading shows the law still has (A) and (B)). The law does not repeal that heading, so running line 0 stays in front. This is a judgement: see the lead in the outcome. No wording repeals the running proviso of (A)(1) on the 15% option (running line 4) or the running (4) Offshore Banking Units paragraphs (running lines 10 and 11), and the law has no closing mark, so the tail rule keeps them in their running place (keep_before). The result has two paragraphs labelled (4): the running Offshore Banking Units and the printed '(4) Tax on Branch Profits Remittances' (the running (5) relettered). Lead for nirc-findings. Only the two table lines under (B)(5)(c) (running lines 33 and 34) go. Wording: the printed (c) reads 'A final tax at the rate of fifteen percent (15%) is hereby imposed', where the running (c) read 'A final tax at the rates prescribed below is hereby imposed' and gave the table; the law's own changed words replace 'rates prescribed below' with one flat rate, so nothing is left for the table to prescribe."
+    },
+    {
+      "law": "ra11534",
+      "section": "34",
+      "prev_lines": 122,
+      "keep_before": {"7": true, "10": true},
+      "keep_tail": true,
+      "why": "The law prints a skeleton of the section: every lettered heading with 'x x x', and one new paragraph, (A)(1)(a)(v). It repeals nothing in terms. Running lines 8 to 10 ((A)(1)(b), (A)(1)(c) and (A)(2), after the new (v)) and running line 17 ((B)(3), Optional Treatment of Interest Expense, after (B)(2)) sit after a mark and before the next printed heading, and the law prints nothing in their place. The marks do not reach them by position, but a skeleton law that adds one paragraph and prints no repeal does not remove them, so they stay. The last two paragraphs ((M) Premium Payments, and the closing paragraph on the Secretary of Finance) follow the last mark '(L) ... x x x.' and are kept for the same reason. Judgement: see the lead in the outcome."
+    },
+    {
+      "law": "ra11534",
+      "section": "109",
+      "prev_lines": 35,
+      "keep_tail": true,
+      "why": "The law prints (1) with marks and the new (AA), (BB) and (CC) paragraphs, and ends with (CC) and no closing mark. Subsection (2), the election by a VAT-registered person (running line 34), is not touched by the law and stays after (CC)."
+    },
+    {
+      "law": "ra11590",
+      "section": "25",
+      "prev_lines": 13,
+      "match": {"11": null},
+      "keep": {"0": [[0, 6]], "1": [[7, 7]], "2": [[8, 8]], "3": [[9, 9]], "4": [[10, 11]], "5": [[12, 12]]},
+      "why": "Each of the six marks (A) to (F) stands for the running paragraph with that label. (A) keeps its heading and its three subsections with the dividend rate lines (running lines 0 to 6). (E) keeps its paragraph and the paragraph that follows it on income from other sources (running lines 10 and 11), because that paragraph belongs to (E) and is not repeated by the law. The law prints the new (G) after (F). The marks are pinned because (F) has no heading text to match: the saved text is '(F) x x x'."
+    },
+    {
+      "law": "ra11590",
+      "section": "106",
+      "prev_lines": 35,
+      "keep": {"3": [[9, 23]], "4": [[24, 24]]},
+      "why": "The law prints (A)(2) with the marks '(a) x x x' and '(b) x x x' and a new (c). The mark for (a) stands for the whole of (A)(2)(a), Export Sales, with its numbered paragraphs, provisos and the VAT refund conditions (running lines 9 to 23), not only its heading line. The mark for (b) stands for the running (b) (running line 24). The closing mark keeps (B) to (E)."
+    },
+    {
+      "law": "ra11590",
+      "section": "288",
+      "prev_lines": 31,
+      "match": {"3": null, "4": null, "5": null},
+      "keep": {"0": [[0, 5]], "1": [[6, 30]]},
+      "why": "The law prints '(A) x x x', a bare 'x x x', and the new (G) with its paragraphs (1) to (3). The (A) mark stands for (A) with its four numbered paragraphs and the closing proviso (running lines 0 to 5). The bare mark stands for the rest of the running section, (D) to (F) (running lines 6 to 30), because RA 11346 had repealed (B) and (C). The printed (1) to (3) of the new (G) have the same labels as running paragraphs of (A), but they are new text: they are pinned to no running line."
+    },
+    {
+      "law": "ra11976",
+      "section": "106",
+      "prev_lines": 36,
+      "keep_before": {"8": true},
+      "why": "The law prints (A) and (A)(1)(a) to (e) as marks, then a new paragraph on 'gross sales' in place of the running 'gross selling price' paragraph, then (D) and (E). It prints no mark for (A)(2) (the zero-rated sales), (B) and (C). The printed labels jump from (A) to (D), which shows that (B) and (C) still exist, and nothing in the law repeals them, so running lines 8 to 33 stay between the new paragraph and (D). This is the law's own omission of marks; see the lead in the outcome."
+    },
+    {
+      "law": "ra11976",
+      "section": "108",
+      "prev_lines": 30,
+      "keep": {"1": [[1, 10]]},
+      "match": {"2": 11},
+      "why": "The law prints (A), a mark, a new paragraph defining 'gross sales' for this Section, then (B) with a mark and a new (C). The mark stands for the running paragraphs between the (A) opening and the printed 'gross sales' paragraph: the definition of 'sale or exchange of services', its list (1) to (8) and the paragraph on lease of properties (running lines 1 to 10). The printed 'gross sales' paragraph takes the place of the running 'gross receipts' paragraph (running line 11), as it does for 'gross selling price' in Sec. 106 of the same law: it is the same definition under the new term, at the same place in the section. This is a judgement: the printed paragraph has different words, so the tool does not match them. See the lead in the outcome."
+    },
+    {
+      "law": "ra11976",
+      "section": "128",
+      "prev_lines": 5,
+      "keep_before": {"0": true},
+      "why": "The saved text starts at '(1) Persons Liable to Pay Percentage Taxes.' and prints no '(A) Returns of Gross Sales, Receipts or Earnings and Payment of Tax.' heading, though it prints (B) after the mark. The law does not repeal the (A) heading, so running line 0 stays in front, as in Sec. 28 of RA 11534. This is a judgement: see the lead in the outcome."
+    },
+    {
+      "law": "ra11976",
+      "section": "204",
+      "prev_lines": 15,
+      "keep_tail": true,
+      "why": "The law prints the chapeau, a mark for (A) and (B), (C) and the Tax Credit Certificate paragraph, and stops with no closing mark. The last running paragraph, on the Commissioner's report to the Chairmen of the Committees on Ways and Means (running line 14), is not touched by the law, so it stays."
+    },
+    {
+      "law": "ra11976",
+      "section": "236",
+      "prev_lines": 41,
+      "keep": {"6": [[6, 6]], "28": [[28, 37]]},
+      "why": "Wording: the law says 'Section 236 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. The law removes the annual registration fee: the printed (B) is 'Registration of Each Type of Internal Revenue Tax' (running (C)), and the later heading letters move up by one (C Transfer, D Other Updates, E Cancellation, and so on). The first mark after 'The registration shall contain...' therefore keeps only the running paragraph on a person maintaining a head office, branch or facility (running line 6), and not running (B) Annual Registration Fee and its payment paragraph (running lines 7 and 8), which the law drops by relettering. The mark after the paragraph under (H) keeps the list of ten documents (running lines 28 to 37), whose labels (1) to (10) would otherwise be matched against the printed (1) to (4) of (A)."
+    },
+    {
+      "law": "ra11976",
+      "section": "245",
+      "prev_lines": 18,
+      "keep_tail": true,
+      "why": "The law prints the opening paragraph, a mark for (a) to (h), and the amended (i) and (j), and stops with no closing mark. The paragraphs after (j) (the definition of 'large taxpayer' with its four criteria and proviso, and the penalty paragraph; running lines 11 to 17) are not touched by the law, so they stay."
+    },
+    {
+      "law": "ra12023",
+      "section": "109",
+      "prev_lines": 38,
+      "match": {"29": 37},
+      "why": "The law prints the chapeau, a mark for each of (A) to (BB) except the amended (H) and (V), and a last mark labelled '(C) x x x.' The label '(C)' is the law's own typo for '(CC)': it follows (BB), and only running (CC), the catch-all paragraph (running line 37), fits after (BB). The mark is pinned to running line 37, not to the running (C) at line 5, and keeps the running label (CC)."
+    },
+    {
+      "law": "ra12023",
+      "section": "114",
+      "prev_lines": 5,
+      "continue": {"2": true},
+      "why": "The law prints (A) and (B) as marks, (C) in full (its first paragraph) and a new (D). The running paragraph on remittance of the VAT withheld within ten days (running line 4) belongs to (C), is not repealed, and stays directly after it, before the new (D)."
+    },
+    {
+      "law": "ra12023",
+      "section": "288",
+      "prev_lines": 35,
+      "place": {"0": 34},
+      "why": "The law prints only the new (H) and its closing line, with no marks and no instruction beyond 'amended'. The new (H) follows (G), the last paragraph of the section (running line 34), and every running paragraph stays. The tool cannot find the place by itself, as (H) matches nothing."
+    },
+    {
+      "law": "ra11590",
+      "section": "28",
+      "prev_lines": 31,
+      "keep": {"1": [[1, 4]], "2": [[5, 21]]},
+      "keep_tail": true,
+      "why": "The law prints the (A) heading, '(1) x x x', a bare 'x x x' and the new (A)(7) on offshore gaming licensees. The (1) mark keeps (A)(1) with its two fiscal-year paragraphs (running lines 1 to 3). The bare mark keeps (A)(2) to (A)(6), up to the end of (6)(d) (running lines 4 to 18). The law prints no closing mark after (7), but (B), the tax on nonresident foreign corporations (running lines 19 to 27), follows (A) and is not touched by the law, so it stays after the new (7)."
+    },
+    {
+      "law": "ra11976",
+      "section": "109",
+      "prev_lines": 39,
+      "match": {"0": 0},
+      "keep_tail": false,
+      "why": "Wording: the law says 'Section 109 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. The law prints a new chapeau, 'The following transactions shall be exempt from the value-added tax:', a mark, and (CC). The chapeau replaces the running chapeau '(1) Subject to the provisions of Subsection (2) hereof, the following transactions shall be exempt...' (running line 0): it drops the label '(1)' and the cross-reference to Subsection (2). The mark keeps (A) to (BB) (running lines 1 to 36). The law prints no closing mark after (CC). Running line 38 is Subsection (2), the election by a VAT-registered person not to apply Subsection (1). With the chapeau no longer labelled (1) and no longer subject to Subsection (2), the law leaves no Subsection (1) for (2) to refer to, so (2) goes. This is a judgement from the printed chapeau, not from a printed repeal: see the lead in the outcome."
+    },
+    {
+      "law": "ra12066",
+      "section": "28",
+      "prev_lines": 32,
+      "keep": {"2": [[2, 4]], "3": [[5, 21]], "4": [[22, 22]], "6": [[24, 24]]},
+      "keep_tail": true,
+      "why": "The law prints (A) and (A)(1) in full, three bare marks, then (B) and '(B)(1) In General. - x x x.' The bare marks stand, in order, for the two fiscal-year paragraphs of (A)(1) (running lines 2 and 3), for (A)(2) to (A)(6) with their sub-paragraphs (running lines 4 to 18), and for (A)(7) on offshore gaming licensees (running line 19). The (B)(1) mark keeps running (B)(1) (running line 21), and the law prints no closing mark after it, so (B)(2) to (B)(5) (running lines 22 to 28) stay."
+    },
+    {
+      "law": "ra12066",
+      "section": "32",
+      "prev_lines": 43,
+      "keep": {"8": [[25, 42]]},
+      "why": "The last mark '(7) x x x.' stands for the whole of running (B)(7) Miscellaneous Items: its heading, the paragraph (i) on the sale of gold with the two numbered paragraphs under it, and the paragraphs (a) to (h) that RA 11256 added after it (running lines 25 to 42). The tool matched only the heading line."
+    },
+    {
+      "law": "ra12066",
+      "section": "106",
+      "prev_lines": 36,
+      "match": {"5": 14, "6": 15, "7": 17, "9": 21, "10": 22, "11": 24, "12": 25, "13": null},
+      "keep": {"0": [[0, 0]], "1": [[1, 7]], "4": [[10, 10]]},
+      "after": {"1": "'goods or properties'"},
+      "keep_before": {"2": false, "5": false, "7": false, "9": false, "11": false},
+      "why": "Wording: the law says 'Section 106 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. The law reprints (A)(2)(a) with fewer export sale items, so its numbers move: the printed (2) is the running (3) (sale of raw materials to a nonresident buyer, running line 14), the printed (3) is the running (4) (export-oriented enterprise, line 15), the printed (4) is the running (6) (international shipping or air transport, line 17), and the printed (5) (bonded manufacturing warehouses) is new. The running (2) on delivery of goods to registered enterprises with its two sub-items (lines 11 to 13) and the running (5) on Executive Order No. 226 (line 16) are not printed and drop out. The two refund paragraphs printed at the end of (a) are the running provisos on the VAT refund center and the 5% allocation (lines 21 and 22); the running 'Provided, That subparagraphs (3), (4) and (5)... twelve percent' proviso with its conditions (1) and (2) (lines 18 to 20) and the 'Provided, further' proviso (line 23) are not printed and drop out. The marks (b) and (c) keep running (b) and (c) (lines 24 and 25); (d) is new. In (A)(1) the law rewrites the first words, '(1) \\'Goods or Properties.\\' The term \\'goods\\' or \\'properties\\' x x x;', so the mark keeps the running text from 'shall mean' and the sub-items (a) to (e) (lines 1 to 6), and the printed ';' replaces the final period. The running paragraph defining 'gross sales' (line 7) is neither printed nor marked, but no wording of the law repeals it ('Section 106 ... is hereby further amended to read as follows' with marks), so it stays after the sub-items of (A)(1) (the keep range is lines 1 to 7), as rule R-b requires. The drops in this section rest on the printed wording: the printed list '(a) Export Sales ... (1) x x x; (2) ...; (3) ...; (4) ...; (5) ...' numbers every item it keeps, either as text or as a mark, so a running item with no printed or marked counterpart is not in the list. The closing mark keeps (B) to (E). See the lead in the outcome."
+    },
+    {
+      "law": "ra12066",
+      "section": "293",
+      "prev_lines": 24,
+      "match": {"1": 1, "2": null, "3": null, "4": null, "9": 6, "10": null, "11": 7, "12": 8, "14": null, "23": 22, "24": null},
+      "after": {"18": "Registered business enterprise"},
+      "keep": {"5": [[2, 2]], "6": [[3, 3]], "7": [[4, 4]], "8": [[5, 5]], "13": [[9, 9]], "15": [[10, 10]], "16": [[11, 11]], "17": [[12, 12]], "18": [[13, 13]], "19": [[14, 18]], "20": [[19, 19]], "21": [[20, 20]], "22": [[21, 21]], "25": [[23, 23]]},
+      "why": "Wording: the law says 'Section 293 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. The law reprints the list of definitions with new entries inserted, so every definition after the first is relettered, and each mark is named by its heading, not its letter. Each mark stands for the running definition with the same name: Direct local employment (running line 2, now (E)), Domestic input (3, (F)), Domestic market enterprise (4, (G)), Export enterprise (5, (H)), Metropolitan areas (9, (M)), Other government agencies administering tax incentives (10, (O)), Other registered entities (11, (P)), Qualified capital expenditure (12, (Q)), Registered business enterprise (13, (R)), Research and development with its sub-paragraphs (14 to 18, (S)), Sophisticated (19, (T)), Sophistication (20, (U)), Source document (21, (V)) and Training (23, (Y)). The printed definitions of Freeport zones, Investment capital, Investment Promotion Agencies and Special economic zone are the running ones (lines 6, 7, 8 and 22) with new wording, and replace them. The new definitions (B), (C), (D), (J), (N) and (X) match nothing. The printed letter replaces the running letter in every case, because the law relettered the list."
+    },
+    {
+      "law": "ra12066",
+      "section": "295",
+      "prev_lines": 31,
+      "match": {"1": 1, "6": 2},
+      "keep_before": {"26": false, "31": false},
+      "why": "Wording: the law says 'Section 295 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. The printed (A) 'Registered export enterprises may opt for one of the following' and (B) 'Registered domestic market enterprises may opt to either' take the place of the running (A) and (B) (running lines 1 and 2, pinned: the labels agree but the subject changes), because the law is 'amended to read as follows' and prints (A) and (B) in full with their own (1) to (3) options. The law reprints most of the section and relabels it. Running (C)(b), the sale to an enterprise not availing of duty exemption (running line 16), is reprinted at printed line 29 as '(a) Made to another enterprise not availing of duty exemption' under the later paragraph on subsequent sale of tax and duty-free items, and the running (C)(d) technical obsolescence (line 18) as the printed (b) of that paragraph. Both moved out of the running order, so the tool cannot pair them, and the running lines drop out where they stood. The running (C)(e), the donation to TESDA, state universities and schools (line 19), is not printed and no mark stands for it; the printed (c) is a donation to the Government, a different text, so (e) drops out. The marks (1) to (5) keep the running conditions (1) to (5) (lines 4 to 8), (E) and (F) keep lines 23 and 24, the bare mark keeps the two provisos on petroleum refunds (lines 26 and 27), and '(G) Crude oil x x x' and 'Provided, That applicable duties x x x' keep lines 28 and 29."
+    },
+    {
+      "law": "ra12066",
+      "section": "296",
+      "prev_lines": 28,
+      "why": "The law reprints this section almost in full, with one mark, which stands for the location and industry paragraphs and the first two tiers (running lines 7 to 12). Its last printed paragraph is the one on the duty exemption of registered domestic market enterprises and VAT zero-rating after expiry. It prints no closing mark. The last running paragraph, on review and revision of the industry and locational prioritization every three years (running line 27), is not printed and no mark stands for it. The clause is only 'Section 296 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows', and no wording repeals that paragraph, so under the tail rule (R-b) it stays after the last printed paragraph. Lead for nirc-findings: the law may have meant to drop it."
+    },
+    {
+      "law": "ra12066",
+      "section": "300",
+      "prev_lines": 18,
+      "match": {"0": 0, "1": 1, "2": 2},
+      "keep": {"3": [[3, 12]]},
+      "keep_before": {"5": false},
+      "why": "Wording: the law says 'Section 300 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. The law prints the opening paragraphs with new names, so they replace running lines 0 and 1. The mark after (A) keeps (A)(1) to (A)(10) (running lines 3 to 12). The printed (B) ends with a full stop in place of '; and', and the law prints no (C): the running (C), terms and conditions on enhanced deductions under Section 294(C) (running line 14), is dropped. The mark after the evaluation paragraph keeps the paragraph on specific qualification requirements (running line 16)."
+    },
+    {
+      "law": "ra12214",
+      "section": "24",
+      "prev_lines": 40,
+      "match": {"2": 29, "3": 33, "4": 34, "5": 37, "7": null},
+      "keep": {"0": [[0, 27]], "6": [[38, 39]]},
+      "keep_before": {"3": false, "4": false, "5": false},
+      "why": "Wording: the law says 'Section 24 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. The law reprints (B) with a new order: (1) Interests, Prizes, and Other Winnings (royalties move out to a new (5)), (2) dividends, (3) capital gains on shares of stock (running (C), lines 34 to 36), and (4) capital gains on real property (running (D)). The first mark keeps all of (A) (running lines 0 to 27). The printed (1) replaces the running (1) and its holding-period rate lines (running lines 29 to 32), because the printed (1) has no royalties and no rate lines. The printed (3) replaces running (C) with its table (lines 34 to 36). The mark after the heading of the printed (4) keeps (D)(1) and (D)(2) (running lines 38 and 39). The printed (5) Royalties is new. Because the printed letters and numbers change, the tool cannot pair these by label, so each is pinned."
+    },
+    {
+      "law": "ra12214",
+      "section": "27",
+      "prev_lines": 27,
+      "match": {"6": 14},
+      "join": {"6": "alone"},
+      "why": "Wording: the law says 'Section 27 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. The law prints '(5) Capital Gains Realized from the Sale, Exchange, or Disposition of Lands and/or Buildings. -' with a dash and nothing after it, between (4) and the new (6) Royalties, with no 'x x x'. The saved page and the law's layout show the elision mark was left out, as in RA 11467 Sec. 265(a). The tool keeps the running body of (5) (the final tax of six percent on gross selling price, running line 14) after the printed heading. The law repeals nothing in terms. The printed (1) to (4) replace or mark the running (1) to (4), and running (2), the capital gains on shares (lines 8 to 10), is replaced by the printed (4). See the lead in the outcome."
+    },
+    {
+      "law": "ra12214",
+      "section": "28",
+      "prev_lines": 32,
+      "match": {"0": 0, "2": 3, "3": null, "5": 18, "7": 23, "8": 24, "10": 28, "12": 31},
+      "after": {"6": "Offshore Gaming Licensees. –"},
+      "keep_before": {"5": false},
+      "continue": {"2": true},
+      "keep": {"1": [[1, 2]], "4": [[5, 15]], "6": [[22, 22]], "9": [[25, 27]], "11": [[29, 30]]},
+      "why": "Wording: the law says 'Section 28 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. The law reorganizes (A)(6): the running list of incomes (a) interest, (b) the Expanded Foreign Currency Deposit System, (c) capital gains and (d) dividends (running lines 16 to 21) becomes a new paragraph on interest, intercorporate dividends and capital gains, a printed (6) on the Expanded Foreign Currency Deposit System (the running (b), line 18, with its follow-on paragraph) and the (7) on offshore gaming. So the running (6) heading and its (a), (c) and (d) (lines 16, 17, 20 and 21) are replaced by the new paragraph, and the marks stand for the rest: the first mark keeps the opening of (A)(1) and its fiscal-year paragraph (lines 1 and 2), the bare mark keeps (A)(2) to (A)(5) (lines 5 to 15, with the running (4) Offshore Banking Units that RA 11534 left in), the mark on (7) keeps the running (7) text (line 22, the printed heading reads 'Licenses', the law's own slip for 'Licensees'; the running text is kept, the printed heading is as printed), the bare mark in (B) keeps (B)(2) to (B)(4) (lines 25 to 27), and the mark after the (5) heading keeps (5)(a) and (5)(b) (lines 29 and 30). The running proviso of (A)(1) on the 15% option (line 4) is not printed and no wording repeals it, so it stays after the reprinted rate paragraph (continue)."
+    },
+    {
+      "law": "ra12214",
+      "section": "34",
+      "prev_lines": 123,
+      "insert": {"5": 121},
+      "keep_tail": true,
+      "why": "The law prints a mark for (A) to (D), (E) Bad Debts with a mark for (1) and the text of (2), a mark for (F) to (L), and a paragraph labelled '(M) An additional deduction of fifty percent (50%) of the employer's actual contributions made to personal equity and retirement accounts...'. The running (M) is 'Premium Payments on Health and/or Hospitalization Insurance of an Individual Taxpayer' (running line 121, because RA 11976 removed (K)). Label collision. The clause is 'Section 34 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'; it covers the whole section and does not decide one paragraph (RA 12214 Sec. 25 carries the same clause). Collision rule: the printed (M) stands next to an elision line (the mark for (F) to (L) comes right before it), so both paragraphs stay and the printed one goes in as printed; in Sec. 25 the enclosing (A) is printed in full, so the printed paragraph replaces. No wording repeals the Premium Payments deduction (the printed (M) is about employer contributions to PERA accounts, a different subject). So the printed (M) goes in as printed, before the running (M), and the running (M) stays with its label (M): the section holds two paragraphs labelled (M). The law may have meant a new (N); nothing is relettered. The law prints no closing mark, so the running (M) and the Secretary of Finance's general paragraph (running line 122) stay under the tail rule. Lead for nirc-findings: duplicate (M)."
+    },
+    {
+      "law": "ra12214",
+      "section": "127",
+      "prev_lines": 16,
+      "keep_before": {"3": false, "4": false},
+      "why": "Wording: the law says 'Section 127 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. The law prints (A) to (C) as single paragraphs and (D) with a closing mark. The printed (B) is the tax on shares sold through a foreign stock exchange, in place of the running (B) on initial public offerings (running lines 1 to 11: the rate table, the closely held corporation definition and its constructive ownership rules (1) to (4)), none of which is printed or marked, so they go. The printed (C) is one paragraph in place of the running (C) with its two numbered paragraphs ((1) and (2), running lines 13 and 14), which also go. The closing mark in (D) keeps the running (D) text."
+    },
+    {
+      "law": "ra12253",
+      "section": "34",
+      "prev_lines": 124,
+      "match": {"1": 1, "3": 12, "5": 14, "9": null, "10": null, "11": null, "12": null, "13": null, "14": null},
+      "after": {"4": "In General. -"},
+      "keep": {"0": [[0, 0]], "2": [[2, 11]], "4": [[13, 13]], "6": [[15, 15]], "7": [[16, 16]], "8": [[17, 17]], "15": [[18, 18]], "16": [[19, 123]]},
+      "why": "Wording: the law says 'Section 34(B) of Republic Act No. 8424 or the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. The law prints a mark for the chapeau, '(A) Expenses. -' with a mark for its body (running lines 2 to 11), '(B) Interest. -', '(1) General. - x x x' (the printed '(1) General' is the law's own slip for '(1) In General', running line 13, kept as printed with the running text after it), the text of (B)(2) with marks for (a), (b) and (c) (running lines 15 to 17), a new (d) on related-party debts of metallic mining contractors with its definitions (i) to (iv), '(3) Optional Treatment of Interest Expense. - x x x' (running line 18), and a closing mark for (C) to the end (running lines 19 to 122). The printed (B)(2) reads 'No declaration shall be allowed' where the running text reads 'No deduction'; the law's wording stays as printed. The new (d) and (i) to (iv) are new text and match no running line."
+    },
+    {
+      "law": "ra12316",
+      "section": "148",
+      "prev_lines": 47,
+      "continue": {"3": 1},
+      "why": "The law prints a mark, the 2020 schedule heading, a mark for (a) to (l), the new (m) petroleum coke rate, and new paragraphs on the President's power to suspend or reduce the excise tax on petroleum products, the three-month limit, the report and the oil companies' monthly information. It prints no closing mark. The running paragraph on petroleum products used as raw materials or feedstock (running line 44) follows (m) in the running text and is not touched by the law: it stays directly after (m). The running paragraphs on suspension of the scheduled increase for 2018 to 2020 and the annual review by the Department of Finance (running lines 45 and 46) are replaced by the printed suspension paragraphs, which cover the same subject with new conditions (the Dubai crude price test is carried over in printed (a)), so they go. This is a judgement: see the lead in the outcome."
+    },
+    {
+      "law": "ra11346",
+      "section": "288",
+      "prev_lines": 41,
+      "remove": [[6, 15]],
+      "why": "Wording: the law says 'Section 288, Subsections B and C of the National Internal Revenue Code of 1997, as amended, are hereby repealed'. The edit prints only 'x x x' and the note 'Sec. 15 repeals Subsections (B) and (C) of Sec. 288.' Subsection (B) is running lines 6 to 13 (the incremental revenues from Republic Act No. 8240, with its numbered programs and the DBM rules paragraph) and (C) is running lines 14 and 15. They are removed. The note says nothing about relettering, so (D) onward keep their letters."
+    },
+    {
+      "law": "ra11976",
+      "section": "34",
+      "prev_lines": 123,
+      "remove": [[119, 119]],
+      "relabel": {"120": "(K)"},
+      "why": "Wording: the law says 'Section 34(K) of the National Internal Revenue Code of 1997, as amended, is repealed, and the succeeding paragraph is renumbered accordingly'. The edit prints only 'x x x' and the note that Sec. 34(K) is repealed and 'the succeeding paragraph is renumbered accordingly'. Running line 119 is (K) Additional Requirements for Deductibility of Certain Payments; it is removed. The succeeding paragraph, (L) Optional Standard Deduction (OSD), becomes (K) (running line 120). The law names one paragraph, so (M) Premium Payments keeps its letter; the lettering then skips (L). See the lead in the outcome."
+    },
+    {
+      "law": "ra10963",
+      "section": "56",
+      "prev_lines": 10,
+      "keep_tail": true,
+      "why": "The law prints (A)(1) and (A)(2) and stops. (A)(3) and (B) are not repealed, so they stay."
+    },
+    {
+      "law": "ra10963",
+      "section": "58",
+      "prev_lines": 9,
+      "keep_tail": true,
+      "why": "The law prints (A) with its changed last paragraph and stops. (B) to (E) are not repealed, so they stay."
+    },
+    {
+      "law": "ra10963",
+      "section": "109",
+      "prev_lines": 27,
+      "keep_tail": true,
+      "why": "The law prints (1) with its list and stops. Subsection (2) is not repealed, so it stays."
+    },
+    {
+      "law": "ra11534",
+      "section": "40",
+      "prev_lines": 28,
+      "match": {"8": 11, "9": 12},
+      "why": "Rule R-a, label match with another subject, settled by the amending clause 'Section 40 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. The law reprints (C)(2) with a new chapeau ('on a corporation or on it stocks or securities if such corporation is a party to a reorganization') and the exceptions (a) to (e) in full, so the printed (b) 'The acquisition by one corporation, in exchange solely for all or a part of its voting stock...' and (c) take the place of the running (b) shareholder exchange and (c) security holder exchange (running lines 11 and 12, pinned). The printed (d) and (e) are new exceptions with no running match."
+    },
+    {
+      "law": "ra12214",
+      "section": "25",
+      "prev_lines": 19,
+      "match": {"3": 6},
+      "why": "Rule R-a, label match with another subject. The printed (A)(3) is 'Nonresident Cinematographic Film Owner, Lessor, or Distributor' and the running (A)(3) is 'Capital Gains' (running line 6). The clause is 'Section 25 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows', and the law prints (A) in full, (1), (2) and (3), with no mark inside it. The clause covers the whole section and does not decide one paragraph. Collision rule: the enclosing paragraph (A) is printed in full, with no elision line inside it, so the printed (3) is the new content and replaces the running (3) (pinned). RA 12214 Sec. 34 carries the same amending clause and goes the other way because its (M) stands next to an elision line. The closing mark keeps (C) to (G)."
+    },
+    {
+      "law": "ra12214",
+      "section": "32",
+      "prev_lines": 43,
+      "match": {"7": 38, "8": 39},
+      "why": "Wording: the law says 'Section 32 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. Label match with another subject. The printed (B)(7)(g) 'Interest Income and Gains from the Sale, Transfer, or Disposition of Project-Specific Bonds' sits where the running (g) 'Gains from the Sale of Bonds, Debentures or other Certificate of Indebtedness' stood (running line 38, pinned; the printed (h) is running line 39), after the mark for (7)(i) to (f) and before (h). The clause is 'Section 32 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. Both are gains from the sale of bonds, and the law prints no other paragraph (g), so it is the amended (g)."
+    },
+    {
+      "law": "ra12066",
+      "section": "108",
+      "prev_lines": 32,
+      "match": {"6": 18, "9": 21, "10": 27},
+      "keep_before": {"10": [[24, 26]]},
+      "why": "Wording: the law says 'Section 108 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. The printed (B)(5) 'Services performed for an export-oriented enterprise...' amends the running (5) (running line 18, pinned). The printed (B)(8) 'Sales subject to zero percent (0%) VAT under special laws.' takes the place of the running (8) 'Services rendered to:' (running line 21, pinned), and the running (8) takes its sub-items (i) and (ii) (lines 22 and 23) with it. The next printed line is the paragraph 'The DOF shall establish a VAT refund center in the BIR and in the BOC...', which is the running proviso on the VAT refund center (line 27, pinned). The law prints it directly after the new (8). The running proviso 'Provided, That subparagraphs (B)(1) and (B)(5) hereof shall be subject to the twelve percent (12%) value-added tax...' and its two numbered conditions (lines 24 to 26) are not printed, but the law has no closing mark here and no wording that repeals them, so the tail rule keeps them (keep_before) in their running place, after the new (8) and before the refund-center paragraph. Lead for nirc-findings: the result reads oddly, because the proviso on (B)(1) and (B)(5) now follows a new (8) about special laws, and (B)(5) is reworded. The closing mark 'x x x.' keeps what follows: the paragraph on the 5% allocation and the proviso on the quarterly report (lines 28 and 29), the running (9) on offshore gaming licensees (line 30) and (C) (line 31). See the lead in the outcome."
+    },
+    {
+      "law": "ra11976",
+      "section": "58",
+      "prev_lines": 10,
+      "match": {"4": 4},
+      "join": {"4": "alone"},
+      "why": "Rule R-b. The law prints '(D) Annual Information Return. -' with nothing after it and no mark, then '(E) Income of Recipient'. The running (C) Annual Information Return (running lines 4 and 5) is the paragraph the heading names, relettered (D) because the law inserts '(C) Timing of Withholding Taxes'. The clause is 'Section 58 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows' and no wording repeals the annual information return, so a bare heading is read as the start of that paragraph: the printed heading is kept and the running text follows it (join: alone). Lead for nirc-findings: the law may have lost an 'x x x' after the heading."
+    },
+    {
+      "law": "ra10864",
+      "section": "109",
+      "prev_lines": 26,
+      "drops": [[0, 0]],
+      "why": "Wording: the law says 'Section 109(A) and (F) of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. The printed chapeau '(1) Subject to the provisions of subsection (2) hereof, the following transactions shall be exempt from the value-added tax:' replaces the running chapeau 'The following shall be exempt from the value-added tax:' (running line 0). The law is 'amended to read as follows' and adds the label (1) and the reference to subsection (2) to the chapeau, so the chapeau is the same paragraph with new words, not a different one. The marks after (A) and (F) keep the running lines between them."
+    },
+    {
+      "law": "ra10963",
+      "section": "33",
+      "prev_lines": 18,
+      "drops": [[0, 0]],
+      "why": "Wording: the law says 'Section 33 of the NIRC, as amended, is hereby further amended to read as follows'. The printed paragraph '(a) Imposition of Tax. - Effective January 1, 2018 and onwards, a final tax of thirty-five percent (35%)...' replaces the running '(A) Imposition of Tax. - A final tax of thirty-four percent (34%)...' (running line 0): same heading and same subject, with the label printed in lower case as the law's own slip. The label stays as printed. The closing mark keeps the rest of the section. Lead for nirc-findings: lower-case (a)."
+    },
+    {
+      "law": "ra10963",
+      "section": "79",
+      "prev_lines": 23,
+      "drops": [[7, 13], [18, 20]],
+      "why": "Wording: the law says 'Section 79 of the NIRC, as amended, is hereby further amended to read as follows' and prints the lettering (C) Refunds or Credits, (D) Withholding on Basis of Average Wages, (E) Nonresident Aliens, (F) Year-end Adjustment, each with a mark. The running (D) Personal Exemptions with its (1) and (2)(a) to (d) (running lines 7 to 13) and the running (F) Husband and Wife with its (1) and (2) (lines 18 to 20) have no printed or marked counterpart, and the lettering shows that they are gone: the running (E), (G) and (H) become (D), (E) and (F). So they are dropped."
+    },
+    {
+      "law": "ra10963",
+      "section": "101",
+      "prev_lines": 13,
+      "drops": [[2, 2]],
+      "why": "Wording: the law says 'Section 101 of the NIRC, as amended, is hereby further amended to read as follows' and prints (A) with two numbered items. They are the running (A)(2) and (A)(3) renumbered (1) and (2): the printed list is complete (no mark inside (A)), so the running (A)(1) on dowries or gifts made on account of marriage (running line 2) is gone and the renumbering shows it. The closing mark keeps (B) and (C)."
+    },
+    {
+      "law": "ra11976",
+      "section": "248",
+      "prev_lines": 6,
+      "drops": [[2, 2]],
+      "why": "Wording: the law says 'Section 248 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows' and prints (A) with three numbered items, no mark inside (A). They are the running (1), (3) and (4) renumbered (1), (2) and (3), so the running (2) 'Unless otherwise authorized by the Commissioner, filing a return with an internal revenue officer other than those with whom the return is required to be filed' (running line 2) is gone and the renumbering shows it. The closing mark keeps (B)."
+    },
+    {
+      "law": "ra10963",
+      "section": "128",
+      "prev_lines": 8,
+      "drops": [[3, 5]],
+      "why": "Wording: the law says 'Section 128 of the NIRC, as amended, is hereby further amended to read as follows' and prints (A) with marks for (1), then '(2) Persons Retiring from Business.' and '(3) Determination of Correct Sales or Receipts.' each with a mark. The running (3) Exceptions with its (a) and (b) (running lines 3 to 5) has no printed or marked counterpart, and the running (4) Determination of Correct Sales or Receipts becomes (3): the lettering shows that (3) Exceptions is gone, so it is dropped."
+    }
+  ]
+}

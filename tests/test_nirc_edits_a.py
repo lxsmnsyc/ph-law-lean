@@ -1,4 +1,4 @@
-"""Contract and source tests for data/nirc/edits/a/ (NIRC amending laws, 2003 to 2016).
+"""Contract and source tests for data/nirc/printed/a/ (NIRC amending laws, 2003 to 2016).
 
 Every listed law has one edit file; every `changes` entry has one edit and the
 other way round; every edit equals the law's quoted block for its section, line by line
@@ -21,7 +21,7 @@ import extract_nirc_a as extractor  # noqa: E402
 import replay  # noqa: E402
 
 DATA = ROOT / "data/nirc"
-EDITS = DATA / "edits/a"
+EDITS = DATA / "printed/a"
 LAWS = extractor.LAWS
 ACTION_OP = {"amend": "replace", "insert": "insert", "repeal": "repeal"}
 
@@ -217,7 +217,7 @@ def test_no_unmatched_quote_at_line_end(law):
 def test_correction_sources(law):
     """A correction with `source` names a saved second copy, listed in SHA256SUMS, that prints the corrected form."""
     sums = {}
-    sums_file = EDITS / "sources/SHA256SUMS"
+    sums_file = DATA / "sources/SHA256SUMS"
     if sums_file.is_file():
         for row in sums_file.read_text(encoding="utf-8").splitlines():
             digest, name = row.split(None, 1)
@@ -226,7 +226,7 @@ def test_correction_sources(law):
         if "source" not in fix:
             continue
         name = fix["source"] + ".html"
-        path = EDITS / "sources" / name
+        path = DATA / "sources" / name
         assert path.is_file(), fix
         assert hashlib.sha256(path.read_bytes()).hexdigest() == sums.get(name), name
         page = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", path.read_bytes().decode("utf-8", errors="replace"))))

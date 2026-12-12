@@ -1,4 +1,4 @@
-"""NIRC edits of 2024 to 2026 (node nirc-edits-c): data/nirc/edits/c/*.json.
+"""NIRC edits of 2024 to 2026 (node nirc-edits-c): data/nirc/printed/c/*.json.
 
 Checks the files against `edit-format`, against the `changes` of
 data/nirc/amendments.json, against the saved pages, and applies them to the
@@ -19,7 +19,7 @@ import extract_nirc_c  # noqa: E402
 import replay  # noqa: E402
 
 LAWS = ["ra11976", "ra12023", "ra12066", "ra12079", "ra12214", "ra12235", "ra12253", "ra12316"]
-FOLDER = DATA / "nirc" / "edits" / "c"
+FOLDER = DATA / "nirc" / "printed" / "c"
 ARTICLE_ID = re.compile(r"^\d+(-([A-Z]|[a-z]+))*$")
 OP_FOR = {"amend": "replace", "insert": "insert", "repeal": "repeal"}
 

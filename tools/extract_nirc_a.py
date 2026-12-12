@@ -26,7 +26,7 @@ import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "data/nirc/sources"
-OUT = ROOT / "data/nirc/edits/a"
+OUT = ROOT / "data/nirc/printed/a"
 sys.path.insert(0, str(ROOT / "tools"))
 
 import replay  # noqa: E402
