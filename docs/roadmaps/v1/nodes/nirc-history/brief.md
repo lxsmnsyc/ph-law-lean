@@ -1,7 +1,7 @@
 ---
 id: nirc-history
 title: NIRC with its full amendment history
-status: active
+status: done
 priority: should
 type: story
 milestone: tax
