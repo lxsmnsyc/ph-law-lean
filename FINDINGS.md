@@ -10,17 +10,17 @@ Each finding is one entry in `data/findings/*.json`. It has a category, a kind a
 Many statements name their reading with the word "Reading". If you reject the reading, the finding falls.
 
 <!-- readme:summary -->
-88 findings in 8 files under `data/findings/`.
+96 findings in 9 files under `data/findings/`.
 
 | Category | Lean | Read | Total |
 |---|---:|---:|---:|
 | fossil | 11 | 0 | 11 |
 | contradiction | 2 | 3 | 5 |
 | model | 16 | 1 | 17 |
-| history | 7 | 1 | 8 |
+| history | 15 | 1 | 16 |
 | reference | 8 | 3 | 11 |
 | typo | 4 | 32 | 36 |
-| total | 48 | 40 | 88 |
+| total | 56 | 40 | 96 |
 <!-- /readme:summary -->
 
 ## Fossils
@@ -90,6 +90,14 @@ Facts about how the text changed between 1932 and today.
 - **history-rape-art335-to-art266a** (Read, [PhLaw/Findings/History.lean](PhLaw/Findings/History.lean)). Art. 335 has text through 1997-10-21 and none from 1997-10-22. Art. 266-A has none until 1997-10-22. RA 8353 moved rape in one day.
 - **history-age-of-consent-ra11648** (Lean, [PhLaw/Findings/History.lean](PhLaw/Findings/History.lean)). The age in Art. 335 (rape, 1932), Art. 266-A (rape, 1997), Art. 337 (qualified seduction) and Art. 338 (simple seduction) is twelve up to 2022-03-22. RA 11648 makes it sixteen on 2022-03-23. Art. 266-A has twelve on its first day, 1997-10-22. Art. 337 and 338 have 'over twelve' in 1932 and 'sixteen' on 2022-03-23. The finding says nothing about age of consent in other laws.
 - **history-pd970-two-penalties** (Lean, [PhLaw/Findings/History.lean](PhLaw/Findings/History.lean)). Arts. 138 and 142 both contain a PD 970 paragraph (prision mayor or a fine of six to twelve thousand pesos) from 1976-07-24 to 1981-01-15. It is absent on 1976-07-23 and on 1981-01-16 (PD 1834). Reading: the PD 942 text of each article is the baseline, so the paragraph appended by PD 970 is a second penalty for acts that overlap with the first. PD 970 Sec. 1 says the articles are 'amended by increasing the penalties therein respectively prescribed' (the PD text is not in this repo's Lean). On the model's ladder, prision mayor in its maximum period is lighter than reclusion temporal in its minimum period, the PD 942 penalty of Art. 138, so for Art. 138 the second penalty is not an increase.
+- **nirc-history-section-counts** (Lean, [PhLaw/Findings/NircHistory.lean](PhLaw/Findings/NircHistory.lean)). The code has 339 sections. 292 have a first stored version dated 1998-01-01 made by RA 8424, and 47 have a first stored version dated after 1998-01-01.
+- **nirc-history-most-amended-sections** (Lean, [PhLaw/Findings/NircHistory.lean](PhLaw/Findings/NircHistory.lean)). Among the code's sections, Sec. 109 has the most stored versions, 11, and is the only section with 11. Sec. 27 has 10 and is the only section with 10. Sec. 34 has 9. A stored version is a date on which a law's edit changed the section's stored text; every stored version counts, including a repeal and the first text of an inserted section.
+- **nirc-history-train-touched-most** (Lean, [PhLaw/Findings/NircHistory.lean](PhLaw/Findings/NircHistory.lean)). RA 10963 (TRAIN) has 80 stored versions, RA 11976 has 40 and RA 12066 has 29. The 80 include the sections it inserted and repealed (see the inserted and repealed findings). Apart from the base text of RA 8424, no law has more than 80 stored versions, and RA 10963 is the only one with more than 40. A completeness theorem proves the list of 33 laws covers every stored version.
+- **nirc-history-untouched-since-base** (Lean, [PhLaw/Findings/NircHistory.lean](PhLaw/Findings/NircHistory.lean)). 159 sections have one stored version only, the 1998-01-01 text of RA 8424. Another 35 sections have one stored version only, made after 1998 by the law that inserted them. A law whose change list names a section but leaves its text identical would not show as a version.
+- **nirc-history-four-repealed** (Lean, [PhLaw/Findings/NircHistory.lean](PhLaw/Findings/NircHistory.lean)). Exactly four sections end repealed: Secs. 35, 62 and 89 by RA 10963 on 2018-01-01, and Sec. 29 by RA 11534 on 2021-04-11. No other section is repealed on 2026-04-09.
+- **nirc-history-sections-inserted** (Lean, [PhLaw/Findings/NircHistory.lean](PhLaw/Findings/NircHistory.lean)). RA 11534 (CREATE) has the first stored version of 21 sections, dated 2021-04-11. RA 10963 has the first stored version of 8, dated 2018-01-01, and RA 12253 of 5, dated 2025-09-20.
+- **nirc-history-no-restore-no-change-back** (Lean, [PhLaw/Findings/NircHistory.lean](PhLaw/Findings/NircHistory.lean)). In the stored history, no repealed section was restored: a repeal is always the last version of its section. No stored version of a section has the text of any earlier stored version of it.
+- **nirc-history-shared-effective-date** (Lean, [PhLaw/Findings/NircHistory.lean](PhLaw/Findings/NircHistory.lean)). RA 11346 and RA 11467 are both effective 2020-01-01. That date has 20 stored versions: 8 attributed to RA 11346 and 12 to RA 11467. The two laws' change lists overlap on 7 sections (Secs. 144, 147, 152, 263, 263-A, 265, 288-A); each is stored once on that date and attributed to RA 11467.
 <!-- /readme:findings-history -->
 
 ## References

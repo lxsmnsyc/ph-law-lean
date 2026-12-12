@@ -30,6 +30,7 @@ import PhLaw.Const.Part21Art18
 import PhLaw.Const.Part22Ordinance
 import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
+import PhLaw.Findings.NircHistory
 import PhLaw.Findings.NircTypos
 import PhLaw.Findings.ReadingBook1
 import PhLaw.Findings.ReadingBook2a
@@ -324,6 +325,20 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Isl.sec2_pardon
 #print axioms PhLaw.Isl.sec2_final
 #print axioms PhLaw.Isl.sec1_prison_sentence
+#print axioms PhLaw.Findings.NircHistory.section_counts
+#print axioms PhLaw.Findings.NircHistory.sec109_most_versions
+#print axioms PhLaw.Findings.NircHistory.sec109_only_section_with_eleven
+#print axioms PhLaw.Findings.NircHistory.train_touched_most_sections
+#print axioms PhLaw.Findings.NircHistory.train_only_law_above_forty
+#print axioms PhLaw.Findings.NircHistory.lawIds_complete
+#print axioms PhLaw.Findings.NircHistory.untouched_since_base
+#print axioms PhLaw.Findings.NircHistory.four_sections_repealed
+#print axioms PhLaw.Findings.NircHistory.sections_inserted
+#print axioms PhLaw.Findings.NircHistory.no_section_restored
+#print axioms PhLaw.Findings.NircHistory.no_section_changed_back
+#print axioms PhLaw.Findings.NircHistory.one_version_per_date
+#print axioms PhLaw.Findings.NircHistory.shared_date_2020
+#print axioms PhLaw.Findings.NircHistory.overlap_attributed_to_ra11467
 #print axioms PhLaw.Findings.NircTypos.sec24_ra9504_row
 #print axioms PhLaw.Findings.NircTypos.sec24_ra9504_row_last
 #print axioms PhLaw.Findings.NircTypos.sec24_ra9504_proviso
