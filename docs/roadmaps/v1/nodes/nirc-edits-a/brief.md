@@ -1,7 +1,8 @@
 ---
 id: nirc-edits-a
 title: Extract NIRC edits, 2003 to 2016
-status: active
+status: done
+spent: 227000  # review and fix rounds; worker usage not recorded
 priority: should
 type: feature
 story: nirc-history
