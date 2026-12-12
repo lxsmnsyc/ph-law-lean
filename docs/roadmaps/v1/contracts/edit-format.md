@@ -1,6 +1,6 @@
 ---
 name: edit-format
-version: 2.1
+version: 2.2
 status: frozen
 audience: internal
 defined_by: scaffold
@@ -44,6 +44,9 @@ How one amending law's changes to the text are stored. Written by `corpus-base`,
 - The Preliminary Article has id `"0"`. No other article uses `0`.
 - A correction may carry `"field": "heading"` when it fixes the heading. The default is `text`. A corrections file may carry a top-level `source` naming the page it corrects. A single correction may carry its own `source`: the saved page, by file stem under `data/rpc/sources/laws/`, that the corrected word comes from, when that is not the page being corrected.
 
+- An edit may carry `"partial": true` when the law prints only part of the section. Its text keeps the printed words, with `x x x` on its own line where the law elides unchanged text. A `partial` edit is allowed only under `data/<id>/printed/` (contract `instrument-layout` v3), never in the edits that `replay` reads.
+- An edit may carry `"note"`: a short English note on what the law does that the text cannot show, such as a repeal of one paragraph with no quoted text.
+
 ## Contract tests
 
 `tests/test_edit_format.py` (written by `scaffold`) validates every file in `data/rpc/edits/` and `data/rpc/versions/`.
@@ -53,3 +56,4 @@ How one amending law's changes to the text are stored. Written by `corpus-base`,
 - v1: initial.
 - v2: table rows, id `0` for the Preliminary Article, `field` and `source` in corrections. Found while parsing the 1930 text.
 - v2.1: per-correction `source`, the page a fix comes from. Added for RA 10951 gaps filled from the E-Library copy.
+- v2.2: optional `partial` and `note` on an edit, for as-printed NIRC fragments under `printed/`.

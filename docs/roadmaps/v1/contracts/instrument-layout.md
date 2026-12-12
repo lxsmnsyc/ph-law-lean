@@ -1,6 +1,6 @@
 ---
 name: instrument-layout
-version: 2
+version: 3
 status: frozen
 audience: public
 approved: 2026-12-12
@@ -35,7 +35,8 @@ How an instrument with amendment history is stored and run through the pipeline,
 - **Items**:
   - `data/<id>/instrument.json`: `id`, `title`, `unit` (`"Article"` or `"Section"`, the word the law uses), `base` (`law`, `effective`, `source`), and `groups`: the Book, Title or Chapter ranges that become one Lean module each, each `{module, from, to, title?}`; `title` is the module's header comment. This holds what `tools/gen_lean.py` now hard-codes in `TITLES` for `rpc`.
   - `data/<id>/amendments.json`: the `amendment-list` contract, unchanged.
-  - `data/<id>/edits/**/<law>.json`: the `edit-format` contract, unchanged. The key stays `"article"` for every unit. Subfolders are allowed (`rpc` keeps `pre/` and `post/`).
+  - `data/<id>/edits/**/<law>.json`: the `edit-format` contract, unchanged. The key stays `"article"` for every unit. Subfolders are allowed (`rpc` keeps `pre/` and `post/`). Every edit here carries full text: none is `partial`.
+  - `data/<id>/printed/**/<law>.json`: optional. An amending law's sections as the law prints them, in `edit-format`, including `partial` edits with `x x x` lines. Kept as evidence for the full-text edits in `edits/`. `tools/replay.py` and `tools/gen_lean.py` never read it.
   - `data/<id>/versions/<date>.json`: written by `tools/replay.py <id>`.
   - `data/<id>/sources/` (or `data/<id>/sources/laws/` when that folder exists, as in `rpc`): saved pages with `SHA256SUMS`, written by `tools/survey.py <id> fetch`.
   - `tools/survey.py`, `tools/replay.py` and `tools/gen_lean.py` take the instrument id as their first argument. They read every path from it, and nothing about `rpc` is in their code.
@@ -71,3 +72,4 @@ How an instrument with amendment history is stored and run through the pipeline,
 
 - v1: initial.
 - v2: optional `groups[].title`, the `<id>.history` namespace for instruments that also keep `text.json`, and the `sources/laws/` fallback. From the `instrument-pipeline` change request, accepted by the user on 2026-12-12.
+- v3: optional `data/<id>/printed/` for as-printed fragments; `edits/` holds full text only. Added for the NIRC, whose amending laws often print part of a section with "x x x". Approved by the user on 2026-12-12.
