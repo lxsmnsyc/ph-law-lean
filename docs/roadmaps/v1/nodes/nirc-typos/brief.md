@@ -1,13 +1,14 @@
 ---
 id: nirc-typos
 title: NIRC typo findings, with second-copy checks
-status: active
+status: done
 priority: should
 type: feature
 milestone: tax
 size: M
 risk: medium
 added: 2026-12-13
+spent: 436000  # worker 340k incl. fix round, review 96k
 verify: lake build PhLaw.Findings.NircTypos && uv run pytest -q tests/test_findings.py tests/test_nirc_merge.py tests/test_nirc_compare.py
 owns:
   - PhLaw/Findings/NircTypos.lean
