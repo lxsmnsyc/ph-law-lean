@@ -1,7 +1,7 @@
 ---
 id: nirc-edition-check
 title: Check post-2021 NIRC sections against a newer consolidated edition
-status: active
+status: done
 priority: should
 type: feature
 milestone: tax
@@ -14,6 +14,7 @@ owns:
   - data/nirc/compare.json
   - data/nirc/sources/consolidated/**
 added: 2026-12-12
+spent: 372000  # worker 267k incl. fix round, review 105k
 depends_on:
   - on: nirc-typos
     kind: hard
