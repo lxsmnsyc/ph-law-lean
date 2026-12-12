@@ -61,3 +61,7 @@
 
 - Estimated M, actual M.
 - Risk estimated medium, measured medium: the parser was easy, but the pipeline could not take a one-version instrument without a two-line generator patch and an empty `amendments.json`, and both overlap with `nirc-survey` at merge.
+
+## Landed
+
+- On `main` as 3f9625c, 2026-12-12. Fresh review clean. The 2-line `tools/gen_lean.py` fix for an instrument with no amending laws was accepted as a bug fix; `instrument-layout` does not change. `data/nirc/amendments.json` is a placeholder (`{"laws": []}`) until `nirc-survey` lands.

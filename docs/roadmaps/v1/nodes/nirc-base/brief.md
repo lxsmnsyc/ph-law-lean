@@ -1,12 +1,13 @@
 ---
 id: nirc-base
 title: Parse the 1997 NIRC text
-status: active
+status: done
 priority: should
 type: feature
 milestone: tax
 size: M
 risk: medium
+spent: 255000
 added: 2026-12-12
 verify: uv run pytest -q tests/test_nirc_base.py
 owns:
