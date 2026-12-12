@@ -1,1 +1,1772 @@
-{"laws": []}
+{
+  "laws": [
+    {
+      "id": "ra9224",
+      "title": "Rationalizing the Excise Tax on Automobiles",
+      "kind": "RA",
+      "number": "9224",
+      "approved": "2003-08-29",
+      "effective": "2003-08-29",
+      "changes": [
+        {
+          "article": "149",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2003/ra_9224_2003.html",
+      "evidence": "Lawphil page; Sec. 1 amends Sec. 149. Effectivity clause: 15 days after publication of the approved implementing rules; publication date not found; effective set to approved.",
+      "sha256": "c076960ffa600b7b8298e8cc61d6738baae456fbb7fbdf8d78f69c7ded1f1b26"
+    },
+    {
+      "id": "ra9238",
+      "title": "Amending Sections 108 and 109 (excluding several services from the VAT coverage)",
+      "kind": "RA",
+      "number": "9238",
+      "approved": "2004-02-05",
+      "effective": "2004-01-01",
+      "changes": [
+        {
+          "article": "108",
+          "action": "amend"
+        },
+        {
+          "article": "109",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2004/ra_9238_2004.html",
+      "evidence": "Lawphil page; title and Secs. 1 and 2 amend Secs. 108 and 109. Lapsed into law on 2004-02-05. The effectivity clause sets effect on January 1, 2004, before the approval date.",
+      "sha256": "733853ed888a720fb7ff49e8dff4bfe6516d4e5638888f4639ba8464479618b0"
+    },
+    {
+      "id": "ra9243",
+      "title": "Rationalizing the Documentary Stamp Tax provisions",
+      "kind": "RA",
+      "number": "9243",
+      "approved": "2004-02-17",
+      "effective": "2004-02-17",
+      "changes": [
+        {
+          "article": "174",
+          "action": "amend"
+        },
+        {
+          "article": "175",
+          "action": "amend"
+        },
+        {
+          "article": "176",
+          "action": "amend"
+        },
+        {
+          "article": "177",
+          "action": "amend"
+        },
+        {
+          "article": "178",
+          "action": "amend"
+        },
+        {
+          "article": "179",
+          "action": "amend"
+        },
+        {
+          "article": "183",
+          "action": "amend"
+        },
+        {
+          "article": "186",
+          "action": "amend"
+        },
+        {
+          "article": "199",
+          "action": "amend"
+        },
+        {
+          "article": "180",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2004/ra_9243_2004.html",
+      "evidence": "Lawphil page; Secs. 1 to 8 delete Sec. 174, renumber old Secs. 175 to 180 as 174 to 179 and amend them, insert a new Sec. 180 and amend Secs. 183, 186 and 199. The ids list the text now under each number; renumbering needs a decision in the edits node. Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "sha256": "a2f1484356cf6e72968b2d2bef363991dc0f88f3ec780b17f75e38b0a8689844"
+    },
+    {
+      "id": "ra9294",
+      "title": "Restoring the tax exemption of OBUs and FCDUs",
+      "kind": "RA",
+      "number": "9294",
+      "approved": "2004-04-28",
+      "effective": "2004-04-28",
+      "changes": [
+        {
+          "article": "27",
+          "action": "amend"
+        },
+        {
+          "article": "28",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2004/ra_9294_2004.html",
+      "evidence": "Lawphil page; Sec. 1 amends Sec. 27(D)(3), Sec. 2 amends Sec. 28(A)(4) and (A)(7)(b). Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "sha256": "aa5e2255aacd11822debd1ab64b76e9f2dada1e9bab075b3240083ea3d5d6240"
+    },
+    {
+      "id": "ra9334",
+      "title": "Increasing the excise tax rates on alcohol and tobacco products",
+      "kind": "RA",
+      "number": "9334",
+      "approved": "2004-12-21",
+      "effective": "2005-01-01",
+      "changes": [
+        {
+          "article": "131",
+          "action": "amend"
+        },
+        {
+          "article": "141",
+          "action": "amend"
+        },
+        {
+          "article": "142",
+          "action": "amend"
+        },
+        {
+          "article": "143",
+          "action": "amend"
+        },
+        {
+          "article": "144",
+          "action": "amend"
+        },
+        {
+          "article": "145",
+          "action": "amend"
+        },
+        {
+          "article": "288",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2004/ra_9334_2004.html",
+      "evidence": "Lawphil page; title and Secs. 1 to 7 amend Secs. 131, 141 to 145 and 288. The effectivity clause sets effect on January 1, 2005.",
+      "sha256": "36aa590fbcffee9902b41f459f6fd467b70d01dffe24250415772a10bc68225a"
+    },
+    {
+      "id": "ra9337",
+      "title": "Expanded VAT law (amending Sections 27, 28, 34, 106 to 121, 148, 151, 236, 237, 288)",
+      "kind": "RA",
+      "number": "9337",
+      "approved": "2005-05-24",
+      "effective": "2005-07-01",
+      "changes": [
+        {
+          "article": "27",
+          "action": "amend"
+        },
+        {
+          "article": "28",
+          "action": "amend"
+        },
+        {
+          "article": "34",
+          "action": "amend"
+        },
+        {
+          "article": "106",
+          "action": "amend"
+        },
+        {
+          "article": "107",
+          "action": "amend"
+        },
+        {
+          "article": "108",
+          "action": "amend"
+        },
+        {
+          "article": "109",
+          "action": "amend"
+        },
+        {
+          "article": "110",
+          "action": "amend"
+        },
+        {
+          "article": "111",
+          "action": "amend"
+        },
+        {
+          "article": "112",
+          "action": "amend"
+        },
+        {
+          "article": "113",
+          "action": "amend"
+        },
+        {
+          "article": "114",
+          "action": "amend"
+        },
+        {
+          "article": "116",
+          "action": "amend"
+        },
+        {
+          "article": "117",
+          "action": "amend"
+        },
+        {
+          "article": "119",
+          "action": "amend"
+        },
+        {
+          "article": "121",
+          "action": "amend"
+        },
+        {
+          "article": "148",
+          "action": "amend"
+        },
+        {
+          "article": "151",
+          "action": "amend"
+        },
+        {
+          "article": "236",
+          "action": "amend"
+        },
+        {
+          "article": "237",
+          "action": "amend"
+        },
+        {
+          "article": "288",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2005/ra_9337_2005.html",
+      "evidence": "Lawphil page; Secs. 1 to 21 amend the sections listed. The effectivity clause sets effect on July 1, 2005. Doubt: the 12 percent VAT rate and the Presidential standby authority took effect after a court order; this list keeps the clause date.",
+      "sha256": "359b2dc3e6bf1e02bcd26408902fdfef70a56577ba9d719ae858e40bdd0e7d09"
+    },
+    {
+      "id": "ra9361",
+      "title": "Amending Section 110(B) (excess input tax)",
+      "kind": "RA",
+      "number": "9361",
+      "approved": "2006-11-21",
+      "effective": "2006-11-21",
+      "changes": [
+        {
+          "article": "110",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2006/ra_9361_2006.html",
+      "evidence": "Lawphil page; Sec. 1 amends Sec. 110(B). Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "sha256": "2be1b64c10b3b9aa946f056a57bdd59feb6d08691024b2375c459d3d19ee272f"
+    },
+    {
+      "id": "ra9504",
+      "title": "Amending Sections 22, 24, 34, 35, 51 and 79 (personal exemptions, minimum wage earners)",
+      "kind": "RA",
+      "number": "9504",
+      "approved": "2008-06-17",
+      "effective": "2008-06-17",
+      "changes": [
+        {
+          "article": "22",
+          "action": "amend"
+        },
+        {
+          "article": "24",
+          "action": "amend"
+        },
+        {
+          "article": "34",
+          "action": "amend"
+        },
+        {
+          "article": "35",
+          "action": "amend"
+        },
+        {
+          "article": "51",
+          "action": "amend"
+        },
+        {
+          "article": "79",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2008/ra_9504_2008.html",
+      "evidence": "Lawphil page; Secs. 1 to 6 amend the sections listed. Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "sha256": "5eda6d2329c6f5f00585effa705e4426036b3240e39b19e5a9b864d62cc6ec4d"
+    },
+    {
+      "id": "ra9648",
+      "title": "Exempting listed shares from documentary stamp tax (amending Sec. 199)",
+      "kind": "RA",
+      "number": "9648",
+      "approved": "2009-06-30",
+      "effective": "2009-03-20",
+      "changes": [
+        {
+          "article": "199",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2009/ra_9648_2009.html",
+      "evidence": "Lawphil page; Sec. 1 amends Sec. 199 as amended by RA 9243. The effectivity clause sets effect on March 20, 2009 or on the expiry of the five-year exemption, which is the same day; the date is before the approval date.",
+      "sha256": "65a23601187950bca6a0953cd8cb1a6689e8e7fc5345df349ec1222a9c1b1047"
+    },
+    {
+      "id": "ra10001",
+      "title": "Reducing the taxes on life insurance policies",
+      "kind": "RA",
+      "number": "10001",
+      "approved": "2010-02-23",
+      "effective": "2010-02-23",
+      "changes": [
+        {
+          "article": "123",
+          "action": "amend"
+        },
+        {
+          "article": "183",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2010/ra_10001_2010.html",
+      "evidence": "Lawphil page; Secs. 1 and 3 amend Secs. 123 and 183. Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "sha256": "ca7356bca6cfe4b4573349b238732cb3c3fa76f6b7f26fbdb4a695567bd32c4d"
+    },
+    {
+      "id": "ra10021",
+      "title": "Exchange of Information on Tax Matters Act of 2009",
+      "kind": "RA",
+      "number": "10021",
+      "approved": "2010-03-08",
+      "effective": "2010-03-08",
+      "changes": [
+        {
+          "article": "6",
+          "action": "amend"
+        },
+        {
+          "article": "71",
+          "action": "amend"
+        },
+        {
+          "article": "270",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2010/ra_10021_2010.html",
+      "evidence": "Lawphil page; Secs. 3, 4 and 5 amend Secs. 6(F), 71 and 270. Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "sha256": "62fa73f90a8fc090e4500da9604a5016c9bd7b996cf1ded7dd809e4943965e60"
+    },
+    {
+      "id": "ra10026",
+      "title": "Income tax exemption for local water districts",
+      "kind": "RA",
+      "number": "10026",
+      "approved": "2010-03-11",
+      "effective": "2010-03-11",
+      "changes": [
+        {
+          "article": "27",
+          "action": "amend"
+        },
+        {
+          "article": "289-A",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2010/ra_10026_2010.html",
+      "evidence": "Lawphil page; Sec. 1 amends Sec. 27(C), Sec. 2 inserts Sec. 289-A. Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "sha256": "6ce80f39f87bf0b45f72eb25be05af0e21fadd7b089f768525414f46fbb769fb"
+    },
+    {
+      "id": "ra10351",
+      "title": "Restructuring the excise tax on alcohol and tobacco products",
+      "kind": "RA",
+      "number": "10351",
+      "approved": "2012-12-19",
+      "effective": "2012-12-19",
+      "changes": [
+        {
+          "article": "8",
+          "action": "amend"
+        },
+        {
+          "article": "131",
+          "action": "amend"
+        },
+        {
+          "article": "141",
+          "action": "amend"
+        },
+        {
+          "article": "142",
+          "action": "amend"
+        },
+        {
+          "article": "143",
+          "action": "amend"
+        },
+        {
+          "article": "144",
+          "action": "amend"
+        },
+        {
+          "article": "145",
+          "action": "amend"
+        },
+        {
+          "article": "288",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2012/ra_10351_2012.html",
+      "evidence": "Lawphil page; Secs. 1 to 8 amend Secs. 141 to 145, 8, 131 and 288(B) and (C). Effectivity: upon publication in a newspaper; publication date not found; effective set to approved.",
+      "sha256": "e8cc3326fdede992ad185a8d6eeb5fda58b06570da68d31ee0829c60a401b369"
+    },
+    {
+      "id": "ra10378",
+      "title": "Reciprocity for income tax exemptions of international carriers",
+      "kind": "RA",
+      "number": "10378",
+      "approved": "2013-03-07",
+      "effective": "2013-03-07",
+      "changes": [
+        {
+          "article": "28",
+          "action": "amend"
+        },
+        {
+          "article": "109",
+          "action": "amend"
+        },
+        {
+          "article": "118",
+          "action": "amend"
+        },
+        {
+          "article": "236",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2013/ra_10378_2013.html",
+      "evidence": "Lawphil page; Secs. 1 to 4 amend Secs. 28(A)(3)(a), 109, 118 and 236. Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "sha256": "80e1928d412f5153cf59309bfd42a06692b049ac6c2d67801ae09240301f13d6"
+    },
+    {
+      "id": "ra10653",
+      "title": "Adjusting the 13th month pay ceiling excluded from gross income",
+      "kind": "RA",
+      "number": "10653",
+      "approved": "2015-02-12",
+      "effective": "2015-02-12",
+      "changes": [
+        {
+          "article": "32",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2015/ra_10653_2015.html",
+      "evidence": "Lawphil page; Sec. 1 amends Sec. 32(B). Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "sha256": "65353a35fda6e88fba6531b2f63a75f6812e2abe8ea773a634b9351cf348f864"
+    },
+    {
+      "id": "ra10864",
+      "title": "Defining raw sugar (amending Section 109(A) and (F))",
+      "kind": "RA",
+      "number": "10864",
+      "approved": "2016-06-10",
+      "effective": "2016-06-10",
+      "changes": [
+        {
+          "article": "109",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2016/ra_10864_2016.html",
+      "evidence": "Lawphil page; Sec. 1 amends Sec. 109(A) and (F). Effectivity: immediately after publication; publication date not found; effective set to approved.",
+      "sha256": "ea9d8ac60d1138fadcae704cd9ec1ce61d9efb2aec3859739c551d40f16ae1ff"
+    },
+    {
+      "id": "ra10963",
+      "title": "TRAIN Law (Tax Reform for Acceleration and Inclusion)",
+      "kind": "RA",
+      "number": "10963",
+      "approved": "2017-12-19",
+      "effective": "2018-01-01",
+      "changes": [
+        {
+          "article": "5",
+          "action": "amend"
+        },
+        {
+          "article": "6",
+          "action": "amend"
+        },
+        {
+          "article": "24",
+          "action": "amend"
+        },
+        {
+          "article": "25",
+          "action": "amend"
+        },
+        {
+          "article": "27",
+          "action": "amend"
+        },
+        {
+          "article": "31",
+          "action": "amend"
+        },
+        {
+          "article": "32",
+          "action": "amend"
+        },
+        {
+          "article": "33",
+          "action": "amend"
+        },
+        {
+          "article": "34",
+          "action": "amend"
+        },
+        {
+          "article": "51",
+          "action": "amend"
+        },
+        {
+          "article": "52",
+          "action": "amend"
+        },
+        {
+          "article": "56",
+          "action": "amend"
+        },
+        {
+          "article": "57",
+          "action": "amend"
+        },
+        {
+          "article": "58",
+          "action": "amend"
+        },
+        {
+          "article": "74",
+          "action": "amend"
+        },
+        {
+          "article": "79",
+          "action": "amend"
+        },
+        {
+          "article": "84",
+          "action": "amend"
+        },
+        {
+          "article": "86",
+          "action": "amend"
+        },
+        {
+          "article": "90",
+          "action": "amend"
+        },
+        {
+          "article": "91",
+          "action": "amend"
+        },
+        {
+          "article": "97",
+          "action": "amend"
+        },
+        {
+          "article": "99",
+          "action": "amend"
+        },
+        {
+          "article": "100",
+          "action": "amend"
+        },
+        {
+          "article": "101",
+          "action": "amend"
+        },
+        {
+          "article": "106",
+          "action": "amend"
+        },
+        {
+          "article": "107",
+          "action": "amend"
+        },
+        {
+          "article": "108",
+          "action": "amend"
+        },
+        {
+          "article": "109",
+          "action": "amend"
+        },
+        {
+          "article": "110",
+          "action": "amend"
+        },
+        {
+          "article": "112",
+          "action": "amend"
+        },
+        {
+          "article": "114",
+          "action": "amend"
+        },
+        {
+          "article": "116",
+          "action": "amend"
+        },
+        {
+          "article": "127",
+          "action": "amend"
+        },
+        {
+          "article": "128",
+          "action": "amend"
+        },
+        {
+          "article": "129",
+          "action": "amend"
+        },
+        {
+          "article": "145",
+          "action": "amend"
+        },
+        {
+          "article": "148",
+          "action": "amend"
+        },
+        {
+          "article": "149",
+          "action": "amend"
+        },
+        {
+          "article": "151",
+          "action": "amend"
+        },
+        {
+          "article": "155",
+          "action": "amend"
+        },
+        {
+          "article": "171",
+          "action": "amend"
+        },
+        {
+          "article": "174",
+          "action": "amend"
+        },
+        {
+          "article": "175",
+          "action": "amend"
+        },
+        {
+          "article": "177",
+          "action": "amend"
+        },
+        {
+          "article": "178",
+          "action": "amend"
+        },
+        {
+          "article": "179",
+          "action": "amend"
+        },
+        {
+          "article": "180",
+          "action": "amend"
+        },
+        {
+          "article": "181",
+          "action": "amend"
+        },
+        {
+          "article": "182",
+          "action": "amend"
+        },
+        {
+          "article": "183",
+          "action": "amend"
+        },
+        {
+          "article": "186",
+          "action": "amend"
+        },
+        {
+          "article": "188",
+          "action": "amend"
+        },
+        {
+          "article": "189",
+          "action": "amend"
+        },
+        {
+          "article": "190",
+          "action": "amend"
+        },
+        {
+          "article": "191",
+          "action": "amend"
+        },
+        {
+          "article": "192",
+          "action": "amend"
+        },
+        {
+          "article": "193",
+          "action": "amend"
+        },
+        {
+          "article": "194",
+          "action": "amend"
+        },
+        {
+          "article": "195",
+          "action": "amend"
+        },
+        {
+          "article": "196",
+          "action": "amend"
+        },
+        {
+          "article": "197",
+          "action": "amend"
+        },
+        {
+          "article": "232",
+          "action": "amend"
+        },
+        {
+          "article": "236",
+          "action": "amend"
+        },
+        {
+          "article": "237",
+          "action": "amend"
+        },
+        {
+          "article": "249",
+          "action": "amend"
+        },
+        {
+          "article": "254",
+          "action": "amend"
+        },
+        {
+          "article": "264",
+          "action": "amend"
+        },
+        {
+          "article": "269",
+          "action": "amend"
+        },
+        {
+          "article": "288",
+          "action": "amend"
+        },
+        {
+          "article": "51-A",
+          "action": "insert"
+        },
+        {
+          "article": "148-A",
+          "action": "insert"
+        },
+        {
+          "article": "150-A",
+          "action": "insert"
+        },
+        {
+          "article": "150-B",
+          "action": "insert"
+        },
+        {
+          "article": "237-A",
+          "action": "insert"
+        },
+        {
+          "article": "264-A",
+          "action": "insert"
+        },
+        {
+          "article": "264-B",
+          "action": "insert"
+        },
+        {
+          "article": "265-A",
+          "action": "insert"
+        },
+        {
+          "article": "35",
+          "action": "repeal"
+        },
+        {
+          "article": "62",
+          "action": "repeal"
+        },
+        {
+          "article": "89",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2017/ra_10963_2017.html",
+      "evidence": "Lawphil page; title and Secs. 3 to 82 amend, insert and repeal the sections listed. The effectivity clause sets effect on January 1, 2018 following complete publication.",
+      "sha256": "4c38789a660ef46d437bee6bea5db2311a5e56f6c7d580e48a28d41362940a2b"
+    },
+    {
+      "id": "ra11213",
+      "title": "Tax Amnesty Act (amends Section 270)",
+      "kind": "RA",
+      "number": "11213",
+      "approved": "2019-02-14",
+      "effective": "2019-02-14",
+      "changes": [
+        {
+          "article": "270",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2019/ra_11213_2019.html",
+      "evidence": "Lawphil page; Sec. 24 amends Sec. 270; the rest of the Act grants an amnesty and is not listed. Effectivity: 15 days after complete publication; publication date not found; effective set to approved.",
+      "sha256": "17f89562862da4fc401180c82f034bd951c097f6948f9c74d231af164d294234"
+    },
+    {
+      "id": "ra11256",
+      "title": "Strengthening the Gross International Reserves (amending Sections 32 and 151)",
+      "kind": "RA",
+      "number": "11256",
+      "approved": "2019-03-29",
+      "effective": "2019-03-29",
+      "changes": [
+        {
+          "article": "32",
+          "action": "amend"
+        },
+        {
+          "article": "151",
+          "action": "amend"
+        }
+      ],
+      "source": "https://www.digest.ph/laws/an-act-to-strengthen-the-countrys-gross-international-reserves-gir",
+      "evidence": "Page saved from digest.ph (Lawphil has no page for this law); Sec. 1 amends Sec. 32(B)(7), Sec. 2 amends Sec. 151. Title and approval date March 29, 2019 are on that page. Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "sha256": "448f3222845175f70acc44b0daead20774470ac5b8aa9629bb1957b402485e74"
+    },
+    {
+      "id": "ra11346",
+      "title": "Increasing the excise tax on tobacco products; heated tobacco and vapor products",
+      "kind": "RA",
+      "number": "11346",
+      "approved": "2019-07-25",
+      "effective": "2020-01-01",
+      "changes": [
+        {
+          "article": "144",
+          "action": "amend"
+        },
+        {
+          "article": "145",
+          "action": "amend"
+        },
+        {
+          "article": "146",
+          "action": "amend"
+        },
+        {
+          "article": "147",
+          "action": "amend"
+        },
+        {
+          "article": "152",
+          "action": "amend"
+        },
+        {
+          "article": "164",
+          "action": "amend"
+        },
+        {
+          "article": "260",
+          "action": "amend"
+        },
+        {
+          "article": "262",
+          "action": "amend"
+        },
+        {
+          "article": "263",
+          "action": "amend"
+        },
+        {
+          "article": "265",
+          "action": "amend"
+        },
+        {
+          "article": "288",
+          "action": "amend"
+        },
+        {
+          "article": "289",
+          "action": "amend"
+        },
+        {
+          "article": "263-A",
+          "action": "insert"
+        },
+        {
+          "article": "265-B",
+          "action": "insert"
+        },
+        {
+          "article": "288-A",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2019/ra_11346_2019.html",
+      "evidence": "Lawphil page; Secs. 1 to 16 amend and insert the sections listed; Sec. 15 repeals Sec. 288(B) and (C) only, so Sec. 288 is listed as amend. The effectivity clause sets effect on January 1, 2020.",
+      "sha256": "af896c9a29e182a958beeb38c2bf560c8a0d1e76b847815b2ee5867cf3888982"
+    },
+    {
+      "id": "ra11467",
+      "title": "Amending Sections 109, 141 to 144, 147, 152, 263, 263-A, 265, 288-A; adding Section 290-A",
+      "kind": "RA",
+      "number": "11467",
+      "approved": "2020-01-22",
+      "effective": "2020-01-01",
+      "changes": [
+        {
+          "article": "109",
+          "action": "amend"
+        },
+        {
+          "article": "141",
+          "action": "amend"
+        },
+        {
+          "article": "142",
+          "action": "amend"
+        },
+        {
+          "article": "143",
+          "action": "amend"
+        },
+        {
+          "article": "144",
+          "action": "amend"
+        },
+        {
+          "article": "147",
+          "action": "amend"
+        },
+        {
+          "article": "152",
+          "action": "amend"
+        },
+        {
+          "article": "263",
+          "action": "amend"
+        },
+        {
+          "article": "263-A",
+          "action": "amend"
+        },
+        {
+          "article": "265",
+          "action": "amend"
+        },
+        {
+          "article": "288-A",
+          "action": "amend"
+        },
+        {
+          "article": "290-A",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2020/ra_11467_2020.html",
+      "evidence": "Lawphil page; Secs. 1 to 10 amend and insert the sections listed (Sec. 2 rewrites the chapter on alcohol products, which holds Secs. 141 to 143). The effectivity clause sets effect on January 1, 2020, before the approval date.",
+      "sha256": "6537ac7759be0b7eea8e37fdfd44fb0306a555b0f92245c3b150472741d1d998"
+    },
+    {
+      "id": "ra11534",
+      "title": "CREATE Act (Corporate Recovery and Tax Incentives for Enterprises)",
+      "kind": "RA",
+      "number": "11534",
+      "approved": "2021-03-26",
+      "effective": "2021-04-11",
+      "changes": [
+        {
+          "article": "22",
+          "action": "amend"
+        },
+        {
+          "article": "25",
+          "action": "amend"
+        },
+        {
+          "article": "27",
+          "action": "amend"
+        },
+        {
+          "article": "28",
+          "action": "amend"
+        },
+        {
+          "article": "34",
+          "action": "amend"
+        },
+        {
+          "article": "40",
+          "action": "amend"
+        },
+        {
+          "article": "57",
+          "action": "amend"
+        },
+        {
+          "article": "109",
+          "action": "amend"
+        },
+        {
+          "article": "116",
+          "action": "amend"
+        },
+        {
+          "article": "204",
+          "action": "amend"
+        },
+        {
+          "article": "290",
+          "action": "amend"
+        },
+        {
+          "article": "291",
+          "action": "amend"
+        },
+        {
+          "article": "292",
+          "action": "amend"
+        },
+        {
+          "article": "293",
+          "action": "insert"
+        },
+        {
+          "article": "294",
+          "action": "insert"
+        },
+        {
+          "article": "295",
+          "action": "insert"
+        },
+        {
+          "article": "296",
+          "action": "insert"
+        },
+        {
+          "article": "297",
+          "action": "insert"
+        },
+        {
+          "article": "298",
+          "action": "insert"
+        },
+        {
+          "article": "299",
+          "action": "insert"
+        },
+        {
+          "article": "300",
+          "action": "insert"
+        },
+        {
+          "article": "301",
+          "action": "insert"
+        },
+        {
+          "article": "302",
+          "action": "insert"
+        },
+        {
+          "article": "303",
+          "action": "insert"
+        },
+        {
+          "article": "304",
+          "action": "insert"
+        },
+        {
+          "article": "305",
+          "action": "insert"
+        },
+        {
+          "article": "306",
+          "action": "insert"
+        },
+        {
+          "article": "307",
+          "action": "insert"
+        },
+        {
+          "article": "308",
+          "action": "insert"
+        },
+        {
+          "article": "309",
+          "action": "insert"
+        },
+        {
+          "article": "310",
+          "action": "insert"
+        },
+        {
+          "article": "311",
+          "action": "insert"
+        },
+        {
+          "article": "29",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2021/ra_11534_2021.html",
+      "evidence": "Lawphil page; Secs. 4 to 16 amend Secs. 22, 25, 27, 28, 34, 40, 57, 109, 116, 204 and 290, repeal Sec. 29, and Sec. 16 puts in a new Title XIII (Secs. 291 to 311) and re-sections the old Titles XIII and XIV. Ids 291 and 292 existed (old Repealing and Separability clauses) so they are listed as amend; where the old text moves is not said. Published 2021-03-27 (Business Mirror, per PwC Tax Alert 25); 15 days later took effect on 2021-04-11.",
+      "sha256": "b97d62fb033399096ad4863960a3c11942b72f3d79f71ba35737dbe917ff7078"
+    },
+    {
+      "id": "ra11590",
+      "title": "Taxing Philippine Offshore Gaming Operations",
+      "kind": "RA",
+      "number": "11590",
+      "approved": "2021-09-22",
+      "effective": "2021-10-08",
+      "changes": [
+        {
+          "article": "22",
+          "action": "amend"
+        },
+        {
+          "article": "25",
+          "action": "amend"
+        },
+        {
+          "article": "27",
+          "action": "amend"
+        },
+        {
+          "article": "28",
+          "action": "amend"
+        },
+        {
+          "article": "106",
+          "action": "amend"
+        },
+        {
+          "article": "108",
+          "action": "amend"
+        },
+        {
+          "article": "288",
+          "action": "amend"
+        },
+        {
+          "article": "125-A",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2021/ra_11590_2021.html",
+      "evidence": "Lawphil page; title and Secs. 2 to 9 amend Secs. 22, 25, 27, 28, 106, 108, insert Sec. 125-A and add Sec. 288(G). Posted in the Official Gazette 2021-09-23 (KPMG Special InTAX, Sept 2021); took effect on 2021-10-08.",
+      "sha256": "1770a574cdab730976f1bb042d5a83cdfc61eccc7561bdd29e5015d1fc45f5a0"
+    },
+    {
+      "id": "ra11635",
+      "title": "Amending Section 27(B) (proprietary educational institutions and hospitals)",
+      "kind": "RA",
+      "number": "11635",
+      "approved": "2021-12-10",
+      "effective": "2021-12-10",
+      "changes": [
+        {
+          "article": "27",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2021/ra_11635_2021.html",
+      "evidence": "Lawphil page; Sec. 1 amends Sec. 27(B). Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "sha256": "c89edeeee8a5de6d601f0c442adef54ed5e87cea1afa53cd2a4088999981985b"
+    },
+    {
+      "id": "ra11976",
+      "title": "Ease of Paying Taxes Act",
+      "kind": "RA",
+      "number": "11976",
+      "approved": "2024-01-05",
+      "effective": "2024-01-22",
+      "changes": [
+        {
+          "article": "21",
+          "action": "amend"
+        },
+        {
+          "article": "22",
+          "action": "amend"
+        },
+        {
+          "article": "34",
+          "action": "amend"
+        },
+        {
+          "article": "51",
+          "action": "amend"
+        },
+        {
+          "article": "56",
+          "action": "amend"
+        },
+        {
+          "article": "57",
+          "action": "amend"
+        },
+        {
+          "article": "58",
+          "action": "amend"
+        },
+        {
+          "article": "76",
+          "action": "amend"
+        },
+        {
+          "article": "77",
+          "action": "amend"
+        },
+        {
+          "article": "81",
+          "action": "amend"
+        },
+        {
+          "article": "90",
+          "action": "amend"
+        },
+        {
+          "article": "91",
+          "action": "amend"
+        },
+        {
+          "article": "103",
+          "action": "amend"
+        },
+        {
+          "article": "106",
+          "action": "amend"
+        },
+        {
+          "article": "108",
+          "action": "amend"
+        },
+        {
+          "article": "109",
+          "action": "amend"
+        },
+        {
+          "article": "110",
+          "action": "amend"
+        },
+        {
+          "article": "112",
+          "action": "amend"
+        },
+        {
+          "article": "113",
+          "action": "amend"
+        },
+        {
+          "article": "114",
+          "action": "amend"
+        },
+        {
+          "article": "115",
+          "action": "amend"
+        },
+        {
+          "article": "116",
+          "action": "amend"
+        },
+        {
+          "article": "117",
+          "action": "amend"
+        },
+        {
+          "article": "118",
+          "action": "amend"
+        },
+        {
+          "article": "119",
+          "action": "amend"
+        },
+        {
+          "article": "120",
+          "action": "amend"
+        },
+        {
+          "article": "128",
+          "action": "amend"
+        },
+        {
+          "article": "200",
+          "action": "amend"
+        },
+        {
+          "article": "204",
+          "action": "amend"
+        },
+        {
+          "article": "229",
+          "action": "amend"
+        },
+        {
+          "article": "235",
+          "action": "amend"
+        },
+        {
+          "article": "236",
+          "action": "amend"
+        },
+        {
+          "article": "237",
+          "action": "amend"
+        },
+        {
+          "article": "238",
+          "action": "amend"
+        },
+        {
+          "article": "241",
+          "action": "amend"
+        },
+        {
+          "article": "242",
+          "action": "amend"
+        },
+        {
+          "article": "243",
+          "action": "amend"
+        },
+        {
+          "article": "245",
+          "action": "amend"
+        },
+        {
+          "article": "248",
+          "action": "amend"
+        },
+        {
+          "article": "269",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2024/ra_11976_2024.html",
+      "evidence": "Lawphil page; Secs. 3 to 42 amend the sections listed and Sec. 5 repeals Sec. 34(K) (so Sec. 34 is listed as amend). The title also names Sec. 169, which no amendatory section changes; the body amends Secs. 242 and 269(j) instead. Published 2024-01-07 in the Official Gazette (KPMG); took effect 15 days later on 2024-01-22.",
+      "sha256": "bf1f0f8d129a022d75a74d7692439bb279f373aeed176aad47e7da0fbadd2ac4"
+    },
+    {
+      "id": "ra12023",
+      "title": "VAT on digital services",
+      "kind": "RA",
+      "number": "12023",
+      "approved": "2024-10-02",
+      "effective": "2024-10-18",
+      "changes": [
+        {
+          "article": "105",
+          "action": "amend"
+        },
+        {
+          "article": "108",
+          "action": "amend"
+        },
+        {
+          "article": "109",
+          "action": "amend"
+        },
+        {
+          "article": "110",
+          "action": "amend"
+        },
+        {
+          "article": "113",
+          "action": "amend"
+        },
+        {
+          "article": "114",
+          "action": "amend"
+        },
+        {
+          "article": "115",
+          "action": "amend"
+        },
+        {
+          "article": "128",
+          "action": "amend"
+        },
+        {
+          "article": "236",
+          "action": "amend"
+        },
+        {
+          "article": "288",
+          "action": "amend"
+        },
+        {
+          "article": "108-A",
+          "action": "insert"
+        },
+        {
+          "article": "108-B",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2024/ra_12023_2024.html",
+      "evidence": "Lawphil page; Secs. 1 to 12 amend and insert the sections listed. Published in the Official Gazette 2024-10-03; took effect 15 days later on 2024-10-18 (EY, VATupdate).",
+      "sha256": "9718c0b664d4896f512ddb63f0502476b7d14ea4d57e91df1df7f05483a15884"
+    },
+    {
+      "id": "ra12066",
+      "title": "CREATE MORE Act",
+      "kind": "RA",
+      "number": "12066",
+      "approved": "2024-11-08",
+      "effective": "2024-11-28",
+      "changes": [
+        {
+          "article": "27",
+          "action": "amend"
+        },
+        {
+          "article": "28",
+          "action": "amend"
+        },
+        {
+          "article": "32",
+          "action": "amend"
+        },
+        {
+          "article": "34",
+          "action": "amend"
+        },
+        {
+          "article": "57",
+          "action": "amend"
+        },
+        {
+          "article": "106",
+          "action": "amend"
+        },
+        {
+          "article": "108",
+          "action": "amend"
+        },
+        {
+          "article": "109",
+          "action": "amend"
+        },
+        {
+          "article": "112",
+          "action": "amend"
+        },
+        {
+          "article": "135",
+          "action": "amend"
+        },
+        {
+          "article": "237",
+          "action": "amend"
+        },
+        {
+          "article": "237-A",
+          "action": "amend"
+        },
+        {
+          "article": "269",
+          "action": "amend"
+        },
+        {
+          "article": "292",
+          "action": "amend"
+        },
+        {
+          "article": "293",
+          "action": "amend"
+        },
+        {
+          "article": "294",
+          "action": "amend"
+        },
+        {
+          "article": "295",
+          "action": "amend"
+        },
+        {
+          "article": "296",
+          "action": "amend"
+        },
+        {
+          "article": "297",
+          "action": "amend"
+        },
+        {
+          "article": "300",
+          "action": "amend"
+        },
+        {
+          "article": "301",
+          "action": "amend"
+        },
+        {
+          "article": "308",
+          "action": "amend"
+        },
+        {
+          "article": "309",
+          "action": "amend"
+        },
+        {
+          "article": "310",
+          "action": "amend"
+        },
+        {
+          "article": "311",
+          "action": "amend"
+        },
+        {
+          "article": "135-A",
+          "action": "insert"
+        },
+        {
+          "article": "295-A",
+          "action": "insert"
+        },
+        {
+          "article": "296-A",
+          "action": "insert"
+        },
+        {
+          "article": "297-A",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2024/ra_12066_2024.html",
+      "evidence": "Lawphil page; Secs. 1 to 29 amend and insert the sections listed. The page shows approval on 2024-11-08; news reports say it was signed on 2024-11-11. PwC Tax Alert 44 says it took effect on 2024-11-28; the Official Gazette publication date was not found.",
+      "sha256": "1d24d1664e8b939892cd359af8f55d5715b9680b2e22c692f2a1ed6b7ae67f4c"
+    },
+    {
+      "id": "ra12079",
+      "title": "VAT refund for non-resident tourists",
+      "kind": "RA",
+      "number": "12079",
+      "approved": "2024-12-06",
+      "effective": "2024-12-24",
+      "changes": [
+        {
+          "article": "112-A",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2024/ra_12079_2024.html",
+      "evidence": "Lawphil page; Sec. 1 inserts Sec. 112-A. Published in the Official Gazette 2024-12-09 (KPMG, Grant Thornton); took effect 2024-12-24 as they report. The clause says after fifteen days, which is read as 2024-12-25 by some counts. Lawphil shows approval on 2024-12-06; news reports say 2024-12-09.",
+      "sha256": "54a586fccbfdd5292c09ae71141b0e86d63cb591ebf049f4afebb3f12634af98"
+    },
+    {
+      "id": "ra12214",
+      "title": "Capital Markets Efficiency Promotion Act",
+      "kind": "RA",
+      "number": "12214",
+      "approved": "2025-05-29",
+      "effective": "2025-05-29",
+      "changes": [
+        {
+          "article": "22",
+          "action": "amend"
+        },
+        {
+          "article": "24",
+          "action": "amend"
+        },
+        {
+          "article": "25",
+          "action": "amend"
+        },
+        {
+          "article": "27",
+          "action": "amend"
+        },
+        {
+          "article": "28",
+          "action": "amend"
+        },
+        {
+          "article": "32",
+          "action": "amend"
+        },
+        {
+          "article": "34",
+          "action": "amend"
+        },
+        {
+          "article": "38",
+          "action": "amend"
+        },
+        {
+          "article": "39",
+          "action": "amend"
+        },
+        {
+          "article": "42",
+          "action": "amend"
+        },
+        {
+          "article": "51",
+          "action": "amend"
+        },
+        {
+          "article": "52",
+          "action": "amend"
+        },
+        {
+          "article": "56",
+          "action": "amend"
+        },
+        {
+          "article": "57",
+          "action": "amend"
+        },
+        {
+          "article": "127",
+          "action": "amend"
+        },
+        {
+          "article": "149",
+          "action": "amend"
+        },
+        {
+          "article": "174",
+          "action": "amend"
+        },
+        {
+          "article": "176",
+          "action": "amend"
+        },
+        {
+          "article": "179",
+          "action": "amend"
+        },
+        {
+          "article": "190",
+          "action": "amend"
+        },
+        {
+          "article": "199",
+          "action": "amend"
+        },
+        {
+          "article": "258",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2025/ra_12214_2025.html",
+      "evidence": "Lawphil page; Secs. 3 to 24 amend the sections listed. The title says Sec. 259 but the body amends Sec. 258 (unlawful pursuit of business). Effectivity: after 15 days following complete publication; reports give Manila Bulletin 2025-06-04 and Official Gazette 2025-06-09, and media say July 1, 2025; publication date not confirmed; effective set to approved.",
+      "sha256": "c256b99a793432262f3860b8612f85dd49146d45ce098c2026f33aa7d99b82f3"
+    },
+    {
+      "id": "ra12235",
+      "title": "Amending Sections 134 and 168 (denatured alcohol)",
+      "kind": "RA",
+      "number": "12235",
+      "approved": "2025-08-29",
+      "effective": "2025-08-29",
+      "changes": [
+        {
+          "article": "134",
+          "action": "amend"
+        },
+        {
+          "article": "168",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2025/ra_12235_2025.html",
+      "evidence": "Lawphil page; Secs. 1 and 2 amend Secs. 134 and 168. Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "sha256": "d910d411e91c2ce9961998ca9330e5859c8d9799b35e6884687da1cada8dfc1b"
+    },
+    {
+      "id": "ra12253",
+      "title": "Enhanced Fiscal Regime for Large-Scale Metallic Mining",
+      "kind": "RA",
+      "number": "12253",
+      "approved": "2025-09-05",
+      "effective": "2025-09-20",
+      "changes": [
+        {
+          "article": "34",
+          "action": "amend"
+        },
+        {
+          "article": "287",
+          "action": "amend"
+        },
+        {
+          "article": "151-A",
+          "action": "insert"
+        },
+        {
+          "article": "151-B",
+          "action": "insert"
+        },
+        {
+          "article": "151-C",
+          "action": "insert"
+        },
+        {
+          "article": "151-D",
+          "action": "insert"
+        },
+        {
+          "article": "287-A",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2025/ra_12253_2025.html",
+      "evidence": "Lawphil page; Secs. 4 to 11 amend Secs. 34(B) and 287(A) and insert Secs. 151-A to 151-D and 287-A; the page also rewrites the headings of Title VI and Chapter VII, which are not modeled. Published in the Official Gazette 2025-09-05 (Bloomberg Tax, PwC); took effect 15 days later on 2025-09-20, derived from the clause.",
+      "sha256": "cf55a626e1e6b6e11186fdc3aaaedea9d62bf10fe5adac494b1714123a29ec3c"
+    },
+    {
+      "id": "ra12316",
+      "title": "Authority to suspend or reduce the excise tax on petroleum products",
+      "kind": "RA",
+      "number": "12316",
+      "approved": "2026-03-25",
+      "effective": "2026-04-09",
+      "changes": [
+        {
+          "article": "148",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2026/ra_12316_2026.html",
+      "evidence": "Lawphil page; Sec. 1 amends Sec. 148. Published 2026-03-25 and took effect 2026-04-09 per KPMG; the clause reads 'after fifteen days', which some count as 2026-04-10.",
+      "sha256": "51b1217c7d7fe71872d6f132387d6e47a6d38b7569cee6f9fd454f87402f7fb1"
+    }
+  ]
+}
