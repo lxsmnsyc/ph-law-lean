@@ -1,7 +1,7 @@
 ---
 id: nirc-merge
 title: Fill partial NIRC amendments into full section text
-status: todo
+status: active
 priority: should
 type: feature
 story: nirc-history
