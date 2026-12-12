@@ -1,7 +1,8 @@
 ---
 id: nirc-replay
 title: Replay the NIRC history and compare with a consolidated text
-status: active
+status: done
+spent: 715000
 priority: should
 type: feature
 milestone: tax
@@ -68,3 +69,9 @@ Run the NIRC history through the pipeline (contract `instrument-layout` v3) and 
 - Keep the law's own typos as printed. A difference caused by one is `law`, not a fix.
 - The full pytest is slow (about 10 minutes); run it in two halves if a single run is cut off.
 - Add `nirc` to the instrument list in the repo `CLAUDE.md` if it is missing (one line; record it under Deviations).
+
+## Gate decisions (2026-12-12, by the orchestrator; the user leaves legal data choices to it)
+
+- CREATE old Secs. 291 and 292 become Secs. 312 and 313 with their 1997 text; Lean groups Title13 = 291 to 311, Title14 = 312 to 313.
+- RA 11256 stays effective 2019-03-29: the publication date is not in any reachable source and no section text depends on it.
+- The comparison covers the text up to 2021-12-10 (2022 FAOLEX copy of the BIR edition). Checking later sections is parked as `nirc-edition-check`.
