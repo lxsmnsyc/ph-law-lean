@@ -2,7 +2,7 @@
 id: nirc-edition-check
 title: Check post-2021 NIRC sections against a newer consolidated edition
 status: active
-priority: could
+priority: should
 type: feature
 milestone: tax
 size: M
