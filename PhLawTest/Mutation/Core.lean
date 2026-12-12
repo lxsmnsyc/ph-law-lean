@@ -1,4 +1,4 @@
-import PhLaw.Rpc.Replay
+import PhLaw.Kernel.Replay
 import PhLaw.Kernel
 
 /-
@@ -30,12 +30,12 @@ namespace PhLawTest.mutation
 
 set_option linter.unusedSimpArgs false
 
-open PhLaw PhLaw.rpc
+open PhLaw
 
 /-! ### What a replay does to one article -/
 
 /-- The slot an edit writes: its text, or `none` for a repeal. -/
-def _root_.PhLaw.rpc.Edit.value : Edit → Option Text
+def _root_.PhLaw.Edit.value : Edit → Option Text
   | .replace _ t => some t
   | .insert _ t => some t
   | .repeal _ => none
@@ -264,7 +264,7 @@ def flipByte (t : Text) : Text := ⟨t.len, t.val ^^^ (1 <<< (8 * (t.len / 2)))�
 
 -- `tools/gen_mutation.py` flips the same byte. That is not proved: the kernel
 -- checks every witness, so a different flip would fail `<kind>_proved`.
-def _root_.PhLaw.rpc.Edit.flip : Edit → Option Edit
+def _root_.PhLaw.Edit.flip : Edit → Option Edit
   | .replace p t => some (.replace p (flipByte t))
   | .insert p t => some (.insert p (flipByte t))
   | .repeal _ => none

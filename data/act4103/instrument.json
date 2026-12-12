@@ -1,0 +1,13 @@
+{
+  "id": "act4103",
+  "title": "Indeterminate Sentence Law",
+  "unit": "Section",
+  "base": {
+    "law": "act4103",
+    "effective": "1933-12-05",
+    "source": "sources/act4103.html"
+  },
+  "groups": [
+    { "module": "Main", "from": "1", "to": "12", "title": "Act No. 4103, Sections 1 to 12" }
+  ]
+}

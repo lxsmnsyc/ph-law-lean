@@ -1,8 +1,9 @@
 """Axiom audit. Run by tools/audit.sh from the repo root.
 
-Reads every name in data/findings/*.json (plus PhLaw.rpc.replay_ok when a
-module under PhLaw/ mentions it), writes one `#print axioms` line per name
-into Audit.lean, runs Lean on it, and fails on any axiom outside ALLOWED.
+Reads every name in data/findings/*.json (plus the three replay theorems of
+each instrument with data/<id>/instrument.json whose PhLaw/<Id>.lean exists),
+writes one `#print axioms` line per name into Audit.lean, runs Lean on it, and
+fails on any axiom outside ALLOWED.
 
 Exit 0: clean. Exit 1: a bad axiom, a Lean error, or an unreadable finding.
 """
@@ -19,8 +20,9 @@ ROOT = Path(__file__).resolve().parent.parent
 FINDINGS = ROOT / "data" / "findings"
 AUDIT = ROOT / "Audit.lean"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
-# Replay theorems are audited whether or not a finding names them.
-REPLAY_THEOREMS = ("PhLaw.rpc.replay_ok", "PhLaw.rpc.history_ok", "PhLaw.rpc.listed_ok")
+# Replay theorems are audited whether or not a finding names them, for every
+# instrument with history (data/<id>/instrument.json and PhLaw/<Id>.lean).
+REPLAY_NAMES = ("replay_ok", "history_ok", "listed_ok")
 # Mutation theorems are audited when PhLawTest/Mutation.lean exists.
 MUTATION_MODULE = "PhLawTest.Mutation"
 MUTATION_THEOREMS = tuple(
@@ -52,10 +54,9 @@ def read_names() -> list[str]:
                 if name not in seen:
                     seen.add(name)
                     names.append(name)
-    if replay_ok_exists():
-        for name in REPLAY_THEOREMS:
-            if name not in seen:
-                names.append(name)
+    for name in replay_theorems():
+        if name not in seen:
+            names.append(name)
     if mutation_exists():
         for name in MUTATION_THEOREMS:
             if name not in seen:
@@ -67,11 +68,15 @@ def mutation_exists() -> bool:
     return (ROOT / "PhLawTest" / "Mutation.lean").exists()
 
 
-def replay_ok_exists() -> bool:
-    for path in (ROOT / "PhLaw").rglob("*.lean"):
-        if re.search(r"\breplay_ok\b", path.read_text(encoding="utf-8")):
-            return True
-    return False
+def replay_theorems() -> list[str]:
+    """`PhLaw.<id>.replay_ok` and the others, for each instrument whose root module mentions it."""
+    names = []
+    for config in sorted((ROOT / "data").glob("*/instrument.json")):
+        inst = config.parent.name
+        root = ROOT / "PhLaw" / f"{inst[0].upper()}{inst[1:]}.lean"
+        if root.exists() and re.search(r"\breplay_ok\b", root.read_text(encoding="utf-8")):
+            names += [f"PhLaw.{inst}.{name}" for name in REPLAY_NAMES]
+    return names
 
 
 def list_modules() -> list[str]:

@@ -3,6 +3,10 @@
 Usage:
   uv run tools/statutes.py fetch            download source pages into data/<id>/sources/
   uv run tools/statutes.py build            write data/<id>/text.json and source.json
+  uv run tools/statutes.py history          write Act No. 4103's history inputs: the 1933
+                                            base version, edits, amendments.json and
+                                            sources/SHA256SUMS under data/act4103/
+                                            (then run tools/replay.py act4103)
   uv run tools/statutes.py lean [--out DIR] write the Lean modules (default PhLaw/Statutes)
 
 Each law has one version. RA 9344 is the 2006 text with RA 10630 applied.
@@ -270,6 +274,80 @@ def dump_json(obj: dict) -> str:
     return json.dumps(obj, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
 
 
+# Act No. 4103 as an instrument with history (data/act4103/instrument.json).
+# Each law takes effect on approval, per its own effectivity clause: Act No.
+# 4103 Sec. 12 (approved 1933-12-05), Act No. 4225 Sec. 4 (approved 1935-08-08),
+# RA 4203 Sec. 2 (approved 1965-06-19).
+HISTORY_BASE = {"law": "act4103", "effective": "1933-12-05"}
+HISTORY_LAWS = [
+    {
+        "id": "act4225",
+        "title": "An Act to Amend Sections One, Two and Eight of Act Numbered Four Thousand One Hundred Three, Commonly Known as the Indeterminate Sentence Law",
+        "kind": "Act",
+        "number": "4225",
+        "approved": "1935-08-08",
+        "effective": "1935-08-08",
+    },
+    {
+        "id": "ra4203",
+        "title": "An Act to Amend Sections Three and Four of Act Numbered Four Thousand One Hundred and Three, as Amended, Otherwise Known as the Indeterminate Sentence Law",
+        "kind": "RA",
+        "number": "4203",
+        "approved": "1965-06-19",
+        "effective": "1965-06-19",
+    },
+]
+
+
+def section_number(sec_id: str) -> str:
+    """`sec4` -> `4`, the edit-format id of a section."""
+    return sec_id.removeprefix("sec")
+
+
+def build_history() -> dict[str, str]:
+    """Relative path under data/act4103/ -> content, for the history files.
+
+    The base version is the 1933 text. Each amending law becomes `replace`
+    edits with the whole new section, from its quoted blocks.
+    """
+    pages = load_pages("act4103")
+    base = parse_sections(paragraphs(pages["act4103"]))
+    version = {
+        "date": HISTORY_BASE["effective"],
+        "articles": [{"id": section_number(s), "heading": "", "text": "\n".join(p for p in paras if p)} for s, paras in base.items()],
+    }
+    files = {f"versions/{HISTORY_BASE['effective']}.json": json.dumps(version, ensure_ascii=False, indent=2) + "\n"}
+    laws = []
+    for spec in HISTORY_LAWS:
+        name = spec["id"]
+        amended = parse_amending(paragraphs(pages[name]))
+        edits = []
+        for sec_id, paras in amended.items():
+            if any(p.endswith("x x x") for p in paras) or sec_id not in base:
+                raise ValueError(f"unexpected amendment {name} {sec_id}")
+            edits.append({"op": "replace", "article": section_number(sec_id), "text": "\n".join(p for p in paras if p)})
+        files[f"edits/{name}.json"] = json.dumps({"law": name, "edits": edits}, ensure_ascii=False, indent=2) + "\n"
+        laws.append({
+            **spec,
+            "changes": [{"article": e["article"], "action": "amend"} for e in edits],
+            "source": LAWS["act4103"]["pages"][name],
+            "sha256": sha256(pages[name]),
+            "evidence": "amends Act No. 4103 by name in its title; effective on approval per its own clause; the saved page is data/act4103/sources/" + name + ".html",
+        })
+    files["amendments.json"] = json.dumps({"laws": laws}, ensure_ascii=False, indent=2) + "\n"
+    sums = "".join(f"{sha256(raw)}  {name}.html\n" for name, raw in sorted(pages.items()))
+    files["sources/SHA256SUMS"] = sums
+    return files
+
+
+def write_history() -> None:
+    for rel, text in build_history().items():
+        path = DATA / "act4103" / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
+        print(path.relative_to(ROOT))
+
+
 def build() -> None:
     for law in LAWS:
         text_json, source_json = build_law(law)
@@ -319,6 +397,8 @@ def main() -> None:
         fetch()
     elif args[0] == "build":
         build()
+    elif args[0] == "history":
+        write_history()
     elif args[0] == "lean":
         out = ROOT / "PhLaw/Statutes"
         if "--out" in args:

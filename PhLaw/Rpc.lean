@@ -21,11 +21,11 @@ import PhLaw.Rpc.Book2.Title13
 import PhLaw.Rpc.Book2.Title14
 import PhLaw.Rpc.Book2.Title15
 import PhLaw.Rpc.Edits
-import PhLaw.Rpc.Replay
+import PhLaw.Kernel.Replay
 
 /-
 The Revised Penal Code with its full history, and the proof that replaying
-every amending law from the 1930 text gives the text in force today.
+every amending law from the base text of 1932-01-01 gives the text in force today.
 -/
 namespace PhLaw.rpc
 
@@ -155,7 +155,7 @@ def steps : List Step := [
 /-- Every edit of every law, in the order they apply. -/
 def edits : List Edit := steps.flatMap (·.edits)
 
-/-- Replaying every edit from the 1930 text gives the text in force on the
+/-- Replaying every edit from the base text of 1932-01-01 gives the text in force on the
 latest date, 2022-08-23. -/
 theorem replay_ok :
     replay (stateAt articles (date! 1932-01-01)) edits = some (stateAt articles (date! 2022-08-23)) := by

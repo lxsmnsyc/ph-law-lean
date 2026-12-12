@@ -65,21 +65,23 @@ def test_day_before_a_version_is_the_previous_version():
 
 
 def test_generated_lean_is_current(tool):
-    for rel, text in tool.render_all().items():
+    files = tool.render_all("rpc")
+    for rel, text in files.items():
         assert (ROOT / rel).read_text(encoding="utf-8") == text, rel
-    assert tool.stale_files(tool.render_all()) == []
+    assert tool.stale_files("rpc", files) == []
 
 
 def test_generator_is_deterministic(tool):
-    assert tool.render_all() == tool.render_all()
+    assert tool.render_all("rpc") == tool.render_all("rpc")
 
 
 def test_lean_names(tool):
-    assert tool.lean_ident("266-A") == "art266A"
-    assert tool.lean_ident("88-a") == "art88a"
-    assert tool.lean_ident("0") == "art0"
+    assert tool.lean_ident("266-A", "Article") == "art266A"
+    assert tool.lean_ident("88-a", "Article") == "art88a"
+    assert tool.lean_ident("0", "Article") == "art0"
+    assert tool.lean_ident("24", "Section") == "sec24"
     with pytest.raises(ValueError):
-        tool.lean_ident("171 bis")
+        tool.lean_ident("171 bis", "Article")
 
 
 def test_every_listed_article_is_in_the_lean_edits(tool):

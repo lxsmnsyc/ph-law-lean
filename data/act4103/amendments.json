@@ -1,0 +1,50 @@
+{
+  "laws": [
+    {
+      "id": "act4225",
+      "title": "An Act to Amend Sections One, Two and Eight of Act Numbered Four Thousand One Hundred Three, Commonly Known as the Indeterminate Sentence Law",
+      "kind": "Act",
+      "number": "4225",
+      "approved": "1935-08-08",
+      "effective": "1935-08-08",
+      "changes": [
+        {
+          "article": "1",
+          "action": "amend"
+        },
+        {
+          "article": "2",
+          "action": "amend"
+        },
+        {
+          "article": "8",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/acts/act1935/act_4225_1935.html",
+      "sha256": "481dd78f987815f0e8ee69404e957a61bfa094218a26e27c55a05e9ed5c36656",
+      "evidence": "amends Act No. 4103 by name in its title; effective on approval per its own clause; the saved page is data/act4103/sources/act4225.html"
+    },
+    {
+      "id": "ra4203",
+      "title": "An Act to Amend Sections Three and Four of Act Numbered Four Thousand One Hundred and Three, as Amended, Otherwise Known as the Indeterminate Sentence Law",
+      "kind": "RA",
+      "number": "4203",
+      "approved": "1965-06-19",
+      "effective": "1965-06-19",
+      "changes": [
+        {
+          "article": "3",
+          "action": "amend"
+        },
+        {
+          "article": "4",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1965/ra_4203_1965.html",
+      "sha256": "09d57909d23f0742a0676a2f4608d57120f8b6261ae4a2e49c31042c7292614b",
+      "evidence": "amends Act No. 4103 by name in its title; effective on approval per its own clause; the saved page is data/act4103/sources/ra4203.html"
+    }
+  ]
+}

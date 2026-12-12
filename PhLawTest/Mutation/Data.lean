@@ -2,7 +2,7 @@
 -- The laws of each step of PhLaw.rpc.steps, and for every mutant the witness
 -- that proves it rejected, or `none` when it has none.
 import PhLaw.Rpc.Edits
-import PhLaw.Rpc.Replay
+import PhLaw.Kernel.Replay
 import PhLawTest.Mutation.Core
 
 namespace PhLawTest.mutation

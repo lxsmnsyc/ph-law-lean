@@ -17,7 +17,7 @@ VERSIONS = DATA / "rpc" / "versions"
 
 @pytest.fixture(scope="module")
 def versions():
-    return replay.replay()
+    return replay.replay("rpc")
 
 
 def by_id(version):
@@ -25,7 +25,7 @@ def by_id(version):
 
 
 def test_replay_is_deterministic(versions):
-    again = replay.replay()
+    again = replay.replay("rpc")
     assert [replay.dumps(v) for v in again] == [replay.dumps(v) for v in versions]
 
 
@@ -50,7 +50,7 @@ def test_every_edit_is_in_its_version(versions):
     at = {v["date"]: by_id(v) for v in versions}
     touched_later = {}
     for law in reversed(laws):
-        edits = load_json(replay.edit_file(law["id"]))["edits"]
+        edits = load_json(replay.edit_file("rpc", law["id"]))["edits"]
         later = touched_later.setdefault(law["effective"], set())
         for edit in edits:
             if edit["article"] in later:
@@ -69,7 +69,7 @@ def test_every_listed_change_is_edited():
     """Each change in amendments.json has an edit of the matching kind, and no edit is unlisted."""
     kinds = {"amend": "replace", "restore": "replace", "insert": "insert", "repeal": "repeal"}
     for law in load_json(DATA / "rpc" / "amendments.json")["laws"]:
-        edits = load_json(replay.edit_file(law["id"]))["edits"]
+        edits = load_json(replay.edit_file("rpc", law["id"]))["edits"]
         listed = sorted((c["article"], kinds[c["action"]]) for c in law["changes"])
         assert sorted((e["article"], e["op"]) for e in edits) == listed, law["id"]
 

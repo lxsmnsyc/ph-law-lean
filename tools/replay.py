@@ -1,11 +1,18 @@
-"""Replay the amending laws on the 1930 text and write one version file per date.
+"""Replay an instrument's amending laws on its base text and write one version file per date.
 
-Reads data/rpc/versions/1932-01-01.json, data/rpc/amendments.json and
-data/rpc/edits/{pre,post}/<law>.json. Laws apply in `effective` order, ties by
-law id. Writes data/rpc/versions/<effective>.json once per date, holding every
-law in force on that date. Deterministic: the same inputs give the same bytes.
+Reads, for the instrument `<id>`:
 
-Run: uv run python tools/replay.py
+- data/<id>/instrument.json: `base.effective` names the base version.
+- data/<id>/versions/<base.effective>.json: the base text.
+- data/<id>/amendments.json: the amending laws (contract `amendment-list`).
+- data/<id>/edits/**/<law>.json: each law's edits (contract `edit-format`).
+
+Laws apply in `effective` order, ties by law id. Writes
+data/<id>/versions/<effective>.json once per date, holding every law in force on
+that date. Version files that no date produces are deleted; the base stays.
+Deterministic: the same inputs give the same bytes.
+
+Run: uv run python tools/replay.py <id>
 """
 
 import json
@@ -13,8 +20,7 @@ import pathlib
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-RPC = ROOT / "data/rpc"
-BASE = RPC / "versions/1932-01-01.json"
+DATA = ROOT / "data"
 
 
 class ReplayError(ValueError):
@@ -25,17 +31,43 @@ def load(path: pathlib.Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def folder(inst: str) -> pathlib.Path:
+    """data/<id>/, which must hold instrument.json."""
+    path = DATA / inst
+    if not (path / "instrument.json").is_file():
+        raise ReplayError(f"{inst}: no data/{inst}/instrument.json")
+    return path
+
+
+def instrument(inst: str) -> dict:
+    """The instrument's config, data/<id>/instrument.json."""
+    config = load(folder(inst) / "instrument.json")
+    if config.get("id") != inst:
+        raise ReplayError(f"{inst}: instrument.json has id {config.get('id')!r}")
+    return config
+
+
+def base_path(inst: str) -> pathlib.Path:
+    return folder(inst) / "versions" / f"{instrument(inst)['base']['effective']}.json"
+
+
+def amendments(inst: str) -> list[dict]:
+    return load(folder(inst) / "amendments.json")["laws"]
+
+
 def law_order(laws: list[dict]) -> list[dict]:
     """Laws sorted by effective date, ties by law id."""
     return sorted(laws, key=lambda law: (law["effective"], law["id"]))
 
 
-def edit_file(law_id: str) -> pathlib.Path:
-    for folder in ("pre", "post"):
-        path = RPC / "edits" / folder / f"{law_id}.json"
-        if path.exists():
-            return path
-    raise ReplayError(f"{law_id}: no edit file")
+def edit_file(inst: str, law_id: str) -> pathlib.Path:
+    """The one file data/<id>/edits/**/<law_id>.json."""
+    found = sorted((folder(inst) / "edits").rglob(f"{law_id}.json"))
+    if not found:
+        raise ReplayError(f"{law_id}: no edit file")
+    if len(found) > 1:
+        raise ReplayError(f"{law_id}: {len(found)} edit files")
+    return found[0]
 
 
 def apply_edits(articles: list[dict], law_id: str, edits: list[dict]) -> list[dict]:
@@ -74,9 +106,12 @@ def apply_edits(articles: list[dict], law_id: str, edits: list[dict]) -> list[di
     return out
 
 
-def replay() -> list[dict]:
-    """Return every version, the base first, as {date, articles}."""
-    return replay_laws(load(BASE), load(RPC / "amendments.json")["laws"], lambda law_id: load(edit_file(law_id)))
+def replay(inst: str) -> list[dict]:
+    """Return every version of the instrument, the base first, as {date, articles}."""
+    base = load(base_path(inst))
+    if base["date"] != instrument(inst)["base"]["effective"]:
+        raise ReplayError(f"{inst}: base version has date {base['date']}")
+    return replay_laws(base, amendments(inst), lambda law_id: load(edit_file(inst, law_id)))
 
 
 def replay_laws(base: dict, laws: list[dict], load_edits) -> list[dict]:
@@ -85,7 +120,7 @@ def replay_laws(base: dict, laws: list[dict], load_edits) -> list[dict]:
     versions = [base]
     articles = base["articles"]
     for law in laws:
-        # A law on or before the base date would merge into the 1930 text.
+        # A law on or before the base date would merge into the base text.
         if law["effective"] <= base["date"]:
             raise ReplayError(f"{law['id']}: effective {law['effective']} is not after the base date {base['date']}")
         data = load_edits(law["id"])
@@ -103,18 +138,21 @@ def dumps(version: dict) -> str:
     return json.dumps(version, ensure_ascii=False, indent=2) + "\n"
 
 
-def main() -> int:
-    versions = replay()
-    folder = RPC / "versions"
+def main(argv: list[str]) -> int:
+    if len(argv) != 1:
+        sys.exit(__doc__)
+    inst = argv[0]
+    versions = replay(inst)
+    out = folder(inst) / "versions"
     wanted = {f"{v['date']}.json" for v in versions}
-    for stale in folder.glob("*.json"):
+    for stale in out.glob("*.json"):
         if stale.name not in wanted:
             stale.unlink()
     for version in versions[1:]:
-        (folder / f"{version['date']}.json").write_text(dumps(version), encoding="utf-8")
+        (out / f"{version['date']}.json").write_text(dumps(version), encoding="utf-8")
     print(f"wrote {len(versions) - 1} versions, latest {versions[-1]['date']}")
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(sys.argv[1:]))

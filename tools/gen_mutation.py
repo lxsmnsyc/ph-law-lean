@@ -124,8 +124,8 @@ def mutants(laws: list[list[list[Edit]]]) -> dict[str, list[tuple[int, list[Edit
 
 def load() -> tuple[dict, list[State], list[State], list[list[list[Edit]]]]:
     """The history, the state before and after each step, and each step's laws as edits."""
-    data = gl.load_history()
-    versions = rp.replay()
+    data = gl.load_history("rpc")
+    versions = rp.replay("rpc")
     ids = data["order"]
     states: list[State] = []
     for version in versions:
@@ -206,7 +206,7 @@ def render() -> str:
         "-- The laws of each step of PhLaw.rpc.steps, and for every mutant the witness\n",
         "-- that proves it rejected, or `none` when it has none.\n",
         "import PhLaw.Rpc.Edits\n",
-        "import PhLaw.Rpc.Replay\n",
+        "import PhLaw.Kernel.Replay\n",
         "import PhLawTest.Mutation.Core\n\n",
         "namespace PhLawTest.mutation\n",
         "open PhLaw PhLaw.rpc\n\n",

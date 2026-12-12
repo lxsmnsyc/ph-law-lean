@@ -573,7 +573,7 @@ DECIDE: dict[str, str] = {
 
 
 def build() -> dict:
-    versions = replay.replay()
+    versions = replay.replay("rpc")
     edition = parse_edition()
     order = [a["id"] for a in versions[-1]["articles"]]
     witnesses = {name: parse_witness(RPC / f"sources/consolidated/{name}.html", order) for name in WITNESSES}

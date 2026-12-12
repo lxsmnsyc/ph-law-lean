@@ -1,20 +1,24 @@
-"""Survey the laws that changed the text of Act No. 3815 (the Revised Penal Code).
+"""Survey the laws that changed the text of an instrument.
 
-Commands, run from the repo root with `uv run python tools/survey.py <command>`:
+Commands, run from the repo root with `uv run python tools/survey.py <id> <command>`.
+`<id>` names data/<id>/instrument.json. Saved pages go to the instrument's
+sources folder: data/<id>/sources/laws/ when that folder exists, otherwise
+data/<id>/sources/.
 
   search            Query the Lawphil statute index for every kind of law whose title
-                    names the Revised Penal Code or Act No. 3815. Prints one JSON line
-                    per candidate.
-  fetch ID URL      Download URL to data/rpc/sources/laws/ID.html, record its SHA-256 in
-                    data/rpc/sources/laws/SHA256SUMS and print the hash.
+                    names the instrument (its `title`, or the number of its base law).
+                    Prints one JSON line per candidate.
+  fetch ID URL      Download URL to <sources>/ID.html, record its SHA-256 in
+                    <sources>/SHA256SUMS and print the hash.
   fetch-list FILE   Run `fetch` for every "ID URL" line of FILE. Skips IDs already saved
                     and reports failures without stopping.
-  articles ID       Print the sentences of a saved page that name an article, to see
-                    which articles a law amends, inserts or repeals.
+  articles ID       Print the sentences of a saved page that name an article (or a
+                    section, per the instrument's `unit`), to see which ones a law
+                    amends, inserts or repeals.
   notes FILE        Print the "(As amended by ...)" notes of a consolidated edition,
                     one line per note, with the article it follows.
   verify            Check every saved page against SHA256SUMS and every law in
-                    data/rpc/amendments.json against its saved page.
+                    data/<id>/amendments.json against its saved page.
 
 Fetched pages are untrusted data. This script parses them as text and never runs them.
 """
@@ -31,10 +35,29 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SOURCES = ROOT / "data" / "rpc" / "sources" / "laws"
-SUMS = SOURCES / "SHA256SUMS"
-AMENDMENTS = ROOT / "data" / "rpc" / "amendments.json"
 USER_AGENT = "Mozilla/5.0"
+
+
+class Instrument:
+    """Paths and search terms of one instrument, read from data/<id>/instrument.json."""
+
+    def __init__(self, inst: str):
+        folder = ROOT / "data" / inst
+        config_path = folder / "instrument.json"
+        if not config_path.is_file():
+            sys.exit(f"{inst}: no data/{inst}/instrument.json")
+        self.config = json.loads(config_path.read_text(encoding="utf-8"))
+        self.id = inst
+        laws = folder / "sources" / "laws"
+        self.sources = laws if laws.is_dir() else folder / "sources"
+        self.sums = self.sources / "SHA256SUMS"
+        self.amendments = folder / "amendments.json"
+        self.unit = self.config["unit"]
+        number = re.sub(r"^[a-z]+", "", self.config["base"]["law"])
+        self.terms = [self.config["title"], number]
+
+
+INST: Instrument  # set by main()
 
 # Lawphil index API: module name, kind, number field, page base URL, folder prefix.
 LAWPHIL_API = "https://lawphil.net/api/public/"
@@ -46,7 +69,6 @@ KINDS = [
     ("bataspambansa", "BP", "bp_number", "https://lawphil.net/statutes/bataspam/", "bp"),
     ("execord", "EO", "execord_number", "https://lawphil.net/executive/execord/", "eo"),
 ]
-TERMS = ["Revised Penal Code", "3815", "Penal Code", "Thirty-Eight Hundred and Fifteen"]
 
 
 def get(url: str) -> bytes:
@@ -69,7 +91,7 @@ def page_url(base: str, prefix: str, url: str) -> str:
 def search() -> None:
     seen = set()
     for module, kind, number_key, base, prefix in KINDS:
-        for term in TERMS:
+        for term in INST.terms:
             page = 1
             while True:
                 query = urllib.parse.urlencode({"rows": 100, "sort": "asc", "search": term, "page": page})
@@ -98,8 +120,8 @@ def search() -> None:
 
 def read_sums() -> dict[str, str]:
     sums = {}
-    if SUMS.exists():
-        for line in SUMS.read_text().splitlines():
+    if INST.sums.exists():
+        for line in INST.sums.read_text().splitlines():
             if line.strip():
                 digest, name = line.split(None, 1)
                 sums[name.strip()] = digest
@@ -107,7 +129,7 @@ def read_sums() -> dict[str, str]:
 
 
 def write_sums(sums: dict[str, str]) -> None:
-    SUMS.write_text("".join(f"{sums[name]}  {name}\n" for name in sorted(sums)))
+    INST.sums.write_text("".join(f"{sums[name]}  {name}\n" for name in sorted(sums)))
 
 
 class FetchError(Exception):
@@ -125,9 +147,9 @@ def fetch(law_id: str, url: str) -> None:
         raise FetchError(f"{url}: {error}") from error
     if len(body) < 2000 or b"404 Not Found" in body[:500]:
         raise FetchError(f"{url}: page too short or missing ({len(body)} bytes)")
-    SOURCES.mkdir(parents=True, exist_ok=True)
+    INST.sources.mkdir(parents=True, exist_ok=True)
     name = law_id + suffix(url)
-    (SOURCES / name).write_bytes(body)
+    (INST.sources / name).write_bytes(body)
     digest = hashlib.sha256(body).hexdigest()
     sums = read_sums()
     sums[name] = digest
@@ -141,7 +163,7 @@ def fetch_list(path: Path) -> None:
         if not line.strip() or line.startswith("#"):
             continue
         law_id, url = line.split()
-        if (SOURCES / (law_id + suffix(url))).exists():
+        if (INST.sources / (law_id + suffix(url))).exists():
             continue
         try:
             fetch(law_id, url)
@@ -152,16 +174,22 @@ def fetch_list(path: Path) -> None:
     sys.exit(1 if failures else 0)
 
 
-ARTICLE_SENTENCE = re.compile(
-    r"[^.;:]*\b(?:Art(?:icle)?s?\.?\s+(?:\d|[A-Z][a-z]+[- ]?(?:Hundred|One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten|Twenty|Thirty|Forty|Fifty|Sixty|Seventy|Eighty|Ninety)))"
-    r"[^.;:]*(?:amended|inserted|added|repealed|restored|read as follows|full force)[^.;:]*",
-    re.IGNORECASE,
-)
+def unit_word(unit: str) -> str:
+    """`Article` -> `Art(?:icle)?`, `Section` -> `Sec(?:tion)?`."""
+    return f"{unit[:3]}(?:{unit[3:]})?"
+
+
+def article_sentence(unit: str) -> re.Pattern:
+    return re.compile(
+        rf"[^.;:]*\b(?:{unit_word(unit)}s?\.?\s+(?:\d|[A-Z][a-z]+[- ]?(?:Hundred|One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten|Twenty|Thirty|Forty|Fifty|Sixty|Seventy|Eighty|Ninety)))"
+        r"[^.;:]*(?:amended|inserted|added|repealed|restored|read as follows|full force)[^.;:]*",
+        re.IGNORECASE,
+    )
 
 
 def articles(law_id: str) -> None:
-    text = " ".join(page_text(SOURCES / f"{law_id}.html").split())
-    for match in ARTICLE_SENTENCE.finditer(text):
+    text = " ".join(page_text(INST.sources / f"{law_id}.html").split())
+    for match in article_sentence(INST.unit).finditer(text):
         print("-", match.group(0).strip()[:400])
 
 
@@ -200,16 +228,17 @@ def page_text(path: Path) -> str:
     return re.sub(r"[ \t\xa0]+", " ", text)
 
 
-NOTE = re.compile(
-    r"(?:\bArt(?:icle)?\.?\s+(\d+(?:\s*-\s*[A-Z])?)\s*\.)"
-    r"|([(\[](?:As|as)\s+(?:amended|added|inserted|repealed)[^)\]]*[)\]])"
-)
+def note_pattern(unit: str) -> re.Pattern:
+    return re.compile(
+        rf"(?:\b{unit_word(unit)}\.?\s+(\d+(?:\s*-\s*[A-Z])?)\s*\.)"
+        r"|([(\[](?:As|as)\s+(?:amended|added|inserted|repealed)[^)\]]*[)\]])"
+    )
 
 
 def notes(path: Path) -> None:
     text = " ".join(page_text(path).split())
     article = None
-    for match in NOTE.finditer(text):
+    for match in note_pattern(INST.unit).finditer(text):
         if match.group(1):
             article = match.group(1).replace(" ", "")
         else:
@@ -220,12 +249,12 @@ def verify() -> None:
     failures = []
     sums = read_sums()
     for name, digest in sums.items():
-        path = SOURCES / name
+        path = INST.sources / name
         if not path.exists():
             failures.append(f"{name}: missing")
         elif hashlib.sha256(path.read_bytes()).hexdigest() != digest:
             failures.append(f"{name}: hash differs from SHA256SUMS")
-    laws = json.loads(AMENDMENTS.read_text())["laws"] if AMENDMENTS.exists() else []
+    laws = json.loads(INST.amendments.read_text())["laws"] if INST.amendments.exists() else []
     for law in laws:
         if law["sha256"] is None:
             continue
@@ -238,6 +267,11 @@ def verify() -> None:
 
 
 def main(argv: list[str]) -> None:
+    global INST
+    if not argv:
+        sys.exit(__doc__)
+    INST = Instrument(argv[0])
+    argv = argv[1:]
     if argv[:1] == ["search"]:
         search()
     elif argv[:1] == ["fetch"] and len(argv) == 3:

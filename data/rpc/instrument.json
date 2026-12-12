@@ -1,0 +1,33 @@
+{
+  "id": "rpc",
+  "title": "Revised Penal Code",
+  "unit": "Article",
+  "base": {
+    "law": "act3815",
+    "effective": "1932-01-01",
+    "source": "sources/act3815.html"
+  },
+  "groups": [
+    { "module": "Book1/Title00", "from": "0", "to": "2", "title": "Book One, Preliminary Title: Date of effectiveness and application of the provisions of this Code" },
+    { "module": "Book1/Title01", "from": "3", "to": "15", "title": "Book One, Title One: Felonies and circumstances which affect criminal liability" },
+    { "module": "Book1/Title02", "from": "16", "to": "20", "title": "Book One, Title Two: Persons criminally liable for felonies" },
+    { "module": "Book1/Title03", "from": "21", "to": "88", "title": "Book One, Title Three: Penalties" },
+    { "module": "Book1/Title04", "from": "89", "to": "99", "title": "Book One, Title Four: Extinction of criminal liability" },
+    { "module": "Book1/Title05", "from": "100", "to": "113", "title": "Book One, Title Five: Civil liability" },
+    { "module": "Book2/Title01", "from": "114", "to": "123", "title": "Book Two, Title One: Crimes against national security and the law of nations" },
+    { "module": "Book2/Title02", "from": "124", "to": "133", "title": "Book Two, Title Two: Crimes against the fundamental laws of the State" },
+    { "module": "Book2/Title03", "from": "134", "to": "160", "title": "Book Two, Title Three: Crimes against public order" },
+    { "module": "Book2/Title04", "from": "161", "to": "189", "title": "Book Two, Title Four: Crimes against public interest" },
+    { "module": "Book2/Title05", "from": "190", "to": "194", "title": "Book Two, Title Five: Crimes relative to opium and other prohibited drugs" },
+    { "module": "Book2/Title06", "from": "195", "to": "202", "title": "Book Two, Title Six: Crimes against public morals" },
+    { "module": "Book2/Title07", "from": "203", "to": "245", "title": "Book Two, Title Seven: Crimes committed by public officers" },
+    { "module": "Book2/Title08", "from": "246", "to": "266", "title": "Book Two, Title Eight: Crimes against persons" },
+    { "module": "Book2/Title09", "from": "267", "to": "292", "title": "Book Two, Title Nine: Crimes against personal liberty and security" },
+    { "module": "Book2/Title10", "from": "293", "to": "332", "title": "Book Two, Title Ten: Crimes against property" },
+    { "module": "Book2/Title11", "from": "333", "to": "346", "title": "Book Two, Title Eleven: Crimes against chastity" },
+    { "module": "Book2/Title12", "from": "347", "to": "352", "title": "Book Two, Title Twelve: Crimes against the civil status of persons" },
+    { "module": "Book2/Title13", "from": "353", "to": "364", "title": "Book Two, Title Thirteen: Crimes against honor" },
+    { "module": "Book2/Title14", "from": "365", "to": "365", "title": "Book Two, Title Fourteen: Quasi-offenses" },
+    { "module": "Book2/Title15", "from": "366", "to": "367", "title": "Book Two, Title Fifteen: Final provisions" }
+  ]
+}

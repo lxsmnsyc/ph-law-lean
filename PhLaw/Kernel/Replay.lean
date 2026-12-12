@@ -1,23 +1,22 @@
-import PhLaw.Kernel
+import PhLaw.Kernel.Article
+import PhLaw.Kernel.Cite
 
 /-
-The replay model for the Revised Penal Code.
+The replay model, shared by every instrument with amendment history.
 
-Hand-written, not generated: `tools/gen_lean.py` deletes only files that carry
-its header, so it leaves this file alone.
+Hand-written. `tools/gen_lean.py <id>` writes each instrument's edits and
+theorems against it (`PhLaw/<Id>/Edits.lean`, `PhLaw/<Id>.lean`).
 
-The code's state on a date is one `Option Text` per article, in the order of
-the latest version. `none` means the article is repealed or not yet inserted.
-Edits name an article by its position in that list (`Nat`), never by its
-`String` id, because the kernel compares strings slowly.
+An instrument's state on a date is one `Option Text` per article, in the order
+of the latest version. `none` means the article is repealed or not yet
+inserted. Edits name an article by its position in that list (`Nat`), never by
+its `String` id, because the kernel compares strings slowly.
 
 Each edit checks the state it expects, as `tools/replay.py` does: `insert` needs
 an empty slot, `repeal` needs text. A failed check makes the whole replay
 `none`, so a theorem that the replay gives `some s` also proves every check.
 -/
-namespace PhLaw.rpc
-
-open PhLaw
+namespace PhLaw
 
 /-- One edit of an amending law. `pos` is the article's position in the latest
 version. -/
@@ -26,7 +25,7 @@ inductive Edit where
   | insert (pos : Nat) (text : Text)
   | repeal (pos : Nat)
 
-/-- The texts of the code on one date, one entry per article. -/
+/-- The texts of an instrument on one date, one entry per article. -/
 abbrev State := List (Option Text)
 
 def Edit.pos : Edit → Nat
@@ -75,4 +74,4 @@ def checkSteps (arts : List Article) : State → List Step → Bool
 def touchesAll (es : List Edit) (ps : List Nat) : Bool :=
   ps.all (fun p => es.any (fun e => e.pos == p))
 
-end PhLaw.rpc
+end PhLaw
