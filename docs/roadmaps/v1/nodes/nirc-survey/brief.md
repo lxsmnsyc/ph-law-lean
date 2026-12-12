@@ -1,13 +1,14 @@
 ---
 id: nirc-survey
 title: List every law that changed the NIRC text
-status: active
+status: done
 priority: should
 type: feature
 story: nirc-history
 milestone: tax
 size: M
 risk: medium
+spent: 365000
 gate: true
 added: 2026-12-12
 verify: uv run pytest -q tests/test_nirc_survey.py

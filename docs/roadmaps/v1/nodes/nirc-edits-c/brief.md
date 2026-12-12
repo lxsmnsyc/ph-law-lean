@@ -1,7 +1,7 @@
 ---
 id: nirc-edits-c
 title: Extract NIRC edits, 2024 to 2026
-status: todo
+status: active
 priority: should
 type: feature
 story: nirc-history

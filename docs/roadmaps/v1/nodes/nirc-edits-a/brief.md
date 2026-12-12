@@ -1,7 +1,7 @@
 ---
 id: nirc-edits-a
 title: Extract NIRC edits, 2003 to 2016
-status: todo
+status: active
 priority: should
 type: feature
 story: nirc-history

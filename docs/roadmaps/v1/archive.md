@@ -26,3 +26,7 @@ Done nodes whose folders were removed. Their full text is in git history.
 - site: Static site (dropped, milestone site)
 - mutation: Mutation tests for the replay (done, 275000 tokens, milestone v1)
 - tax-code: National Internal Revenue Code (dropped, milestone tax)
+- bills: Proposed amendments checked against the text (done, 350000 tokens, milestone v1)
+- gen-lean: Generate the history as Lean and prove the replay (done, milestone v1)
+- instrument-pipeline: One history pipeline for any instrument (done, 290000 tokens, milestone tax)
+- nirc-edits: Extract the edits of every NIRC amending law (dropped, milestone tax)

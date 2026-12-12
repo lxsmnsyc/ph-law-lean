@@ -1,7 +1,7 @@
 ---
 id: nirc-edits-b
 title: Extract NIRC edits, TRAIN to 2021
-status: todo
+status: active
 priority: should
 type: feature
 story: nirc-history
