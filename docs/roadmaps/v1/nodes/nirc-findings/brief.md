@@ -1,7 +1,7 @@
 ---
 id: nirc-findings
 title: NIRC findings
-status: todo
+status: dropped
 priority: should
 type: feature
 milestone: tax
@@ -15,6 +15,8 @@ depends_on:
 ---
 
 # NIRC findings
+
+Split on 2026-12-13 into `nirc-typos`, `nirc-refs` and `nirc-timeline`.
 
 ## Goal
 
