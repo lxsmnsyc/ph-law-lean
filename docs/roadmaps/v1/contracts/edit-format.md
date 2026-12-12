@@ -44,7 +44,7 @@ How one amending law's changes to the text are stored. Written by `corpus-base`,
 - The Preliminary Article has id `"0"`. No other article uses `0`.
 - A correction may carry `"field": "heading"` when it fixes the heading. The default is `text`. A corrections file may carry a top-level `source` naming the page it corrects. A single correction may carry its own `source`: the saved page, by file stem under `data/rpc/sources/laws/`, that the corrected word comes from, when that is not the page being corrected.
 
-- An edit may carry `"partial": true` when the law prints only part of the section. Its text keeps the printed words, with `x x x` on its own line where the law elides unchanged text. A `partial` edit is allowed only under `data/<id>/printed/` (contract `instrument-layout` v3), never in the edits that `replay` reads.
+- An edit may carry `"partial": true` when the law prints only part of the section. Its text keeps the printed words. Each elision is one line that holds `x x x` with the label and punctuation the law prints around it, as printed: `x x x`, `(A) x x x.`, `(c) x x x; and`. No line holds only punctuation. A `partial` edit is allowed only under `data/<id>/printed/` (contract `instrument-layout` v3), never in the edits that `replay` reads.
 - An edit may carry `"note"`: a short English note on what the law does that the text cannot show, such as a repeal of one paragraph with no quoted text.
 
 ## Contract tests

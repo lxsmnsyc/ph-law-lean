@@ -12,8 +12,7 @@ added: 2026-12-12
 owns:
   - data/nirc/printed/**
   - data/nirc/edits/**
-  - data/nirc/sources/elib-ra11256.html
-  - data/nirc/sources/SHA256SUMS
+  - data/nirc/sources/**
   - tools/merge_nirc.py
   - tests/test_nirc_merge.py
   - tests/test_nirc_edits_a.py
@@ -56,12 +55,13 @@ Many NIRC amending laws print only the changed part of a section, with "x x x" f
 - [ ] Every merged section that was partial keeps the running paragraphs the `x x x` stood for, and only those: a test checks each against the previous text.
 - [ ] `tools/merge_nirc.py --check` passes. `tests/test_nirc_merge.py` covers the three acceptance items above and fails when one merged file is edited by hand.
 - [ ] The merged edits apply in order with `tools/replay.py`'s apply logic, with no missing or doubled section (do not commit `data/nirc/versions/`).
-- [ ] RA 11256's source moves to `data/nirc/sources/elib-ra11256.html` with its line in `SHA256SUMS`; corrections and tests point there.
+- [ ] Every second copy the era nodes saved under `data/nirc/edits/<a|b|c>/sources/` (RA 11256's E-Library page among them) moves to `data/nirc/sources/` with its line in `SHA256SUMS`; corrections and tests point there.
 - [ ] Laws that print fewer paragraphs without "x x x" (RA 9337 Secs. 111 and 117) are checked against the law's wording ("is hereby amended to read as follows" means full text). The outcome says which way each went and why.
 
 ## Notes for the worker
 
 - Work on the story branch: `git reset --hard feat/nirc-history`, branch `feat/nirc-merge`.
+- RA 12253 Sec. 151-A(A) may lack a paragraph (2) on the saved page. Use what `nirc-edits-c` found; invent no text.
 - Keep the law's own typos as printed (for example RA 11467 Sec. 141 "Fifty-two pesos (P59.00)"). List them in the outcome as leads for `nirc-findings`.
 - Do not run `tools/replay.py nirc` or `tools/gen_lean.py nirc` to write files, and do not commit `data/nirc/versions/` or `PhLaw/Nirc*`. `nirc-replay` does that. `tests/test_instrument.py` fails for nirc until then.
 - Do not change `PhLaw/Kernel/` or the `edit-format` keys.
