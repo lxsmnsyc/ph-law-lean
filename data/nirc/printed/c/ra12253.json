@@ -5,7 +5,7 @@
       "op": "replace",
       "article": "34",
       "heading": "Deductions from Gross Income.",
-      "text": "x x x\n(A) Expenses. -\nx x x\n(B) Interest. -\n(1) General. - x x x\n(2) Exceptions. - No declaration shall be allowed in respect of interest under the succeeding subparagraphs:\n(a) x x x;\n(b) x x x;\n(c) x x x; or\n(d) Interest incurred on related party debts of metallic mining contractors or operators, in excess of the allowable interest based on a quarterly related-party debt-to-equity ration of two (2) to one (1) at any time during a taxable year.\nFor purposes of this subsection, the term:\n(i) Debt shall mean the greatest amount, at any time during a taxable year, of the related-party debt obligations of the metallic mining contractor or operator, on which interest is payable as determined according to international financial reporting standards;\n(ii) Equity shall mean the greatest amount, at any time during a taxable year, of the equity of the metallic mining contractor or operator, in accordance with international financial reporting standards, including an obligation to make a repayment of money without interest payable;\n(iii) Metallic Mining Contractor shall mean a qualified person, acting alone or in a consortium, who is a party to a mineral agreement or financial or technical assistance agreement on metallic mineral production as defined under Republic Act No. 7942, otherwise known as \"The Philippine Mining Act of 1995\"; and\n(iv) Metallic Mining Operator shall mean an entity commissioned by the metallic mining contractor to conduct mining operations duly approved by the Mines and Geosciences Bureau within the area covered by the mineral agreement or financial or technical assistance agreement by virtue of a validly executed operating agreement, memorandum of agreement, or other similar forms of government.\n(3) Optional Treatment of Interest Expense. - x x x\nx x x.",
+      "text": "x x x\n(A) Expenses. -\nx x x\n(B) Interest. -\n(1) General. - x x x\n(2) Exceptions. - No deduction shall be allowed in respect of interest under the succeeding subparagraphs:\n(a) x x x;\n(b) x x x;\n(c) x x x; or\n(d) Interest incurred on related party debts of metallic mining contractors or operators, in excess of the allowable interest based on a quarterly related-party debt-to-equity ration of two (2) to one (1) at any time during a taxable year.\nFor purposes of this subsection, the term:\n(i) Debt shall mean the greatest amount, at any time during a taxable year, of the related-party debt obligations of the metallic mining contractor or operator, on which interest is payable as determined according to international financial reporting standards;\n(ii) Equity shall mean the greatest amount, at any time during a taxable year, of the equity of the metallic mining contractor or operator, in accordance with international financial reporting standards, including an obligation to make a repayment of money without interest payable;\n(iii) Metallic Mining Contractor shall mean a qualified person, acting alone or in a consortium, who is a party to a mineral agreement or financial or technical assistance agreement on metallic mineral production as defined under Republic Act No. 7942, otherwise known as \"The Philippine Mining Act of 1995\"; and\n(iv) Metallic Mining Operator shall mean an entity commissioned by the metallic mining contractor to conduct mining operations duly approved by the Mines and Geosciences Bureau within the area covered by the mineral agreement or financial or technical assistance agreement by virtue of a validly executed operating agreement, memorandum of agreement, or other similar forms of government.\n(3) Optional Treatment of Interest Expense. - x x x\nx x x.",
       "partial": true
     },
     {
@@ -57,6 +57,12 @@
       "field": "heading",
       "from": "Monitoring an d Audit",
       "to": "Monitoring and Audit"
+    },
+    {
+      "article": "34",
+      "from": "No declaration shall be allowed",
+      "to": "No deduction shall be allowed",
+      "source": "scan-ra12253"
     }
   ]
 }

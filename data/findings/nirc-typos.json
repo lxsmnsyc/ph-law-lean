@@ -1,0 +1,104 @@
+{
+  "findings": [
+    {
+      "id": "nirc-typo-ra9504-sec24-rate-row",
+      "instrument": [
+        "nirc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "RA 9504 prints the last row of the Sec. 24(A) rate table as 'Over P5000,000 | P125,000+32% of the excess over P500,000'. The figure has a comma in the wrong place (it reads 5,000,000 where the formula beside it reads 500,000). Only web copies were checked: Lawphil and the E-Library page both print it so. No scan of RA 9504 was found. In other laws, Lawphil and the E-Library page printed the same slips that the scans print correctly, so this may be a slip of the web copies and not of the law. The text is in force from 2008-06-17 to 2017-12-31, and RA 10963 replaced the table.",
+      "articles": [
+        "nirc.sec24"
+      ],
+      "names": [
+        "PhLaw.Findings.NircTypos.sec24_ra9504_row",
+        "PhLaw.Findings.NircTypos.sec24_ra9504_row_last"
+      ],
+      "file": "PhLaw/Findings/NircTypos.lean",
+      "quotes": [
+        {
+          "article": "nirc.sec24",
+          "at": "2008-06-17",
+          "text": "Over P5000,000 | P125,000+32% of the excess over P500,000"
+        },
+        {
+          "article": "nirc.sec24",
+          "at": "2016-06-10",
+          "text": "Over P5000,000 | P125,000+32% of the excess over P500,000"
+        }
+      ]
+    },
+    {
+      "id": "nirc-typo-ra10963-sec24-proviso-words",
+      "instrument": [
+        "nirc"
+      ],
+      "category": "typo",
+      "proof": "lean",
+      "statement": "RA 10963 prints the minimum wage earner proviso of Sec. 24(A)(2)(a) as 'the holiday pay, pay received by such minimum wage earners shall likewise be exempt from income tax'. RA 9504 had 'the holiday pay, overtime pay, night shift differential pay and hazard pay received by'. The words 'overtime pay, night shift differential pay and hazard pay' are missing, and nothing in the clause shows the sentence is meant to be short. Lawphil and the scan of the Records copy of RA 10963 hosted by ADB (printed pages 6 and 7, which are page 4 of 54 of the PDF; saved as scan-ra10963.pdf, pages 4, 8 and 39 of 54) both print the short form. The theorem proves those words are not in Sec. 24 on 2018-01-01. The short form is still in force on 2026-04-09.",
+      "articles": [
+        "nirc.sec24"
+      ],
+      "names": [
+        "PhLaw.Findings.NircTypos.sec24_ra9504_proviso",
+        "PhLaw.Findings.NircTypos.sec24_ra10963_proviso",
+        "PhLaw.Findings.NircTypos.sec24_today_proviso",
+        "PhLaw.Findings.NircTypos.sec24_2018_drops_overtime_words"
+      ],
+      "file": "PhLaw/Findings/NircTypos.lean",
+      "quotes": [
+        {
+          "article": "nirc.sec24",
+          "at": "2016-06-10",
+          "text": "That the holiday pay, overtime pay, night shift differential pay and hazard pay received by such minimum wage earners shall likewise be exempt from income tax"
+        },
+        {
+          "article": "nirc.sec24",
+          "at": "2018-01-01",
+          "text": "That the holiday pay, pay received by such minimum wage earners shall likewise be exempt from income tax"
+        },
+        {
+          "article": "nirc.sec24",
+          "at": "2026-04-09",
+          "text": "That the holiday pay, pay received by such minimum wage earners shall likewise be exempt from income tax"
+        }
+      ]
+    },
+    {
+      "id": "nirc-typo-ra12214-sec34-two-m",
+      "instrument": [
+        "nirc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "RA 12214 adds to Sec. 34 a paragraph labelled '(M) An additional deduction of fifty percent (50%) of the employer's actual contributions', while Sec. 34 already holds '(M) Premium Payments on Health and/or Hospitalization Insurance of an Individual Taxpayer'. The Lawphil PDF scan (its text layer), Lawphil and the E-Library page all print the new paragraph as (M). From 2025-05-29 the section has two paragraphs labelled (M). The law may have meant (N). RA 11976 repealed Sec. 34(K) and renumbered only 'the succeeding paragraph', so the old (M) keeps its label. The statement reads the printed labels only.",
+      "articles": [
+        "nirc.sec34"
+      ],
+      "names": [
+        "PhLaw.Findings.NircTypos.sec34_new_m",
+        "PhLaw.Findings.NircTypos.sec34_old_m",
+        "PhLaw.Findings.NircTypos.sec34_before_ra12214"
+      ],
+      "file": "PhLaw/Findings/NircTypos.lean",
+      "quotes": [
+        {
+          "article": "nirc.sec34",
+          "at": "2026-04-09",
+          "text": "(M) An additional deduction of fifty percent (50%) of the employer's actual contributions"
+        },
+        {
+          "article": "nirc.sec34",
+          "at": "2026-04-09",
+          "text": "(M) Premium Payments on Health and/or Hospitalization Insurance of an Individual Taxpayer"
+        },
+        {
+          "article": "nirc.sec34",
+          "at": "2024-12-24",
+          "text": "(M) Premium Payments on Health and/or Hospitalization Insurance of an Individual Taxpayer"
+        }
+      ]
+    }
+  ]
+}

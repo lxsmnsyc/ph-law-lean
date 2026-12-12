@@ -103,18 +103,37 @@ def blocks(law: str) -> list[dict]:
 # Fixes to the saved pages. Each `from` occurs once in the page's cleaned
 # paragraph text. Only transcription errors and misprinted section numbers are
 # fixed: the law's own wording, typos and heading capitals stay as printed
-# (review rule R1). Headings that read oddly in the page and in the second copy
-# (Supreme Court E-Library) alike are leads for nirc-findings, not corrections:
-# see outcome.md.
+# (review rule R1), unless a second copy prints the corrected form. A fix with a
+# `source` names the saved signed scan (data/nirc/sources/scan-<law>.pdf) that
+# prints it. A slip that the scan also prints is a lead for nirc-findings.
 CORRECTIONS: dict[str, list[dict]] = {
     "ra11976": [
         # Act Sec. 22 amends Sec. 114; the quoted header prints 144. Number only.
-        {"article": "114", "from": '"Section 144. return', "to": '"Section 114. return'},
+        # The signed scan (scan-ra11976) also prints "Return and Payment" (capital R) here.
+        {"article": "114", "from": '"Section 144. return and Payment', "to": '"Section 114. Return and Payment', "source": "scan-ra11976"},
         # Act Sec. 24 amends Sec. 116; the quoted header prints 16. Number only.
         {"article": "116", "from": '"Section 16. Tax on Persons', "to": '"Section 116. Tax on Persons'},
+        {"article": "236", "field": "heading", "from": "Section 236. Registration, Requirements.", "to": "Section 236. Registration Requirements.", "source": "scan-ra11976"},
+        {"article": "269", "from": '"Section 269. violations Committed', "to": '"Section 269. Violations Committed', "source": "scan-ra11976"},
+        {"article": "21", "from": "Less than Three million pesos (P3,000.00)", "to": "Less than Three million pesos (P3,000,000)", "source": "scan-ra11976"},
+        {"article": "21", "from": "Three million pesos (P3,000.00) to less than Twenty million pesos (P20,000.00)", "to": "Three million pesos (P3,000,000) to less than Twenty million pesos (P20,000,000)", "source": "scan-ra11976"},
+        {"article": "21", "from": "Twenty million pesos (P20,000.00) to less than One billion pesos (P1,000,000.00)", "to": "Twenty million pesos (P20,000,000) to less than One billion pesos (P1,000,000,000)", "source": "scan-ra11976"},
+        {"article": "21", "from": "One billion pesos (P1,000,000.00) and above", "to": "One billion pesos (P1,000,000,000) and above", "source": "scan-ra11976"},
+    ],
+    "ra12023": [
+        {"article": "108", "field": "heading", "from": "and the Use of Lease of Properties", "to": "and the Use or Lease of Properties", "source": "scan-ra12023"},
+        {"article": "109", "from": '"(C) x x x."', "to": '"(CC) x x x."', "source": "scan-ra12023"},
+        {"article": "114", "field": "heading", "from": "Return and payment of Value-Added Tax", "to": "Return and Payment of Value-Added Tax", "source": "scan-ra12023"},
+    ],
+    "ra12066": [
+        {"article": "106", "from": "shall be subject to zero percent (5%) rate", "to": "shall be subject to zero percent (0%) rate", "source": "scan-ra12066"},
+    ],
+    "ra12316": [
+        {"article": "148", "field": "heading", "from": "Manufactures Oils and Other Fuels", "to": "Manufactured Oils and Other Fuels", "source": "scan-ra12316"},
     ],
     "ra12253": [
         {"article": "151-D", "field": "heading", "from": "Monitoring an d Audit", "to": "Monitoring and Audit"},
+        {"article": "34", "from": "No declaration shall be allowed", "to": "No deduction shall be allowed", "source": "scan-ra12253"},
     ],
 }
 
@@ -158,11 +177,23 @@ def corrected_blocks(law: str) -> list[dict]:
     """The page's blocks with this law's corrections applied (each `from` once)."""
     out = [dict(b) for b in blocks(law)]
     for fix in CORRECTIONS.get(law, []):
-        hits = [b for b in out if b["kind"] == "p" and fix["from"] in b["text"]]
-        count = sum(b["text"].count(fix["from"]) for b in hits)
-        if count != 1:
-            raise ValueError(f"{law}: correction {fix['from']!r} occurs {count} times")
-        hits[0]["text"] = hits[0]["text"].replace(fix["from"], fix["to"])
+        # A fix may hit a paragraph or a cell of a table (RA 11976 Sec. 21).
+        hits = []
+        for b in out:
+            if b["kind"] == "p":
+                hits += [(b, None, None)] * b["text"].count(fix["from"])
+            else:
+                for ri, row in enumerate(b["rows"]):
+                    for ci, cell in enumerate(row):
+                        hits += [(b, ri, ci)] * cell.count(fix["from"])
+        if len(hits) != 1:
+            raise ValueError(f"{law}: correction {fix['from']!r} occurs {len(hits)} times")
+        b, ri, ci = hits[0]
+        if ri is None:
+            b["text"] = b["text"].replace(fix["from"], fix["to"])
+        else:
+            b["rows"] = [list(r) for r in b["rows"]]
+            b["rows"][ri][ci] = b["rows"][ri][ci].replace(fix["from"], fix["to"])
     return out
 
 

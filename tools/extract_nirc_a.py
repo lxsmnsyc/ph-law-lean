@@ -513,6 +513,9 @@ def ra10351(w: Law) -> None:
         ("tax administration,\u2019 cigarette", "tax administration, cigarette"),
     ):
         w.typo(frm, to)
+    # Lawphil and the E-Library copy both print these; the signed scan (scan-ra10351) prints "(BIR)" and "(180)".
+    w.typo("(B1R)", "(BIR)", source="scan-ra10351")
+    w.typo("(] 80) days", "(180) days", source="scan-ra10351")
 
 
 @recipe("ra10378")
@@ -521,7 +524,8 @@ def ra10378(w: Law) -> None:
     w.part(15)
     w.full(25)
     w.part(29)
-    # "(3). International \u2013 Carrier." stays: the E-Library copy prints it the same way (lead for nirc-findings).
+    # Lawphil and the E-Library copy print "(3). International \u2013 Carrier. \u2014 An"; the signed scan (scan-ra10378) prints "(3) International Carrier. \u2013 An".
+    w.typo("(3). International \u2013 Carrier. \u2014 An", "(3) International Carrier. \u2013 An", source="scan-ra10378")
     w.typo("\u2018Gross . Philippine Billings\u2019 means", "\u2018Gross Philippine Billings\u2019 means")
 
 

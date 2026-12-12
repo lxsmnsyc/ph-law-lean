@@ -15,7 +15,7 @@ def sec44 : Article := article "44" [
 
 def sec45 : Article := article "45" [
   version (date! 1998-01-01) "ra8424" "Period for which Deductions and Credits Taken."
-    (some (text! "The deductions provided for in this Title shall be taken for the taxable year in which 'paid or accrued' or 'paid or incurred', dependent upon the method of accounting the basis of which the net income is computed, unless in order to clearly reflect the income, the deductions should be taken as of a different period. In the case of the death of a taxpayer, there shall be allowed as deductions for the taxable period in which falls the date of his death, amounts accrued up to the date of his death if not otherwise properly allowable in respect of such period or a prior period."))]
+    (some (text! "The deductions provided for in this Title shall be taken for the taxable year in which 'paid or accrued' or 'paid or incurred', dependent upon the method of accounting upon the basis of which the net income is computed, unless in order to clearly reflect the income, the deductions should be taken as of a different period. In the case of the death of a taxpayer, there shall be allowed as deductions for the taxable period in which falls the date of his death, amounts accrued up to the date of his death if not otherwise properly allowable in respect of such period or a prior period."))]
 
 def sec46 : Article := article "46" [
   version (date! 1998-01-01) "ra8424" "Change of Accounting Period."

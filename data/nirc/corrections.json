@@ -18,6 +18,9 @@
     { "article": "222", "field": "text", "from": "or a preceeding in court", "to": "or a proceeding in court" },
     { "article": "250", "field": "text", "from": "by the Commisssioner, be paid", "to": "by the Commissioner, be paid" },
     { "article": "254", "field": "text", "from": "One hunderd thousand pesos", "to": "One hundred thousand pesos" },
-    { "article": "269", "field": "text", "from": "unsurpation of authority", "to": "usurpation of authority" }
+    { "article": "269", "field": "text", "from": "unsurpation of authority", "to": "usurpation of authority" },
+    { "article": "45", "field": "text", "from": "method of accounting the basis of which", "to": "method of accounting upon the basis of which", "source": "elib-ra8424" },
+    { "article": "84", "field": "text", "from": "P 200,000 | 550,000 | 0 | 5% | P 200,000", "to": "P 200,000 | 500,000 | 0 | 5% | P 200,000", "source": "elib-ra8424" },
+    { "article": "257", "field": "text", "from": "but not more than One hundred pesos (P100,000)", "to": "but not more than One hundred thousand pesos (P100,000)", "source": "elib-ra8424" }
   ]
 }

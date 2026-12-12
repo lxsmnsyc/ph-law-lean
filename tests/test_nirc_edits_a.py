@@ -226,9 +226,15 @@ def test_correction_sources(law):
         if "source" not in fix:
             continue
         name = fix["source"] + ".html"
+        if not (DATA / "sources" / name).is_file():
+            name = fix["source"] + ".pdf"  # a scan (nirc-typos): no text layer to search
         path = DATA / "sources" / name
         assert path.is_file(), fix
         assert hashlib.sha256(path.read_bytes()).hexdigest() == sums.get(name), name
+        if name.endswith(".pdf"):
+            listed = {c["stem"] for c in json.loads((DATA / "sources/second-copies.json").read_text(encoding="utf-8"))["copies"]}
+            assert fix["source"] in listed, fix
+            continue
         page = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", path.read_bytes().decode("utf-8", errors="replace"))))
         assert fix["to"] in page, fix
 

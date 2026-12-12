@@ -10,7 +10,7 @@
     {
       "op": "replace",
       "article": "108",
-      "heading": "Value-added Tax on the Sale of Services, Including Digital Services, and the Use of Lease of Properties.",
+      "heading": "Value-added Tax on the Sale of Services, Including Digital Services, and the Use or Lease of Properties.",
       "text": "(A) rate and Base of Tax. - There shall be levied, assessed and collected, a value-added tax equivalent to twelve percent (12%) of the gross sales derived from the sale or exchange of services, including digital services, and the use or lease of properties.\nThe phrase 'sale or exchange of services' means the performance of all kinds of services in the Philippines for others for a fee, remuneration, or consideration, including those performed or rendered by coonstruction and service contractors; stock, real estate, commercial, customs and immigration brokers; lessors ofproperty, whether personal or real; warehousing services; lessors or distributors of cinematographic films, persons engaged in milling, processing, manufactuyring or repacking goods for others; proprietors, operators or keepers of hotels, motels, rest houses, pension houses, inss, resorts; proprietors or operators of restaurants, refreshment parlors, cafes and other eating places, including clubs and caterers; dealers in securities; lending investors; transportation contractors on their transport of goods or cargoes, including persons who transport goods or cargoes for hire and other domestic common carriers by land relative to their transport of goods and cargoes; common carriers by air and sea relative to their transport of passengers, goods or cargoes from one place in the Philippine to another place in the Philippines; sales of electricity by generation companies, transmission by any entity, and distribution companies, including electric utilities, telephone and telegraph, radio and television broadcasting and all other franchise grantees except those under Section 119 of this Code, and non-life insurance companies (except their crop insurance), including surety, fidelity, indemnity and bonding companies; digital service providers; and similar services regardless whether or not the performance thereof calls for the exercise or use of the physical or mental faculties. The phrase 'sale or exchange of services' shall likewise include:\n(1) x x x;\n(2) x x x;\n(3) x x x;\n(4) x x x;\n(5) x x x;\n(6) x x x;\n(7) The supply of digital services;\n(8) The lease of motion films, films, tapes, and discs; and\n(9) The lease or the use of or the right to use radio, television, satellite transmission, and cable television time.\nLease of properties shall be subject to the tax herein imposed irrespective of the place where the contract of lease or licensing agreement was executed if the property is leased or used in the Philippines.\nx x x.",
       "partial": true
     },
@@ -32,7 +32,7 @@
       "op": "replace",
       "article": "109",
       "heading": "Exempt Transactions.",
-      "text": "The following transactions shall be exempt from the value-added tax:\n(A) x x x;\n(B) x x x;\n(C) x x x;\n(D) x x x;\n(E) x x x;\n(F) x x x;\n(G) x x x;\n(H) Educational services, including online courses, online seminars, and online trainings, rendered by private educational institutions, duly accredited by the Department of Education (DepEd), the Commission on Higher Education (DepEd), the Commission on Higher Education (CHED), the Technical Education and Skills Development Authority (TESDA), and those rendered by government educational institutions; and sale of online subscription-based services to DepEd, CHED, TESDA, and educational institutions recognized by said government agencies;\n(I) x x x\n(J) x x x\n(K) x x x\n(L) x x x\n(M) x x x\n(N) x x x\n(O) x x x\n(P) x x x\n(Q) x x x\n(R) x x x\n(S) x x x\n(T) x x x\n(U) x x x\n(V) Service of bank, non-bank financial intermediaties performing quasi-banking functions, and other non-bank financial intermediaries, including those rendered through different digital platforms;\n(W) x x x\n(X) x x x\n(Y) x x x\n(Z) x x x\n(AA) x x x\n(BB) x x x\n(C) x x x.",
+      "text": "The following transactions shall be exempt from the value-added tax:\n(A) x x x;\n(B) x x x;\n(C) x x x;\n(D) x x x;\n(E) x x x;\n(F) x x x;\n(G) x x x;\n(H) Educational services, including online courses, online seminars, and online trainings, rendered by private educational institutions, duly accredited by the Department of Education (DepEd), the Commission on Higher Education (DepEd), the Commission on Higher Education (CHED), the Technical Education and Skills Development Authority (TESDA), and those rendered by government educational institutions; and sale of online subscription-based services to DepEd, CHED, TESDA, and educational institutions recognized by said government agencies;\n(I) x x x\n(J) x x x\n(K) x x x\n(L) x x x\n(M) x x x\n(N) x x x\n(O) x x x\n(P) x x x\n(Q) x x x\n(R) x x x\n(S) x x x\n(T) x x x\n(U) x x x\n(V) Service of bank, non-bank financial intermediaties performing quasi-banking functions, and other non-bank financial intermediaries, including those rendered through different digital platforms;\n(W) x x x\n(X) x x x\n(Y) x x x\n(Z) x x x\n(AA) x x x\n(BB) x x x\n(CC) x x x.",
       "partial": true
     },
     {
@@ -52,7 +52,7 @@
     {
       "op": "replace",
       "article": "114",
-      "heading": "Return and payment of Value-Added Tax.",
+      "heading": "Return and Payment of Value-Added Tax.",
       "text": "(A) In General - x x x\n(B) Where to File the Return and Pay the Tax. - x x x\n(C) Withholding of Value-Added Tax. - The Government or any of its political subdivisions, instrumentalities or agencies, including government-owned or -cotrnolled corporations (GOCCs) shall, before making payment on account of each purchases of good and services which are subject to the value-added tax imposed in Section 106 and 108 of this Code, deduct and withhold a final value-added tax at the rate of five percent (5%) of the gross payment thereof: Provided, That beginning January 1, 2021, the VAT withholding system under this subsection shall shift from final to a creditable system: Provided, further, That the payment for lease or use of properties or property rights to nonresident owners and payments for services to nonresident suppliers who are not registered under Section 236 shall be subject to twelve percent (12%) withholding tax at the time of payment: Provided, finally, That payments for purchases of goods and services arising from projects funded by Official Development Assistance (ODA) as defined under Republic Act No. 8182, otherwise known as the 'Official Development Assistance Act of 1996' as amended, shall not be suvbject to the final withholding tax system as imposed in this subsection. The purposes of this section, the payor or person in control of the payment shall be considered as the withholding agent.\n(D) Reverse Charge Mechanism in Digital Services. - A VAT-registered taxpayer shall be liable to withhold and remit the value-added tax due on its purchase of digital services consumed in the Philippines from nonresident digital service providers to the Bureau of Internal Revenue, within ten (10) days following the end of the month the withholding was made.",
       "partial": true
     },
@@ -83,6 +83,28 @@
       "heading": "Disposition of Incremental Revenues.",
       "text": "(H) Incremental Revenues from Value-added Tax on Digital Service Providers. - Five percent (5%) of the incremental revenue from the value-added tax on digital service providers under Section 108 shall be alloted to and used exclusively for the development of crative industries, as defined under Republic Act No. 11904, otherwise known as the \"Philippine Creative Industries Development Act,\" for five (5) years from the effectivity of this Act.\nUpon the lapse of five(5)-year period, all such incremental revenues shall accrue to the General Fund.",
       "partial": true
+    }
+  ],
+  "corrections": [
+    {
+      "article": "108",
+      "field": "heading",
+      "from": "and the Use of Lease of Properties",
+      "to": "and the Use or Lease of Properties",
+      "source": "scan-ra12023"
+    },
+    {
+      "article": "109",
+      "from": "\"(C) x x x.\"",
+      "to": "\"(CC) x x x.\"",
+      "source": "scan-ra12023"
+    },
+    {
+      "article": "114",
+      "field": "heading",
+      "from": "Return and payment of Value-Added Tax",
+      "to": "Return and Payment of Value-Added Tax",
+      "source": "scan-ra12023"
     }
   ]
 }

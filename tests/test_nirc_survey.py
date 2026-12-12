@@ -225,6 +225,10 @@ def correction_sources() -> set[str]:
             for correction in data.get("corrections", []):
                 if correction.get("source"):
                     out.add(correction["source"])
+    # second copies that only a finding relies on are listed in sources/second-copies.json (nirc-typos)
+    extra = SOURCES / "second-copies.json"
+    if extra.exists():
+        out |= {c["stem"] for c in load_json(extra)["copies"]}
     return out
 
 

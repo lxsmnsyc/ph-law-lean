@@ -1,0 +1,17 @@
+{
+  "note": "Second copies saved by nirc-typos. `used_for` is `fix` (a correction names the copy as its source) or `finding` (a finding in data/findings/nirc-typos.json cites what the copy prints). A scan has no text layer except scan-ra12214; the corrected forms were read from the page images and with macOS Vision OCR.",
+  "copies": [
+    { "stem": "scan-ra10351", "law": "ra10351", "url": "https://lawphil.net/statutes/repacts/ra2012/pdf/ra_10351_2012.pdf", "kind": "scan, whole PDF", "used_for": "fix" },
+    { "stem": "scan-ra10378", "law": "ra10378", "url": "https://lawphil.net/statutes/repacts/ra2013/pdf/ra_10378_2013.pdf", "kind": "scan, whole PDF", "used_for": "fix" },
+    { "stem": "scan-ra10963", "law": "ra10963", "url": "https://lpr.adb.org/sites/default/files/2024-04/philippines-ra-10963-rrd.pdf", "kind": "scan of the Records copy, pages 4, 8 and 39 of 54 only (the full PDF is 25 MB)", "used_for": "fix and finding" },
+    { "stem": "scan-ra11467", "law": "ra11467", "url": "https://lawphil.net/statutes/repacts/ra2020/pdf/ra_11467_2020.pdf", "kind": "scan, whole PDF", "used_for": "fix" },
+    { "stem": "scan-ra11976", "law": "ra11976", "url": "https://lawphil.net/statutes/repacts/ra2024/pdf/ra_11976_2024.pdf", "kind": "scan, pages 2, 8, 11, 16, 20 and 21 of 22 only", "used_for": "fix" },
+    { "stem": "scan-ra12023", "law": "ra12023", "url": "https://lawphil.net/statutes/repacts/ra2024/pdf/ra_12023_2024.pdf", "kind": "scan, whole PDF", "used_for": "fix" },
+    { "stem": "scan-ra12066", "law": "ra12066", "url": "https://lawphil.net/statutes/repacts/ra2024/pdf/ra_12066_2024.pdf", "kind": "scan, pages 3 and 4 of 27 only", "used_for": "fix" },
+    { "stem": "scan-ra12214", "law": "ra12214", "url": "https://lawphil.net/statutes/repacts/ra2025/pdf/ra_12214_2025.pdf", "kind": "scan with a text layer, whole PDF", "used_for": "finding" },
+    { "stem": "scan-ra12253", "law": "ra12253", "url": "https://lawphil.net/statutes/repacts/ra2025/pdf/ra_12253_2025.pdf", "kind": "scan, whole PDF", "used_for": "fix" },
+    { "stem": "scan-ra12316", "law": "ra12316", "url": "https://lawphil.net/statutes/repacts/ra2026/pdf/ra_12316_2026.pdf", "kind": "scan, whole PDF", "used_for": "fix" },
+    { "stem": "elib-ra8424", "law": "ra8424", "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/3896", "kind": "E-Library page", "used_for": "fix" },
+    { "stem": "elib-ra9504", "law": "ra9504", "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/8724", "kind": "E-Library page", "used_for": "finding" }
+  ]
+}

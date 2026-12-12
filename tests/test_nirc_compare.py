@@ -90,8 +90,11 @@ def test_law_rule_decides_every_other_cause():
 
 def test_reviewed_slips_of_the_law_are_law():
     causes = {d["section"]: d["cause"] for d in load(COMPARE)["differences"]}
-    for section in ("45", "67", "68", "87", "101", "125-A", "130", "147", "208", "257"):
+    # Secs. 45 and 257 were here until nirc-typos fixed them from the E-Library copy.
+    for section in ("67", "68", "87", "101", "125-A", "130", "147", "208"):
         assert causes[section] == "law", section
+    # fixed from the E-Library copy, so they no longer differ from the edition
+    assert "45" not in causes and "257" not in causes
 
 
 def test_no_edition_text_holds_the_page_furniture():

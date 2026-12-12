@@ -10,7 +10,7 @@ Each finding is one entry in `data/findings/*.json`. It has a category, a kind a
 Many statements name their reading with the word "Reading". If you reject the reading, the finding falls.
 
 <!-- readme:summary -->
-85 findings in 7 files under `data/findings/`.
+88 findings in 8 files under `data/findings/`.
 
 | Category | Lean | Read | Total |
 |---|---:|---:|---:|
@@ -19,8 +19,8 @@ Many statements name their reading with the word "Reading". If you reject the re
 | model | 16 | 1 | 17 |
 | history | 7 | 1 | 8 |
 | reference | 8 | 3 | 11 |
-| typo | 3 | 30 | 33 |
-| total | 47 | 38 | 85 |
+| typo | 4 | 32 | 36 |
+| total | 48 | 40 | 88 |
 <!-- /readme:summary -->
 
 ## Fossils
@@ -115,6 +115,9 @@ A provision that points to an article, a term or a law that is missing, repealed
 Misspellings and garbled wording in the current text. Each names its article and quotes the words.
 
 <!-- readme:findings-typo -->
+- **nirc-typo-ra9504-sec24-rate-row** (Read, [PhLaw/Findings/NircTypos.lean](PhLaw/Findings/NircTypos.lean)). RA 9504 prints the last row of the Sec. 24(A) rate table as 'Over P5000,000 | P125,000+32% of the excess over P500,000'. The figure has a comma in the wrong place (it reads 5,000,000 where the formula beside it reads 500,000). Only web copies were checked: Lawphil and the E-Library page both print it so. No scan of RA 9504 was found. In other laws, Lawphil and the E-Library page printed the same slips that the scans print correctly, so this may be a slip of the web copies and not of the law. The text is in force from 2008-06-17 to 2017-12-31, and RA 10963 replaced the table.
+- **nirc-typo-ra10963-sec24-proviso-words** (Lean, [PhLaw/Findings/NircTypos.lean](PhLaw/Findings/NircTypos.lean)). RA 10963 prints the minimum wage earner proviso of Sec. 24(A)(2)(a) as 'the holiday pay, pay received by such minimum wage earners shall likewise be exempt from income tax'. RA 9504 had 'the holiday pay, overtime pay, night shift differential pay and hazard pay received by'. The words 'overtime pay, night shift differential pay and hazard pay' are missing, and nothing in the clause shows the sentence is meant to be short. Lawphil and the scan of the Records copy of RA 10963 hosted by ADB (printed pages 6 and 7, which are page 4 of 54 of the PDF; saved as scan-ra10963.pdf, pages 4, 8 and 39 of 54) both print the short form. The theorem proves those words are not in Sec. 24 on 2018-01-01. The short form is still in force on 2026-04-09.
+- **nirc-typo-ra12214-sec34-two-m** (Read, [PhLaw/Findings/NircTypos.lean](PhLaw/Findings/NircTypos.lean)). RA 12214 adds to Sec. 34 a paragraph labelled '(M) An additional deduction of fifty percent (50%) of the employer's actual contributions', while Sec. 34 already holds '(M) Premium Payments on Health and/or Hospitalization Insurance of an Individual Taxpayer'. The Lawphil PDF scan (its text layer), Lawphil and the E-Library page all print the new paragraph as (M). From 2025-05-29 the section has two paragraphs labelled (M). The law may have meant (N). RA 11976 repealed Sec. 34(K) and renumbered only 'the succeeding paragraph', so the old (M) keeps its label. The statement reads the printed labels only.
 - **art58-or-for-of** (Read, [PhLaw/Findings/ReadingBook1.lean](PhLaw/Findings/ReadingBook1.lean)). Art. 58 says "the additional penalty or absolute perpetual disqualification"; the word "or" stands where "of" is meant.
 - **disqualification-word-order** (Read, [PhLaw/Findings/ReadingBook1.lean](PhLaw/Findings/ReadingBook1.lean)). Art. 25 names perpetual or temporary absolute disqualification, but Art. 58 writes "absolute perpetual" and "absolute temporary" and Art. 76 writes "special temporary disqualification".
 - **art3-means-of-fault** (Read, [PhLaw/Findings/ReadingBook1.lean](PhLaw/Findings/ReadingBook1.lean)). Art. 3 says "but also means of fault"; the word "by" is missing before "means".

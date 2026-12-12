@@ -30,6 +30,7 @@ import PhLaw.Const.Part21Art18
 import PhLaw.Const.Part22Ordinance
 import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
+import PhLaw.Findings.NircTypos
 import PhLaw.Findings.ReadingBook1
 import PhLaw.Findings.ReadingBook2a
 import PhLaw.Findings.ReadingBook2b
@@ -323,6 +324,15 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Isl.sec2_pardon
 #print axioms PhLaw.Isl.sec2_final
 #print axioms PhLaw.Isl.sec1_prison_sentence
+#print axioms PhLaw.Findings.NircTypos.sec24_ra9504_row
+#print axioms PhLaw.Findings.NircTypos.sec24_ra9504_row_last
+#print axioms PhLaw.Findings.NircTypos.sec24_ra9504_proviso
+#print axioms PhLaw.Findings.NircTypos.sec24_ra10963_proviso
+#print axioms PhLaw.Findings.NircTypos.sec24_today_proviso
+#print axioms PhLaw.Findings.NircTypos.sec24_2018_drops_overtime_words
+#print axioms PhLaw.Findings.NircTypos.sec34_new_m
+#print axioms PhLaw.Findings.NircTypos.sec34_old_m
+#print axioms PhLaw.Findings.NircTypos.sec34_before_ra12214
 #print axioms PhLaw.Penalty.tiles_of_ne_arrestoMayor
 #print axioms PhLaw.Penalty.periods_cover
 #print axioms PhLaw.Penalty.periods_disjoint

@@ -106,6 +106,9 @@ CONFIG: dict[str, dict] = {
             ("149", "within the freeoort zone shall be exempt from. excise tax", "within the freeport zone shall be exempt from excise tax"),
             ("151", "One hundred fifty pesos {₱150.00)", "One hundred fifty pesos (₱150.00)"),
             ("6", "The Commissioner is hereby -authorized", "The Commissioner is hereby authorized"),
+            # Lawphil slips that the signed scan (scan-ra10963, pages of the ADB PDF) prints the other way.
+            ("24", "Over ₱2,000,000 but not over ₱5,000,000 |", "Over ₱2,000,000 but not over ₱8,000,000 |", "text", "scan-ra10963"),
+            ("33", "(a) Imposition of Tax. - Effective January 1, 2018", "(A) Imposition of Tax. - Effective January 1, 2018", "text", "scan-ra10963"),
         ],
         "sections": {},
     },
@@ -134,6 +137,14 @@ CONFIG: dict[str, dict] = {
             ("263", "(P200,000.00}", "(P200,000.00)"),
             ("288-A", "Excise Tax on. Heated Tobacco", "Excise Tax on Heated Tobacco"),
             ("288-A", "Provided, farther, That", "Provided, further, That"),
+            # Lawphil slips (the E-Library copy has most of them too) that the signed scan
+            # (scan-ra11467) prints the other way.
+            ("141", "\"(A.) Effective January 1, 2020", "\"(A) Effective January 1, 2020", "text", "scan-ra11467"),
+            ("141", "twenty-two percent 22%) of the net retail price", "twenty-two percent (22%) of the net retail price", "text", "scan-ra11467"),
+            ("141", "Fifty-two pesos (P59.00) per proof liter", "Fifty-two pesos (P52.00) per proof liter", "text", "scan-ra11467"),
+            ("263", "(P100.000.00)", "(P100,000.00)", "text", "scan-ra11467"),
+            ("265", "(P50,000,000,00)", "(P50,000,000.00)", "text", "scan-ra11467"),
+            ("265", "(P500,000,000-00)", "(P500,000,000.00)", "text", "scan-ra11467"),
         ],
         "sections": {},
     },
