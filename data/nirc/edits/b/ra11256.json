@@ -1,0 +1,20 @@
+{
+  "law": "ra11256",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "32",
+      "heading": "Gross Income.",
+      "text": "x x x\n(B) Exclusions from Gross Income. - The following items shall not be included in gross income and shall be exempt from taxation under this title:\nx x x\n(7) Miscellaneous Items. -\nx x x\n(i) Income Derived from the Sale of Gold Pursuant to Republic Act No. 7076. - Income derived from the following transactions pursuant to Republic Act No. 7076, otherwise known as the \"People's Small-scale Mining Act of 1991\":\n(1) The sale of gold to the Bangko Sentral ng Pilipinas by registered small-scale miners, as defined under Republic Act No. 7076, and accredited traders; and\n(2) The sale of gold by registered small-scale miners to accredited traders for eventual sale to the Bangko Sentral ng Pilipinas.",
+      "partial": true
+    },
+    {
+      "op": "replace",
+      "article": "151",
+      "heading": "Mineral Products.",
+      "text": "x x x\n(C) Notwithstanding the foregoing, gold which is sold, or eventually sold, the Bangko Sentral ng Pilipinas, in accordance with Section 32(B)(7)(i), shall be exempt from the payment of excise tax: Provided, however, That if the excise tax due thereon had been paid prior to the sale of gold to the Bangko Sentral ng Pilipinas, the taxpayer may file a claim for refund or credit with the Commissioner for the excise tax paid.",
+      "partial": true
+    }
+  ],
+  "source": "elib-ra11256"
+}
