@@ -1,0 +1,18 @@
+{
+  "law": "ra10026",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "27",
+      "text": "x x x\n(C) Government-owned or -Controlled Corporations, Agencies or Instrumentalities. - The provisions of existing special or general laws to the contrary notwithstanding, all corporations, agencies, or instrumentalities owned or controlled by the Government, except the Government Service and Insurance System (GSIS), the Social Security System (SSS), the Philippine Health Insurance Corporation (PHIC), the local water districts (LWD) and the Philippine Charity Sweepstakes Office (PCSO), shall pay such rate of tax upon their taxable income as are imposed by this Section upon corporations or associations engaged in a similar business, industry, or activity.\nx x x.",
+      "partial": true
+    },
+    {
+      "op": "insert",
+      "article": "289-A",
+      "after": "289",
+      "heading": "Support for Local Water Districts.",
+      "text": "The amount that would have been paid as income tax and saved by the local water district by virtue of its exemption to the income taxes shall be used by the local water district concerned for capital equipment expenditure in order to expand water services coverage and improve water quality in order to provide safe and clean water in the provinces, cities, and municipalities: Provided, That, the water district shall adopt internal control reforms that would bring about their economic and financial viability: Provided, further, That the water district shall not increase by more than twenty percent (20%) a year its appropriation for personal services, as well as for travel, transportation or representation expenses and purchase of motor vehicles.\nAll unpaid taxes or any portion thereof due from a local water district for the period starting August 13, 1996 until the effectivity date of this Act are hereby condoned by the Government subject to the following conditions: (1) that the Bureau of Internal Revenue, after careful review of the financial statements of a water district applying for condonation of taxes due, establishes its financial incapacity, after providing for its maintenance and operating expenses, debt servicing and reserve fund, to meet such obligations for the period stated herein; and (2) that the water district availing of such condonation shall submit to Congress of the Philippines a program of internal reforms, duly certified by the local water utilities administration, that would bring about its economic and financial viability.\nAll water districts, through the Local Water Utilities Administration, shall furnish the Committee on Ways and Means of the Senate and House of Representatives, respectively, on an annual basis, with statistical data and financial statements regarding their operations and other information as may be required, for purposes of monitoring compliance with the provisions of this Act and reviewing the rationalization for tax exemption privileges."
+    }
+  ]
+}

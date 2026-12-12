@@ -1,0 +1,35 @@
+{
+  "law": "ra10378",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "28",
+      "text": "(A) Tax on Resident Foreign Corporations. —\n(1) x x x\n(2) x x x\n(3). International – Carrier. — An international carrier doing business in the Philippines shall pay a tax of two and one-half percent (21/2 %) on its ‘Gross Philippine Billings’ as defined hereunder:\n(a) International Air Carrier. — ‘Gross Philippine Billings’ refers to the amount of gross revenue derived from carriage of persons, excess baggage, cargo, and mail originating from the Philippines in a continuous and uninterrupted flight, irrespective of the place of sale or issue and the place of payment of the ticket or passage document: Provided, That tickets revalidated, exchanged and/or indorsed to another international airline form part of the Gross Philippine Billings if the passenger boards a plane in a port or point in the Philippines: Provided, further, That for a flight which originates from the Philippines, but transshipment of passenger takes place at any part outside the Philippines on another airline, only the aliquot portion of the cost of the ticket corresponding to the leg flown from the Philippines to the point of transshipment shall form part of Gross Philippine Billings.\n(b) International Shipping. — ‘Gross Philippine Billings’ means gross revenue whether for passenger, cargo or mail originating from the Philippines up to final destination, regardless of the place of sale or payments of the passage or freight documents.\nProvided, That international carriers doing business in the Philippines may avail of a preferential rate or exemption from the tax herein imposed on their gross revenue derived from the carriage of persons and their excess baggage on the basis of an applicable tax treaty or international agreement to which the Philippines is a signatory or on the basis of reciprocity such that an international carrier, whose home country grants income tax exemption to Philippine carriers, shall likewise be exempt from the tax imposed under this provision.\nx x x.",
+      "partial": true
+    },
+    {
+      "op": "replace",
+      "article": "109",
+      "text": "The following shall be exempt from the value-added tax:\n(A) x x x;\nx x x\n(S) Transport of passengers by international carriers;\n(T) Sale, importation or lease of passenger or cargo vessels and aircraft, including engine, equipment and spare parts thereof for domestic or international transport operations;\n(U) Importation of fuel, goods and supplies by persons engaged in international shipping or air transport operations;\n(V) Services of bank, non-bank financial intermediaries performing quasi-banking functions, and other non-bank financial intermediaries; and\n(W) Sale or lease of goods or properties or the performance of services other than the transactions mentioned in the preceding paragraphs, the gross annual sales and/or receipts do not exceed the amount of One million five hundred thousand pesos (P1,500,000): Provided, That not later than January 31, 2009 and every three (3) years thereafter, the amount herein stated shall be adjusted to its present value using the Consumer Price Index, as published by. the National Statistics-Office (NSO);\nx x x.",
+      "partial": true
+    },
+    {
+      "op": "replace",
+      "article": "118",
+      "text": "(A) International air carriers doing; business in the Philippines on their gross receipts derived from transport of cargo from the Philippines to another country shall pay a tax of three percent (3%) of their quarterly gross receipts.\n(B) International shipping carriers doing business in the Philippines on their gross receipts derived from transport of cargo from the Philippines to another country shall pay a tax equivalent to three percent (3%) of their quarterly gross receipts."
+    },
+    {
+      "op": "replace",
+      "article": "236",
+      "text": "(A) Requirements. — x x x\nx x x\n(G) Persons Required to Register for Value-Added Tax. —\n(1) Any person who, in the course of trade or business, sells, barters or exchanges goods or properties, or engages in the sale or exchange of services, shall be liable to register for value-added tax if:\n(a) His gross sales or receipts for the past twelve (12) months, other than those that are exempt under Section 109(A) to (V), have exceeded One million five hundred thousand pesos (P1,500,000); or\n(b) There are reasonable grounds to believe that his gross sales or receipts for the next twelve (12) months, other than those that are exempt under Section 109(A) to (V), will exceed One million five hundred thousand pesos (P1,500,000).\nx x x.",
+      "partial": true
+    }
+  ],
+  "corrections": [
+    {
+      "article": "28",
+      "from": "‘Gross . Philippine Billings’ means",
+      "to": "‘Gross Philippine Billings’ means"
+    }
+  ]
+}

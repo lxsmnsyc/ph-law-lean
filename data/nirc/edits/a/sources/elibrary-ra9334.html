@@ -1,0 +1,609 @@
+ 
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-US">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>REPUBLIC ACT NO. 9334 - AN ACT INCREASING THE EXCISE TAX RATES IMPOSED ON ALCOHOL AND TOBACCO PRODUCTS, AMENDING FOR THE PURPOSE SECTIONS 131, 141, 142, 143, 144, 145 AND 288 OF THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED - Supreme Court E-Library</title>
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/style.css" type="text/css" media="screen" />
+    <link rel="alternate" type="application/rss+xml" title="RSS Feed" href="feed/" />
+    <link rel="pingback" href="xmlrpc.php" />
+    <link rel="shortcut icon" href="https://elibrary.judiciary.gov.ph/assets/images/favicon.ico"/>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/jquery.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/superfish.min.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/supersubs.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/cookies.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/fontResizer.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/theme.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/section_menu.js"></script>
+
+    <!-- START DataTable -->
+
+        <!-- START LOAD SCRIPTS -->
+        
+        <!-- ✅ load jQuery ✅ -->
+        <!-- <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/jquery-3.7.1.min.js"></script> -->
+        <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/DataTables/datatables.css" type="text/css" media="screen" />
+        <!-- ✅ load DataTables ✅ -->
+        <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/DataTables/datatables.js"></script>
+
+        <!-- END LOAD SCRIPTS -->
+    
+        <!-- START RA -->
+        <script>
+            jQuery( function ($) {
+                $('#ra').DataTable({
+                    // Options go here
+                    "processing": true,
+                    //"stateSave": true,
+                    "serverSide": true,
+                    "order":[],
+                    "pagingType": "full_numbers",
+                    "ajax": {
+                        url: "https://elibrary.judiciary.gov.ph/republic_acts/fetch_ra",
+                        type: "POST",
+                        data:{  'csrf_test_name' : 'be06dfd2ffdfade69f859f421ca97e3c' },
+                    },
+                    "columnDefs":[{
+                        "targets":[0, 2],
+                        "orderable":false,
+                        /*'targets': [2,],    // this will invoke the below function on all cells
+                        'createdCell': function(td, cellData, rowData, row, col) {
+                            // this will give each cell an ID
+                            $(td).attr('id', 'cms_default_document_title');
+                        },*/
+                    },],
+                });
+            });
+        </script>
+        <!-- END RA -->
+
+             <!-- START PHILREP -->
+        <script>
+            jQuery( function ($) {
+                $('#volumes').DataTable({
+                    "pagingType": "full_numbers",
+                    "order":[[0], "desc"],
+                    "columnDefs":[
+                        {
+							//Targets column 2 (Files column) and prevents from being
+							//orderable
+                            "targets":[2],
+                            "orderable":false,
+                        },
+                        {
+                            // Target column 1 and tells DataTables to order column 1
+							//using data from Column0
+                            "targets": [1],
+                            "orderData": [0],
+                        },
+						
+						{
+							//Hides column 0 and prevents it from being searchable.
+							target: [0],
+							visible: false,
+							searchable: false,
+						},
+                    ],
+                });
+            });
+        </script>
+
+        <!-- START CASE INDEX -->
+        <script>
+            jQuery( function ($) {
+                $('#caseindex').DataTable({
+                    "pagingType": "full_numbers",
+                    "order":[],
+                    "columnDefs":[{
+                        "targets":[0,1],
+                        "orderable":false,
+                    },],
+                });
+            });
+        </script>
+        <!-- END CASEINDEX -->
+
+        <!-- START LAWYERS LIST -->
+        <script>
+            jQuery( function ($) {
+                $('#lawlist').DataTable({
+                    // INITIALIZATION OPTIONS GO HERE.
+                    "processing": true,
+                    //"stateSave": true,
+                    "serverSide": true,
+                    // ORDERING IS ENABLED BUT THERE IS NO DEFAULT ORDER.
+                    "order":[],
+                    "pagingType": "full_numbers",
+                    "ajax": {
+                        url: "https://elibrary.judiciary.gov.ph/lawyers_list/fetch_lawlist",
+                        type: "POST",
+                        data:{  'csrf_test_name' : 'be06dfd2ffdfade69f859f421ca97e3c' },
+                    },
+                    "columnDefs":[{
+                        // "targets" ARE THE TABLE COLUMNS THAT ARE TO BE INITIALIZED.
+                        // STARTING WITH 0 AS THE FIRST COLUMN. HERE, TARGETED COLUMNS ARE
+                        // 2, 3, 4.
+                        "targets":[2, 3, 4],
+                        // TARGETED COLUMNS ARE NOT ORDERABLE.
+                        "orderable":false,
+                        /*'targets': [2,],    // this will invoke the below function on all cells
+                        'createdCell': function(td, cellData, rowData, row, col) {
+                            // this will give each cell an ID
+                            $(td).attr('id', 'cms_default_document_title');
+                        },*/
+                    },],
+                });
+            });
+        </script>
+        <!-- END LAWYERS LIST -->
+
+        <!-- START DataTables STYLES -->
+    
+        <!-- START REPUBLIC ACTS STYLES-->
+        <style>
+            table#ra {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+            td#cms_default_document_title {
+                text-align: justify;
+            }
+        
+            td#cms_default_document_title:after {
+                content: "";
+                display: inline-block;
+                width: 100%;
+            }
+        </style>
+        <!-- END REPUBLIC ACTS START STYLES -->
+
+        <!-- START PHILREP STYLES -->
+        <style>
+            table#volumes {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+        </style>
+        <!-- END PHILREP STYLES -->
+
+        <!-- START CASEINDEX STYLES -->
+        <style>
+            table#caseindex {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+        </style>
+        <!-- END CASEINDEX STYLES -->
+
+        <!-- START LAWYERS LIST STYLES -->
+        <style>
+            table#lawlist {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.2em;
+            }
+            
+        </style>
+        <!-- END LAWYERS LIST STYLES -->
+
+        <!-- END DataTables STYLES -->
+    
+    <!-- END DataTable -->
+
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/mystyle.css" type="text/css" media="screen" />
+
+    
+    
+    <!-- remove 04.29.19 for console search-->
+    <!-- <meta name='robots' content='noindex,nofollow' /> -->
+
+    <link rel='stylesheet' id='wp_sidebarlogin_css_styles-css'  href='https://elibrary.judiciary.gov.ph/assets/css/style_login.css?ver=3.3.1' type='text/css' media='all' />
+
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/all.css">
+    <!-- jquery confirm -->
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/jquery-confirm.min.css">
+    <!-- jconfirm modal custom theme -->
+    <style>
+        .jconfirm.jconfirm-custom .jconfirm-bg{
+            background-color: rgba(13,0,45,0.95);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box{
+            color: #ccc;
+            text-align: center;
+            background-color: transparent;
+        }
+
+        /* Exclamation animation start */
+        .jconfirm.jconfirm-custom.jconfirm-open .jconfirm-box .jconfirm-title-c .jconfirm-icon-c {
+            -webkit-transform: scale(1);
+            transform: scale(1);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box div.jconfirm-title-c .jconfirm-icon-c {
+            -webkit-transition: -webkit-transform .5s;
+            transition: -webkit-transform .5s;
+            transition: transform .5s;
+            transition: transform .5s,-webkit-transform .5s;
+            -webkit-transform: scale(0);
+            transform: scale(0);
+            display: block;
+            margin-right: 0;
+            margin-left: 0;
+            margin-bottom: 10px;
+            font-size: 69px;
+            color: #ccc;
+        }
+        /* Exclamation animation end */
+
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-buttons button{
+            font-size: 16px;
+            border-radius: 2px;
+            background: rgb(13,0,45);
+            text-shadow: none;
+            border: none;
+            color: #ccc;
+            padding: 10px;
+            min-width: 100px;
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-buttons button:hover{
+            background: #ccc;
+            color: rgb(13,0,45);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-title-c{
+            font-family: Tahoma, Verdana, serif;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-content{
+            font-family: Tahoma, Verdana, serif;
+            text-align: justify;
+            font-size: 18px;
+        }
+        /* Targets content list item */
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-content li{
+            margin: 20px;
+        }
+        .jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-content-pane{
+        }
+    </style>
+
+<!-- FOR DTSEARCH -->
+<!-- START -->
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_help.html">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_pdfhelp.pdf">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_WebSearchForm.css">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_SearchResults.css">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_Utilities.js">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_SearchResults.js">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_WebSearchForm.js">
+<!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <!-- <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/searchforms/custom.css"> -->
+
+    <style type='text/css'>
+        body{
+            /*background-image:url(searchforms/images/bg-blue.jpg);*/
+            /*background-size: 100% auto;*/
+            background-position:center top;
+            background-color: #193C74;
+            background-repeat:no-repeat;
+            background-position:fixed;
+            /*font-family: "Trebuchet MS";*/
+            font-size:10px;
+            /*color:#FFFFFF;*/
+            margin:0px 0px 0px 0px;
+        }
+        .forms{
+            font-size:10px;
+            border:1px solid #000000;
+        }
+        #cont_left{
+            width: 250px;
+            height: 400px;
+            background-color: #fff;
+            margin-left: 3%;
+            margin-top: 12%;
+            position: relative;
+        }
+        #cont_main{
+            width: 900px;
+            height: 400px;
+            background-color: #fff;
+            top:153px;
+            left: 300px;
+            position: absolute;
+        }
+        table{
+            position: relative;
+            top: 3px;
+        }
+        #copyright{
+            position: fixed;
+            bottom:-1%;
+            right: 1%;
+            z-index: -10;
+        }
+        #bared{
+            position: fixed;
+            bottom:0px;
+            right: 0px;
+            z-index: -9;
+            background-color: #000;
+            width: 2000px;
+            height: 20px;
+            padding-bottom: 2px;
+            padding-right: 2px;
+        }
+        iframe{
+            display:block;
+        }
+        /*change font size from 60px to 40px*/
+        div#blog-line h1 a {font-family: Georgia, serif; font-size:40px;  color:#fff;} 
+
+        /*change font size from 40px to 14px, letter spacing from -2px to 1px*/
+        div#blog-line h1 {font:14px Arial, serif; padding:20px 0; margin:0; color:#fff; letter-spacing:1px;}
+    </style>
+    <script>
+        // this deletes the cookie when called
+        function Delete_Cookie( name, path, domain ) {
+        if ( Get_Cookie( name ) ) document.cookie = name + "=" +
+        ( ( path ) ? ";path=" + path : "") +
+        ( ( domain ) ? ";domain=" + domain : "" ) +
+        ";expires=Thu, 01-Jan-1970 00:00:01 GMT";
+        }
+    </script>
+<!-- FOR DTSEARCH -->
+<!-- END -->
+<script>
+
+</script>
+
+</head>
+<!-- <body onLoad="Delete_Cookie( name, path, domain )"> -->
+<body>
+
+<div id="outline">
+<div id="blog-line">
+    <!-- blog title and tag line -->
+    <h1><a href="https://elibrary.judiciary.gov.ph/">Supreme Court E-Library</a> <br /> Information At Your Fingertips</h1> 
+</div>
+
+<!-- page navigation -->
+<div id="nav" class="clearfix">
+    <ul class="sf-menu">
+        <!--Comment out to remove Home in the header
+        <li class="page_item "><a href="http://10.10.100.51">Home</a></li>-->
+        <li class="page_item page-item-11 current_page_item"><a href="https://elibrary.judiciary.gov.ph/">HOME</a></li>
+        <!-- <li class=""><a href="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/2023 Bar Passers.pdf">2023 Bar Passers</a></li> -->
+        <!-- <li class="page_item page-item-92"><a href="https://elibrary.judiciary.gov.ph/secquestion/secquestion_main">REGISTER HERE</a></li> -->
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/philippinereports">PHILIPPINE REPORTS E-BOOKS</a>
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/republic_acts">REPUBLIC ACTS</a>
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/chiefjusticelist/">CHIEF JUSTICES</a> 
+   <!-- <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/scjmain">JUDICIARY MEMORABILIA HALL</a> -->
+            <ul class="children">
+				 <!--<li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/incumbentjusticelist/">Incumbent Justices</a></li>-->
+				 <!--<li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/chiefjusticelist/">Chief Justices</a></li>-->
+                <!-- <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/associatejusticelist">Associate Justices</a></li> -->
+            </ul> 
+        </li>
+        <li class="page_item page-item-94"><a href="https://elibrary.judiciary.gov.ph/advisory/newsandadvisories/">NEWS & ADVISORIES</a></li>
+        <!--<li class="page_item page-item-544"><a href="links/">Links</a></li>-->
+        <li class="page_item page-item-546"><a href="https://elibrary.judiciary.gov.ph/sitemap/sitemap_main">SITE MAP</a></li>
+        <!--<li class="page_item page-item-548"><a href="feedback/">Feedback</a></li>-->
+        <li class="page_item page-item-84"><a href="https://elibrary.judiciary.gov.ph/aboutus/aboutus_main">ABOUT US</a>
+            <ul class='children'>
+                <li class="page_item page-item-86"><a href="https://elibrary.judiciary.gov.ph/aboutus/scelibrary">The Supreme Court E-Library</a></li>
+            <!-- <li class="page_item page-item-88"><a href="https://elibrary.judiciary.gov.ph/aboutus/elib_history">History of the E-Library</a></li> -->
+                <li class="page_item page-item-90"><a href="https://elibrary.judiciary.gov.ph/aboutus/elibrary_team">The E-Library Development Team</a></li>
+            </ul>
+        </li>
+        <!-- <li class="page_item page-item-548"><a href="https://elibrary.judiciary.gov.ph/contactus/contactus_main">CONTACT US</a></li> -->
+         
+    </ul>
+    <ul id="mail_rss">
+    <!--<li><a href="feed/">RSS</a></li>-->
+    </ul>           
+    <!-- ending header template -->
+</div>
+
+<div id="content" class="clearfix">
+<div id="right">
+<!-- FOR Toggle posts-->
+<p id="toggle-all"><a href="#" id="toggle" class="hide-all">Toggle posts</a></p>
+<!-- For FONT-SIZE changer  -->
+<p id="font-resize">
+<a id="default" href="#">A </a><a id="larger" href="#">A+ </a><a id="largest" href="#">A++</a>
+</p>
+<!-- widget -->
+
+<!---02/28/2022--->
+<!-- Search button only appears when not in the search page. -->
+<div id="wp_sidebarlogin-3" class="widget">
+    <p>
+        <!-- <STRONG>TO START</STRONG> click <STRONG>E-Library Search</STRONG>. -->
+        <center>
+            <b>CLICK THE IMAGE TO SEARCH</b>
+            <a href="https://elibrary.judiciary.gov.ph/search" target="_self">
+                <img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/search_button.png"  alt="Elibrary Search"  title="E-Library Search" />
+            </a>
+        </center>
+  </p>
+</div>
+
+<!-- For Advisory
+<div id="container_faq">
+
+    <table border='0'>
+    <tr valign='center'>
+        <td>ADVISORY:</td>
+    </tr>
+    <tr valign='center'>
+        <td><div align='justify'>The Supreme Court E-Library will undergo a system
+		maintenance on March 28-31, 2024 and will be inaccessible during this period.<br><br>
+		Thank you for your understanding!<br><br></div></td>
+		
+    </tr>   
+</table>
+</div>
+<br>
+-->
+
+
+<div id="container_faq">
+    <center>
+        <!--[<A HREF="https://elibrary.judiciary.gov.ph/secquestion/secquestion_main"><b>REGISTER</b></A>]  | [<A HREF="https://elibrary.judiciary.gov.ph/aboutus/faq"><b>FAQs</b></A>]
+        <b>CONTACT US</b><br>
+        <STRONG>(02)8524-2706</STRONG>-->
+    </center>
+    <table border='0'>
+    <tr valign='center'>
+        <td>CONTACT:</td>
+    </tr>
+    <tr valign='center'>
+        <td>Supreme Court of the Philippines <br>
+		    Library Services,<br> 
+			Padre Faura, Ermita, Manila, Philippines 1000</td>
+    </tr>
+    <tr valign='center'>
+        <td>(632) 8524-2706</td>
+    </tr>
+    <tr valign='center'>
+        <td>libraryservices.sc@judiciary.gov.ph<br></td>
+    </tr>
+</table>
+</div>
+
+<br>
+<div id="container_seal">
+
+<center><a href="https://npcregistration.privacy.gov.ph/certificate/organizationRegistration/64a7c5e47c2074390ec3ccb5" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/CORSeal.jpg"/></a></center>
+   
+</div>
+
+<div class="widget_quick">
+    
+<img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/header.png"/></a>
+    
+<a href="http://sc.judiciary.gov.ph/" title="Supreme Court of the Philippines" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/sc.png"  alt="Supreme Court of the Philippines"  title="Supreme Court of the Philippines" /></a>
+
+<a href="http://ca.judiciary.gov.ph/" title="Cour of Appeals" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/ca.png"  alt="Cour of Appeals"  title="Cour of Appeals" /></a>
+
+<a href="http://sb.judiciary.gov.ph/" title="Sandiganbayan" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/sb.png"  alt="Sandiganbayan"  title="Sandiganbayan" /></a>
+
+<a href="http://cta.judiciary.gov.ph/" title="Court of Tax Appeals" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/cta.png"  alt="Court of Tax Appeals"  title="Court of Tax Appeals" /></a></li>
+
+<a href="http://jbc.judiciary.gov.ph/" title="Judicial and Bar Council" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/jbc.png"  alt="Judicial and Bar Council"  title="Judicial and Bar Council" /></a>
+
+<a href="http://oca.judiciary.gov.ph/" title="Office of the Court Administrator" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/oca.png"  alt="Office of the Court Administrator"  title="Office of the Court Administrator" /></a>
+
+<a href="http://philja.judiciary.gov.ph/" title="Philippine Judicial Academy" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/philja.png"  alt="Philippine Judicial Academy"  title="Philippine Judicial Academy" /></a>
+
+<!--
+<a href="http://pmc.judiciary.gov.ph/" title="Philippine Meditation Center" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/pmc.png"  alt="Philippine Meditation Center"  title="Philippine Meditation Center" /></a>
+-->
+
+</div>
+
+<div id="linkcat-5" class="widget"><h4>Foreign Supreme Courts</h4>
+    <ul class='xoxo blogroll'>
+<li><a href="http://www.scourt.go.kr" target="_blank">Korea, South</a></li>
+<li><a href="http://www.kehakiman.gov.my/jugdment/fc/latest.shtml" target="_blank">Malaysia</a></li>
+<li><a href="http://www.supcourt.gov.sg/" target="_blank">Singapore</a></li>
+<li><a href="http://www.supremecourtus.gov/" target="_blank">United States of America</a></li>
+
+    </ul>
+</div>
+</div>
+<div id="left">
+<div class="single_content">
+<br>    
+<div align='right'><img src='https://elibrary.judiciary.gov.ph/assets/images/printer.png'>&nbsp;&nbsp;<a href='https://elibrary.judiciary.gov.ph/thebookshelf/showdocsfriendly/2/970' target='_blank'>View printer friendly version</a></div>
+<br>
+   
+				H. NO. 3174 S. NO. 1854 / 100 OG No. 11, 1778 (Mar. 14, 2005) ; Tribune 12/23/04 ; Times 12/23/04 ; 20 VLD 2d 168
+				<BR><BR>
+				<CENTER>				
+				<H2 style='background-color:#cccccc;padding-top:10px;padding-bottom:10px;'>
+				[ REPUBLIC ACT NO. 9334, December 21, 2004 ]</H2>
+				<H3>AN ACT INCREASING THE EXCISE TAX RATES IMPOSED ON ALCOHOL AND TOBACCO PRODUCTS, AMENDING FOR THE PURPOSE SECTIONS 131, 141, 142, 143, 144, 145 AND 288 OF THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED</H3>
+				</CENTER>
+				<BR><BR><div align="justify"><span style="font-style: italic;">Be it enacted by the Senate and House of Representatives of the Philippines in Congress assembled:</span><br><br>SECTION 1. Section 141 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows:<br><blockquote>“SEC. 141. <span style="font-style: italic;">Distilled Spirits</span>. - On distilled spirits, there shall be collected subject to the provisions of Section 133 of this Code, excise taxes as follows:<br><br><div style="margin-left: 40px;">“(a) If produced from the sap of nipa, coconut, cassava, camote, or buri palm or from the juice, syrup or sugar of the cane, provided such materials are produced commercially in the country where they are processed into distilled spirits, per proof liter, Eleven pesos and sixty-five centavos (P11.65);<br><br>“(b) If produced from raw materials other than those enumerated in the preceding paragraph, the tax shall be in accordance with the net retail price per bottle of seven hundred fifty milliliter (750 ml.) volume capacity (excluding the excise tax and the value-added tax) as follows:<br></div><br><div style="margin-left: 80px;">“(1) Less than Two hundred and fifty pesos (P250.00) - One hundred twenty-six pesos (P126.00), per proof liter;<br><br>“(2) Two hundred and fifty pesos (P250.00) up to Six hundred and seventy-five pesos (P675.00) - Two hundred fifty-two pesos (P252.00), per proof liter; and<br><br>“(3) More than Six hundred and seventy five pesos (P675.00) - Five hundred four pesos (P504.00), per proof liter.<br></div><br><div style="margin-left: 40px;">“(c) Medicinal preparations, flavoring extracts, and all other preparations, except toilet preparations, of which, excluding water, distilled spirits form the chief ingredient, shall be subject to the same tax as such chief ingredient. <br></div><br>“This tax shall be proportionally increased for any strength of the spirit its taxed over proof spirits, and the tax shall attached to this substance as soon as it is in existence as such, whether it be subsequently separated as pure or impure spirits, or transformed into any other substance either in the process of original production or by any subsequent process.<br><br>“Spirits or distilled spirits is the substance known as ethyl alcohol, ethanol or spirits of wine, including all dilutions, purifications and mixture thereof, from whatever source, by whatever process produced, and shall include whisky, brandy, rum, gin and vodka, and other similar products or mixtures.<br><br>“Proof spirits is liquor containing one-half (1/2) of its volume of alcohol of a specific gravity of seven thousand nine hundred and thirty-nine ten thousandths (0.7939) at fifteen degrees centigrade (15°C). A ‘proof liter’ means a liter of proof spirits.<br><br>“‘Net retail price’, as determined by the Bureau of Internal Revenue through a price survey to be conducted by the Bureau of Internal Revenue itself, or by the National Statistics Office when deputized for the purpose by the Bureau of Internal Revenue, shall mean the price at which the distilled spirits is sold on retail in at least ten (10) major supermarkets in Metro Manila, excluding the amount intended to cover the applicable excise tax and the value-added tax. For brands which are marketed outside Metro Manila, the ‘net retail price’ shall mean the price at which the distilled spirits in sold in at least five (5) major supermarkets in the region excluding the amount intended to cover the applicable excise tax and the value-added tax.<br><br>“Variants of existing brands and variants of new brands which are introduced in the domestic market after the effectivity of this Act shall be taxed under the proper classification thereof based on their suggested net retail price: <span style="font-style: italic;">Provided, however, </span>That such classification shall not, in any case, be lower than the highest classification of any variant of that brand.<br><br>“A ‘variant of a brand’ shall refer to a brand on which a modifier is prefixed and/or suffixed to the root name of the brand.<br><br>“New brands, as defined in the immediately following paragraph, shall initially be classified according to their suggested net retail price.<br><br>“Willful understatement of the suggested net retail price by as much as fifteen percent (15%) of the actual net retail price shall render the manufacturer liable for additional excise tax equivalent to the tax due and difference between the understated suggested net retail price and the actual net retail price. <br><br>“ ‘New brand’ shall mean a brand registered after the date of effectivity of R.A. No. 8240.<br><br>“ ‘Suggested net retail price’ shall mean the net retail price at which new brands, as defined above, of locally manufactured or imported distilled spirits are intended by the manufacturer or importer to be sold on retail in major supermarkets or retail outlets in Metro Manila for those marketed nationwide, and in other regions, for those with regional markets. At the end of three (3) months from the product launch, the Bureau of Internal Revenue shall validate the suggested net retail price as defined herein and determine the correct tax bracket to which a particular new brand of distilled spirits, as defined above, shall be classified. After the end of eighteen (18) months from such validation, the Bureau of Internal Revenue shall revalidate the initially validated net retail price against the net retail price as of the time of revalidation in order to finally determine the correct tax bracket which a particular new brand of distilled spirits shall be classified: <span style="font-style: italic;">Provided, however,</span> That brands of distilled spirits introduced in the domestic market between January 1, 1997 and December 31, 2003 shall remain in the classification under which the Bureau of Internal Revenue had determined them to be long as of December 31, 2003. Such classification of new brands and brands introduced between January 1, 1997 and December 31, 2003 shall not be revised except by an act of Congress. <br><br>“The rates of tax imposed under this Section shall be increased by eight (8%) every two years starting on January 1, 2007 until January 1, 2011.<br><br>“Any downward reclassification of present categories, for tax purposes, of existing brands of distilled spirits duly registered at the time of the effectivity of this Act which will reduce the tax imposed herein, or the payment thereof, shall be prohibited. <br><br>“The classification of each brand of distilled spirits based on the average net retail price as of October 1, 1996, as set forth in Annex ‘A’, including the classification of brands for the same products which, although not set forth in said Annex ‘A’, were registered and were being commercially produced and marketed on or after October 1, 1996, and which continue to be commercially produced and marketed after the effectivity of this Act, shall remain in force until revised by Congress.<br><br>“Manufacturers and importers of distilled spirits shall, within thirty (30) days from the effectivity of this Act, and within the first five (5) days of every third month thereafter, submit to the Commissioner a sworn statement of the volume of sales for each particular brand of distilled spirits sold at his establishment for the three-month period immediately preceding.<br><br>“Any manufacturer or importer who, in violation of this Section, knowingly misdeclares or misrepresents in his or its sworn statement herein required any pertinent data or information shall, upon final findings by the Commissioner that the violation was committed, be penalized by a summary cancellation or withdrawal of his or its permit to engage in business as manufacturer or importer of distilled spirits. <br><br>“Any corporation, association or partnership liable for any of the acts or omissions in violation of this Section shall be fined treble the amount of deficiency taxes, surcharges and interest which may be assessed pursuant to this Section.<br><br>“Any person liable for any of the acts or omissions prohibited under this Section shall be criminally liable and penalized under Section 254 of this Code. Any person who willfully aids or abets in the commission of any such act or omission shall be criminally liable in the same manner as the principal.<br><br>“If the offender is not a citizen of the Philippines, he shall be deported immediately after serving the sentence, without further proceedings for deportation.”</blockquote>SEC. 2. Section 142 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows:<br><blockquote>“SEC 142. <span style="font-style: italic;">Wines.</span> - On wines, there shall be collected per liter of volume capacity, the following taxes:<br><br>“(a) Sparkling wines/champagnes regardless of proof, if the net retail price per bottle (excluding the excise tax and the value-added tax) is:<br><br><div style="margin-left: 40px;">“(1) Five hundred pesos (P500.00) or less-One hundred forty-five pesos and sixty centavos (P145.60); and<br><br>“(2) More than Five hundred pesos (P500.00) - Four hundred thirty-six pesos and eighty centavos (P436.80).<br></div><br>“(b) Still wines containing fourteen percent (14%) of alcohol by volume or less, Seventeen pesos and forty-seven centavos (P17.47); and<br><br>“(c) Still wines containing more than fourteen percent (14%) but not more than twenty-five percent (25%) of alcohol by volume, Thirty-four pesos and ninety-four centavos (P34.94).<br><br>“Fortified wines containing more than twenty-five percent (25%) of alcohol by volume shall be taxed as distilled spirits. ‘Fortified wines’ shall mean natural wines to which distilled spirits are added to increase their alcohol strength.<br><br>“ ‘Net retail price’, as determined by the Bureau of Internal Revenue through a price survey to be conducted by the Bureau of Internal Revenue itself, or by the National Statistics Office when deputized for the purpose by the Bureau of Internal Revenue, shall mean the price at which wine is sold on retail in at least ten (10) major supermarkets in Metro Manila, excluding the amount intended to cover the applicable excise tax and the value-added tax. For brands which are marketed outside Metro Manila, the ‘net retail price’ shall mean the price at which the wine is sold in at least five (5) major super markets in the region excluding the amount intended to cover the applicable excise tax and the value-added tax.<br><br>“Variants of existing brands and variants of new brands which are introduced in the domestic market after the effectivity of this Act shall be taxed under the proper classification thereof based on their suggested net retail price: <span style="font-style: italic;">Provided, however,</span> That such classification shall not, in any case, be lower than the highest classification of any variant of that brand.<br><br>“A ‘variant of a brand’ shall refer to a brand on which a modifier is prefixed and/or suffixed to the root name of the brand.<br><br>“New brands, as defined in the immediately following paragraph, shall initially be classified according to their suggested net retail price.<br><br>“ ‘New brand’ shall mean a brand registered after the date of effectivity of&nbsp; R.A. No. 8240.<br><br>“ ‘Suggested net retail price’ shall mean the net retail price at which new brands, as defined above, of locally manufactured or imported wines are intended by the manufacturer or importer to be sold on retail in major super markets or importer to be sold on retail in major supermarkets or retail outlets in Metro Manila for those marketed nationwide, and in other regions, for those with regional markets. At the end of thee (3) months from the product launch, the Bureau of Internal Revenue shall validate the suggested net retail price of the new brand against the next retail price as defined herein and determine the correct tax bracket to which a particular new brand of wine, as defined above, shall be classified. After the end of eighteen (18) months from such validation, the Bureau of Internal Revenue shall revalidate the initially validated net retail price against the net retail price as of the time of revalidation in order to finally determine the correct tax bracket which a particular new brand of , wines shall be classified: <span style="font-style: italic;">Provided, however.</span> That brands of wines introduced in the domestic market between January 1,1997 and December 31, 2003 shall remain in the classification under which the Bureau of Internal Revenue has determined them to belong as of December 31, 2003. Such classification of new brands and brands introduced between January 1, 1997 and December 31, 2003 shall not be revised except by an act of Congress.<br><br>“The rates of tax imposed under this Section shall be increased by eight percent (8%) every two years starting on January 1, 2007 until January 1, 2011.<br><br>“Any downward classification of present categories, for tax purposes, of existing brands of wines duly registered at the time of the effectivity of this Act which will reduce the tax imposed herein, or the payment thereof, shall be prohibited.<br><br>“The classification of each brand of wines based on the average net retail price as of October 1, 1996, as set forth in Annex ‘B’, including the classification of brands for the same products which, although not set forth in said “Annex B”, were registered and were being commercially produced and marketed on or after October 1, 1996, and which continue to be commercially produced and marketed after the effectivity of this Act, shall remain in force until revised by Congress.<br><br>“Manufacturers and importers of wines shall, within thirty (30) days from the effectivity of this Act, and within the first five (5) days of every month thereafter, submit to the Commissioner a sworn statement of the volume of sales for each particular brand of wines sold at his establishment for the three-month period immediately preceding.<br><br>“Any manufacturer or importer who, in violation of this Section, knowingly misdeclares or misrepresents in his or its sworn statement herein required any pertinent data or information shall, upon discovery, be penalized by a summary cancellation or withdrawal of his or its permit to engage in business as manufacturer or importer of wines.<br><br>“Any corporation, association or partnership liable for any of the acts or omissions in violation of this Section shall be fined treble the amount of deficiency taxes, surcharges and interest which may be assessed pursuant to this Section.<br><br>“Any person liable for any of the acts or omissions prohibited under this Section shall be criminally liable and penalized under Section 254 of this Code. Any person who willfully aids or abets in the commission of any such act or omission shall be criminally liable in the same manner as the principal.<br><br>“If the offender is not a citizen of the Philippines, he shall be deported immediately after serving the sentence, without further proceedings for deportation”.</blockquote>SEC. 3. Section 143 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows:<br><blockquote>“SEC.143. <span style="font-style: italic;">Fermented Liquors.</span> - There shall be levied, assessed and collected an excise tax on beer, lager beer, ale, porter and other fermented liquors except tuba, basi, tapuy and similar fermented liquors in accordance with the following schedule:<br><br><div style="margin-left: 40px;">“(a) If the net retail price (excluding the excise tax and the value-added tax) per liter of volume capacity is less than Fourteen pesos and fifty centavos (P14.50), the tax shall be eight pesos and twenty-seven centavos (P8.27) per liter;<br><br>“(b) if the net retail price (excluding the excise tax and the value-added tax) per liter of volume capacity is Fourteen pesos and fifty centavos (P1 4.50) up to Twenty-two pesos (P22.00), the tax shall be Twelve pesos and thirty centavos (P1 2.30) per liter; <br><br>“(c) If the net retail price (excluding the excise tax and the value-added tax) per liter of volume capacity is more than Twenty-two pesos (P22.00), the tax shall be Sixteen pesos and thirty-three centavos (P16.33) per liter.<br></div><br>“Variants of existing brands and variants of new brands which are introduced in the domestic market after the affectivity of this Act shall be taxed under the proper classification thereof based on their suggested net retail price; <span style="font-style: italic;">Provided, however, </span>that such classification shall not, in any case, be lower than the highest classification of any variant of that brand.<br><br>“A variant of a brand shall refer to a brand on which a modifier is prefixed and/or suffixed to the root name of the brand.<br><br>“Fermented liquors which are brewed and sold at micro-breweries or small establishments such as pubs and restaurants shall be subjected to the rate in paragraph (c) hereof.<br><br>“New brands, as defined in the immediately following paragraph, shall initially be classified according to their suggested net retail price.<br><br>“ ‘New brand’ shall mean a brand registered after the date of effectivity of RA No. 8240.<br><br>“ ‘Suggested net retail price’ shall mean the net retail price at which new brands, as defined above, of locally manufactured or imported fermented liquor are intended by the manufacturer or importer to be sold on retail in major supermarkets or retail outlets in Metro Manila for those marketed nationwide, and in other region, for those with regional markets. At the end of three (3) months form the product launch, the Bureau of Internal Revenue shall validate, the suggested net retail price of the new brand against the net retail price as defined herein and determine the correct tax bracket to which a particular new brand of fermented liquor, as defined above, shall be classified. After the end of eighteen (18) months from such validation, the Bureau of Internal Revenue shall revalidate the initially validated net retail price against the net retail price as of the time of revalidation in order to finally determine the correct tax bracket which a particular new brand of fermented liquors shall be classified: <span style="font-style: italic;">Provided, however,</span> That brands of fermented liquors introduced in the domestic market between January 1, 1997 and December 31, 2003 shall remain in the classification under which the Bureau of Internal Revenue has determined them to belong as of December 31 , 2003 shall not revised except by an act of Congress.<br><br>“ ‘Net retail price’, as determined by the Bureau of Internal Revenue through a price survey to be conducted by the Bureau of Internal Revenue itself, or the National Statistics Office when deputized for the purpose by the Bureau of Internal Revenue, shall mean-the price at which the fermented liquor is sold in retail in at least twenty (20) major supermarkets in Metro Manila (for brands of fermented liquor marketed nationally), excluding the amount intended to cover the applicable excise tax and the value-added tax. For brands which are marketed outside Metro Manila, the ‘net retail price’ shall mean the price at which the fermented liquor is sold at least five (5) major supermarkets in the region excluding the amount intended to cover the applicable excise tax and the value-added tax.<br><br>“The classification of each brand of fermented liquor based on its average net retail price as of October 1, 1996, as set forth in Annex ‘C’, including the classification of brands for the same products which, although not set forth in said Annex ‘C’, were registered and were being commercially produced and marketed on or after October 1, 1996, and which continue to be commercially produced and the marketed after the effectivity if this Act, shall remain in force until revised by Congress.<br><br>“The rates of tax imposed under this Section shall be increased by eight percent (8%) every two years starting on January 1, 2007 until January 1, 2011.<br><br>“Any downward classification of present categories, for tax purposes, of existing brands of fermented liquor duly registered at the time of the effectivity of this Act which will be reduced the tax imposed herein, or the payment thereof, shall be prohibited.<br><br>“Every brewer or importer of fermented liquor shall, within thirty (30) days from the effectivity of this Act, and within the first five (5) days of every month thereafter, submit to the Commissioner a sworn statement of the volume of sales for each particular brand of fermented liquor sold at his establishment for the three-month period immediately preceding.<br><br>“Any brewer or importer who, in violation of this Section, knowingly misdeclares or misrepresents in his or its sworn statement herein required any pertinent data or information shall be penalized by a summary cancellation or withdrawal of his or its permit to engage in business as brewer or importer of fermented liquor.<br><br>“Any corporation, association or partnership liable for any of the acts or omissions in violation of this Section shall be fined treble the amount of deficiency taxes, surcharges and interest which may be assessed pursuant to this Section.<br><br>“Any person liable for any of the acts or omissions prohibited under this Section shall be criminally liable and penalized under Section 254 of this Code. Any person who willfully aids or abets in the commission of any such act or omission shall be criminally liable in the same manner as the principal.<br><br>“If the offender is not a citizen of the Philippines, he shall be deported immediately after serving the sentence, without further proceedings for deportation.”</blockquote>SEC. 4. Sections 144 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows:<br><blockquote>“SEC. 144. <span style="font-style: italic;">Tobacco Products.</span> - There shall be collected a tax of One peso (P1.00) on each kilogram of the following products of tobacco.<br><br><div style="margin-left: 40px;">“(a) Tobacco twisted by hands or reduced into a condition to be consumed in any manner other than the ordinary mode of drying and curing;<br><br>“(b) Tobacco prepared or partially prepared with or without the use of any machine or instruments or without being pressed or sweetened except as otherwise provided hereunder; and<br><br>“(c) Fine- cut shorts and refuse, scraps, clippings, cuttings, stems and sweepings of tobacco except as otherwise provided hereunder.<br></div><br>“Stemmed leaf tobacco, tobacco prepared or partially prepared with out the use of any machine or instrument or without being pressed or sweetened, fine-cut shorts and refuse, scraps, clippings, cuttings, stems, midribs, and sweepings of tobacco resulting from the handling or stripping of whole leaf tobacco shall be transferred, disposed of, or otherwise sold, without any prepayment of the excise tax herein provided for, if the same are to be exported or to be used in the manufacture of cigars, cigarettes, or other tobacco products on which the excise tax will eventually be paid on the finished product, under such conditions as may be prescribed in the rules and regulations promulgated by the Secretary of Finance, upon recommendation of the Commissioner.<br><br>“On tobacco specially prepared for chewing so as to be unsuitable for use in any other manner, on each kilogram, Seventy-nine centavos (P0.79).<br><br>“The rates of tax imposed under this Section shall be increased by six percent (6%) every two years starting on January 1, 2007 until January 1, 2011.<br><br>“Manufacturers and importers of tobacco products shall, within thirty (30)&nbsp; days from the effectively of this Act, and within the first five (5) days of every month thereafter, submit to the Commissioner a sworn statement of the volume of sales for each particular brand of tobacco products sold at their establishment for the three-month period immediately preceding.<br><br>“Any manufacturer or importer who, in violation of this Section, knowingly misdeclares or misrepresents in his or its sworn statement herein required any pertinent data or information shall, upon discovery, be penalized by a summary cancellation or withdrawal of his or its permit to engage in business as manufacturer or importer of cigars or cigarettes.<br><br>“Any corporation, association or partnership liable for any of the acts or omissions in violation of this Section shall be fined treble the amount of deficiency taxes, surcharges and interest which may be assessed pursuant to this Section.<br><br>“Any person liable for any of the acts or omissions prohibited under this Section shall be criminally liable and penalized under Section 254 of this Code. Any person who willfully aids or abets in the commission of any such act or omission shall be criminally liable in the same manner as the principal.<br><br>“If the offender is not a citizen of the Philippines, he shall be deported immediately after serving the sentence, without further proceedings for deportation.”</blockquote>SEC. 5. Section 145 of the National Internal Revenue Code, as amended, is hereby further amended to read as follows:<br><blockquote>“SEC. 145. <span style="font-style: italic;">Cigars and Cigarettes</span>. –<br><br>“(A) Cigars. - There shall be levied, assessed and collected on cigars an ad valorem tax based on the net retail price per cigar (excluding the excise tax and the value-added tax) in accordance with the following schedule:<br><br><div style="margin-left: 40px;">“(1) If the net retail price per cigar is Five hundred pesos (P500.00) or less, ten percent (10%); and<br><br>“(2) If the net retail price per cigar (excluding the excise tax and the value- added tax) is more than Five hundred pesos (P500.00), Fifty pesos (P50.00) plus fifteen percent (15%) of the net retail price in excess of Five hundred pesos (P500.00).<br></div><br>“(B) Cigarettes Packed by Hand.&nbsp; - There shall be levied, assessed and collected on cigarettes packed by hand a tax at the rates prescribed below:<br><br>“Effective on January 1, 2005, Two pesos (P2.00) per pack;<br><br>“Effective on January 1, 2007, Two pesos and twenty-three centavos&nbsp; (P2.23) per pack;<br><br>“Effective on January 1, 2009, Two pesos and forty-seven centavos (P2.47) per pack; and<br><br>“Effective on January 1, 2011, Two pesos and seventy-two centavos (P2.72) per pack.<br><br>“Duly registered or existing brands of cigarettes or new brands thereof packed by hand shall only be packed in thirties.<br><br>“(C) Cigarettes Packed by Machine. - There shall be levied, assessed and collected on cigarettes packed by machine a tax at the rates prescribed below:<br><br>“(1) if the net retail price (excluding the excise tax and the value-added tax) is below Five pesos (P5.00) per pack, the tax shall be:<br><br>“Effective on January 1, 2005, Two pesos (P2.00) per pack;<br><br>“Effective on January 1, 2007, Two pesos and twenty-three centavos (P2.23) per pack;<br><br>“Effective on January 1, 2009, Two pesos and forty-seven centavos (P2.47) per pack; and<br><br>“Effective on January 1, 2011, Two pesos and seventy-two centavos (P2.72) per pack.<br><br>“(2) If the net retail price (excluding the excise tax and the value-added tax) is Five pesos (P5.00) but does not exceed Six pesos and fifty centavos (P6.50) per pack, the tax shall be:<br><br>“Effective on January 1, 2005, Six pesos and thirty-five centavos (P6.35) per pack;<br><br>“Effective on January 1, 2007, Six pesos and seventy-four centavos (P6.74) per pack;<br><br>“Effective on January 1, 2009, Seven pesos and fourteen centavos (P7.14) per pack; and<br><br>“Effective on January 1, 2011, Seven pesos and fifty-six centavos (P7.56) per pack.<br><br>“(3) If the net retail price (excluding the excise tax and the value-added tax) exceeds Six pesos and fifty centavos (P6.50) but does not exceed Ten pesos (P10.00) per pack, the tax shall be:<br><br>“Effective on January 1, 2005, Ten pesos and thirty-five centavos (P10.35) per pack;<br><br>“Effective on January 1, 2007, Ten pesos and eight-eight centavos (P10.88) per pack<br><br>“Effective on January 1, 2009, Eleven pesos and forty-three centavos (P11.43) per pack; and<br><br>“Effective on January 1, 2011, Twelve pesos (P12.00) per pack.<br><br>“(4) If the net retail price (excluding the excise tax and the value-added tax) is above Ten pesos (10.00) per pack, the tax shall be:<br><br>“Effective on January 1, 2005, Twenty-five pesos (P25.00) per pack;<br><br>“Effective on January 1, 2007, Twenty-six pesos and six centavos (P26.06) per pack; <br><br>“Effective on January 1, 2009, Twenty-seven pesos and sixteen centavos <br>(P27.16) per pack; and<br><br>“Effective on January 1, 2011, Twenty-eight pesos and thirty centavos (P28.30) per pack.<br><br>"Variants of existing brands and variants of new brands of cigarettes which are introduced in the domestic market after the effectivity of this Act shall be taxed under the proper classification thereof based on their suggested net retail price: Provided, however, That such classification shall not, in any case, be lower than the highest classification of any variant of that brand.<br><br>“ ‘A variant of a brand shall refer to a brand’ on which a modifier is prefixed and/or suffixed to the root name brand.<br><br>“Duly registered or existing brands of cigarettes or new brands thereof packed by machine shall only be packed in twenties.<br><br>“Any downward reclassification of present categories, for tax purposes, of existing brands of cigars and cigarettes duly registered at the time of the effectivity of this Act which will reduce the tax imposed herein, or the payment thereof, shall be prohibited.<br><br>“New brands, as defined in the immediately following paragraph, shall initially be classified according to their suggested net retail price.<br><br>“New brands shall mean a brand registered after the date of effectivity of R.A. No. 8240.<br><br>“Suggested net retail price shall mean the net retail price at which new brands, as defined above, of locally manufactured or imported cigarettes are intended by the manufacturer or importer to be sold on retail in major supermarkets or retail outlets in Metro Manila for those marketed nationwide, and in other regions, for those with regional markets. At the end of three (3) months from the product launch, the Bureau of Internal Revenue shall validate the suggested net retail price of the new brand against the net retail price as defined herein and determine the correct tax bracket under which a particular new brand of cigarette, as defined above, shall be classified. After the end of eighteen (18) months from such validation, the Bureau of Internal Revenue shall revalidate the initially validated net retail price against the net retail price as of the time of revalidation in order to finally determine the correct tax bracket under which a particular new brand of cigarettes shall be classified; Provided however, That branch of cigarettes introduces in the domestic market between January 1, 1997 and December 31, 2003 shall remain in the classification under which the Bureau of Internal Revenue has determined them to belong as of December 31, 2003. Such classification of new brands and brands introduced between January 1, 1997 and December 31, 2003 shall not be revised except by an act of Congress.<br><br>“ ‘Net retail price’, as determined by the Bureau of Internal Revenue though a price survey to be conducted by the Bureau of Internal Revenue itself, or the National Statistics Office when deputized for the purpose by the Bureau of Internal Revenue, shall mean the price at which the cigarette is sold on retail in at least twenty (20) major supermarkets in Metro Manila (for brands of cigarettes marketed nationally), excluding the amount intended to cover the applicable excise tax and the value-added tax. For brands which are marketed only outside Metro Manila, the ‘net retail price’ shall mean the price at which the cigarette is sold in at least five (5) major supermarkets in the region excluding the amount intended to cover the applicable excise tax and the value-added tax.<br><br>"The classification of each brand of cigarettes based on its average net retail price as of October 1, 1996, as set forth in Annex ‘D’, including the classification of brands for the same products which, although not set forth in said Annex ‘D’, were registered and were being commercially produced and marketed on or after October 1, 1996, and which continue to be commercially produced and marketed after the effectivity of this Act, shall remain in force until revised by Congress.<br><br>“Manufacturers and importers of cigars and cigarettes shall, within thirty (30) days from the effectivity of this Act and within the first five (5) days of every month thereafter, submit Commissioner a sworn statement of the volume of sales for each particular brand of cigars and/or cigarettes sold at his establishment for the three-month period immediately preceding.<br><br>“Any manufacturer or importer who, in violation of this Section, knowingly misdeclares or misrepresents in his or its sworn statement herein, required any pertinent data or information shall, upon discovery be penalized by a summary cancellation or withdrawal of his or its permit to engage in business as manufacturer or importer of cigars or cigarettes.<br><br>“Any corporation, association or partnership liable for any of the acts or omissions in violation of this Section shall be fined treble the aggregate amount of deficiency taxes, surcharges and interest which may be assessed pursuant to this Section.<br><br>“Any person liable for any of the acts or omissions prohibited under this Section shall be criminally liable and penalized under Section 254 of this Code. Any person who willfully aids or abets in the commission of any such act or omission shall be criminally liable in the same manner as the principal.<br><br>“If the offender is not a citizen of the Philippines, he shall be deported immediately after serving the sentence, without further proceedings for deportation.</blockquote>SEC. 6. Section 131 of the National Internal Revenue Code of 1997, as amended, is hereby amended to read as follows:<br><blockquote>"SEC. 131. <span style="font-style: italic;">Payment of Excise Taxes on Imported Articles. </span>–<br><br>“(A)<span style="font-style: italic;"> Persons Liable.</span> - Excise taxes on imported articles shall be paid by the owner or importer to the Customs Officers, conformably with the regulations of the Department of Finance and before the release of such articles from the customhouse, or by the person who is found in possession of articles which are exempt from excise taxes other than those legally entitled to exemption.<br><br>“In the case of tax-free articles brought or imported into the Philippines by persons, entities or agencies exempt from tax which are subsequently sold, transferred or exchanged in the Philippines to non-exempt persons or entities, the purchasers or recipients shall be considered the importers thereof, and shall be liable for the duty and internal revenue tax due on such importation.<br><br>“The provision of any special or general law to the contrary notwithstanding the importation of cigars and cigarettes, distilled spirits, fermented liquors and wines into the Philippines, even if destined for tax and duty-free shops, shall be subject to all applicable taxes, duties, charges, including excise taxes due thereon. This shall apply to cigars and cigarettes, distilled spirits, fermented liquors and wines brought directly into the duly chartered or legislated freeports of the Subic Special Economic and Freeport Zone, created under Republic Act No. 7227; the Cagayan Special Economic Zone and Freeport, created under Republic Act No. 7922; and the Zamboanga City Special Economic Zone, created under Republic Act No. 7903, and such other freeports as may hereafter be established or created by law: <span style="font-style: italic;">Provided, further,</span> That importations of cigars and cigarettes, distilled spirits, fermented liquors and wines made directly by a government-owned and operated duty-free shop, like the Duty Free Philippines (DFP), shall be exempted from all applicable duties only: <span style="font-style: italic;">Provided, still further,</span> That such articles directly imported by a government-owned and operated duty-free shop, like the Duty-Free Philippines, shall be labeled ‘duty-free’ and ‘not for resale’: <span style="font-style: italic;">Provided, finally,</span> That the removal and transfer or tax and duty-free goods, products, machinery, equipment and other similar articles other than cigars and cigarettes, distilled spirits, fermented liquors and wines, from one freeport to another freeport, shall not be deemed an introduction into the Philippine customs territory.”<br><br>“Cigars and cigarettes, distilled spirits and wines within the premises of all duty-free shops which are not labeled as hereinabove required, as well as tax and duty-free articles obtained from a duty-free shop and subsequently found in a non-duty-free shop to be offered for resale shall be confiscated, and the perpetrator of such non-labelling or re-selling shall be punishable under the applicable provisions of this Code.<br><br>“Articles confiscated shall be disposed of in accordance with the rules and regulations to be promulgated by the Secretary of Finance, upon recommendation of the Commissioners of Customs and Internal Revenue, upon consultation with the Secretary of Tourism and the General Manager of the Philippine Tourism Authority.&nbsp;&nbsp;&nbsp;&nbsp; <br><br>&nbsp;“The tax due on any such goods, products, machinery, equipment or other similar articles shall constitute a lien on the article itself, and such lien shall be superior to ail other chargers or liens, irrespective of the possessor therof.<br><br>“(B) Rate and Basis of the Excise Tax on Imported Articles. - Unless otherwise specified, imported articles shall be subject to the same rates and basis of excise taxes applicable to locally manufactured articles.”</blockquote>SEC. 7. Section 288 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows:<br><blockquote>“SEC. 288. <span style="font-style: italic;">Disposition of Incremental Revenues.</span> –<br><br>“(A) Incremental Revenues from Republic Act No. 7660.- incremental revenues from the increase in the documentary stamp under R.A. No. 7660 shall be set aside for the following purposes:<br><br><div style="margin-left: 40px;">“(1) In 1994 and 1995, twenty-five percent (25%) thereof respectively, shall accrue to the Unified Home-Lending Program under Executive Order No. 90 particularly for mass-socialized housing program to be allocated as follows: fifty percent (50%) for mass-socialized housing: thirty percent (30%) for the community mortgage program; and twenty percent (20%) for land banking and development to be administered by the National Housing Authority: Provided, That not more than one percent (1%) of the respective allocations hereof shall be used for administrative expenses; <br><br>“(2) In 1 996, twenty-five percent (25%) thereof to be utilized for the National Health Insurance Program that hereafter may be mandated by law; <br><br>“(3) In 1 994 and every year thereafter, twenty-five percent (25%) thereof shall accrue to a Special Education Fund to be administered by the Department of Education, Culture and Sports for the construction and repair of school facilities, training of teachers, and procurement or production, of instructional materials and teaching aids; and<br><br>“(4) In 1994 and every year thereafter, fifty percent (50%) thereof shall accrue to a Special Infrastructure Fund for the construction and repair of roads, bridges, dams and irrigation, seaports and hydroelectric and other indigenous power projects: <span style="font-style: italic;">Provided, however, </span>That for the years 1994 and 1995, thirty percent (30%), and for the years 1996, 1997 and 1998, twenty percents (20%), of this fund shall be allocated for depressed provinces as declared by the President as of the time of the effectivity of R.A. No. 7660: Provided, further, That availments under this fund shall be determined by the President on the basis of equity.<br></div><span style="font-style: italic;"><br>“Provided, finally,</span> That in paragraphs (2), (3) and (4) of this Section, not more than one percent (1%) of the allocated funds thereof shall be used for administrative expenses by the implementing agencies.<br><br>“(B) Incremental Revenues from Republic Act No. 8240 - Fifteen percent (15%) of the incremental revenue collected from the excise tax on tobacco products under R.A. No. 8240 shall be allocated and divided among the provinces producing burley and native tobacco in accordance with the volume of tobacco leaf production. The fund shall be exclusively utilized for programs in pursuit of the following objectives: <br><br><div style="margin-left: 40px;">“(1) Cooperative projects that will enhance better quality of agricultural products and increase income and productivity of farmers;<br><br>“(2) Livelihood projects, particulary the development of alternative farming system to enhance farmer’s income; and<br><br>“(3) Agro-industrial projects that will enable tobacco farmers to be involved in the management and subsequent ownership of projects, such as post-harvest and secondary processing like cigarette manufacturing and by-product utilization. <br>The Department of Budget and Management, in consultation with the Oversight Committee created under said R.A. No. 8240, shall issue the corresponding rules and regulations governing the allocation and disbursement of this fund.<br></div><br>“(C) Incremental Revenues from the Excise Tax on Alcohol and Tobacco Products.- <br><br><div style="margin-left: 40px;">“(1) Two and a half percent (2.5%) of the incremental, revenue from the excise tax on alcohol and tobacco products starting January 2005 shall be remitted directly to the Philippine Health insurance Corporation for the purpose of meeting and sustaining the goal of universal coverage of the National Health Insurance Program; and <br><br>“(2) Two and a half percent (2.5%) of the incremental revenue from the excise tax on alcohol and tobacco products starting January 2005 shall be credited to the account of the Department of Health and constituted as a trust fund for its disease prevention program. <br></div><br>“The earmarking provided under this provision shall be observed for five (5) years starting from January 2005.”</blockquote>SEC. 8. <span style="font-style: italic;">Implementing Rules and Regulations.</span> -The Secretary of Finance shall, upon the recommendation of the Commissioner of internal Revenue, promulgate the necessary rules and regulations for the effective implementation of this Act.<br><br>SEC. 9. <span style="font-style: italic;">Separability Clause,</span> - If any of the provisions of this Act is declared invalid by a competent court, the remainder of this Act or any provision not affected by such declaration of invalidity shall remain in force and effect.<br><br>SEC. 10. <span style="font-style: italic;">Repealing Clause.</span> -All laws, decrees, ordinances, rule and regulations, executive or administrative orders, and such other presidential issuances as are inconsistent with any of the provisions of this Act are hereby repealed, amended or otherwise modified accordingly. <br><br>SEC. 11. <span style="font-style: italic;">Effectivity</span>. - This Act shall take effect on January 1, 2005. <br><br>Approved,<br><br><table align="center" border="0" cellpadding="3" cellspacing="1" width="100%"><tbody><tr bgcolor="#ffffff" valign="top"><td style="text-align: center;" width="55%"><b> (Sgd.) FRANKLIN M. DRILON</b><b> <br></b></td><td style="text-align: center;" width="45%"><b> </b><b>(Sgd.) JOSE DE VENECIA JR.</b></td></tr><tr bgcolor="#ffffff"><td style="text-align: center;"> <i> President of the Senate</i><i> </i></td><td style="text-align: center;"><i>Speaker of the House of Representatives</i></td></tr></tbody></table><br>This Act which is a consolidation of House Bill No. 3174 and Senate Bill No. 1854 was finally passed by the House of Representatives and the Senate on December 15, 2004 and December 16, 2004, respectively.<br><br><table align="center" border="0" cellpadding="3" cellspacing="1" width="100%"><tbody><tr bgcolor="#ffffff" valign="top"><td style="text-align: center;" width="45%"><b>(Sgd.) OSCAR G. YABES</b></td><td style="text-align: center;" width="55%"><b> (Sgd.) ROBERTO P. NAZARENO</b><b> <br></b></td></tr><tr bgcolor="#ffffff"><td style="text-align: center;"> <i></i><i>Secretary of the Senate</i></td><td style="text-align: center;"><i>Secretary General <br>House of Representatives</i><i> <br></i></td></tr></tbody></table><br>Approved: Dec. 21, 2004<br><br><div style="text-align: center;"><span style="font-weight: bold;">(Sgd.) GLORIA MACAPAGAL-ARROYO</span><br><span style="font-style: italic;">President of the Philippines</span></div></div>
+				  
+
+
+  
+</div>
+</div>
+</div>
+<!-- footer template -->
+<div id="appendix" class="clearfix">
+<div class="app_widget">
+<!-- sidebar_bottom_left -->
+</div>
+
+<!-- Comment out to remove Find Widget in sidebar bottom left-->
+<!--
+<div class="widget">
+<h4>Find it!</h4>
+-->
+
+<div id="credits"><center>&copy; Supreme Court E-Library 2019<br />
+This website was designed and developed, and is maintained, by the E-Library Technical Staff in collaboration with the Management Information Systems Office.</center></div>
+</div>
+
+</div>
+
+<!-- <script src="https://elibrary.judiciary.gov.ph/assets/js/jquery-3.3.1.js"></script> -->
+<!-- <script src="https://elibrary.judiciary.gov.ph/assets/js/jquery-confirm.min.js"></script> -->
+
+<!-- <script>
+var jq = jQuery.noConflict();
+    // Checks if first time to visit the site and displays a popup if it is.
+    if(sessionStorage.getItem('firstVisit')){
+        sessionStorage.setItem('firstVisit','1');
+    }else{
+        sessionStorage.setItem('firstVisit','0');
+    }
+    jq(document).ready(function(){
+        if(sessionStorage.getItem('firstVisit') === "0")
+        {
+            jq.alert({
+                icon: 'fas fa-exclamation-triangle',
+                title: 'NOTICE',
+                animation: 'scale',
+                closeAnimation: 'zoom',
+                animationBounce: 2.5,
+                animationSpeed: 500,
+                buttons:{
+                    gotIt: {
+                        text: '<b>Click Here!</b>',
+                    }
+                },
+                boxWidth: '40%',
+                useBootstrap: false,
+                content: ''+
+                '<ol>'+
+                '<li><i>(05-02-2019)</i> Registration for a new E-library account is currently unavailable. However, existing accounts may still be used and accessed. We apologize for any inconvenience.</li>'+						
+                '</ol>',
+                theme: 'custom',
+            });
+        }
+    });
+</script>-->
+
+</body>
+</html>

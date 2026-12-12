@@ -1,0 +1,12 @@
+{
+  "law": "ra9361",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "110",
+      "text": "(B) Excess Output or Input Tax - If at the end of any taxable quarter the output tax exceeds the input tax, the excess shall be paid by the VAT-registered person. If the input tax exceeds the output tax, the excess shall be carried over to the succeeding quarter or quarters: Provided, however, that any input tax attributable to zero-rated sales by a VAT-registered person may at his option be refunded or credited against other internal revenue taxes, subject to the provisions of Section 112.",
+      "partial": true,
+      "note": "prints Sec. 110(B) only"
+    }
+  ]
+}
