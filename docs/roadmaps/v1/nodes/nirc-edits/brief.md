@@ -1,7 +1,7 @@
 ---
 id: nirc-edits
 title: Extract the edits of every NIRC amending law
-status: todo
+status: dropped
 priority: should
 type: feature
 milestone: tax
@@ -22,3 +22,7 @@ depends_on:
 ## Goal
 
 Write `data/nirc/edits/<law>.json` for every law in `data/nirc/amendments.json`. TRAIN (RA 10963) and CREATE (RA 11534) each rewrite dozens of sections, so split by era when refined (for example laws before TRAIN, and TRAIN onward).
+
+## Dropped
+
+2026-12-12: split into nirc-edits-a, nirc-edits-b and nirc-edits-c under story nirc-history.

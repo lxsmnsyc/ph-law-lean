@@ -9,7 +9,7 @@ outline: true
 size: M
 added: 2026-12-12
 depends_on:
-  - on: nirc-replay
+  - on: nirc-history
     kind: hard
     why: models the tables of each dated version, which must be final
 ---

@@ -9,8 +9,15 @@ outline: true
 size: M
 gate: true
 added: 2026-12-12
+story: nirc-history
 depends_on:
-  - on: nirc-edits
+  - on: nirc-edits-a
+    kind: hard
+    why: replays the extracted edits
+  - on: nirc-edits-b
+    kind: hard
+    why: replays the extracted edits
+  - on: nirc-edits-c
     kind: hard
     why: replays the extracted edits
 ---

@@ -9,7 +9,7 @@ outline: true
 size: L
 added: 2026-12-12
 depends_on:
-  - on: nirc-replay
+  - on: nirc-history
     kind: hard
     why: findings quote the final text with cite
 ---
