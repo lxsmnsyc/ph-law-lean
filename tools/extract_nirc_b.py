@@ -148,7 +148,9 @@ CONFIG: dict[str, dict] = {
             ("290", "is herevy constituted", "is hereby constituted"),
             ("293", "(J) Other govenrment agencies", "(J) Other government agencies"),
         ],
-        "sections": {},
+        # Sec. 16 re-sections the old Titles XIII and XIV. The old Secs. 291 and 292 become
+        # Secs. 312 and 313 (decision at nirc-replay).
+        "sections": {"312": {"from_base": "291"}, "313": {"from_base": "292"}},
     },
     "ra11590": {"sections": {}},
     "ra11635": {"sections": {"27": {"act": "1"}}},
@@ -319,6 +321,13 @@ def ids_before(law_id: str) -> list[str]:
     return sorted(ids, key=id_key)
 
 
+def base_section(art: str) -> dict:
+    """The section as the base version holds it."""
+    base = json.loads((NIRC / "instrument.json").read_text(encoding="utf-8"))["base"]["effective"]
+    articles = json.loads((NIRC / "versions" / f"{base}.json").read_text(encoding="utf-8"))["articles"]
+    return next(a for a in articles if a["id"] == art)
+
+
 def apply_corrections(lines: list[str], art: str, corrections: list[dict], law_id: str) -> list[str]:
     for fix in corrections:
         if fix["article"] != art:
@@ -393,6 +402,13 @@ def extract(law_id: str) -> dict:
         opts = config["sections"].get(art, {})
         if action == "repeal":
             edits.append({"op": "repeal", "article": art})
+        elif "from_base" in opts:
+            # Moved text (RA 11534 re-sections old Titles XIII and XIV): the base text of
+            # another id, inserted under its new id.
+            old = base_section(opts["from_base"])
+            after = max((x for x in ids if id_key(x) < id_key(art)), key=id_key)
+            ids = sorted(ids + [art], key=id_key)
+            edits.append({"op": "insert", "article": art, "after": after, "heading": old["heading"], "text": old["text"]})
         elif "act" in opts:
             start, end = next((s, e) for s, e in act_sections(paras) if ACT.match(paras[s]).group(1) == opts["act"])
             body = mark_lines([unquote(p) for line in paras[start + 1 : end] for p in split_inner(line)])

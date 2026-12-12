@@ -510,7 +510,6 @@ def ra10351(w: Law) -> None:
         ("increase shah apply", "increase shall apply"),
         ("shah mean", "shall mean"),
         ("it shah be the duty", "it shall be the duty"),
-        ("fuson design", "fusion design"),
         ("tax administration,\u2019 cigarette", "tax administration, cigarette"),
     ):
         w.typo(frm, to)

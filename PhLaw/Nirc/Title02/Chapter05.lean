@@ -7,7 +7,9 @@ open PhLaw
 
 def sec31 : Article := article "31" [
   version (date! 1998-01-01) "ra8424" "Taxable Income Defined."
-    (some (text! "The term taxable income means the pertinent items of gross income specified in this Code, less the deductions and/or personal and additional exemptions, if any, authorized for such types of income by this Code or other special laws."))]
+    (some (text! "The term taxable income means the pertinent items of gross income specified in this Code, less the deductions and/or personal and additional exemptions, if any, authorized for such types of income by this Code or other special laws.")),
+  version (date! 2018-01-01) "ra10963" "Taxable Income Defined."
+    (some (text! "The term ‘taxable income’ means the pertinent items of gross income specified in this Code, less deductions, if any, authorized for such types of income by this Code or other special laws."))]
 
 register_instrument "nirc" [sec31]
 end PhLaw.nirc

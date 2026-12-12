@@ -15,7 +15,9 @@ def sec61 : Article := article "61" [
 
 def sec62 : Article := article "62" [
   version (date! 1998-01-01) "ra8424" "Exemption Allowed to Estates and Trusts."
-    (some (text! "For the purpose of the tax provided for in this Title, there shall be allowed an exemption of Twenty thousand pesos (P20,000) from the income of the estate or trust."))]
+    (some (text! "For the purpose of the tax provided for in this Title, there shall be allowed an exemption of Twenty thousand pesos (P20,000) from the income of the estate or trust.")),
+  version (date! 2018-01-01) "ra10963" "Exemption Allowed to Estates and Trusts."
+    none]
 
 def sec63 : Article := article "63" [
   version (date! 1998-01-01) "ra8424" "Revocable trusts."

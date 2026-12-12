@@ -4,7 +4,7 @@ Philippine law as Lean 4 programs. The Revised Penal Code comes first. The roadm
 
 ## Layout
 
-- `PhLaw/`: Lean modules. `PhLaw/Kernel/` is instrument-neutral. Each instrument has an id (`rpc`, `const`, `ra9346`, `ra9344`, `act4103`) that is both its `data/<id>/` folder and its Lean namespace.
+- `PhLaw/`: Lean modules. `PhLaw/Kernel/` is instrument-neutral. Each instrument has an id (`rpc`, `const`, `ra9346`, `ra9344`, `act4103`, `nirc`) that is both its `data/<id>/` folder and its Lean namespace.
 - `PhLawTest/`: Lean tests.
 - `data/`: JSON text, edits and findings. Generated files are committed.
 - `tools/`: Python scripts, run with `uv run`.

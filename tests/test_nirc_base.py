@@ -110,7 +110,9 @@ def test_sources_hash():
 
 def test_groups_cover_sections_once_in_runs(sections):
     config = load_json(NIRC / "instrument.json")
-    ids = [s["id"] for s in sections]
+    # RA 11534 puts a new Title XIII at Secs. 291 to 311 and re-sections the old Secs. 291
+    # and 292 as 312 and 313 (nirc-replay), so the groups cover the ids of today's Code.
+    ids = [s["id"] for s in sections][:290] + [str(n) for n in range(291, 314)]
     seen = []
     for group in config["groups"]:
         start, stop = ids.index(group["from"]), ids.index(group["to"])
@@ -134,4 +136,8 @@ def test_groups_follow_titles_and_chapters():
 def test_parser_regenerates_instrument_groups():
     parsed, structure = parse_nirc.parse(SOURCE.read_bytes())
     config = load_json(NIRC / "instrument.json")
-    assert parse_nirc.groups(parsed, structure) == config["groups"]
+    # parse_nirc.py writes the groups up to Sec. 290 and keeps the later ones, which follow
+    # RA 11534 (nirc-replay): Title XIII is Secs. 291 to 311, Title XIV the re-sectioned 312 and 313.
+    parsed_groups = parse_nirc.groups(parsed, structure)
+    assert [g for g in parsed_groups if int(g["from"]) <= 290] == [g for g in config["groups"] if int(g["from"]) <= 290]
+    assert [(g["module"], g["from"], g["to"]) for g in config["groups"][-2:]] == [("Title13", "291", "311"), ("Title14", "312", "313")]

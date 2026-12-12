@@ -160,6 +160,9 @@ def parse(raw: bytes) -> tuple[list[dict], list[dict]]:
     return sections, structure
 
 
+LAST_1997_GROUP = 290  # groups from here on follow the amended Code, not the 1997 text
+
+
 def groups(sections: list[dict], structure: list[dict]) -> list[dict]:
     """One group per Title, or per Chapter when the Title has many Sections."""
     titles = [s for s in structure if s["kind"] == "title"]
@@ -219,7 +222,11 @@ def main() -> None:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     config = json.loads(INSTRUMENT.read_text(encoding="utf-8"))
-    config["groups"] = groups(sections, structure)
+    # RA 11534 re-sectioned the Code after Sec. 290 (nirc-replay): keep the groups already in
+    # instrument.json for Secs. 291 and later, and write only what the 1997 text gives up to 290.
+    parsed = groups(sections, structure)
+    tail = [g for g in config["groups"] if int(g["from"]) > LAST_1997_GROUP] or [g for g in parsed if int(g["from"]) > LAST_1997_GROUP]
+    config["groups"] = [g for g in parsed if int(g["from"]) <= LAST_1997_GROUP] + tail
     lines = [
         '{ "id": %s, "title": %s, "unit": %s,'
         % tuple(json.dumps(config[k], ensure_ascii=False) for k in ("id", "title", "unit")),

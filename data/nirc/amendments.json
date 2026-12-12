@@ -1150,12 +1150,20 @@
           "action": "insert"
         },
         {
+          "article": "312",
+          "action": "insert"
+        },
+        {
+          "article": "313",
+          "action": "insert"
+        },
+        {
           "article": "29",
           "action": "repeal"
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2021/ra_11534_2021.html",
-      "evidence": "Lawphil page; Sec. 3 amends Sec. 20 (Submission of Report by the Commissioner); Secs. 4 to 15 amend Secs. 22, 25, 27, 28, 34, 40, 57, 109, 116, 204 and 290 and repeal Sec. 29; Sec. 16 puts in a new Title XIII (Secs. 291 to 311) and says the old Titles XIII and XIV 'shall re-sectioned accordingly'. Ids 291 and 292 existed (old Repealing Provisions, Separability Clause), so they are amend: the new text takes those ids. The law does not say what numbers the old two sections take, so they are not listed under any other id; the edits node must decide (the old text is not carried by any listed change). Published 2021-03-27 (Business Mirror, per PwC Tax Alert 25); 15 days later took effect on 2021-04-11.",
+      "evidence": "Lawphil page; Sec. 3 amends Sec. 20 (Submission of Report by the Commissioner); Secs. 4 to 15 amend Secs. 22, 25, 27, 28, 34, 40, 57, 109, 116, 204 and 290 and repeal Sec. 29; Sec. 16 puts in a new Title XIII (Secs. 291 to 311) and says the old Titles XIII and XIV 'shall re-sectioned accordingly'. Ids 291 and 292 existed (old Repealing Provisions, Separability Clause), so they are amend: the new text takes those ids. The law does not say what numbers the old two sections take. Decision at nirc-replay (default of the brief, to be confirmed at the gate): they follow the new Title XIII as Secs. 312 (Repealing Provisions) and 313 (Separability Clause), listed as insert with the old text. Published 2021-03-27 (Business Mirror, per PwC Tax Alert 25); 15 days later took effect on 2021-04-11.",
       "sha256": "b97d62fb033399096ad4863960a3c11942b72f3d79f71ba35737dbe917ff7078"
     },
     {

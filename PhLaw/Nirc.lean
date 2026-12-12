@@ -43,42 +43,77 @@ def articles : List Article := [
   sec21, sec22, sec23, sec24, sec25, sec26, sec27, sec28, sec29, sec30,
   sec31, sec32, sec33, sec34, sec35, sec36, sec37, sec38, sec39, sec40,
   sec41, sec42, sec43, sec44, sec45, sec46, sec47, sec48, sec49, sec50,
-  sec51, sec52, sec53, sec54, sec55, sec56, sec57, sec58, sec59, sec60,
-  sec61, sec62, sec63, sec64, sec65, sec66, sec67, sec68, sec69, sec70,
-  sec71, sec72, sec73, sec74, sec75, sec76, sec77, sec78, sec79, sec80,
-  sec81, sec82, sec83, sec84, sec85, sec86, sec87, sec88, sec89, sec90,
-  sec91, sec92, sec93, sec94, sec95, sec96, sec97, sec98, sec99, sec100,
-  sec101, sec102, sec103, sec104, sec105, sec106, sec107, sec108, sec109, sec110,
-  sec111, sec112, sec113, sec114, sec115, sec116, sec117, sec118, sec119, sec120,
-  sec121, sec122, sec123, sec124, sec125, sec126, sec127, sec128, sec129, sec130,
-  sec131, sec132, sec133, sec134, sec135, sec136, sec137, sec138, sec139, sec140,
-  sec141, sec142, sec143, sec144, sec145, sec146, sec147, sec148, sec149, sec150,
-  sec151, sec152, sec153, sec154, sec155, sec156, sec157, sec158, sec159, sec160,
-  sec161, sec162, sec163, sec164, sec165, sec166, sec167, sec168, sec169, sec170,
-  sec171, sec172, sec173, sec174, sec175, sec176, sec177, sec178, sec179, sec180,
-  sec181, sec182, sec183, sec184, sec185, sec186, sec187, sec188, sec189, sec190,
-  sec191, sec192, sec193, sec194, sec195, sec196, sec197, sec198, sec199, sec200,
-  sec201, sec202, sec203, sec204, sec205, sec206, sec207, sec208, sec209, sec210,
-  sec211, sec212, sec213, sec214, sec215, sec216, sec217, sec218, sec219, sec220,
-  sec221, sec222, sec223, sec224, sec225, sec226, sec227, sec228, sec229, sec230,
-  sec231, sec232, sec233, sec234, sec235, sec236, sec237, sec238, sec239, sec240,
-  sec241, sec242, sec243, sec244, sec245, sec246, sec247, sec248, sec249, sec250,
-  sec251, sec252, sec253, sec254, sec255, sec256, sec257, sec258, sec259, sec260,
-  sec261, sec262, sec263, sec264, sec265, sec266, sec267, sec268, sec269, sec270,
-  sec271, sec272, sec273, sec274, sec275, sec276, sec277, sec278, sec279, sec280,
-  sec281, sec282, sec283, sec284, sec285, sec286, sec287, sec288, sec289, sec290,
-  sec291, sec292]
+  sec51, sec51A, sec52, sec53, sec54, sec55, sec56, sec57, sec58, sec59,
+  sec60, sec61, sec62, sec63, sec64, sec65, sec66, sec67, sec68, sec69,
+  sec70, sec71, sec72, sec73, sec74, sec75, sec76, sec77, sec78, sec79,
+  sec80, sec81, sec82, sec83, sec84, sec85, sec86, sec87, sec88, sec89,
+  sec90, sec91, sec92, sec93, sec94, sec95, sec96, sec97, sec98, sec99,
+  sec100, sec101, sec102, sec103, sec104, sec105, sec106, sec107, sec108, sec108A,
+  sec108B, sec109, sec110, sec111, sec112, sec112A, sec113, sec114, sec115, sec116,
+  sec117, sec118, sec119, sec120, sec121, sec122, sec123, sec124, sec125, sec125A,
+  sec126, sec127, sec128, sec129, sec130, sec131, sec132, sec133, sec134, sec135,
+  sec135A, sec136, sec137, sec138, sec139, sec140, sec141, sec142, sec143, sec144,
+  sec145, sec146, sec147, sec148, sec148A, sec149, sec150, sec150A, sec150B, sec151,
+  sec151A, sec151B, sec151C, sec151D, sec152, sec153, sec154, sec155, sec156, sec157,
+  sec158, sec159, sec160, sec161, sec162, sec163, sec164, sec165, sec166, sec167,
+  sec168, sec169, sec170, sec171, sec172, sec173, sec174, sec175, sec176, sec177,
+  sec178, sec179, sec180, sec181, sec182, sec183, sec184, sec185, sec186, sec187,
+  sec188, sec189, sec190, sec191, sec192, sec193, sec194, sec195, sec196, sec197,
+  sec198, sec199, sec200, sec201, sec202, sec203, sec204, sec205, sec206, sec207,
+  sec208, sec209, sec210, sec211, sec212, sec213, sec214, sec215, sec216, sec217,
+  sec218, sec219, sec220, sec221, sec222, sec223, sec224, sec225, sec226, sec227,
+  sec228, sec229, sec230, sec231, sec232, sec233, sec234, sec235, sec236, sec237,
+  sec237A, sec238, sec239, sec240, sec241, sec242, sec243, sec244, sec245, sec246,
+  sec247, sec248, sec249, sec250, sec251, sec252, sec253, sec254, sec255, sec256,
+  sec257, sec258, sec259, sec260, sec261, sec262, sec263, sec263A, sec264, sec264A,
+  sec264B, sec265, sec265A, sec265B, sec266, sec267, sec268, sec269, sec270, sec271,
+  sec272, sec273, sec274, sec275, sec276, sec277, sec278, sec279, sec280, sec281,
+  sec282, sec283, sec284, sec285, sec286, sec287, sec287A, sec288, sec288A, sec289,
+  sec289A, sec290, sec290A, sec291, sec292, sec293, sec294, sec295, sec295A, sec296,
+  sec296A, sec297, sec297A, sec298, sec299, sec300, sec301, sec302, sec303, sec304,
+  sec305, sec306, sec307, sec308, sec309, sec310, sec311, sec312, sec313]
 
 /-- The amending laws grouped by the date they took effect. -/
-def steps : List Step := []
+def steps : List Step := [
+  ⟨(date! 2003-08-29), law.ra9224⟩,
+  ⟨(date! 2004-01-01), law.ra9238⟩,
+  ⟨(date! 2004-02-17), law.ra9243⟩,
+  ⟨(date! 2004-04-28), law.ra9294⟩,
+  ⟨(date! 2005-01-01), law.ra9334⟩,
+  ⟨(date! 2005-07-01), law.ra9337⟩,
+  ⟨(date! 2006-11-21), law.ra9361⟩,
+  ⟨(date! 2008-06-17), law.ra9504⟩,
+  ⟨(date! 2009-03-20), law.ra9648⟩,
+  ⟨(date! 2010-02-23), law.ra10001⟩,
+  ⟨(date! 2010-03-08), law.ra10021⟩,
+  ⟨(date! 2010-03-11), law.ra10026⟩,
+  ⟨(date! 2012-12-19), law.ra10351⟩,
+  ⟨(date! 2013-03-07), law.ra10378⟩,
+  ⟨(date! 2015-02-12), law.ra10653⟩,
+  ⟨(date! 2016-06-10), law.ra10864⟩,
+  ⟨(date! 2018-01-01), law.ra10963⟩,
+  ⟨(date! 2019-02-14), law.ra11213⟩,
+  ⟨(date! 2019-03-29), law.ra11256⟩,
+  ⟨(date! 2020-01-01), law.ra11346 ++ law.ra11467⟩,
+  ⟨(date! 2021-04-11), law.ra11534⟩,
+  ⟨(date! 2021-10-08), law.ra11590⟩,
+  ⟨(date! 2021-12-10), law.ra11635⟩,
+  ⟨(date! 2024-01-22), law.ra11976⟩,
+  ⟨(date! 2024-10-18), law.ra12023⟩,
+  ⟨(date! 2024-11-28), law.ra12066⟩,
+  ⟨(date! 2024-12-24), law.ra12079⟩,
+  ⟨(date! 2025-05-29), law.ra12214⟩,
+  ⟨(date! 2025-08-29), law.ra12235⟩,
+  ⟨(date! 2025-09-20), law.ra12253⟩,
+  ⟨(date! 2026-04-09), law.ra12316⟩]
 
 /-- Every edit of every law, in the order they apply. -/
 def edits : List Edit := steps.flatMap (·.edits)
 
 /-- Replaying every edit from the base text of 1998-01-01 gives the text in force on the
-latest date, 1998-01-01. -/
+latest date, 2026-04-09. -/
 theorem replay_ok :
-    replay (stateAt articles (date! 1998-01-01)) edits = some (stateAt articles (date! 1998-01-01)) := by
+    replay (stateAt articles (date! 1998-01-01)) edits = some (stateAt articles (date! 2026-04-09)) := by
   decide +kernel
 
 /-- After each date's laws, the replayed text equals the articles' text on
@@ -87,7 +122,39 @@ theorem history_ok : checkSteps articles (stateAt articles (date! 1998-01-01)) s
   decide +kernel
 
 /-- Each law with the positions of the articles `amendments.json` lists for it. -/
-def listed : List (List Edit × List Nat) := []
+def listed : List (List Edit × List Nat) := [
+  (law.ra9224, [155]),
+  (law.ra9238, [108, 111, 124, 125]),
+  (law.ra9243, [186, 187, 188, 189, 190, 191, 192, 195, 198, 211]),
+  (law.ra9294, [26, 27]),
+  (law.ra9334, [135, 146, 147, 148, 149, 150, 307]),
+  (law.ra9337, [26, 27, 33, 106, 107, 108, 111, 112, 113, 114, 116, 117, 119, 120, 122, 124, 153, 159, 248, 249, 307]),
+  (law.ra9361, [112]),
+  (law.ra9504, [21, 23, 33, 34, 50, 79]),
+  (law.ra9648, [211]),
+  (law.ra10001, [126, 195]),
+  (law.ra10021, [5, 71, 288]),
+  (law.ra10026, [26, 310]),
+  (law.ra10351, [7, 135, 146, 147, 148, 149, 150, 307]),
+  (law.ra10378, [27, 111, 121, 248]),
+  (law.ra10653, [31]),
+  (law.ra10864, [111]),
+  (law.ra10963, [4, 5, 23, 24, 26, 30, 31, 32, 33, 50, 52, 56, 57, 58, 74, 79, 84, 86, 90, 91, 97, 99, 100, 101, 106, 107, 108, 111, 112, 114, 117, 119, 131, 132, 133, 150, 153, 155, 159, 167, 183, 186, 187, 189, 190, 191, 192, 193, 194, 195, 198, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 244, 248, 249, 262, 267, 278, 287, 307, 51, 154, 157, 158, 250, 279, 280, 282, 34, 62, 89]),
+  (law.ra11213, [288]),
+  (law.ra11256, [31, 159]),
+  (law.ra11346, [149, 150, 151, 152, 164, 176, 273, 275, 276, 281, 307, 309, 277, 283, 308]),
+  (law.ra11467, [111, 146, 147, 148, 149, 152, 164, 276, 277, 281, 308, 312]),
+  (law.ra11534, [19, 21, 24, 26, 27, 33, 39, 57, 111, 119, 216, 311, 313, 314, 315, 316, 317, 319, 321, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 28]),
+  (law.ra11590, [21, 24, 26, 27, 106, 108, 307, 129]),
+  (law.ra11635, [26]),
+  (law.ra11976, [20, 21, 33, 50, 56, 57, 58, 76, 77, 81, 90, 91, 103, 106, 108, 111, 112, 114, 116, 117, 118, 119, 120, 121, 122, 123, 132, 212, 216, 241, 247, 248, 249, 251, 254, 255, 256, 258, 261, 287]),
+  (law.ra12023, [105, 108, 111, 112, 116, 117, 118, 132, 248, 307, 109, 110]),
+  (law.ra12066, [26, 27, 31, 33, 57, 106, 108, 111, 114, 139, 249, 250, 287, 314, 315, 316, 317, 319, 321, 325, 326, 333, 334, 335, 336, 140, 318, 320, 322]),
+  (law.ra12079, [115]),
+  (law.ra12214, [21, 23, 24, 26, 27, 31, 33, 37, 38, 41, 50, 52, 56, 57, 131, 155, 186, 188, 191, 202, 211, 271]),
+  (law.ra12235, [138, 180]),
+  (law.ra12253, [33, 305, 160, 161, 162, 163, 306]),
+  (law.ra12316, [153])]
 
 /-- Every article a law lists in `amendments.json` is touched by an edit of
 that law. -/

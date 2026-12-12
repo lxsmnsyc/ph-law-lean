@@ -132,7 +132,11 @@ PARTIAL_WITHOUT_MARK = {
     ("ra11635", "27"): "the law prints only Subsection (B) of Sec. 27, with no marks",
 }
 # Edits whose text is not a copy of a page block.
-NO_BLOCK = {("ra11346", "288"): "note edit: the law repeals Subsections (B) and (C) with no quoted text"}
+NO_BLOCK = {
+    ("ra11346", "288"): "note edit: the law repeals Subsections (B) and (C) with no quoted text",
+    ("ra11534", "312"): "old Sec. 291 re-sectioned (nirc-replay): text from the 1997 base, not on the page",
+    ("ra11534", "313"): "old Sec. 292 re-sectioned (nirc-replay): text from the 1997 base, not on the page",
+}
 
 
 def page_paragraphs(law_id):

@@ -74,6 +74,12 @@ HEADING_NOT_A_CHANGE = {
     ("ra11346", "8"): "repealing clause repeals Sec. 8 of RA 8240, another law",
     ("ra11467", "2"): "OCR of the heading 'Section 2SS-A' (Sec. 288-A, which is listed)",
 }
+# A listed change the page never names: the law says only that the old Titles XIII and XIV
+# "shall re-sectioned accordingly"; nirc-replay numbers them 312 and 313 (the default of the brief):
+NOT_NAMED = {
+    ("ra11534", "312"): "old Sec. 291 (Repealing Provisions), re-sectioned",
+    ("ra11534", "313"): "old Sec. 292 (Separability Clause), re-sectioned",
+}
 # A listed change whose action differs from the heading's verb:
 ACTION_EXCEPTIONS = {
     ("ra9238", "121"): "heading says restored; no listed law removed it, so it is a rewrite (amend)",
@@ -147,6 +153,8 @@ def test_every_change_is_on_the_page(law):
     """Each listed section is named on the saved page after the word Section, Sec. or SEC."""
     text = page_text(law["id"])
     for change in law["changes"]:
+        if (law["id"], change["article"]) in NOT_NAMED:
+            continue
         article = re.escape(change["article"])
         assert re.search(rf"(?:Sections?|SEC\.?|Sec\.)[^.]{{0,120}}(?<![\d-]){article}(?![\d-])", text, re.I), \
             f"{law['id']}: Sec. {change['article']} is not named on the page"

@@ -230,6 +230,20 @@
       "text": "Registered business enterprises with incentives granted prior to the effectivity of this Act shall be subject to the following rules:\n(A) Registered business enterprises whose projects or activities were granted only an income tax holiday prior to the effectivity of this Act shall be allowed to continue with availment of the income tax holiday for the remaining period of the income tax holiday as specified in the terms and conditions of their registration: Provided, That for those that have been granted the income tax holiday but have not yet availed of the incentive upon the effectivity of this Act, they may use the income tax holiday for the period specified in the terms and conditions of their registration;\n(B) Registered business enterprises, whose projects or activities were granted an income tax holiday prior to the effectivity of this Act and that are entitled to the five percent (5%) tax on gross income earned incentive after the income tax holiday, shall be allowed to avail of the five percent (5%) tax on gross income earned incentive based on Subsection (C); and\n(C) Registered business enterprises currently availing of the five percent (5%) tax on gross income earned granted prior to the effectivity of this Act shall be allowed to continue availing the said tax incentive at the rate of five percent (5%) for ten (10) years."
     },
     {
+      "op": "insert",
+      "article": "312",
+      "after": "311",
+      "heading": "In General.",
+      "text": "All laws, decrees, executive orders, rules and regulations or parts thereof which are contrary to or inconsistent with this Code are hereby repealed, amended or modified accordingly."
+    },
+    {
+      "op": "insert",
+      "article": "313",
+      "after": "312",
+      "heading": "Separability Clause.",
+      "text": "If any clause, sentence, paragraph or part of this Code shall be adjudged by any Court of competent jurisdiction to be invalid, such judgment shall not affect, impair or invalidate the remainder of said Code, but shall be confined in its operation to the clause, sentence, paragraph or part thereof directly involved in the controversy."
+    },
+    {
       "op": "repeal",
       "article": "29"
     }

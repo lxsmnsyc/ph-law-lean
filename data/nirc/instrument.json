@@ -25,6 +25,6 @@
     {"module": "Title10", "from": "247", "to": "282", "title": "Title X: Statutory Offenses and Penalties"},
     {"module": "Title11", "from": "283", "to": "289", "title": "Title XI: Allotment of Internal Revenue"},
     {"module": "Title12", "from": "290", "to": "290", "title": "Title XII: Oversight Committee"},
-    {"module": "Title13", "from": "291", "to": "291", "title": "Title XIII: Repealing Provisions"},
-    {"module": "Title14", "from": "292", "to": "292", "title": "Title XIV: Final Provisions"}
+    {"module": "Title13", "from": "291", "to": "311", "title": "Title XIII: Tax Incentives (new Title of RA 11534; the 1997 Sec. 291, Repealing Provisions, is Sec. 312 from 2021)"},
+    {"module": "Title14", "from": "312", "to": "313", "title": "Titles XIV and XV: Repealing Provisions (1997 Sec. 291) and Final Provisions (1997 Sec. 292), re-sectioned by RA 11534"}
   ] }
