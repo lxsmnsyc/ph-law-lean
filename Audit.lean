@@ -39,6 +39,34 @@ import PhLaw.Kernel.Article
 import PhLaw.Kernel.Cite
 import PhLaw.Kernel.Replay
 import PhLaw.Kernel.Text
+import PhLaw.Nirc
+import PhLaw.Nirc.Edits
+import PhLaw.Nirc.Title01
+import PhLaw.Nirc.Title02.Chapter01
+import PhLaw.Nirc.Title02.Chapter02
+import PhLaw.Nirc.Title02.Chapter03
+import PhLaw.Nirc.Title02.Chapter04
+import PhLaw.Nirc.Title02.Chapter05
+import PhLaw.Nirc.Title02.Chapter06
+import PhLaw.Nirc.Title02.Chapter07
+import PhLaw.Nirc.Title02.Chapter08
+import PhLaw.Nirc.Title02.Chapter09
+import PhLaw.Nirc.Title02.Chapter10
+import PhLaw.Nirc.Title02.Chapter11
+import PhLaw.Nirc.Title02.Chapter12
+import PhLaw.Nirc.Title02.Chapter13
+import PhLaw.Nirc.Title03
+import PhLaw.Nirc.Title04
+import PhLaw.Nirc.Title05
+import PhLaw.Nirc.Title06
+import PhLaw.Nirc.Title07
+import PhLaw.Nirc.Title08
+import PhLaw.Nirc.Title09
+import PhLaw.Nirc.Title10
+import PhLaw.Nirc.Title11
+import PhLaw.Nirc.Title12
+import PhLaw.Nirc.Title13
+import PhLaw.Nirc.Title14
 import PhLaw.Penalty
 import PhLaw.Penalty.Basic
 import PhLaw.Penalty.Cites
@@ -484,6 +512,9 @@ import PhLawTest.Mutation
 #print axioms PhLaw.act4103.replay_ok
 #print axioms PhLaw.act4103.history_ok
 #print axioms PhLaw.act4103.listed_ok
+#print axioms PhLaw.nirc.replay_ok
+#print axioms PhLaw.nirc.history_ok
+#print axioms PhLaw.nirc.listed_ok
 #print axioms PhLaw.rpc.replay_ok
 #print axioms PhLaw.rpc.history_ok
 #print axioms PhLaw.rpc.listed_ok

@@ -1,0 +1,23 @@
+{
+  "source": "data/nirc/sources/ra8424.html",
+  "corrections": [
+    { "article": "8", "field": "text", "from": "bar code or fuson design", "to": "bar code or fusion design" },
+    { "article": "27", "field": "text", "from": "engaged in s similar business", "to": "engaged in a similar business" },
+    { "article": "34", "field": "text", "from": "allowed a a deduction", "to": "allowed a deduction" },
+    { "article": "34", "field": "text", "from": "shall b allowed only", "to": "shall be allowed only" },
+    { "article": "40", "field": "text", "from": "The3term 'control'", "to": "The term 'control'" },
+    { "article": "41", "field": "text", "from": "the nature o the stock", "to": "the nature of the stock" },
+    { "article": "70", "field": "text", "from": "advises in, o with respect", "to": "advises in, or with respect" },
+    { "article": "85", "field": "text", "from": "t o alter, amend", "to": "to alter, amend" },
+    { "article": "86", "field": "text", "from": "to his entir net estate", "to": "to his entire net estate" },
+    { "article": "121", "field": "text", "from": "(non in excess of two (2) years)", "to": "(not in excess of two (2) years)" },
+    { "article": "122", "field": "text", "from": "(non in excess of two (2) years)", "to": "(not in excess of two (2) years)" },
+    { "article": "131", "field": "text", "from": "Articles consfiscated", "to": "Articles confiscated" },
+    { "article": "133", "field": "text", "from": "tobacco leaf to b used", "to": "tobacco leaf to be used" },
+    { "article": "202", "field": "text", "from": "shall succintly recite", "to": "shall succinctly recite" },
+    { "article": "222", "field": "text", "from": "or a preceeding in court", "to": "or a proceeding in court" },
+    { "article": "250", "field": "text", "from": "by the Commisssioner, be paid", "to": "by the Commissioner, be paid" },
+    { "article": "254", "field": "text", "from": "One hunderd thousand pesos", "to": "One hundred thousand pesos" },
+    { "article": "269", "field": "text", "from": "unsurpation of authority", "to": "usurpation of authority" }
+  ]
+}

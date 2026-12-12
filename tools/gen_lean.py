@@ -269,7 +269,7 @@ def render_root(names: Names, data: dict, groups: list, pos: dict[str, int]) -> 
         end = "]" if i + 10 >= len(idents) else ","
         parts.append(f"  {chunk}{end}\n")
     parts.append("\n/-- The amending laws grouped by the date they took effect. -/\n")
-    parts.append("def steps : List Step := [\n")
+    parts.append("def steps : List Step := [\n" if data["steps"] else "def steps : List Step := []\n")
     for i, step in enumerate(data["steps"]):
         end = "]" if i == len(data["steps"]) - 1 else ","
         edits = " ++ ".join(f"law.{law_id}" for law_id in step["laws"])
@@ -290,7 +290,8 @@ def render_root(names: Names, data: dict, groups: list, pos: dict[str, int]) -> 
         "  decide +kernel\n\n"
     )
     parts.append("/-- Each law with the positions of the articles `amendments.json` lists for it. -/\n")
-    parts.append("def listed : List (List Edit × List Nat) := [\n")
+    empty = not data["steps"]
+    parts.append("def listed : List (List Edit × List Nat) := []\n" if empty else "def listed : List (List Edit × List Nat) := [\n")
     flat = [law_id for step in data["steps"] for law_id in step["laws"]]
     for i, law_id in enumerate(flat):
         end = "]" if i == len(flat) - 1 else ","
