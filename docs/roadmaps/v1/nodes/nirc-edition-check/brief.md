@@ -1,7 +1,7 @@
 ---
 id: nirc-edition-check
 title: Check post-2021 NIRC sections against a newer consolidated edition
-status: todo
+status: active
 priority: could
 type: feature
 milestone: tax
