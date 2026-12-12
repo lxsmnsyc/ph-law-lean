@@ -1,13 +1,14 @@
 ---
 id: nirc-post2021
 title: Add RA 12001 and check the post-2021 slip leads
-status: active
+status: done
 priority: should
 type: fix
 milestone: tax
 size: M
 risk: medium
 added: 2026-12-13
+spent: 464000  # worker 281k incl. fix round, review 183k
 verify: uv run pytest -q tests/test_instrument.py tests/test_nirc_survey.py tests/test_nirc_compare.py tests/test_nirc_merge.py
 owns:
   - data/nirc/amendments.json
