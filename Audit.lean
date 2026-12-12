@@ -66,6 +66,7 @@ import PhLaw.Statutes.Act4103
 import PhLaw.Statutes.Cites
 import PhLaw.Statutes.Ra9344
 import PhLaw.Statutes.Ra9346
+import PhLawTest.Mutation
 
 #print axioms PhLaw.Findings.Fossils.ra9346_prohibits
 #print axioms PhLaw.Findings.Fossils.ra9346_amended_accordingly
@@ -478,3 +479,27 @@ import PhLaw.Statutes.Ra9346
 #print axioms PhLaw.rpc.replay_ok
 #print axioms PhLaw.rpc.history_ok
 #print axioms PhLaw.rpc.listed_ok
+#print axioms PhLawTest.mutation.drop_count
+#print axioms PhLawTest.mutation.drop_proved
+#print axioms PhLawTest.mutation.drop_rejected
+#print axioms PhLawTest.mutation.swap_count
+#print axioms PhLawTest.mutation.swap_proved
+#print axioms PhLawTest.mutation.swap_rejected
+#print axioms PhLawTest.mutation.byte_count
+#print axioms PhLawTest.mutation.byte_proved
+#print axioms PhLawTest.mutation.byte_rejected
+#print axioms PhLawTest.mutation.date_count
+#print axioms PhLawTest.mutation.date_proved
+#print axioms PhLawTest.mutation.date_rejected
+#print axioms PhLawTest.mutation.steps_distinct
+#print axioms PhLawTest.mutation.drop_all_hinted
+#print axioms PhLawTest.mutation.byte_all_hinted
+#print axioms PhLawTest.mutation.date_all_hinted
+#print axioms PhLawTest.mutation.swap_no_hints
+#print axioms PhLawTest.mutation.drop_total
+#print axioms PhLawTest.mutation.byte_total
+#print axioms PhLawTest.mutation.swap_total
+#print axioms PhLawTest.mutation.date_total
+#print axioms PhLawTest.mutation.stepLaws_eq
+#print axioms PhLawTest.mutation.direct_drop_first
+#print axioms PhLawTest.mutation.direct_date_first
