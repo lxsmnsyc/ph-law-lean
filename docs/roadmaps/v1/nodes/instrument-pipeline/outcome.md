@@ -99,3 +99,7 @@ No code in `PhLaw/Kernel/` or `tools/` changes. Do not create `data/nirc/text.js
 
 - Estimated L, actual L.
 - Risk estimated medium, measured medium. The byte-for-byte check held, but the act4103 name clash needed a local naming rule and a change request.
+
+## Landed
+
+- On `main` as 2d8e6eb, 2026-12-12. Fresh review clean. The change request was accepted by the user and folded into `instrument-layout` v2.

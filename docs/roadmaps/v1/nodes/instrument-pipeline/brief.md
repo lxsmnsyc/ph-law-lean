@@ -1,12 +1,13 @@
 ---
 id: instrument-pipeline
 title: One history pipeline for any instrument
-status: active
+status: done
 priority: should
 type: refactor
 milestone: tax
 size: L
 risk: medium
+spent: 290000
 added: 2026-12-12
 verify: uv run python tools/gen_lean.py rpc --check && uv run python tools/gen_lean.py act4103 --check && uv run pytest -q tests/test_instrument.py
 owns:

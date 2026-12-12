@@ -1,7 +1,7 @@
 ---
 id: bills
 title: Proposed amendments checked against the text
-status: todo
+status: active
 priority: could
 type: feature
 milestone: v1

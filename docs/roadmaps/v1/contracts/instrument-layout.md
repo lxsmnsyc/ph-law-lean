@@ -1,7 +1,7 @@
 ---
 name: instrument-layout
-version: 1
-status: draft
+version: 2
+status: frozen
 audience: public
 approved: 2026-12-12
 defined_by: instrument-pipeline
@@ -33,13 +33,14 @@ How an instrument with amendment history is stored and run through the pipeline,
   ```
 
 - **Items**:
-  - `data/<id>/instrument.json`: `id`, `title`, `unit` (`"Article"` or `"Section"`, the word the law uses), `base` (`law`, `effective`, `source`), and `groups`: the Book, Title or Chapter ranges that become one Lean module each. This holds what `tools/gen_lean.py` now hard-codes in `TITLES` for `rpc`.
+  - `data/<id>/instrument.json`: `id`, `title`, `unit` (`"Article"` or `"Section"`, the word the law uses), `base` (`law`, `effective`, `source`), and `groups`: the Book, Title or Chapter ranges that become one Lean module each, each `{module, from, to, title?}`; `title` is the module's header comment. This holds what `tools/gen_lean.py` now hard-codes in `TITLES` for `rpc`.
   - `data/<id>/amendments.json`: the `amendment-list` contract, unchanged.
   - `data/<id>/edits/**/<law>.json`: the `edit-format` contract, unchanged. The key stays `"article"` for every unit. Subfolders are allowed (`rpc` keeps `pre/` and `post/`).
   - `data/<id>/versions/<date>.json`: written by `tools/replay.py <id>`.
-  - `data/<id>/sources/`: saved pages with `SHA256SUMS`, written by `tools/survey.py <id> fetch`.
+  - `data/<id>/sources/` (or `data/<id>/sources/laws/` when that folder exists, as in `rpc`): saved pages with `SHA256SUMS`, written by `tools/survey.py <id> fetch`.
   - `tools/survey.py`, `tools/replay.py` and `tools/gen_lean.py` take the instrument id as their first argument. They read every path from it, and nothing about `rpc` is in their code.
-  - Lean names: `PhLaw.<id>.<unit prefix><n>` (`rpc.art266A`, `nirc.sec24`), module folder `PhLaw/<Id>/`, and the three theorems `replay_ok`, `history_ok` and `listed_ok` in `PhLaw.<id>`. The replay model (`Edit`, `replay`, `checkSteps`) moves to `PhLaw/Kernel/`, so every instrument shares it.
+  - Lean names: `PhLaw.<id>.<unit prefix><n>` (`rpc.art266A`, `nirc.sec24`), module folder `PhLaw/<Id>/`, and the three theorems `replay_ok`, `history_ok` and `listed_ok` in `PhLaw.<id>`. The replay model (`Edit`, `replay`, `checkSteps`) moves to `PhLaw/Kernel/Replay.lean` (namespace `PhLaw`), so every instrument shares it.
+  - When the instrument also keeps a one-version `data/<id>/text.json` (`act4103`), its `Provision`s keep `PhLaw.<id>.<prefix><n>`; the history goes to `PhLaw.<id>.history.<prefix><n>` and registers as `<id>.history`. A new instrument has no `text.json`.
 - **Follows**: the `rpc` pipeline as built in `gen-lean`. Only the hard-coded paths and the `TITLES` table become data.
 - **Why each part exists**: `instrument.json` holds the facts that differ between codes (the unit word, the base law, the module split). The other files keep their current contracts, so `rpc` data does not change.
 - **Left out**:
@@ -59,7 +60,7 @@ How an instrument with amendment history is stored and run through the pipeline,
 ## Behavior
 
 - Rerunning `replay.py rpc` and `gen_lean.py rpc` writes every committed `rpc` file byte for byte.
-- `act4103` goes through the pipeline as the second instrument: base text of 1933, amended by Act No. 4225 (1935) and RA 4203 (1965). Its existing Lean names (`PhLaw.act4103.sec1` and so on) keep compiling, so `isl` and its findings do not change.
+- `act4103` goes through the pipeline as the second instrument: base text of 1933, amended by Act No. 4225 (1935) and RA 4203 (1965). Its existing Lean names (`PhLaw.act4103.sec1` and so on) keep compiling, and its history is `PhLaw.act4103.history.*`, so `isl` and its findings do not change.
 - A dated version of `act4103` before its latest date may differ from today's text only where the amending laws changed it.
 
 ## Contract tests
@@ -69,3 +70,4 @@ How an instrument with amendment history is stored and run through the pipeline,
 ## Changes
 
 - v1: initial.
+- v2: optional `groups[].title`, the `<id>.history` namespace for instruments that also keep `text.json`, and the `sources/laws/` fallback. From the `instrument-pipeline` change request, accepted by the user on 2026-12-12.
