@@ -1,15 +1,24 @@
 """Compare the replayed NIRC text with an unofficial consolidated edition.
 
-The edition is the BIR's "Tax Code" page, printed to PDF on 2022-06-20 (a copy
-kept by FAOLEX). Its text layer is saved next to the PDF as
-data/nirc/sources/consolidated/fao-phi210318.txt, made once with
+The edition is the "AAC Edition" of the Code by Alcala Abellar Chan & Co., CPAs
+(Tacloban City), a 256-page PDF current to 1 August 2026, free to download from
+https://www.aaccocpas.com/National-Internal-Revenue-Code-of-1997-AAC-Edition.pdf.
+Its text layer is saved next to the PDF as
+data/nirc/sources/consolidated/aac-nirc-2026.txt, made once with
 `tools/pdftxt.swift` (macOS PDFKit only). The edition is untrusted data: it is
-parsed as text and never executed.
+parsed as text and never executed. It is a private firm's compilation, not the
+official text, and it says so.
 
-The edition lists the Code as amended through RA 11534 (CREATE), so the replayed
-text it is compared with is the version of that law's effective date
-(`EDITION_DATE`), not today's. Sections that later laws changed are listed
-under `after_edition`; they cannot be checked against this edition.
+Its body runs from Sec. 1 to Sec. 313 (before "REFERENCES"). The parser drops
+the running head and foot of each page, the footnotes (they are numbered 1, 2,
+3 ... through the whole book, so a footnote line is the one that starts with the
+next number) and the footnote marks glued to words, editorial notes in
+brackets, and the Title and Chapter headings. A repealed section is printed as
+its heading in square brackets with no text. The edition keeps some repealed
+text for reference (struck through in print; the text layer does not show it).
+
+The comparison is with our version in force on the edition's date
+(`EDITION_DATE`), which is our latest version.
 
 Each section whose words differ gets an entry in data/nirc/compare.json with
 both texts, the hunks and a cause. Words are compared without case,
@@ -29,7 +38,13 @@ Cause of a section (the strongest first):
   up to three words that look alike).
 - `edition`: every other difference. Ours follows the saved law page and the
   edition misprints, restyles, adds or omits words.
-- `extract` and `unknown` are never written; `tests/test_nirc_compare.py` fails on them.
+- `extract`: a hand decision in causes.json for a section where our text holds a slip that the saved pages do not
+  print, or a web slip of the saved page (rule R1 of nirc-typos needs a second copy to fix it).
+- A section that the edition prints as repealed while ours has text needs a decision in causes.json.
+- `unknown`: a section with a run of ours that no saved page prints and no decision in causes.json. The test
+  allows only the sections it lists (a law the pipeline does not carry).
+- A section where the rule would give `law` or `edition` but a run of ours is printed in no saved page
+  (`unsupported_hunks`) needs a decision in causes.json.
 
 Run: uv run python tools/compare_nirc.py            (write data/nirc/compare.json)
      uv run python tools/compare_nirc.py --check    (exit 1 if the file would change)
@@ -53,30 +68,45 @@ import replay  # noqa: E402
 NIRC = ROOT / "data/nirc"
 FOLDER = NIRC / "sources/consolidated"
 SOURCES = NIRC / "sources"
-PDF = FOLDER / "fao-phi210318.pdf"
-TEXT = FOLDER / "fao-phi210318.txt"
+PDF = FOLDER / "aac-nirc-2026.pdf"
+TEXT = FOLDER / "aac-nirc-2026.txt"
 SUMS = FOLDER / "SHA256SUMS"
 CAUSES_FILE = FOLDER / "causes.json"
 OUT = NIRC / "compare.json"
 
 EDITION = {
-    "name": "BIR Tax Code page, printed to PDF on 2022-06-20 (FAOLEX copy)",
-    "url": "https://faolex.fao.org/docs/pdf/phi210318.pdf",
-    "page": "https://www.bir.gov.ph/tax-code",
-    "last_law": "ra11534",
+    "name": "National Internal Revenue Code of 1997, AAC Edition (Alcala Abellar Chan & Co., CPAs), consolidated and annotated, August 2026",
+    "url": "https://www.aaccocpas.com/National-Internal-Revenue-Code-of-1997-AAC-Edition.pdf",
+    "page": "https://www.aaccocpas.com/insights/tax-code",
+    "current_to": "2026-08-01",
+    "unofficial": True,
+    "last_law": "ra12316",
 }
-EDITION_DATE = "2022-06-20"
+EDITION_DATE = "2026-08-01"
 
+# causes.json "reason" for a section where the edition drops RA 11590 text as spent after RA 12312
+# (the Anti-POGO Act of 2025 repealed RA 11590; our history follows the amendment-list contract and keeps it).
+SPENT = "ra12312-spent"
 CAUSES = ("edition", "merge", "law", "extract", "unknown")
 
-SECTION = re.compile(r"^(?:SEC\.|SECTION|Sec\.)\s*(\d+(?:-[A-Z]+)?)(?:\.|\s)\s*(.*)$")
-# Lines that end a section without starting one: structure headings and the repealing clause.
-BREAK = re.compile(r"^(?:TITLE|CHAPTER|SUBCHAPTER)\s+[IVXLC]+(?:\s*\[\w+\])?$")
-FURNITURE = re.compile(
-    r"^(?:https://www\.bir\.gov\.ph/\S+|Page \d+ of \d+|Tax Code - Bureau of Internal Revenue|\d\d/\d\d/\d\d, \d\d:\d\d|\f)$"
-)
+SECTION = re.compile(r"^\[?SEC\.\s*(\d+(?:-[A-Z]+)?)\.\s*(.*)$")
+# Title and Chapter headings end a section; a heading may wrap onto capitals-only lines.
+BREAK = re.compile(r"^(?:TITLE|CHAPTER|SUBCHAPTER)\s+[IVXLC]+\b")
+HEAD = "National Internal Revenue Code of 1997, as amended"
+FOOT = re.compile(r"^Alcala Abellar Chan & Co\., CPAs \d+$")
+END = "REFERENCES"
 BACK = re.compile(r"\s*BACK TO NIRC OUTLINE\s*", re.I)
 LIGATURE = re.compile(r"ffi|ffl|ff|fi|fl")
+# A footnote mark is digits glued to the end of a word, a closing bracket or quote, or to a comma
+# or period that follows a letter.
+MARK = re.compile(
+    r"(?<=[A-Za-z\u2019\u201d'\"\)\]:;])(\d{1,6})(?!\d)"
+    r"|(?<=[A-Za-z\)\u2019\u201d][.,])(\d{1,6})(?!\d)"
+    r"|(?<=\d\.)(\d{2,6})\s*$"
+    r"|(?<=[;:,.]\s)(\d{2,6})(?=\s|$)"
+    r"|(?<=\b(?:19|20)\d\d)(\d{2,6})(?!\d)"
+    r"|^(\d{1,6})$"
+)
 
 
 def sha256(path: pathlib.Path) -> str:
@@ -95,34 +125,109 @@ def sums() -> dict[str, str]:
 # ---------------------------------------------------------------- the edition
 
 
+def mark_end(run: str, next_mark: int, window: int = 40) -> int | None:
+    """The next mark number after `run`, when the digits are footnote marks in order (one or several run together)."""
+    for start in range(next_mark, next_mark + window):
+        pos, number = 0, start
+        while pos < len(run) and run.startswith(str(number), pos):
+            pos += len(str(number))
+            number += 1
+        if pos == len(run):
+            return number
+    return None
+
+
+def strip_marks(line: str, state: list[int]) -> str:
+    """The line without its footnote marks. state[0] is the number of the next mark."""
+
+    def drop(m: re.Match) -> str:
+        run = next(g for g in m.groups() if g)
+        before = m.string[: m.start()]
+        if re.search(r"(?:^|\W)P$", before):
+            return m.group(0)  # a peso amount
+        # Marks that stand after a space or a year must be exactly the next mark.
+        end = mark_end(run, state[0], 1 if m.lastindex >= 4 else 40)
+        if end is None:
+            return m.group(0)
+        state[0] = end
+        return ""
+
+    return MARK.sub(drop, line)
+
+
+def page_chunks(lines: list[str]) -> list[list[str]]:
+    """The body lines split into pages; the running head and foot are dropped."""
+    pages, current, skip = [], [], 0
+    for line in lines:
+        if line == HEAD:
+            pages.append(current)
+            current, skip = [], 1
+        elif skip and FOOT.match(line):
+            skip = 0
+        else:
+            current.append(line)
+    pages.append(current)
+    return pages
+
+
 def edition_sections(text: str) -> dict[str, str]:
-    """Section id -> the edition's text of the section, heading first."""
+    """Section id -> the edition's text of the section, heading first. Repealed sections hold ''."""
+    lines = [line.strip() for line in BACK.sub(" ", text).splitlines()]
+    start = next(i for i, line in enumerate(lines) if line.startswith("TITLE I ") and "..." not in line)
+    lines = lines[start : lines.index(END, start)]
     out: dict[str, list[str]] = {}
     current = None
-    for line in text.splitlines():
-        line = BACK.sub(" ", line).strip()
-        if not line or FURNITURE.match(line):
-            continue
-        # RA 11534 Sec. 17 follows Sec. 311; the footnotes come after it.
-        if line.startswith("SECTION 17.") and "311" in out:
-            break
-        match = SECTION.match(line)
-        if match:
-            current = match.group(1)
-            if current in out:
-                raise ValueError(f"edition: Sec. {current} twice")
-            out[current] = [match.group(2)]
-        elif BREAK.match(line):
-            current = None
-        elif current is not None:
-            out[current].append(line)
-    return {key: " ".join(lines) for key, lines in out.items()}
+    mark_state = [1]
+    in_title = False
+    in_note = False
+    expected = 1
+    for page in page_chunks(lines):
+        body: list[str] = []
+        in_footnotes = False
+        for line in page:
+            if not line:
+                continue
+            if in_footnotes or re.match(rf"^{expected} \S", line):
+                m = re.match(r"^(\d+) \S", line)
+                if m and int(m.group(1)) == expected:
+                    expected += 1
+                in_footnotes = True
+                continue
+            body.append(line)
+        for line in body:
+            line = strip_marks(line, mark_state)
+            if in_note:
+                in_note = not line.endswith("]")
+                continue
+            if line.startswith("[Editorial note"):
+                in_note = not line.endswith("]")
+                continue
+            if BREAK.match(line):
+                current, in_title = None, True
+                continue
+            if in_title and line == line.upper():
+                continue
+            in_title = False
+            match = SECTION.match(line)
+            if match:
+                current = match.group(1)
+                if current in out:
+                    raise ValueError(f"edition: Sec. {current} twice")
+                heading = match.group(2).strip()
+                if line.startswith("["):
+                    heading = ""  # a repealed section: only its heading, in brackets
+                    in_note = not line.endswith("]")
+                out[current] = [heading]
+            elif current is not None:
+                out[current].append(line)
+    return {key: " ".join(part for part in lines if part) for key, lines in out.items()}
 
 
 def words(text: str) -> list[str]:
     """Lower-case words: footnote marks, punctuation and spacing dropped."""
     text = unicodedata.normalize("NFKC", text).replace("\u20b1", "P")
     text = re.sub(r"\[\d+\]", " ", text)
+    text = re.sub(r"(?<=\d)\.00\b", "", text)  # cents: the editions print P20,000,000.00 or P20,000,000
     text = re.sub(r"\b(?:Php|P)\s*(?=\d)", "p", text)
     text = text.replace("\u2019", "'").replace("\u2018", "'")
     return re.findall(r"[a-z0-9]+", text.lower().replace("'", ""))
@@ -272,6 +377,17 @@ def typo_like(ours: str, theirs: str) -> bool:
     return False
 
 
+def supported(hunk: dict, stems: list[str]) -> bool:
+    """True when our side of the hunk is printed in the saved pages (a run of ours, or the words around an insertion by the edition)."""
+    run, before, after = hunk["ours"], hunk["before"].split(), hunk["after"].split()
+    if not run:
+        return bool(verbatim(" ".join(before[-3:] + after[:3]), stems)) or bool(verbatim(" ".join(before[-4:]), stems))
+    if len(run.split()) >= 6:
+        return bool(verbatim(run, stems))
+    left, right = " ".join(before[-2:] + [run]), " ".join([run] + after[:2])
+    return any(verbatim(q, stems) for q in (left, right, " ".join(before[-2:] + [run] + after[:2])))
+
+
 def decide(hunks_: list[dict], stems: list[str], everything: str, vocab) -> tuple[str, str]:
     """(cause, note) of a section from its hunks: `law` when one hunk is a slip of the law."""
     slips = [(h, slip(h, stems, everything, vocab)) for h in hunks_]
@@ -321,7 +437,7 @@ def build() -> dict:
         b = theirs.get(section)
         before, after = law_history(section, EDITION_DATE)
         entry = {"section": section, "laws_before_edition": before}
-        if a is None and b is not None and words(b)[:1] == ["repealed"] and len(words(b)) <= 2:
+        if a is None and b is not None and (not words(b) or (words(b)[:1] == ["repealed"] and len(words(b)) <= 2)):
             continue  # both say the section is repealed
         if a is None or b is None:
             entry["hunks"] = [{"ours": "(absent)" if a is None else "(present)", "edition": "(absent)" if b is None else "(present)"}]
@@ -334,15 +450,26 @@ def build() -> dict:
         if section in merged:
             entry["merge_decisions_in"] = sorted(merged[section])
         stems = pages_for(section, before)
+        loose = 0 if a is None or b is None else sum(1 for h in entry["hunks"] if not supported(h, stems))
+        if loose:
+            entry["unsupported_hunks"] = loose
+        # The edition prints the section as repealed and ours has text: a hand decision must say why.
+        repealed = a is not None and b is not None and not words(b)
+        if repealed and section not in causes:
+            raise ValueError(f"Sec. {section}: the edition prints it as repealed and ours has text; decide it in causes.json")
         if section in causes:
             decision = causes[section]
-            if decision["cause"] != "merge" or section not in merged:
-                raise ValueError(f"causes.json: {section} must be a merge decision of a merged section")
-            entry["cause"], entry["note"] = "merge", decision["note"]
+            if decision["cause"] == "merge" and section not in merged:
+                raise ValueError(f"causes.json: {section} is a merge decision of a section nirc-merge did not fill")
+            if decision["cause"] != "merge" and not (loose or repealed or decision.get("reason") == SPENT):
+                raise ValueError(f"causes.json: {section} is decided by the rule; remove it")
+            entry["cause"], entry["note"] = decision["cause"], decision["note"]
         elif a is None or b is None:
             entry["cause"], entry["note"] = "edition", presence_note(section, a, b)
         else:
             entry["cause"], entry["note"] = decide(entry["hunks"], stems, everything, vocab)
+            if loose:
+                entry["cause"], entry["note"] = "unknown", f"{loose} run(s) of ours are printed in none of the saved pages; no decision in causes.json."
         entry["ours"] = None if a is None else {"heading": a["heading"], "text": a["text"]}
         entry["edition"] = None if b is None else b
         differences.append(entry)

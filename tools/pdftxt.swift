@@ -1,5 +1,5 @@
 // macOS only: writes the text layer of a PDF with PDFKit, pages separated by a form feed.
-// Used once for data/nirc/sources/consolidated/fao-phi210318.pdf.
+// Used once for data/nirc/sources/consolidated/aac-nirc-2026.pdf.
 // Build and run: swiftc -O -o pdftxt tools/pdftxt.swift && ./pdftxt in.pdf out.txt
 import Foundation
 import PDFKit
