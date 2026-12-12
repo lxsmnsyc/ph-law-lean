@@ -1,7 +1,8 @@
 ---
 id: nirc-merge
 title: Fill partial NIRC amendments into full section text
-status: active
+status: done
+spent: 615000
 priority: should
 type: feature
 story: nirc-history
