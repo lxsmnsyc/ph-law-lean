@@ -24,3 +24,5 @@ Done nodes whose folders were removed. Their full text is in git history.
 - reading-book2b: Reading findings, Book Two, Arts. 246 to 367 (done, milestone v1)
 - readme: README with the findings (done, milestone v1)
 - site: Static site (dropped, milestone site)
+- mutation: Mutation tests for the replay (done, 275000 tokens, milestone v1)
+- tax-code: National Internal Revenue Code (dropped, milestone tax)
