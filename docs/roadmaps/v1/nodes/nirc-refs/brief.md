@@ -1,13 +1,14 @@
 ---
 id: nirc-refs
 title: NIRC references, fossils and reading findings
-status: active
+status: done
 priority: should
 type: feature
 milestone: tax
 size: M
 risk: low
 added: 2026-12-13
+spent: 365000  # worker 271k incl. rebase and fix round, review 94k
 verify: lake build PhLaw.Findings.NircRefs && uv run pytest -q tests/test_findings.py
 owns:
   - PhLaw/Findings/NircRefs.lean
