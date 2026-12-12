@@ -5,8 +5,18 @@ status: todo
 priority: could
 type: feature
 milestone: v1
-outline: true
-size: L
+size: M
+risk: low
+verify: uv run pytest -q tests/test_bill.py
+owns:
+  - tools/bill.py
+  - data/rpc/bills/**
+  - PhLaw/Bills/**
+  - tests/test_bill.py
+shared:
+  - PhLaw.lean
+  - README.md
+provides: [bill-format]
 depends_on:
   - on: gen-lean
     kind: hard
@@ -17,4 +27,28 @@ depends_on:
 
 ## Goal
 
-A `bill` command that applies edits to today's text and reports broken references and changed penalties. Needs a public design approved by the user first.
+`tools/bill.py` applies a proposed amendment (a bill file) to today's text of the Revised Penal Code and reports whether it applies, which references it breaks, and which penalties it changes, as the `bill-format` contract says. `--lean` writes a kernel-checked theorem that the bill applies.
+
+## Context
+
+- Design: `contracts/bill-format.md`. It is a public contract; build exactly its Design and Interface.
+- Reuse the apply logic of `tools/replay.py` instead of writing a second one. Import it; do not copy it.
+- Penalty names come from `PhLaw/Penalty/Basic.lean` (contract `penalty-model`).
+- The Lean replay model is in `PhLaw/Rpc/Replay.lean` today. Node `instrument-pipeline` may move it to `PhLaw/Kernel/Replay.lean`. Import whichever exists on `main` when you start.
+
+## Acceptance
+
+- [ ] At least two example bills in `data/rpc/bills/`: one that applies cleanly and changes a penalty, one that repeals an article another article cites.
+- [ ] `tools/bill.py` prints the three report parts and exits as the contract says.
+- [ ] `--lean` writes `PhLaw/Bills/<Id>.lean`, and its theorem builds by `decide +kernel` with only the standard axioms.
+- [ ] `README.md` has a short section on how to check a bill.
+- [ ] Full check passes: `lake build && uv run pytest -q && bash tools/audit.sh`
+
+## Sizing
+
+M: one tool, two example bills, one test file. The outline said L; the design leaves out effects through other articles, which was the large part.
+
+## Notes for the worker
+
+- Reference matching: articles are cited as "Article 248", "Art. 248", "Articles 248 and 249", "Article 266-A". Test the regex against the whole latest version and list the misses in `log.md`.
+- Example bills must be clearly marked as examples, not real bills, in their `title`.
