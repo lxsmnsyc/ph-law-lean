@@ -1,0 +1,1136 @@
+{
+ "note": "Word fixes where a saved scan of the law (see source) prints the corrected form and the Lawphil page prints the slip (rule R1; nirc-post2021). Read by tools/extract_nirc_b.py and tools/extract_nirc_c.py, applied after the corrections in those files. Each `from` occurs once in the page.",
+ "laws": {
+  "ra12214": [
+   {
+    "article": "22",
+    "from": "joint account, joint",
+    "to": "joint accounts, joint",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "22",
+    "from": "to share, participation",
+    "to": "to shares, participation",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "22",
+    "from": "call loan with",
+    "to": "call loans with",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "22",
+    "from": "from source that",
+    "to": "from sources that",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "24",
+    "from": "except winning amounting",
+    "to": "except winnings amounting",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "24",
+    "from": "stock exchanges subject",
+    "to": "stock exchange subject",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "25",
+    "from": "Engaged n Trade",
+    "to": "Engaged in Trade",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "25",
+    "from": "this Act notwithstanding",
+    "to": "this Code notwithstanding",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "25",
+    "from": "or joint ventures taxable as",
+    "to": "or joint venture taxable as",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "32",
+    "from": "shares f stock",
+    "to": "shares of stock",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "38",
+    "from": "by an entity",
+    "to": "by any entity",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "38",
+    "from": "duly licensed by the appropriate govenrment regulatory agencies to buy and",
+    "to": "duly licensed by the appropriate government regulatory agencies to buy and",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "39",
+    "from": "sales or exchange of capital",
+    "to": "sales or exchanges of capital",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "127",
+    "from": "capital gain tax",
+    "to": "capital gains tax",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "127",
+    "from": "appropriate govenrment regulatory",
+    "to": "appropriate government regulatory",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "174",
+    "from": "75% 0f 1",
+    "to": "75% of 1",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "179",
+    "from": "1%) o the",
+    "to": "1%) of the",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "190",
+    "from": "the tickets exceeds",
+    "to": "the ticket exceeds",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "27",
+    "from": "Bangko Sentral of the Philippines (BSP)",
+    "to": "Bangko Sentral ng Pilipinas (BSP)",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "42",
+    "from": "interest-bearing obligation of residents",
+    "to": "interest-bearing obligations of residents",
+    "source": "scan-ra12214"
+   },
+   {
+    "article": "127",
+    "from": "duty of every stock who effected",
+    "to": "duty of every stock broker who effected",
+    "source": "scan-ra12214"
+   }
+  ],
+  "ra11534": [
+   {
+    "article": "34",
+    "from": "A)(I), there",
+    "to": "A)(1), there",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "34",
+    "from": "deduction foe enterprise",
+    "to": "deduction for enterprise",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "40",
+    "from": "on it stocks or",
+    "to": "on its stock or",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "40",
+    "from": "same stakeholders surviving",
+    "to": "same stockholders surviving",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "40",
+    "from": "or exchange of",
+    "to": "or exchanges of",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "109",
+    "from": "of property not",
+    "to": "of real properties not",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "109",
+    "from": "of Education, Scientific",
+    "to": "of Educational, Scientific",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "109",
+    "from": "medicines form this",
+    "to": "medicines for this",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "116",
+    "from": "the rates shall",
+    "to": "the rate shall",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "291",
+    "from": "the extend modified",
+    "to": "the extent modified",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "293",
+    "from": "areas refers to",
+    "to": "areas refer to",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "293",
+    "from": "goods and performance",
+    "to": "goods or performance",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "293",
+    "from": "of service under",
+    "to": "of services under",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "295",
+    "from": "payments of local",
+    "to": "payments to local",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "297",
+    "from": "Plans for the",
+    "to": "Plans by the",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "297",
+    "from": "Coordination Committees",
+    "to": "Coordination Committee",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "298",
+    "from": "or Assistance Secretary",
+    "to": "or Assistant Secretary",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "299",
+    "from": "information systems",
+    "to": "information system",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "304",
+    "from": "sales requirements in",
+    "to": "sales requirement in",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "305",
+    "from": "the deadlines as",
+    "to": "the deadline as",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "305",
+    "from": "the reportotial requirement",
+    "to": "the reportorial requirement",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "306",
+    "from": "on the submission of the",
+    "to": "on the submissions of the",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "297",
+    "from": "and other govenrment agencies administering tax incentives. In",
+    "to": "and other government agencies administering tax incentives. In",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "306",
+    "from": "and other govenrment agencies administering tax incentives, categorized",
+    "to": "and other government agencies administering tax incentives, categorized",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "307",
+    "from": "the Philippines economy",
+    "to": "the Philippine economy",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "307",
+    "from": "the submission of",
+    "to": "the submissions of",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "307",
+    "from": "government institutions may",
+    "to": "government institution may",
+    "source": "scan-ra11534"
+   },
+   {
+    "article": "28",
+    "from": "Ju.ne 303 2023",
+    "to": "June 30, 2023",
+    "source": "scan-ra11534"
+   }
+  ],
+  "ra12253": [
+   {
+    "article": "34",
+    "from": "equity ration of",
+    "to": "equity ratio of",
+    "source": "scan-ra12253"
+   },
+   {
+    "article": "34",
+    "from": "of government",
+    "to": "of agreement",
+    "source": "scan-ra12253"
+   },
+   {
+    "article": "151-A",
+    "from": "Interest expense charged",
+    "to": "Interest expenses charged",
+    "source": "scan-ra12253"
+   },
+   {
+    "article": "151-A",
+    "from": "such loan are",
+    "to": "such loans are",
+    "source": "scan-ra12253"
+   },
+   {
+    "article": "151-A",
+    "from": "its operation",
+    "to": "its operations",
+    "source": "scan-ra12253"
+   },
+   {
+    "article": "151-A",
+    "from": "the ration of",
+    "to": "the ratio of",
+    "source": "scan-ra12253"
+   },
+   {
+    "article": "151-A",
+    "from": "calendar quartet when",
+    "to": "calendar quarter when",
+    "source": "scan-ra12253"
+   },
+   {
+    "article": "151-A",
+    "from": "conditions s may",
+    "to": "conditions as may",
+    "source": "scan-ra12253"
+   },
+   {
+    "article": "151-B",
+    "from": "windfall profit tax",
+    "to": "windfall profits tax",
+    "source": "scan-ra12253"
+   },
+   {
+    "article": "151-B",
+    "from": "Commissioner other prescribes",
+    "to": "Commissioner otherwise prescribes",
+    "source": "scan-ra12253"
+   },
+   {
+    "article": "151-C",
+    "from": "entity which respect",
+    "to": "entity with respect",
+    "source": "scan-ra12253"
+   },
+   {
+    "article": "151-C",
+    "from": "a separable taxable",
+    "to": "a separate taxable",
+    "source": "scan-ra12253"
+   },
+   {
+    "article": "287",
+    "from": "any con-production",
+    "to": "any co-production",
+    "source": "scan-ra12253"
+   },
+   {
+    "article": "287-A",
+    "from": "Mineral Resources. - A",
+    "to": "Mineral Reservations. - A",
+    "source": "scan-ra12253"
+   }
+  ],
+  "ra11976": [
+   {
+    "article": "51",
+    "from": "to fine one",
+    "to": "to file one",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "58",
+    "from": "shown the the",
+    "to": "shown that the",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "58",
+    "from": "any credible income",
+    "to": "any creditable income",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "58",
+    "from": "calendar of fiscal",
+    "to": "calendar or fiscal",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "58",
+    "from": "same has been",
+    "to": "same had been",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "76",
+    "from": "for refunds of",
+    "to": "for refund of",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "77",
+    "from": "final adjustments income",
+    "to": "final adjustment income",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "81",
+    "from": "the employee to",
+    "to": "the employers to",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "91",
+    "from": "be subsidiary liable",
+    "to": "be subsidiarily liable",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "106",
+    "from": "pays is is",
+    "to": "pays or is",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "106",
+    "from": "of foods or",
+    "to": "of goods or",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "108",
+    "from": "is obliged to",
+    "to": "is obligated to",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "109",
+    "from": "amount the Three",
+    "to": "amount of Three",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "110",
+    "from": "following transaction shall",
+    "to": "following transactions shall",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "110",
+    "from": "be credible against",
+    "to": "be creditable against",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "112",
+    "from": "cash fund for",
+    "to": "cash refund for",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "113",
+    "from": "sale invoices goods",
+    "to": "sale involves goods",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "113",
+    "from": "clearly indicated the",
+    "to": "clearly indicate the",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "113",
+    "from": "person issue a",
+    "to": "person issues a",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "120",
+    "from": "the service who",
+    "to": "the services who",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "120",
+    "from": "news items through",
+    "to": "news item through",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "229",
+    "from": "taxpayer effected may",
+    "to": "taxpayer affected may",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "235",
+    "from": "tax purpose, such",
+    "to": "tax purposes, such",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "236",
+    "from": "of residences, business",
+    "to": "of residence, business",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "236",
+    "from": "is obliged, shall",
+    "to": "is obligated, shall",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "236",
+    "from": "the transferring registered",
+    "to": "the transfering registered",
+    "source": "scan-ra11976"
+   },
+   {
+    "article": "236",
+    "from": "a Tax Identification",
+    "to": "a Taxpayer Identification",
+    "source": "scan-ra11976"
+   }
+  ],
+  "ra12023": [
+   {
+    "article": "105",
+    "from": "their gusets), or",
+    "to": "their guests), or",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "108",
+    "from": "by coonstruction and",
+    "to": "by construction and",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "108",
+    "from": "processing, manufactuyring or",
+    "to": "processing, manufacturing or",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "108",
+    "from": "houses, inss, resorts",
+    "to": "houses, inns, resorts",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "108",
+    "from": "goods and cargoes",
+    "to": "goods or cargoes",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "108",
+    "from": "the Philippine to",
+    "to": "the Philippines to",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "108",
+    "from": "crop insurance), including",
+    "to": "crop insurances), including",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "108-A",
+    "from": "services shal include",
+    "to": "services shall include",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "108-A",
+    "from": "a rsident or",
+    "to": "a resident or",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "108-B",
+    "from": "of noresidet sellers",
+    "to": "of nonresident sellers",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "109",
+    "from": "financial intermediaties performing",
+    "to": "financial intermediaries performing",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "110",
+    "from": "A) Credit Input",
+    "to": "A) Creditable Input",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "110",
+    "from": "upon consumption of",
+    "to": "upon consummation of",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "110",
+    "from": "or propertied; and",
+    "to": "or properties; and",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "110",
+    "from": "purposes, that the",
+    "to": "purposes, then the",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "113",
+    "from": "Invoicing Requirements. - A",
+    "to": "Invoicing Requirement. - A",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "113",
+    "from": "required, manintain a",
+    "to": "required, maintain a",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "114",
+    "from": "or -cotrnolled corporations",
+    "to": "or -controlled corporations",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "114",
+    "from": "of good and",
+    "to": "of goods and",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "114",
+    "from": "in Section 106",
+    "to": "in Sections 106",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "114",
+    "from": "be suvbject to",
+    "to": "be subject to",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "114",
+    "from": "subsection. The purposes",
+    "to": "subsection. For purposes",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "115",
+    "from": "Register on Required",
+    "to": "Register as Required",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "128",
+    "from": "either eletronically or",
+    "to": "either electronically or",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "128",
+    "from": "Code, tha tax",
+    "to": "Code, the tax",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "128",
+    "from": "in accordane with",
+    "to": "in accordance with",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "128",
+    "from": "2) Persons Retiring",
+    "to": "2) Person Retiring",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "128",
+    "from": "or cirucmstances, or",
+    "to": "or circumstances, or",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "236",
+    "from": "business, selles, barters",
+    "to": "business, sells, barters",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "236",
+    "from": "sale or echange of services",
+    "to": "sale or exchange of services",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "288",
+    "from": "of crative industries",
+    "to": "of creative industries",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "288",
+    "from": "shall be alloted to",
+    "to": "shall be allocated to",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "108-B",
+    "from": "directly or inidrectly",
+    "to": "directly or indirectly",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "128",
+    "from": "gross slaes or arnings and",
+    "to": "gross sales or earnings and",
+    "source": "scan-ra12023"
+   },
+   {
+    "article": "114",
+    "from": "each purchases of",
+    "to": "each purchase of",
+    "source": "scan-ra12023"
+   }
+  ],
+  "ra12066": [
+   {
+    "article": "106",
+    "from": "export-oriental enterprise",
+    "to": "export-oriented enterprise",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "106",
+    "from": "Program (COCCTTP) a",
+    "to": "Program (COCCTRP) a",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "106",
+    "from": "percent (9%) VAT",
+    "to": "percent (0%) VAT",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "135",
+    "from": "of Philippines or",
+    "to": "of Philippine or",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "293",
+    "from": "attributable to be registered project",
+    "to": "attributable to the registered project",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "293",
+    "from": "document issue by",
+    "to": "document issued by",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "293",
+    "from": "provisions of Section 294(D",
+    "to": "provisions of Sections 294(D",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "294",
+    "from": "A) Incentive Tax",
+    "to": "A) Income Tax",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "294",
+    "from": "Regime (ERD). - For",
+    "to": "Regime (EDR). - For",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "295",
+    "from": "entire duration of entitlement to such incentives under Section 296 and 296-A of this Code: Provided",
+    "to": "entire duration of entitlement to such incentives under Sections 296 and 296-A of this Code: Provided",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "295",
+    "from": "the ERC be",
+    "to": "the EDR be",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "295",
+    "from": "opt to either",
+    "to": "opt for either",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "295",
+    "from": "under Section 296",
+    "to": "under Sections 296",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "295",
+    "from": "BIR, Financial Incentives",
+    "to": "BIR, Fiscal Incentives",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "295",
+    "from": "project of activity",
+    "to": "project or activity",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "295",
+    "from": "taxes wived on",
+    "to": "taxes waived on",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "295",
+    "from": "or assigneee shall",
+    "to": "or assignee shall",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "295",
+    "from": "pay he duties",
+    "to": "pay the duties",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "295",
+    "from": "based in the",
+    "to": "based on the",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "295",
+    "from": "the transportation shall",
+    "to": "the transaction shall",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "295",
+    "from": "case if reduced",
+    "to": "case of reduced",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "295",
+    "from": "respective Investment Promotions Agencies and",
+    "to": "respective Investment Promotion Agencies and",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "296",
+    "from": "registered export enterprise that applied",
+    "to": "registered export enterprises that applied",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "296",
+    "from": "may quality to",
+    "to": "may qualify to",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "296",
+    "from": "to duly exemption",
+    "to": "to duty exemption",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "296",
+    "from": "10 EDT/SCIT",
+    "to": "10 EDR/SCIT",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "296",
+    "from": "10 EDT, or",
+    "to": "10 EDR, or",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "296",
+    "from": "areas covering from",
+    "to": "areas recovering from",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "296",
+    "from": "Agencies ad if",
+    "to": "Agencies and if",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "296-A",
+    "from": "and maintain the",
+    "to": "and maintains the",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "296-A",
+    "from": "to registered and",
+    "to": "to register and",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "296-A",
+    "from": "qualified expansions project",
+    "to": "qualified expansion project",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "296-A",
+    "from": "294(I",
+    "to": "294(D",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "296-A",
+    "from": "24) two twenty",
+    "to": "24) to twenty",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "296-A",
+    "from": "commercial operation with",
+    "to": "commercial operations with",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "296-A",
+    "from": "20 EDT, or",
+    "to": "20 EDR, or",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "296-A",
+    "from": "26 EDRT",
+    "to": "26 EDR",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "296-A",
+    "from": "export enterprise maintain",
+    "to": "export enterprises maintain",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "296-A",
+    "from": "importation under Section 106, 108",
+    "to": "importation under Sections 106, 108",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "297",
+    "from": "In particularly, the",
+    "to": "In particular, the",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "297",
+    "from": "Assess to organizational",
+    "to": "Assess its organizational",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "297",
+    "from": "Fiscal Incentive Review",
+    "to": "Fiscal Incentives Review",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "297",
+    "from": "Investment Promotions Agencies",
+    "to": "Investment Promotion Agencies",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "297",
+    "from": "are canceled, suspended",
+    "to": "are cancelled, suspended",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "297",
+    "from": "audit functions, and",
+    "to": "audit function, and",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "297",
+    "from": "Board declared the",
+    "to": "Board declares the",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "300",
+    "from": "enterprises (MMEs), that",
+    "to": "enterprises (MSMEs), that",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "301",
+    "from": "of Section 295",
+    "to": "of Sections 295",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "301",
+    "from": "the tax incentives or fiscal",
+    "to": "the tax incentive or fiscal",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "301",
+    "from": "fiscal or nonfiscal support",
+    "to": "fiscal and non-fiscal support",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "301",
+    "from": "the agree performance",
+    "to": "the agreed performance",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "308",
+    "from": "system of filing",
+    "to": "system for filing",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "308",
+    "from": "refund or incentives",
+    "to": "refund of incentives",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "308",
+    "from": "date of cancellation",
+    "to": "date the cancellation",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "308",
+    "from": "under Section 306",
+    "to": "under Sections 306",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "311",
+    "from": "31, 2024; and",
+    "to": "31, 2034; and",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "311",
+    "from": "31, 2024: Provided",
+    "to": "31, 2034: Provided",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "311",
+    "from": "Title VI of",
+    "to": "Title IV of",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "27",
+    "from": "effective July1, 2020",
+    "to": "effective July 1, 2020",
+    "source": "scan-ra12066"
+   },
+   {
+    "article": "297-A",
+    "field": "heading",
+    "from": "Processing of Tax Incentives Applications",
+    "to": "Processing of Tax Incentive Applications",
+    "source": "scan-ra12066"
+   }
+  ],
+  "ra12316": [
+   {
+    "article": "148",
+    "from": "US dollar (USO 80",
+    "to": "US dollars (USD 80",
+    "source": "scan-ra12316"
+   }
+  ]
+ }
+}

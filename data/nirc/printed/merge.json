@@ -295,6 +295,13 @@
       "why": "The law prints the opening paragraph, a mark for (a) to (h), and the amended (i) and (j), and stops with no closing mark. The paragraphs after (j) (the definition of 'large taxpayer' with its four criteria and proviso, and the penalty paragraph; running lines 11 to 17) are not touched by the law, so they stay."
     },
     {
+      "law": "ra12001",
+      "section": "6",
+      "prev_lines": 31,
+      "remove": [[8, 10]],
+      "why": "Wording: the law says 'Section 6(e) of RA No. 8424, otherwise known as the \"National Internal Revenue Code of 1997\", as amended' is repealed (Sec. 38(c)). The edit prints only 'x x x' and the note that paragraph (E) is repealed. Running lines 8 to 10 are (E) Authority of the Commissioner to Prescribe Real Property Values and its sub-items (1) and (2); they are removed. The law gives no instruction to reletter, so (F), (G) and (H) keep their letters and the lettering skips (E) (see the lead in the outcome)."
+    },
+    {
       "law": "ra12023",
       "section": "109",
       "prev_lines": 38,
@@ -495,7 +502,7 @@
       "section": "25",
       "prev_lines": 19,
       "match": {"3": 6},
-      "why": "Rule R-a, label match with another subject. The printed (A)(3) is 'Nonresident Cinematographic Film Owner, Lessor, or Distributor' and the running (A)(3) is 'Capital Gains' (running line 6). The clause is 'Section 25 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows', and the law prints (A) in full, (1), (2) and (3), with no mark inside it. The clause covers the whole section and does not decide one paragraph. Collision rule: the enclosing paragraph (A) is printed in full, with no elision line inside it, so the printed (3) is the new content and replaces the running (3) (pinned). RA 12214 Sec. 34 carries the same amending clause and goes the other way because its (M) stands next to an elision line. The closing mark keeps (C) to (G)."
+      "why": "Wording: the law says 'Section 25 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows'. Rule R-a, label match with another subject. The printed (A)(3) is 'Nonresident Cinematographic Film Owner, Lessor, or Distributor' and the running (A)(3) is 'Capital Gains' (running line 6). The clause is 'Section 25 of the National Internal Revenue Code of 1997, as amended, is hereby further amended to read as follows', and the law prints (A) in full, (1), (2) and (3), with no mark inside it. The clause covers the whole section and does not decide one paragraph. Collision rule: the enclosing paragraph (A) is printed in full, with no elision line inside it, so the printed (3) is the new content and replaces the running (3) (pinned). RA 12214 Sec. 34 carries the same amending clause and goes the other way because its (M) stands next to an elision line. The closing mark keeps (C) to (G)."
     },
     {
       "law": "ra12214",

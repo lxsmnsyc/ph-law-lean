@@ -44,7 +44,7 @@
       ],
       "category": "history",
       "proof": "lean",
-      "statement": "RA 10963 (TRAIN) has 80 stored versions, RA 11976 has 40 and RA 12066 has 29. The 80 include the sections it inserted and repealed (see the inserted and repealed findings). Apart from the base text of RA 8424, no law has more than 80 stored versions, and RA 10963 is the only one with more than 40. A completeness theorem proves the list of 33 laws covers every stored version.",
+      "statement": "RA 10963 (TRAIN) has 80 stored versions, RA 11976 has 40 and RA 12066 has 29. The 80 include the sections it inserted and repealed (see the inserted and repealed findings). Apart from the base text of RA 8424, no law has more than 80 stored versions, and RA 10963 is the only one with more than 40. A completeness theorem proves the list of 34 laws covers every stored version.",
       "articles": [
         "nirc.sec84",
         "nirc.sec109"

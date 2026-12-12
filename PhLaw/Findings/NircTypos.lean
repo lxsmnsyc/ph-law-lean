@@ -39,4 +39,12 @@ cite sec34_new_m : nirc.sec34 at 2026-04-09 says "(M) An additional deduction of
 cite sec34_old_m : nirc.sec34 at 2026-04-09 says "(M) Premium Payments on Health and/or Hospitalization Insurance of an Individual Taxpayer"
 cite sec34_before_ra12214 : nirc.sec34 at 2024-12-24 says "(M) Premium Payments on Health and/or Hospitalization Insurance of an Individual Taxpayer"
 
+/-! ## RA 12214, Sec. 127: "one-tenths" -/
+
+cite sec127_one_tenths : nirc.sec127 at 2026-04-09 says "in lieu of capital gains tax, a tax at the rate of one-tenths of one percent (1/10 of 1%)"
+
+/-! ## RA 11976, Sec. 236: "transfering" -/
+
+cite sec236_transfering : nirc.sec236 at 2026-04-09 says "if the transfering registered person is subject of an audit investigation"
+
 end PhLaw.Findings.NircTypos

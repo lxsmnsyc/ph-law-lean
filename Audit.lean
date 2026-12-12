@@ -348,6 +348,8 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Findings.NircTypos.sec34_new_m
 #print axioms PhLaw.Findings.NircTypos.sec34_old_m
 #print axioms PhLaw.Findings.NircTypos.sec34_before_ra12214
+#print axioms PhLaw.Findings.NircTypos.sec127_one_tenths
+#print axioms PhLaw.Findings.NircTypos.sec236_transfering
 #print axioms PhLaw.Penalty.tiles_of_ne_arrestoMayor
 #print axioms PhLaw.Penalty.periods_cover
 #print axioms PhLaw.Penalty.periods_disjoint

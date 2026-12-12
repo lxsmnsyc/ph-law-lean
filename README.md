@@ -13,7 +13,7 @@ This is not an official edition and gives no legal advice.
 The program found fossils, contradictions, dangling references and typos in the text. They are listed in [FINDINGS.md](FINDINGS.md).
 
 <!-- readme:summary -->
-96 findings in 9 files under `data/findings/`.
+98 findings in 9 files under `data/findings/`.
 
 | Category | Lean | Read | Total |
 |---|---:|---:|---:|
@@ -22,8 +22,8 @@ The program found fossils, contradictions, dangling references and typos in the 
 | model | 16 | 1 | 17 |
 | history | 15 | 1 | 16 |
 | reference | 8 | 3 | 11 |
-| typo | 4 | 32 | 36 |
-| total | 56 | 40 | 96 |
+| typo | 4 | 34 | 38 |
+| total | 56 | 42 | 98 |
 <!-- /readme:summary -->
 
 **Lean** means a theorem proves the claim. **Read** means the claim is a human reading, and Lean checks only its quotes.

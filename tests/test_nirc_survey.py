@@ -258,3 +258,27 @@ def test_survey_verify_passes():
         capture_output=True, text=True,
     )
     assert result.returncode == 0, result.stdout
+
+
+def test_scan_fixes_name_saved_scans_and_hit_one_place():
+    """nirc-post2021: every fix in scan-fixes.json names a saved scan with a matching hash, and applies where the extractors find its `from` exactly once."""
+    import sys
+
+    sys.path.insert(0, str(ROOT / "tools"))
+    import extract_nirc_b
+    import extract_nirc_c
+
+    sheet = load_json(SOURCES / "scan-fixes.json")["laws"]
+    sums = dict(line.split()[::-1] for line in (SOURCES / "SHA256SUMS").read_text().splitlines())
+    for law, fixes in sheet.items():
+        assert fixes, law
+        for fix in fixes:
+            assert fix["from"] != fix["to"] and fix["source"].startswith("scan-"), fix
+            name = f"{fix['source']}.pdf"
+            assert name in sums and (SOURCES / name).is_file(), f"{law}: {name} is not saved with a SHA256SUMS line"
+            assert hashlib.sha256((SOURCES / name).read_bytes()).hexdigest() == sums[name], name
+        # the extractors stop unless each `from` occurs exactly once (c: in the whole page; b: in its section)
+        if law in extract_nirc_c.LAWS:
+            extract_nirc_c.corrected_blocks(law)
+        else:
+            extract_nirc_b.extract(law)

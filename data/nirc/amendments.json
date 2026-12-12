@@ -1402,6 +1402,23 @@
       "sha256": "bf1f0f8d129a022d75a74d7692439bb279f373aeed176aad47e7da0fbadd2ac4"
     },
     {
+      "id": "ra12001",
+      "title": "Real Property Valuation and Assessment Reform Act",
+      "kind": "RA",
+      "number": "12001",
+      "approved": "2024-06-13",
+      "effective": "2024-07-05",
+      "changes": [
+        {
+          "article": "6",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2024/ra_12001_2024.html",
+      "evidence": "Lawphil page; Sec. 38(c) repeals Sec. 6(e) of the Code (listed as amend: only paragraph (E) goes). Sec. 38 also amends Secs. 24(D), 27(d)(5) and 88(b) only 'insofar as they are inconsistent' (implied, not listed; a lead for nirc-findings). No Act section quotes Code text. Published in the Manila Bulletin 2024-06-20 and in the Official Gazette 2024-06-24 (E-Library copy, saved as elib-ra12001); took effect 15 days after the first publication on 2024-07-05. PwC and BDB give 2024-07-03, which is not 15 days after either printing.",
+      "sha256": "7c362adc6e91a2c5bf058f7382bd0a4dae57477c6fb06c13c9dc05b55096f52c"
+    },
+    {
       "id": "ra12023",
       "title": "VAT on digital services",
       "kind": "RA",

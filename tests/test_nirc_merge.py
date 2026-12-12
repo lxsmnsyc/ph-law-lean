@@ -439,7 +439,7 @@ def test_every_dropped_line_is_replaced_or_decided(pair):
 def test_check_regenerates_every_file():
     done = subprocess.run([sys.executable, str(TOOL), "--check"], cwd=ROOT, capture_output=True, text=True)
     assert done.returncode == 0, done.stdout + done.stderr
-    assert "ok: 32 files" in done.stdout
+    assert "ok: 33 files" in done.stdout
 
 
 def test_check_fails_on_a_hand_edit(tmp_path):

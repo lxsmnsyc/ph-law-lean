@@ -1,0 +1,12 @@
+{
+  "law": "ra12001",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "6",
+      "text": "x x x",
+      "partial": true,
+      "note": "repeals paragraph (E): \"Section 6(e) of RA No. 8424, otherwise known as the 'National Internal Revenue Code of 1997', as amended\" is repealed (Sec. 38(c))."
+    }
+  ]
+}

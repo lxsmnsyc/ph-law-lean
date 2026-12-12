@@ -99,6 +99,52 @@
           "text": "(M) Premium Payments on Health and/or Hospitalization Insurance of an Individual Taxpayer"
         }
       ]
+    },
+    {
+      "id": "nirc-typo-ra12214-sec127-one-tenths",
+      "instrument": [
+        "nirc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "RA 12214 prints the rate in Sec. 127 as 'one-tenths of one percent (1/10 of 1%)', twice, in subsections (A) and (B). The Lawphil PDF scan of the law (its text layer) prints 'tenths' too, so it is not a web slip; the AAC edition prints 'one-tenth'. The statement reads the printed words only.",
+      "articles": [
+        "nirc.sec127"
+      ],
+      "names": [
+        "PhLaw.Findings.NircTypos.sec127_one_tenths"
+      ],
+      "file": "PhLaw/Findings/NircTypos.lean",
+      "quotes": [
+        {
+          "article": "nirc.sec127",
+          "at": "2026-04-09",
+          "text": "in lieu of capital gains tax, a tax at the rate of one-tenths of one percent (1/10 of 1%)"
+        }
+      ]
+    },
+    {
+      "id": "nirc-typo-ra11976-sec236-transfering",
+      "instrument": [
+        "nirc"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "RA 11976 prints 'transfering' (one r) in Sec. 236 ('if the transfering registered person is subject of an audit investigation'). The Lawphil PDF scan of the law prints it so; the Lawphil page printed 'transferring', so the data follows the scan. The statement reads the printed word only.",
+      "articles": [
+        "nirc.sec236"
+      ],
+      "names": [
+        "PhLaw.Findings.NircTypos.sec236_transfering"
+      ],
+      "file": "PhLaw/Findings/NircTypos.lean",
+      "quotes": [
+        {
+          "article": "nirc.sec236",
+          "at": "2026-04-09",
+          "text": "if the transfering registered person is subject of an audit investigation"
+        }
+      ]
     }
   ]
 }

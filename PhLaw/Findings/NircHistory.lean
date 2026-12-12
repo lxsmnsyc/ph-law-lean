@@ -3,7 +3,7 @@ import PhLaw.Nirc
 /-!
 # Findings on the National Internal Revenue Code's amendment history
 
-Timeline facts over the 339 sections of `PhLaw.nirc` and their 32 dated versions
+Timeline facts over the 339 sections of `PhLaw.nirc` and their 33 dated versions
 (1998-01-01 to 2026-04-09). A dated version is a date on which a law touched
 the section, counting the base text of 1998-01-01 (RA 8424) and the first text
 of a section a later law inserted.
@@ -93,14 +93,14 @@ theorem sec109_only_section_with_eleven :
 
 /-! ## Laws that touched the most sections -/
 
-/-- The 33 laws that made a version: the base text and the 32 amending laws. -/
+/-- The 34 laws that made a version: the base text and the 33 amending laws. -/
 def lawIds : List String := [
   "ra8424", "ra9224", "ra9238", "ra9243", "ra9294", "ra9334", "ra9337", "ra9361", "ra9504",
   "ra9648", "ra10001", "ra10021", "ra10026", "ra10351", "ra10378", "ra10653", "ra10864",
   "ra10963", "ra11213", "ra11256", "ra11346", "ra11467", "ra11534", "ra11590", "ra11635",
-  "ra11976", "ra12023", "ra12066", "ra12214", "ra12235", "ra12079", "ra12253", "ra12316"]
+  "ra11976", "ra12001", "ra12023", "ra12066", "ra12214", "ra12235", "ra12079", "ra12253", "ra12316"]
 
-/-- Every version of every section was made by one of the 33 laws in `lawIds`. -/
+/-- Every version of every section was made by one of the 34 laws in `lawIds`. -/
 theorem lawIds_complete :
     nirc.articles.all (fun a => a.history.all (fun v => lawIds.contains v.law)) = true := by
   decide +kernel

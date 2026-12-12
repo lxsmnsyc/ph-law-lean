@@ -360,6 +360,7 @@ def extract(law_id: str) -> dict:
     ids = ids_before(law_id)
     paras = blocks(stem)
     corrections = []
+    scan_fixes: list[dict] = []
     for fix in config.get("corrections", []):
         entry = {"article": fix[0], "from": fix[1], "to": fix[2]}
         if len(fix) > 3 and fix[3] != "text":
@@ -367,11 +368,16 @@ def extract(law_id: str) -> dict:
         if len(fix) > 4:
             entry["source"] = fix[4]
         corrections.append(entry)
+    # Word fixes from a saved scan (nirc-post2021), applied after the ones above.
+    sheet = NIRC / "sources" / "scan-fixes.json"
+    if sheet.is_file():
+        scan_fixes = json.loads(sheet.read_text(encoding="utf-8"))["laws"].get(law_id, [])
+        corrections += scan_fixes
     edits = []
     seen = set()
     for sec in printed_sections(paras):
         # A correction may fix the printed section number, so match on the act's target too.
-        target = {sec["id"]} | {f["article"] for f in corrections if f["from"] in "\n".join(sec["lines"])}
+        target = {sec["id"]} | {f["article"] for f in corrections if f not in scan_fixes and f["from"] in "\n".join(sec["lines"])}
         lines = sec["lines"]
         for art_id in target:
             lines = apply_corrections(lines, art_id, corrections, law_id)

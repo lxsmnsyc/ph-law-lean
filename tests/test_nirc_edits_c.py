@@ -18,7 +18,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import extract_nirc_c  # noqa: E402
 import replay  # noqa: E402
 
-LAWS = ["ra11976", "ra12023", "ra12066", "ra12079", "ra12214", "ra12235", "ra12253", "ra12316"]
+LAWS = ["ra11976", "ra12001", "ra12023", "ra12066", "ra12079", "ra12214", "ra12235", "ra12253", "ra12316"]
 FOLDER = DATA / "nirc" / "printed" / "c"
 ARTICLE_ID = re.compile(r"^\d+(-([A-Z]|[a-z]+))*$")
 OP_FOR = {"amend": "replace", "insert": "insert", "repeal": "repeal"}
@@ -102,9 +102,10 @@ def test_edits_match_changes(law):
 PARTIAL_WITHOUT_MARK = {
     ("ra12023", "288"): "prints only the new paragraph (H) and the sentence after it",
     ("ra11976", "34"): "repeals Sec. 34(K) and prints no text of the section (edit holds `x x x` and a note)",
+    ("ra12001", "6"): "repeals Sec. 6(E) and prints no text of the section (edit holds `x x x` and a note)",
 }
 # Edits with no quoted block in the page.
-NO_BLOCK = {("ra11976", "34")}
+NO_BLOCK = {("ra11976", "34"), ("ra12001", "6")}
 QUOTE_MARKS = '"\u201c\u201d'
 LABEL = re.compile(r"""^["\u201c]?\s*(?:SECTION|Section|SEC\.|Sec\.)\s*(\d+(?:-[A-Z])?)\.\s*""")
 ANY_SECTION_LINE = re.compile(r"""^["\u201c]?\s*(?:SECTION|Section|SEC\.|Sec\.)\s*\d+(?:-[A-Z])?\.""")

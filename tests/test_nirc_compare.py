@@ -114,8 +114,10 @@ def test_law_rule_decides_every_other_cause():
 def test_reviewed_slips_of_the_saved_pages_are_law():
     causes = {d["section"]: d["cause"] for d in load(COMPARE)["differences"]}
     # sections of laws after 2021 whose saved pages carry a slip that the edition spells right
-    for section in ("38", "42", "105", "128", "236", "296", "311"):
+    for section in ("38", "42", "105", "128", "296", "311"):
         assert causes[section] == "law", section
+    # nirc-post2021 fixed every slip of Sec. 236 that a scan confirmed; what is left is the edition's reading
+    assert causes["236"] == "edition"
     # merge decisions that nirc-merge made and the edition does not share
     for section in ("28", "32", "34", "108", "109", "144"):
         assert causes[section] == "merge", section

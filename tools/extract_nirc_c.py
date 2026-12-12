@@ -1,6 +1,6 @@
 """Extract the NIRC edits of the laws of 2024 to 2026 into data/nirc/edits/c/.
 
-Laws: RA 11976, 12023, 12066, 12079, 12214, 12235, 12253 and 12316. Each saved
+Laws: RA 11976, 12001, 12023, 12066, 12079, 12214, 12235, 12253 and 12316. Each saved
 page in data/nirc/sources/ quotes every new or amended Code section in full,
 inside quotation marks, after a line such as "Section 34 of the National
 Internal Revenue Code of 1997, as amended, is hereby amended to read as
@@ -21,7 +21,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "data/nirc/sources"
 OUT = ROOT / "data/nirc/printed/c"
 
-LAWS = ["ra11976", "ra12023", "ra12066", "ra12079", "ra12214", "ra12235", "ra12253", "ra12316"]
+LAWS = ["ra11976", "ra12001", "ra12023", "ra12066", "ra12079", "ra12214", "ra12235", "ra12253", "ra12316"]
 
 BLOCK_TAG = re.compile(r"<(/?)(p|blockquote|dir|table|tr|td|th|br|hr|li|ul|ol|center|div)(?=[\s>/])[^>]*>", re.I)
 
@@ -137,6 +137,16 @@ CORRECTIONS: dict[str, list[dict]] = {
     ],
 }
 
+def scan_fixes(law: str) -> list[dict]:
+    """Word fixes from data/nirc/sources/scan-fixes.json (nirc-post2021): a saved scan prints the corrected form."""
+    path = SOURCES / "scan-fixes.json"
+    return json.loads(path.read_text(encoding="utf-8"))["laws"].get(law, []) if path.is_file() else []
+
+
+def corrections_for(law: str) -> list[dict]:
+    return CORRECTIONS.get(law, []) + scan_fixes(law)
+
+
 # Changes the page states without quoting any text. RA 11976 Sec. 5: "Section
 # 34(K) ... is repealed, and the succeeding paragraph is renumbered
 # accordingly." The law prints no text of Sec. 34, so the edit carries only the
@@ -153,6 +163,23 @@ UNQUOTED: dict[str, list[tuple[int, dict]]] = {
                 "text": "x x x",
                 "partial": True,
                 "note": "repeals (K) and reletters the next paragraph: \"Section 34(K) of the National Internal Revenue Code of 1997, as amended, is repealed, and the succeeding paragraph is renumbered accordingly.\"",
+            },
+        )
+    ],
+    # RA 12001 Sec. 38(c): "Section 6(e) of RA No. 8424, otherwise known as the
+    # 'National Internal Revenue Code of 1997', as amended" is repealed. Only
+    # paragraph (E) goes; no text of Sec. 6 is printed. Sec. 38 also amends
+    # Secs. 24(D), 27(d)(5) and 88(b) "insofar as they are inconsistent": an
+    # implied change, so no edit (finding lead).
+    "ra12001": [
+        (
+            38,
+            {
+                "op": "replace",
+                "article": "6",
+                "text": "x x x",
+                "partial": True,
+                "note": "repeals paragraph (E): \"Section 6(e) of RA No. 8424, otherwise known as the 'National Internal Revenue Code of 1997', as amended\" is repealed (Sec. 38(c)).",
             },
         )
     ],
@@ -176,7 +203,7 @@ QUOTES = '"“”'
 def corrected_blocks(law: str) -> list[dict]:
     """The page's blocks with this law's corrections applied (each `from` once)."""
     out = [dict(b) for b in blocks(law)]
-    for fix in CORRECTIONS.get(law, []):
+    for fix in corrections_for(law):
         # A fix may hit a paragraph or a cell of a table (RA 11976 Sec. 21).
         hits = []
         for b in out:
@@ -301,8 +328,8 @@ def extract(law: str) -> dict:
     if sorted(seen) != sorted(wanted) or len(set(seen)) != len(seen):
         raise ValueError(f"{law}: edits {sorted(seen)} do not match changes {sorted(wanted)}")
     out = {"law": law, "edits": edits}
-    if CORRECTIONS.get(law):
-        out["corrections"] = CORRECTIONS[law]
+    if corrections_for(law):
+        out["corrections"] = corrections_for(law)
     return out
 
 
