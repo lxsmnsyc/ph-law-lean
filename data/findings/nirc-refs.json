@@ -1,0 +1,397 @@
+{
+  "findings": [
+    {
+      "id": "nirc-refs-computed-scan",
+      "instrument": [
+        "nirc"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "A scan written in Lean and run by the kernel reads the first number after 'Section' or 'Sections' in the text of all 339 sections in force on 2026-04-09. It accepts a hyphen and a capital letter after the number (125-A) and a label of letters in parentheses, with at most one space before it. It reads 310 references. It sets aside 20 of them whose text goes on, after up to three parenthesised groups, with ' of Republic', ' of Presidential', ' of Executive', ' of R.A', ' of Act' or ', Chapter', and it does not check those against the Code. Two of the 20 name a number that is not a section of the Code: Sec. 265-A to Section 1401 of RA 10863 and Sec. 286 to Section 418 of PD 612. Of the other 290, none names a section that is absent or has no text (the sections with no text are listed in nirc-history-four-repealed) and none names Sec. 291 or 292. Limits: only the first number of a list is read, labels made of digits are not read, and a reference to another law in other words is read as a reference into the Code.",
+      "articles": [
+        "nirc.sec22",
+        "nirc.sec51",
+        "nirc.sec265A",
+        "nirc.sec286"
+      ],
+      "names": [
+        "PhLaw.Findings.NircRefs.outside_22",
+        "PhLaw.Findings.NircRefs.outside_51",
+        "PhLaw.Findings.NircRefs.outside_265A",
+        "PhLaw.Findings.NircRefs.outside_286",
+        "PhLaw.Findings.NircRefs.report_table",
+        "PhLaw.Findings.NircRefs.report_eq",
+        "PhLaw.Findings.NircRefs.no_reference_to_absent_section",
+        "PhLaw.Findings.NircRefs.outside_refs",
+        "PhLaw.Findings.NircRefs.no_reference_to_old_291_292",
+        "PhLaw.Findings.NircRefs.allRefs_ok",
+        "PhLaw.Findings.NircRefs.groups_cover"
+      ],
+      "file": "PhLaw/Findings/NircRefs.lean",
+      "quotes": [
+        {
+          "article": "nirc.sec22",
+          "at": "2026-04-09",
+          "text": "Section 2(D)(C) of Republic Act No. 337"
+        },
+        {
+          "article": "nirc.sec51",
+          "at": "2026-04-09",
+          "text": "Section 3(G) of Republic Act No. 11641"
+        },
+        {
+          "article": "nirc.sec265A",
+          "at": "2026-04-09",
+          "text": "Section 1401 of Republic Act No. 10863"
+        },
+        {
+          "article": "nirc.sec286",
+          "at": "2026-04-09",
+          "text": "Section 418 of Presidential Decree No. 612"
+        }
+      ]
+    },
+    {
+      "id": "nirc-refs-dangling-labels",
+      "instrument": [
+        "nirc"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "The scan finds eight references that name a paragraph label the named section does not print: Sec. 24 and Sec. 196 to Section 6(E), Sec. 100 to Section 24(D), Sec. 127 to Section 24(C), Sec. 150-B to Section 130(c), Sec. 151-B to Section 34(L), Sec. 237-A to Section 21(B) and Sec. 295 to Section 109(U). The first five are in nirc-sec6e-repealed-cited-by-24-196, nirc-sec24-subsections-c-d and nirc-sec34-skips-l-and-ref. In the last three, the target prints the same letter in the other case: Sec. 130 prints (C) and not (c), Sec. 21 prints (b) and not (B), Sec. 109 prints (u) and not (U).",
+      "articles": [
+        "nirc.sec150B",
+        "nirc.sec237A",
+        "nirc.sec295"
+      ],
+      "names": [
+        "PhLaw.Findings.NircRefs.case_130",
+        "PhLaw.Findings.NircRefs.case_21",
+        "PhLaw.Findings.NircRefs.case_109",
+        "PhLaw.Findings.NircRefs.dangling_labels",
+        "PhLaw.Findings.NircRefs.case_only_matches"
+      ],
+      "file": "PhLaw/Findings/NircRefs.lean",
+      "quotes": [
+        {
+          "article": "nirc.sec150B",
+          "at": "2026-04-09",
+          "text": "the sworn statement provided in Section 130(c) of the NIRC"
+        },
+        {
+          "article": "nirc.sec237A",
+          "at": "2026-04-09",
+          "text": "micro and small taxpayers as defined under Section 21(B) of this Code"
+        },
+        {
+          "article": "nirc.sec295",
+          "at": "2026-04-09",
+          "text": "shall be covered by the provisions of Sections 109(U) and 135(A) of this Code"
+        }
+      ]
+    },
+    {
+      "id": "nirc-sec6e-repealed-cited-by-24-196",
+      "instrument": [
+        "nirc"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Sec. 24 and Sec. 196 value real property 'in accordance with Section 6(E) of this Code'. Until RA 12001 took effect on 2024-07-05, Sec. 6(E) was the paragraph 'Authority of the Commissioner to Prescribe Real Property Values'. Sec. 6 now prints (D) and then (F), and no (E). The two sections still name the paragraph.",
+      "articles": [
+        "nirc.sec6",
+        "nirc.sec24",
+        "nirc.sec196"
+      ],
+      "names": [
+        "PhLaw.Findings.NircRefs.sec6_e_before",
+        "PhLaw.Findings.NircRefs.sec24_cites_6e",
+        "PhLaw.Findings.NircRefs.sec196_cites_6e",
+        "PhLaw.Findings.NircRefs.sec6_d_now",
+        "PhLaw.Findings.NircRefs.sec6_f_now",
+        "PhLaw.Findings.NircRefs.sec6_no_e"
+      ],
+      "file": "PhLaw/Findings/NircRefs.lean",
+      "quotes": [
+        {
+          "article": "nirc.sec6",
+          "at": "2024-01-22",
+          "text": "(E) Authority of the Commissioner to Prescribe Real Property Values."
+        },
+        {
+          "article": "nirc.sec24",
+          "at": "2026-04-09",
+          "text": "gross selling price or current fair market value as determined in accordance with Section 6(E) of this Code"
+        },
+        {
+          "article": "nirc.sec196",
+          "at": "2026-04-09",
+          "text": "its fair market value determined in accordance with Section 6(E) of this Code"
+        },
+        {
+          "article": "nirc.sec6",
+          "at": "2026-04-09",
+          "text": "(D) Authority to Terminate Taxable Period."
+        },
+        {
+          "article": "nirc.sec6",
+          "at": "2026-04-09",
+          "text": "(F) Authority of the Commissioner to Inquire into Bank Deposit Accounts"
+        }
+      ]
+    },
+    {
+      "id": "nirc-sec24-subsections-c-d",
+      "instrument": [
+        "nirc"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Sec. 24(A)(1)(a), (b) and (c) apply to income other than that taxed under 'Subsections (B), (C), and (D) of this Section'. Sec. 24 prints paragraphs (A) and (B) only. Capital gains on shares and on real property are printed as (B)(3) and (B)(4). The text still points at two paragraphs that it does not contain.",
+      "articles": [
+        "nirc.sec24",
+        "nirc.sec100",
+        "nirc.sec127"
+      ],
+      "names": [
+        "PhLaw.Findings.NircRefs.sec24_cd_refs",
+        "PhLaw.Findings.NircRefs.sec24_b",
+        "PhLaw.Findings.NircRefs.sec24_b3",
+        "PhLaw.Findings.NircRefs.sec24_b4",
+        "PhLaw.Findings.NircRefs.ref_100",
+        "PhLaw.Findings.NircRefs.ref_127",
+        "PhLaw.Findings.NircRefs.sec24_no_c_no_d",
+        "PhLaw.Findings.NircRefs.sec24_has_a_and_b"
+      ],
+      "file": "PhLaw/Findings/NircRefs.lean",
+      "quotes": [
+        {
+          "article": "nirc.sec24",
+          "at": "2026-04-09",
+          "text": "other than income subject to tax under Subsections (B), (C), and (D) of this Section"
+        },
+        {
+          "article": "nirc.sec24",
+          "at": "2026-04-09",
+          "text": "(B) Rates of Tax on Certain Passive Income. -"
+        },
+        {
+          "article": "nirc.sec24",
+          "at": "2026-04-09",
+          "text": "(3) Capital Gains from the Sale, Exchange, or Disposition of Shares of Stock not Traded in a Local or Foreign Stock Exchange."
+        },
+        {
+          "article": "nirc.sec24",
+          "at": "2026-04-09",
+          "text": "(4) Capital Gains from Sale of Real Property. -"
+        },
+        {
+          "article": "nirc.sec100",
+          "at": "2026-04-09",
+          "text": "Where property, other than real property referred to in Section 24(D), is transferred"
+        },
+        {
+          "article": "nirc.sec127",
+          "at": "2026-04-09",
+          "text": "shall be exempt from the tax imposed in Sections 24(C), 27(D)(2), 28(A)(8)(c), and 28(B)(5)(c) of this Code"
+        }
+      ]
+    },
+    {
+      "id": "nirc-sec34-skips-l-and-ref",
+      "instrument": [
+        "nirc"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Sec. 151-B says 'the optional standard deduction under Section 34(L)'. Sec. 34 prints that deduction as (K) and prints no (L). Until RA 11976 took effect on 2024-01-22 the deduction was (L). The two paragraphs both labelled (M) in Sec. 34 are in the finding nirc-typo-ra12214-sec34-two-m.",
+      "articles": [
+        "nirc.sec34",
+        "nirc.sec151B"
+      ],
+      "names": [
+        "PhLaw.Findings.NircRefs.sec34_k_osd",
+        "PhLaw.Findings.NircRefs.sec34_l_osd_2021",
+        "PhLaw.Findings.NircRefs.ref_151B",
+        "PhLaw.Findings.NircRefs.sec34_no_l",
+        "PhLaw.Findings.NircRefs.sec34_relettered"
+      ],
+      "file": "PhLaw/Findings/NircRefs.lean",
+      "quotes": [
+        {
+          "article": "nirc.sec34",
+          "at": "2026-04-09",
+          "text": "(K) Optional Standard Deduction (OSD). - In lieu of the deductions allowed under the preceding Subsections"
+        },
+        {
+          "article": "nirc.sec34",
+          "at": "2021-12-10",
+          "text": "(L) Optional Standard Deduction (OSD). - In lieu of the deductions allowed under the preceding Subsections"
+        },
+        {
+          "article": "nirc.sec151B",
+          "at": "2026-04-09",
+          "text": "the optional standard deduction under Section 34(L) of this Code shall not be used"
+        }
+      ]
+    },
+    {
+      "id": "nirc-ra11590-gaming-text-in-force",
+      "instrument": [
+        "nirc"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Sec. 125-A, the gaming tax on offshore gaming licensees, was inserted by RA 11590 and no later law in the data edited it. Secs. 22, 25, 27, 28, 106, 108 and 288 also carry offshore gaming wording, each in a version written by a law after RA 11590, and Secs. 106 and 108 refer to 'gaming tax under Section 125-A'. Not checked here: RA 12312 (2025-10-23) Sec. 18 repeals RA 11590 as a whole, as read on its page by the survey node, and the data lists no edit by RA 12312. The consolidated edition used by the edition check prints Sec. 125-A as repealed and omits the gaming wording of Secs. 22 and 288 as spent (data/nirc/sources/consolidated/causes.json, reason ra12312-spent).",
+      "articles": [
+        "nirc.sec125A",
+        "nirc.sec22",
+        "nirc.sec25",
+        "nirc.sec27",
+        "nirc.sec28",
+        "nirc.sec106",
+        "nirc.sec108",
+        "nirc.sec288"
+      ],
+      "names": [
+        "PhLaw.Findings.NircRefs.gaming_125A",
+        "PhLaw.Findings.NircRefs.gaming_22",
+        "PhLaw.Findings.NircRefs.gaming_25",
+        "PhLaw.Findings.NircRefs.gaming_27",
+        "PhLaw.Findings.NircRefs.gaming_28",
+        "PhLaw.Findings.NircRefs.gaming_106",
+        "PhLaw.Findings.NircRefs.gaming_108",
+        "PhLaw.Findings.NircRefs.gaming_288",
+        "PhLaw.Findings.NircRefs.sec125A_only_ra11590",
+        "PhLaw.Findings.NircRefs.gaming_sections_last_law"
+      ],
+      "file": "PhLaw/Findings/NircRefs.lean",
+      "quotes": [
+        {
+          "article": "nirc.sec125A",
+          "at": "2026-04-09",
+          "text": "shall be levied, assessed, and collected a gaming tax equivalent to five percent (5%)"
+        },
+        {
+          "article": "nirc.sec22",
+          "at": "2026-04-09",
+          "text": "The term ‘offshore gaming licensee’ shall refer to the offshore gaming operator"
+        },
+        {
+          "article": "nirc.sec25",
+          "at": "2026-04-09",
+          "text": "(G) Alien Individuals Employed by an Offshore Gaming Licensee and Service Providers."
+        },
+        {
+          "article": "nirc.sec27",
+          "at": "2026-04-09",
+          "text": "(F) Offshore Gaming Licensees."
+        },
+        {
+          "article": "nirc.sec28",
+          "at": "2026-04-09",
+          "text": "(7) Offshore Gaming Licenses."
+        },
+        {
+          "article": "nirc.sec106",
+          "at": "2026-04-09",
+          "text": "Sales to offshore gaming licensees subject to gaming tax under Section 125-A of this Code."
+        },
+        {
+          "article": "nirc.sec108",
+          "at": "2026-04-09",
+          "text": "Services rendered to offshore gaming licensees subject to gaming tax under Section 125-A of this Code"
+        },
+        {
+          "article": "nirc.sec288",
+          "at": "2026-04-09",
+          "text": "Disposition of Revenues from Gaming Tax on Offshore Gaming Licensees."
+        }
+      ]
+    },
+    {
+      "id": "nirc-sec151a-no-outside-paragraph",
+      "instrument": [
+        "nirc"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Sec. 151-A(A) prints one numbered paragraph, '(1) Operations Within Mineral Reservations', then a rate table and a proviso about the margin of operations 'outside mineral reservations'. No line between the opening of (A) and (B) starts with '(2)', and the section prints no heading for operations outside mineral reservations. The reading is that a paragraph for those operations is missing, or that the proviso refers to one the text does not give.",
+      "articles": [
+        "nirc.sec151A"
+      ],
+      "names": [
+        "PhLaw.Findings.NircRefs.royalty_a_intro",
+        "PhLaw.Findings.NircRefs.royalty_a1",
+        "PhLaw.Findings.NircRefs.royalty_proviso",
+        "PhLaw.Findings.NircRefs.royalty_no_outside_paragraph",
+        "PhLaw.Findings.NircRefs.royalty_no_para2_in_a"
+      ],
+      "file": "PhLaw/Findings/NircRefs.lean",
+      "quotes": [
+        {
+          "article": "nirc.sec151A",
+          "at": "2026-04-09",
+          "text": "shall be levied on large-scale metallic mining operations, or the exploration, development, and utilization of metallic minerals under a mineral agreement or financial or technical assistance agreement"
+        },
+        {
+          "article": "nirc.sec151A",
+          "at": "2026-04-09",
+          "text": "(1) Operations Within Mineral Reservations. - Large-scale metallic mining operations within mineral reservations"
+        },
+        {
+          "article": "nirc.sec151A",
+          "at": "2026-04-09",
+          "text": "Provided, That if the margin of large-scale metallic mining operations outside mineral reservations is less than or equal to zero percent (0%)"
+        }
+      ]
+    },
+    {
+      "id": "nirc-sec144-two-penalties-under-eighteen",
+      "instrument": [
+        "nirc"
+      ],
+      "category": "contradiction",
+      "proof": "read",
+      "statement": "Sec. 144(B), on heated tobacco products, has two paragraphs that both reach a sale to a person below eighteen. One prohibits sale to minors, defined as persons below eighteen, and punishes a violation with the penalties of RA 9211 by reference. The other prohibits selling to persons below twenty-one and punishes it with a fine of P10,000.00 and imprisonment of thirty days. RA 9211 is not in this repo, so the text does not show whether the two penalties differ. Sec. 144(C) has the same pair for vapor products.",
+      "articles": [
+        "nirc.sec144"
+      ],
+      "names": [
+        "PhLaw.Findings.NircRefs.tobacco_minors",
+        "PhLaw.Findings.NircRefs.tobacco_minor_18",
+        "PhLaw.Findings.NircRefs.tobacco_21",
+        "PhLaw.Findings.NircRefs.vapor_minors",
+        "PhLaw.Findings.NircRefs.vapor_21"
+      ],
+      "file": "PhLaw/Findings/NircRefs.lean",
+      "quotes": [
+        {
+          "article": "nirc.sec144",
+          "at": "2026-04-09",
+          "text": "The sale and distribution, or transfer of heated tobacco products by any person to minors"
+        },
+        {
+          "article": "nirc.sec144",
+          "at": "2026-04-09",
+          "text": "refers to any person below eighteen (18) years old. Any violation of this provision shall be punishable with the same penalties provided for in Republic Act No. 9211"
+        },
+        {
+          "article": "nirc.sec144",
+          "at": "2026-04-09",
+          "text": "Selling heated tobacco products to persons below twenty-one (21) years old shall be prohibited, and shall be punished with a fine of Ten thousand pesos (P10,000.00) and imprisonment of thirty (30) days."
+        },
+        {
+          "article": "nirc.sec144",
+          "at": "2026-04-09",
+          "text": "The sale and distribution, or transfer of vapor products by any person to minors"
+        },
+        {
+          "article": "nirc.sec144",
+          "at": "2026-04-09",
+          "text": "Selling vapor products to persons below twenty-one (21) years old shall be prohibited, and shall be punished with a fine of Ten thousand pesos (P10,000.00)"
+        }
+      ]
+    }
+  ]
+}

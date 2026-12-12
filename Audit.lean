@@ -31,6 +31,7 @@ import PhLaw.Const.Part22Ordinance
 import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
 import PhLaw.Findings.NircHistory
+import PhLaw.Findings.NircRefs
 import PhLaw.Findings.NircTypos
 import PhLaw.Findings.ReadingBook1
 import PhLaw.Findings.ReadingBook2a
@@ -339,6 +340,61 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Findings.NircHistory.one_version_per_date
 #print axioms PhLaw.Findings.NircHistory.shared_date_2020
 #print axioms PhLaw.Findings.NircHistory.overlap_attributed_to_ra11467
+#print axioms PhLaw.Findings.NircRefs.outside_22
+#print axioms PhLaw.Findings.NircRefs.outside_51
+#print axioms PhLaw.Findings.NircRefs.outside_265A
+#print axioms PhLaw.Findings.NircRefs.outside_286
+#print axioms PhLaw.Findings.NircRefs.report_table
+#print axioms PhLaw.Findings.NircRefs.report_eq
+#print axioms PhLaw.Findings.NircRefs.no_reference_to_absent_section
+#print axioms PhLaw.Findings.NircRefs.outside_refs
+#print axioms PhLaw.Findings.NircRefs.no_reference_to_old_291_292
+#print axioms PhLaw.Findings.NircRefs.allRefs_ok
+#print axioms PhLaw.Findings.NircRefs.groups_cover
+#print axioms PhLaw.Findings.NircRefs.case_130
+#print axioms PhLaw.Findings.NircRefs.case_21
+#print axioms PhLaw.Findings.NircRefs.case_109
+#print axioms PhLaw.Findings.NircRefs.dangling_labels
+#print axioms PhLaw.Findings.NircRefs.case_only_matches
+#print axioms PhLaw.Findings.NircRefs.sec6_e_before
+#print axioms PhLaw.Findings.NircRefs.sec24_cites_6e
+#print axioms PhLaw.Findings.NircRefs.sec196_cites_6e
+#print axioms PhLaw.Findings.NircRefs.sec6_d_now
+#print axioms PhLaw.Findings.NircRefs.sec6_f_now
+#print axioms PhLaw.Findings.NircRefs.sec6_no_e
+#print axioms PhLaw.Findings.NircRefs.sec24_cd_refs
+#print axioms PhLaw.Findings.NircRefs.sec24_b
+#print axioms PhLaw.Findings.NircRefs.sec24_b3
+#print axioms PhLaw.Findings.NircRefs.sec24_b4
+#print axioms PhLaw.Findings.NircRefs.ref_100
+#print axioms PhLaw.Findings.NircRefs.ref_127
+#print axioms PhLaw.Findings.NircRefs.sec24_no_c_no_d
+#print axioms PhLaw.Findings.NircRefs.sec24_has_a_and_b
+#print axioms PhLaw.Findings.NircRefs.sec34_k_osd
+#print axioms PhLaw.Findings.NircRefs.sec34_l_osd_2021
+#print axioms PhLaw.Findings.NircRefs.ref_151B
+#print axioms PhLaw.Findings.NircRefs.sec34_no_l
+#print axioms PhLaw.Findings.NircRefs.sec34_relettered
+#print axioms PhLaw.Findings.NircRefs.gaming_125A
+#print axioms PhLaw.Findings.NircRefs.gaming_22
+#print axioms PhLaw.Findings.NircRefs.gaming_25
+#print axioms PhLaw.Findings.NircRefs.gaming_27
+#print axioms PhLaw.Findings.NircRefs.gaming_28
+#print axioms PhLaw.Findings.NircRefs.gaming_106
+#print axioms PhLaw.Findings.NircRefs.gaming_108
+#print axioms PhLaw.Findings.NircRefs.gaming_288
+#print axioms PhLaw.Findings.NircRefs.sec125A_only_ra11590
+#print axioms PhLaw.Findings.NircRefs.gaming_sections_last_law
+#print axioms PhLaw.Findings.NircRefs.royalty_a_intro
+#print axioms PhLaw.Findings.NircRefs.royalty_a1
+#print axioms PhLaw.Findings.NircRefs.royalty_proviso
+#print axioms PhLaw.Findings.NircRefs.royalty_no_outside_paragraph
+#print axioms PhLaw.Findings.NircRefs.royalty_no_para2_in_a
+#print axioms PhLaw.Findings.NircRefs.tobacco_minors
+#print axioms PhLaw.Findings.NircRefs.tobacco_minor_18
+#print axioms PhLaw.Findings.NircRefs.tobacco_21
+#print axioms PhLaw.Findings.NircRefs.vapor_minors
+#print axioms PhLaw.Findings.NircRefs.vapor_21
 #print axioms PhLaw.Findings.NircTypos.sec24_ra9504_row
 #print axioms PhLaw.Findings.NircTypos.sec24_ra9504_row_last
 #print axioms PhLaw.Findings.NircTypos.sec24_ra9504_proviso
