@@ -14,8 +14,8 @@ Changes are `amend` unless marked insert or repeal. "Effective" follows the law'
 | Law | Title | Approved | Effective | Sections |
 | --- | --- | --- | --- | --- |
 | RA 9224 | Rationalizing the Excise Tax on Automobiles | 2003-08-29 | 2003-08-29 * | 149 |
-| RA 9238 | Amending Secs. 108 and 109 (services out of VAT) | 2004-02-05 | 2004-01-01 | 108, 109 |
-| RA 9243 | Rationalizing the Documentary Stamp Tax | 2004-02-17 | 2004-02-17 * | 174-179, 183, 186, 199; insert 180 (renumbering, see doubts) |
+| RA 9238 | Services out of VAT; gross receipts tax on banks and finance companies back | 2004-02-05 | 2004-01-01 | 108, 109, 121, 122 (121 and 122 "restored with amendments", listed as amend, see Gotchas) |
+| RA 9243 | Rationalizing the Documentary Stamp Tax | 2004-02-17 | 2004-02-17 * | 174-180, 183, 186, 199 (all amend; renumbering, see Gotchas) |
 | RA 9294 | Restoring tax exemption of OBUs and FCDUs | 2004-04-28 | 2004-04-28 * | 27, 28 |
 | RA 9334 | Excise tax on alcohol and tobacco | 2004-12-21 | 2005-01-01 | 131, 141-145, 288 |
 | RA 9337 | Expanded VAT law | 2005-05-24 | 2005-07-01 | 27, 28, 34, 106-114, 116, 117, 119, 121, 148, 151, 236, 237, 288 |
@@ -34,7 +34,7 @@ Changes are `amend` unless marked insert or repeal. "Effective" follows the law'
 | RA 11256 | Gross International Reserves (gold) | 2019-03-29 | 2019-03-29 * | 32, 151 |
 | RA 11346 | Tobacco, heated tobacco, vapor excise | 2019-07-25 | 2020-01-01 | 144-147, 152, 164, 260, 262, 263, 265, 288, 289; insert 263-A, 265-B, 288-A |
 | RA 11467 | Alcohol, tobacco, vapor follow-up | 2020-01-22 | 2020-01-01 | 109, 141-144, 147, 152, 263, 263-A, 265, 288-A; insert 290-A |
-| RA 11534 | CREATE | 2021-03-26 | 2021-04-11 | 22, 25, 27, 28, 34, 40, 57, 109, 116, 204, 290, 291, 292; insert 293-311; repeal 29 |
+| RA 11534 | CREATE | 2021-03-26 | 2021-04-11 | 20, 22, 25, 27, 28, 34, 40, 57, 109, 116, 204, 290, 291, 292; insert 293-311; repeal 29 |
 | RA 11590 | Offshore gaming taxes | 2021-09-22 | 2021-10-08 | 22, 25, 27, 28, 106, 108, 288; insert 125-A |
 | RA 11635 | Sec. 27(B) educational institutions and hospitals | 2021-12-10 | 2021-12-10 * | 27 |
 | RA 11976 | Ease of Paying Taxes | 2024-01-05 | 2024-01-22 | 40 sections: 21, 22, 34, 51, 56-58, 76, 77, 81, 90, 91, 103, 106, 108-120, 128, 200, 204, 229, 235-238, 241-243, 245, 248, 269 |
@@ -57,11 +57,14 @@ Changes are `amend` unless marked insert or repeal. "Effective" follows the law'
 | RA 9480 (2007 amnesty) | Grants relief without rewriting a section. |
 | RA 10708 (TIMTA) | Reporting law; no Code section changed. |
 | RA 10754 (PWD benefits) | Amends RA 7277 Sec. 32, not the Code. |
+| RA 12312 (2025-10-23, offshore gaming ban) | Sec. 18 expressly repeals RA 11590, which put text into Secs. 22, 25, 27, 28, 106, 108, 125-A and 288(G). No other section of RA 12312 changes Code text (the page names the Code only in the title of RA 11590). Under the contract a repeal of an amending law with no express revival is not listed. Lead for a finding: Code text still in force that comes from the repealed RA 11590. |
+| RA 11569, RA 11956 | Extend the estate tax amnesty by amending Secs. 6 and 4 of RA 11213 (the Act's own sections); no Code section changed. |
+| RA 11953 (New Agrarian Emancipation Act) | Its Sec. 7 excludes land awarded to agrarian reform beneficiaries from the gross estate in its own text. I read the page: it does not name or rewrite any Code section. Lead for a finding: it changes how the estate tax applies without changing Code text. |
 | EO 114, EO 125 (2026) | Suspend petroleum excise under the Sec. 148 authority; no text change. |
 
 ## Deviations
 
-- `data/nirc/instrument.json` was needed to run the survey tool. I made a minimal local copy and did not commit it (`nirc-base` writes the real one). `test_survey_verify_passes` skips until it exists.
+- While `nirc-base` was not yet on main I ran the survey tool with a minimal local `instrument.json` that I did not commit. After the rebase the real one is used and `test_survey_verify_passes` runs.
 - RA 11256: not on Lawphil. The saved page is from digest.ph (`ra11256.html`).
 - Dates not in the saved pages (publication dates) come from web summaries (PwC, KPMG, EY, Grant Thornton, Bloomberg Tax, PSE). The evidence field names them.
 - The contract test for rpc requires `approved <= effective`. Three listed laws take effect before approval by their own clause (RA 9238, RA 9648, RA 11467); the nirc test allows it when the evidence says so.
@@ -72,7 +75,10 @@ Changes are `amend` unless marked insert or repeal. "Effective" follows the law'
 
 ## Gotchas
 
-- Renumbering. RA 9243 deletes Sec. 174 and moves old 175 to 180 down by one (and inserts a new 180). RA 11534 inserts a new Title XIII (Secs. 291-311) and "re-sections" the old Repealing (291) and Separability (292) clauses without giving their new numbers. The list names the ids that hold new text, so 291 and 292 are `amend`. The edits node must decide how to model the moved old text.
+- Renumbering rule for the edits node: `changes` lists the final id that holds new text. Moved text is a rewrite of each id. RA 9243: old Sec. 174 is deleted, old 175 to 180 move to 174 to 179 as the law says, and a new Sec. 180 is inserted; ids 174 to 180 are all `amend` because id 180 already existed in RA 8424.
+- RA 11534 (CREATE): the new Title XIII takes ids 291 to 311. Ids 291 and 292 existed (old Repealing Provisions, Separability Clause), so they are `amend`. The law says only that the old Titles XIII and XIV "shall re-sectioned accordingly" and gives no new numbers, so the old text is not under any other listed id. The edits node must decide where it goes.
+- RA 9238 Secs. 121 and 122: the law says "restored with amendments". No law in this list removed them: RA 8424 as saved has both, RA 8761 and RA 9010 only move the start of VAT on bank services to 2003, and RA 9238 Sec. 6 repeals those two items. With no earlier removal there is no text to bring back, so they are `amend`. Lead for a finding: Secs. 121 and 122 were displaced by VAT from 2003-01-01 without an express repeal.
+- RA 11256: the saved page is from digest.ph, which is not an official source. I could not reach a second source (Lawphil has no page; the Senate PDF and the Gazette return 403). Its title, approval date and sections match the title given in a PwC/Senate search result.
 - Subsection repeals (Sec. 34(K) in RA 11976, Sec. 288(B) and (C) in RA 11346) are `amend` of the section.
 - Titles vs. bodies disagree in two laws: RA 12214 title says Sec. 259 but the body amends Sec. 258; RA 11976 title says Sec. 169 but the body amends 242 and 269(j) and not 169.
 - The index search misses laws whose titles do not name the Code. RA 11256 and RA 11534 were found by cross-check.
@@ -80,14 +86,14 @@ Changes are `amend` unless marked insert or repeal. "Effective" follows the law'
 ## Doubts for the gate
 
 - RA 8761 and RA 9010 (out): their only change is the start date of VAT on certain services. If you want every law that changed when the Code applies, add them.
-- RA 12214 effective date: page says after 15 days following publication; reports give publication 2025-06-04 (Manila Bulletin) and 2025-06-09 (Gazette); media say 2025-07-01. Entry uses approved, "not confirmed".
+- RA 12214 effective date (known gap): the page says after 15 days following complete publication; reports give publication 2025-06-04 (Manila Bulletin, PSE circular) and 2025-06-09 (Gazette, KPMG), and KPMG says the law takes effect 2025-07-01, which does not follow from either date. No reliable source fixes it, so the entry uses approved, "not confirmed".
 - RA 12066: Lawphil shows approval 2024-11-08; news reports say it was signed 2024-11-11. RA 12079: page shows 2024-12-06; news says 2024-12-09. Both kept as the page says.
 - RA 12079 and RA 12316: clause "after fifteen days" could give one day later than the reported dates.
 - RA 9337: effective 2005-07-01 by its clause; the 12 percent rate and some parts began later under a court order.
 - RA 9648: effective 2009-03-20 is before approval 2009-06-30, by its own clause.
 - RA 11467: effective 2020-01-01 is before approval 2020-01-22, by its own clause.
 - RA 11213: listed only because Sec. 24 amends Sec. 270.
-- RA 9243, RA 11534: renumbering, see Gotchas.
+- RA 9243, RA 11534, RA 9238: renumbering and "restored", see Gotchas.
 - Possible misses: a law that amends the Code in its body without naming it in the title and without appearing in the BIR or consolidated-edition lists. `nirc-replay`'s comparison with the consolidated text should catch them.
 
 ## Proposed learnings
@@ -97,8 +103,8 @@ Changes are `amend` unless marked insert or repeal. "Effective" follows the law'
 ## Verification
 
 - `uv run python tools/survey.py nirc verify` (with the local instrument.json): 32 pages, 32 laws, 0 failures.
-- `uv run pytest -q tests/test_nirc_survey.py`: 73 passed.
-- Fast check, run after removing the local instrument.json: `lake build` passes; `uv run pytest -q --ignore=tests/test_roundtrip.py` 562 passed, 1 skipped; `tests/test_roundtrip.py` 84 passed.
+- `uv run pytest -q tests/test_nirc_survey.py`: 138 passed (includes `survey.py nirc verify` and the completeness tests, which read each saved page's amendatory headings and compare them with `changes`; documented exceptions are in the test file).
+- See the review-fix commit message and the coordinator report for the `lake build` and full pytest results.
 
 ## Size
 

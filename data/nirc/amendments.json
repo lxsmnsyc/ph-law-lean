@@ -19,7 +19,7 @@
     },
     {
       "id": "ra9238",
-      "title": "Amending Sections 108 and 109 (excluding several services from the VAT coverage)",
+      "title": "Amending Sections 108, 109, 121 and 122 (services out of VAT; gross receipts tax on banks and finance companies back)",
       "kind": "RA",
       "number": "9238",
       "approved": "2004-02-05",
@@ -32,10 +32,18 @@
         {
           "article": "109",
           "action": "amend"
+        },
+        {
+          "article": "121",
+          "action": "amend"
+        },
+        {
+          "article": "122",
+          "action": "amend"
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2004/ra_9238_2004.html",
-      "evidence": "Lawphil page; title and Secs. 1 and 2 amend Secs. 108 and 109. Lapsed into law on 2004-02-05. The effectivity clause sets effect on January 1, 2004, before the approval date.",
+      "evidence": "Lawphil page; Secs. 1 and 2 amend Secs. 108 and 109; Sec. 3 says Sec. 121 'is hereby restored with amendments' and Sec. 4 says the same of Sec. 122. Listed as amend, not restore: no law in the list removed Secs. 121 and 122 (RA 8424 as saved has both, RA 8761 and RA 9010 only move the start of VAT on bank services to 2003, and RA 9238 Sec. 6 repeals those two items). So there is no earlier text to bring back; the Sec. 3 and 4 text is a full rewrite. Lead for a finding: the Code text of Secs. 121 and 122 was displaced by VAT from 2003-01-01 without an express repeal. Lapsed into law on 2004-02-05. The effectivity clause sets effect on January 1, 2004, before the approval date.",
       "sha256": "733853ed888a720fb7ff49e8dff4bfe6516d4e5638888f4639ba8464479618b0"
     },
     {
@@ -71,6 +79,10 @@
           "action": "amend"
         },
         {
+          "article": "180",
+          "action": "amend"
+        },
+        {
           "article": "183",
           "action": "amend"
         },
@@ -81,14 +93,10 @@
         {
           "article": "199",
           "action": "amend"
-        },
-        {
-          "article": "180",
-          "action": "insert"
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2004/ra_9243_2004.html",
-      "evidence": "Lawphil page; Secs. 1 to 8 delete Sec. 174, renumber old Secs. 175 to 180 as 174 to 179 and amend them, insert a new Sec. 180 and amend Secs. 183, 186 and 199. The ids list the text now under each number; renumbering needs a decision in the edits node. Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "evidence": "Lawphil page; Sec. 1 deletes Sec. 174; the next sections renumber old Secs. 175, 176, 177 to 179 and 180 as 174, 175, 176 to 178 and 179 (amending some of them), another inserts a new Sec. 180, and the last amend Secs. 183, 186 and 199. Renumbering rule for the edits node: each id lists the final number whose text changes, and the moved text is a rewrite of that id (old 174 gone, old 175 now under 174, and so on to old 180 under 179, new text under 180). Id 180 existed in RA 8424, so it is amend. Effectivity: 15 days after publication; publication date not found; effective set to approved.",
       "sha256": "a2f1484356cf6e72968b2d2bef363991dc0f88f3ec780b17f75e38b0a8689844"
     },
     {
@@ -1010,6 +1018,10 @@
       "effective": "2021-04-11",
       "changes": [
         {
+          "article": "20",
+          "action": "amend"
+        },
+        {
           "article": "22",
           "action": "amend"
         },
@@ -1143,7 +1155,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2021/ra_11534_2021.html",
-      "evidence": "Lawphil page; Secs. 4 to 16 amend Secs. 22, 25, 27, 28, 34, 40, 57, 109, 116, 204 and 290, repeal Sec. 29, and Sec. 16 puts in a new Title XIII (Secs. 291 to 311) and re-sections the old Titles XIII and XIV. Ids 291 and 292 existed (old Repealing and Separability clauses) so they are listed as amend; where the old text moves is not said. Published 2021-03-27 (Business Mirror, per PwC Tax Alert 25); 15 days later took effect on 2021-04-11.",
+      "evidence": "Lawphil page; Sec. 3 amends Sec. 20 (Submission of Report by the Commissioner); Secs. 4 to 15 amend Secs. 22, 25, 27, 28, 34, 40, 57, 109, 116, 204 and 290 and repeal Sec. 29; Sec. 16 puts in a new Title XIII (Secs. 291 to 311) and says the old Titles XIII and XIV 'shall re-sectioned accordingly'. Ids 291 and 292 existed (old Repealing Provisions, Separability Clause), so they are amend: the new text takes those ids. The law does not say what numbers the old two sections take, so they are not listed under any other id; the edits node must decide (the old text is not carried by any listed change). Published 2021-03-27 (Business Mirror, per PwC Tax Alert 25); 15 days later took effect on 2021-04-11.",
       "sha256": "b97d62fb033399096ad4863960a3c11942b72f3d79f71ba35737dbe917ff7078"
     },
     {
@@ -1686,7 +1698,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2025/ra_12214_2025.html",
-      "evidence": "Lawphil page; Secs. 3 to 24 amend the sections listed. The title says Sec. 259 but the body amends Sec. 258 (unlawful pursuit of business). Effectivity: after 15 days following complete publication; reports give Manila Bulletin 2025-06-04 and Official Gazette 2025-06-09, and media say July 1, 2025; publication date not confirmed; effective set to approved.",
+      "evidence": "Lawphil page; Secs. 3 to 24 amend the sections listed. The title says Sec. 259 but the body amends Sec. 258 (unlawful pursuit of business). Effectivity: after 15 days following complete publication; reports give Manila Bulletin 2025-06-04 and Official Gazette 2025-06-09, and media and KPMG's June 2025 note say it takes effect July 1, 2025, which the clause does not give; publication date not confirmed; effective set to approved. Known gap: no reliable source found that fixes the date.",
       "sha256": "c256b99a793432262f3860b8612f85dd49146d45ce098c2026f33aa7d99b82f3"
     },
     {

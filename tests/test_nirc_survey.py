@@ -30,6 +30,59 @@ def number_key(number):
     return int(re.match(r"\d+", number).group(0))
 
 
+# Completeness: an amendatory heading of the form
+#   "Section N. Section X of the National Internal Revenue Code ... is hereby amended"
+# names a section the law changes. The headings are read from the saved page.
+HEADING = re.compile(
+    r"(?:Section|SEC\.?|Sec\.)\s*\d+\.\s*(?P<head>(?:(?!\.\s+[A-Z])[^\"]){0,300}?)\s*"
+    r"(?:(?:is|are)\s+(?:hereby\s+)?(?:further\s+)?(?:hereby\s+)?|shall\s+be\s+)"
+    r"(?P<act>amended|inserted|added|restored|repealed|deleted|renumbered|introduced)"
+    # RA 11534 Sec. 3 has no verb: "Section 20 of the National Internal Revenue Code of 1997, as follows:"
+    r"|(?:Section|SEC\.?|Sec\.)\s*\d+\.\s*(?P<head2>Sections?\s+\d[^\"]{0,120}?Internal Revenue Code[^\"]{0,40}?),?\s+(?P<act2>as follows)",
+)
+HEAD_SECTIONS = re.compile(r"Sections?\s+((?:\d+(?:-[A-Z])?(?:\s*\([^)]*\))*(?:\s*(?:,|and|to)\s*)?)+)")
+HEAD_ACTION = {"amended": "amend", "inserted": "insert", "added": "insert", "introduced": "insert",
+               "restored": "restore", "repealed": "repeal", "deleted": "repeal", "renumbered": "amend"}
+
+
+def page_text(law_id):
+    import html
+    raw = (SOURCES / f"{law_id}.html").read_bytes().decode("utf-8", "replace")
+    text = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", " ", raw)))
+    return " ".join(text.replace("“", '"').replace("”", '"').split())
+
+
+def declared_sections(law_id):
+    """Section ids that the amendatory headings of a saved page name."""
+    found = {}
+    for match in HEADING.finditer(page_text(law_id)):
+        action = match.group("act") or "amended"
+        head = re.sub(r"\([^)]*\)", "", match.group("head") or match.group("head2"))
+        # only the first "Section ..." of the heading is the target; later ones are references
+        first = HEAD_SECTIONS.search(head)
+        if not first or re.search(r"Republic Act|R\.A\.", head[: first.start()]):
+            continue
+        for article in re.findall(r"\d+(?:-[A-Z])?", first.group(1)):
+            found.setdefault(article, HEAD_ACTION[action])
+    return found
+
+
+# Documented exceptions, keyed by (law id, section id).
+# A heading the pattern reads that is not a change to that Code section:
+HEADING_NOT_A_CHANGE = {
+    ("ra11346", "8"): "repealing clause repeals Sec. 8 of RA 8240, another law",
+    ("ra11467", "2"): "OCR of the heading 'Section 2SS-A' (Sec. 288-A, which is listed)",
+}
+# A listed change whose action differs from the heading's verb:
+ACTION_EXCEPTIONS = {
+    ("ra9238", "121"): "heading says restored; no listed law removed it, so it is a rewrite (amend)",
+    ("ra9238", "122"): "heading says restored; no listed law removed it, so it is a rewrite (amend)",
+    ("ra11346", "288"): "heading repeals subsections (B) and (C) only; the section stays",
+    ("ra11590", "288"): "heading adds subsection (G); the section exists",
+    ("ra11976", "34"): "heading repeals paragraph (K) only; the section stays",
+}
+
+
 def test_top_level():
     assert set(load_json(PATH)) == {"laws"}
     assert laws(), "the list is empty"
@@ -74,6 +127,36 @@ def test_unique_ids():
 def test_sorted():
     keys = [(law["effective"], law["approved"], number_key(law["number"])) for law in laws()]
     assert keys == sorted(keys)
+
+
+@pytest.mark.parametrize("law", laws(), ids=lambda law: law.get("id"))
+def test_every_amendatory_heading_is_listed(law):
+    """Each section the saved page amends, inserts, restores or repeals is in `changes`, with that action."""
+    listed = {change["article"]: change["action"] for change in law["changes"]}
+    for article, action in declared_sections(law["id"]).items():
+        if (law["id"], article) in HEADING_NOT_A_CHANGE:
+            continue
+        assert article in listed, f"{law['id']}: page {action}s Sec. {article}, not in changes"
+        if (law["id"], article) not in ACTION_EXCEPTIONS:
+            assert listed[article] == action, f"{law['id']} Sec. {article}: page says {action}, list says {listed[article]}"
+
+
+@pytest.mark.parametrize("law", laws(), ids=lambda law: law.get("id"))
+def test_every_change_is_on_the_page(law):
+    """Each listed section is named on the saved page after the word Section, Sec. or SEC."""
+    text = page_text(law["id"])
+    for change in law["changes"]:
+        article = re.escape(change["article"])
+        assert re.search(rf"(?:Sections?|SEC\.?|Sec\.)[^.]{{0,120}}(?<![\d-]){article}(?![\d-])", text, re.I), \
+            f"{law['id']}: Sec. {change['article']} is not named on the page"
+
+
+def test_exceptions_are_used():
+    ids = {law["id"]: {c["article"]: c["action"] for c in law["changes"]} for law in laws()}
+    for law_id, article in ACTION_EXCEPTIONS:
+        assert article in ids.get(law_id, {}), f"stale action exception {law_id} {article}"
+    for law_id, article in HEADING_NOT_A_CHANGE:
+        assert article in declared_sections(law_id), f"stale heading exception {law_id} {article}"
 
 
 def test_ra8424_page_not_in_list():
