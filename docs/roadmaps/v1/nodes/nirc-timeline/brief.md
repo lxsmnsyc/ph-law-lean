@@ -1,13 +1,14 @@
 ---
 id: nirc-timeline
 title: NIRC history findings
-status: active
+status: done
 priority: should
 type: feature
 milestone: tax
 size: M
 risk: low
 added: 2026-12-13
+spent: 195000  # worker 139k incl. rebase and fix round, review 56k
 verify: lake build PhLaw.Findings.NircHistory && uv run pytest -q tests/test_findings.py
 owns:
   - PhLaw/Findings/NircHistory.lean
