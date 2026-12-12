@@ -3,7 +3,7 @@ name: bill-format
 version: 1
 status: draft
 audience: public
-approved:
+approved: 2026-12-12
 defined_by: bills
 ---
 

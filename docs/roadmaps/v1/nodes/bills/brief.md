@@ -21,6 +21,9 @@ depends_on:
   - on: gen-lean
     kind: hard
     why: needs the full generated text and history, not the stub
+  - on: instrument-pipeline
+    kind: hard
+    why: reuses tools/replay.py and the replay model, which instrument-pipeline changes and moves
 ---
 
 # Proposed amendments checked against the text
@@ -34,7 +37,7 @@ depends_on:
 - Design: `contracts/bill-format.md`. It is a public contract; build exactly its Design and Interface.
 - Reuse the apply logic of `tools/replay.py` instead of writing a second one. Import it; do not copy it.
 - Penalty names come from `PhLaw/Penalty/Basic.lean` (contract `penalty-model`).
-- The Lean replay model is in `PhLaw/Rpc/Replay.lean` today. Node `instrument-pipeline` may move it to `PhLaw/Kernel/Replay.lean`. Import whichever exists on `main` when you start.
+- The Lean replay model is in `PhLaw/Kernel/Replay.lean` after `instrument-pipeline`. Read its outcome for the new `tools/replay.py` interface (it takes an instrument id).
 
 ## Acceptance
 

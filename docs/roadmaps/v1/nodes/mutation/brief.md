@@ -1,12 +1,13 @@
 ---
 id: mutation
 title: Mutation tests for the replay
-status: active
+status: done
 priority: should
 type: feature
 milestone: v1
 size: M
 risk: low
+spent: 275000
 verify: lake build PhLawTest.Mutation && uv run pytest -q tests/test_mutation.py
 owns:
   - PhLawTest/Mutation.lean

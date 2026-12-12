@@ -83,3 +83,7 @@ The hints come from `tools/gen_mutation.py`, but the kernel checks every one: `<
 
 - Estimated M, actual M. The generator and tests were small; the kernel cost forced a redesign with four lemmas about `replay`.
 - Risk estimated low, measured low. The kernel time was the risk and it fits (about 10 s user, under 30 s extra); the redesign did not touch `gen-lean` files.
+
+## Landed
+
+- On `main` as fd3be15, 2026-12-12. Fresh review: should-fix findings (hint completeness and swap equivalence only in Python) fixed in Lean before landing. Checks on `main`: `lake build`, `pytest` (423, without the round trip), `audit.sh` pass.

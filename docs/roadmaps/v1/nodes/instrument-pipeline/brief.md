@@ -1,7 +1,7 @@
 ---
 id: instrument-pipeline
 title: One history pipeline for any instrument
-status: todo
+status: active
 priority: should
 type: refactor
 milestone: tax
