@@ -1,7 +1,7 @@
 ---
 id: nirc-survey
 title: List every law that changed the NIRC text
-status: todo
+status: active
 priority: should
 type: feature
 milestone: tax

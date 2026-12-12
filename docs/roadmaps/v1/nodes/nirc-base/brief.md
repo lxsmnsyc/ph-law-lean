@@ -1,7 +1,7 @@
 ---
 id: nirc-base
 title: Parse the 1997 NIRC text
-status: todo
+status: active
 priority: should
 type: feature
 milestone: tax

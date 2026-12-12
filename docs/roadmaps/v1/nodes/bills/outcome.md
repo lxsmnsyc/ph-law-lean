@@ -47,3 +47,7 @@
 
 - Estimated M, actual M.
 - Risk estimated low, measured low. Only new files plus one README section; the one contract problem was found and handled by reading.
+
+## Landed
+
+- On `main` as df21c89, 2026-12-12. Fresh review: should-fix (bill theorems missing from the audit), fixed before landing. Change request accepted by the user and folded into `bill-format` v2.

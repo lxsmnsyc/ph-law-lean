@@ -1,7 +1,7 @@
 ---
 name: bill-format
-version: 1
-status: draft
+version: 2
+status: frozen
 audience: public
 approved: 2026-12-12
 defined_by: bills
@@ -41,7 +41,7 @@ How a proposed amendment to the Revised Penal Code is written down and checked a
   - A bill file is an `edit-format` edits file, with `"bill"` in place of `"law"` and an optional `title` and `source` (the page of the bill). Bills live in `data/rpc/bills/<id>.json`.
   - `tools/bill.py <file>` applies the bill to the latest version with the same checks as `tools/replay.py` (`insert` needs a new id, `repeal` needs text) and prints three parts:
     - **Applies**: whether every edit applies. The first edit that does not, and why.
-    - **Broken references**: every `Article <n>` or `Art. <n>` mention, in the bill's new text or anywhere in the rest of the code, that points to an article that is repealed or missing after the bill.
+    - **Broken references**: every `Article <n>` or `Art. <n>` mention, in the bill's new text or anywhere in the rest of the code, that points to an article that is repealed or missing after the bill, unless the same article already pointed to it when it was repealed or missing before the bill.
     - **Changed penalties**: for each article the bill replaces, the penalties named in its text before and after. A penalty is one of the penalty names in the `penalty-model` contract, with its period words, or a fine with its amount.
   - `--lean` also writes `PhLaw/Bills/<Id>.lean` with a theorem that the bill applies, proved by the kernel.
   - Exit code 0 when the bill applies and has no broken references, 1 otherwise.
@@ -67,3 +67,4 @@ How a proposed amendment to the Revised Penal Code is written down and checked a
 ## Changes
 
 - v1: initial.
+- v2: Broken references lists only mentions the bill newly breaks, because today's text already cites repealed Art. 80 (Arts. 12, 13, 24, 68). From the `bills` change request, accepted by the user on 2026-12-12.

@@ -1,12 +1,13 @@
 ---
 id: bills
 title: Proposed amendments checked against the text
-status: active
+status: done
 priority: could
 type: feature
 milestone: v1
 size: M
 risk: low
+spent: 350000
 verify: uv run pytest -q tests/test_bill.py
 owns:
   - tools/bill.py
