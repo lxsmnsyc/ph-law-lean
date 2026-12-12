@@ -110,3 +110,7 @@ Changes are `amend` unless marked insert or repeal. "Effective" follows the law'
 
 - Estimated M, actual M. About 32 pages and one data file.
 - Risk estimated medium, measured medium. The risk is a missed law and uncertain publication dates; the gate and `nirc-replay` catch them.
+
+## Gate
+
+- Approved by the user on 2026-12-12, with the defaults: RA 8761 and RA 9010 stay out; the 17 dates marked * stay on the approved date until `nirc-replay`; renumbering is a rewrite of each id.
