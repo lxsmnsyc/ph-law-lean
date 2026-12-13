@@ -5,6 +5,7 @@ import PhLaw.Act4103.Main
 import PhLaw.Bills.Examplefine
 import PhLaw.Bills.Examplerepeal
 import PhLaw.Const
+import PhLaw.Const.Amendment
 import PhLaw.Const.MartialLaw
 import PhLaw.Const.Part00Preamble
 import PhLaw.Const.Part01Art1
@@ -30,6 +31,7 @@ import PhLaw.Const.Part20Art17
 import PhLaw.Const.Part21Art18
 import PhLaw.Const.Part22Ordinance
 import PhLaw.Const.Refs
+import PhLaw.Findings.ConstAmendment
 import PhLaw.Findings.ConstMartialLaw
 import PhLaw.Findings.Fossils
 import PhLaw.Findings.History

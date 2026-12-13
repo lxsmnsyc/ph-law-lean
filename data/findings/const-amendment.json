@@ -1,0 +1,164 @@
+{
+  "findings": [
+    {
+      "id": "const-amendment-vote-phrase-two-readings",
+      "instrument": ["const"],
+      "category": "model",
+      "proof": "read",
+      "statement": "Art. XVII Sec. 1(1) lets Congress propose an amendment or revision 'upon a vote of three-fourths of all its Members', and Sec. 3 lets Congress call a convention 'by a vote of two-thirds of all its Members'. Neither section says whether the two Houses vote together or each alone. Art. VII Sec. 18 says 'voting jointly' outright for a majority vote of Congress, and Art. XVII has no such phrase. The wording supports two readings, a joint count of all Members of both Houses and a separate count in each House. The model gives both and does not say which is right. Art. VI Sec. 2 names the Senate as twenty-four Senators, and Art. VI Sec. 5 names the House as not more than two hundred and fifty members, unless otherwise fixed by law.",
+      "articles": ["const.art17.sec1", "const.art17.sec3", "const.art7.sec18", "const.art6.sec2", "const.art6.sec5"],
+      "names": [
+        "PhLaw.Findings.ConstAmendment.sec1_three_fourths",
+        "PhLaw.Findings.ConstAmendment.sec3_two_thirds",
+        "PhLaw.Findings.ConstAmendment.jointly_art7",
+        "PhLaw.Findings.ConstAmendment.senate_size",
+        "PhLaw.Findings.ConstAmendment.house_size"
+      ],
+      "file": "PhLaw/Findings/ConstAmendment.lean",
+      "quotes": [
+        { "article": "const.art17.sec1", "text": "The Congress, upon a vote of three-fourths of all its Members" },
+        { "article": "const.art17.sec3", "text": "The Congress may, by a vote of two-thirds of all its Members, call a constitutional convention" },
+        { "article": "const.art7.sec18", "text": "The Congress, voting jointly, by a vote of at least a majority of all its Members" },
+        { "article": "const.art6.sec2", "text": "The Senate shall be composed of twenty-four Senators" },
+        { "article": "const.art6.sec5", "text": "The House of Representatives shall be composed of not more than two hundred and fifty members, unless otherwise fixed by law" }
+      ]
+    },
+    {
+      "id": "const-amendment-joint-zero-senators",
+      "instrument": ["const"],
+      "category": "model",
+      "proof": "lean",
+      "statement": "If Art. XVII Sec. 1(1) is read as one joint count of 'all its Members' of both Houses, then for all chamber sizes s and h with 3(s+h) <= 4h, which is the same as 3s <= h, a vote with every House Member in favor and no Senator in favor reaches three-fourths of all Members. When 3s > h the same vote does not reach it. The model counts abstentions and absences as not in favor, takes all Members to be the full size of both Houses, and does not model vacancies. The theorem is for every pair of sizes, not an instance.",
+      "articles": ["const.art17.sec1"],
+      "names": [
+        "PhLaw.Findings.ConstAmendment.joint_zero_senators",
+        "PhLaw.Findings.ConstAmendment.joint_zero_senators_iff",
+        "PhLaw.Findings.ConstAmendment.sec1_three_fourths"
+      ],
+      "file": "PhLaw/Findings/ConstAmendment.lean",
+      "quotes": [
+        { "article": "const.art17.sec1", "text": "The Congress, upon a vote of three-fourths of all its Members" }
+      ]
+    },
+    {
+      "id": "const-amendment-joint-named-sizes",
+      "instrument": ["const"],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Under the joint reading of Art. XVII Sec. 1(1), with the Senate at the twenty-four Senators that Art. VI Sec. 2 names and the House at 250, the largest size Art. VI Sec. 5 names ('not more than two hundred and fifty members, unless otherwise fixed by law'), a vote with all 24 Senators not in favor and all 250 House Members in favor reaches three-fourths of all 274 Members, so the vote passes with no Senator in favor. Law may have fixed another House size since, and the theorem uses no other number. It says nothing about the separate reading.",
+      "articles": ["const.art17.sec1", "const.art6.sec2", "const.art6.sec5"],
+      "names": [
+        "PhLaw.Findings.ConstAmendment.joint_named_sizes",
+        "PhLaw.Findings.ConstAmendment.sec1_three_fourths",
+        "PhLaw.Findings.ConstAmendment.senate_size",
+        "PhLaw.Findings.ConstAmendment.house_size"
+      ],
+      "file": "PhLaw/Findings/ConstAmendment.lean",
+      "quotes": [
+        { "article": "const.art17.sec1", "text": "The Congress, upon a vote of three-fourths of all its Members" },
+        { "article": "const.art6.sec2", "text": "The Senate shall be composed of twenty-four Senators" },
+        { "article": "const.art6.sec5", "text": "The House of Representatives shall be composed of not more than two hundred and fifty members, unless otherwise fixed by law" }
+      ]
+    },
+    {
+      "id": "const-amendment-separate-seven-senators-block",
+      "instrument": ["const"],
+      "category": "model",
+      "proof": "lean",
+      "statement": "If Art. XVII Sec. 1(1) is read as three-fourths of all Members of each House counted apart, then with the twenty-four Senators that Art. VI Sec. 2 names, any 7 Senators not in favor block the vote, for every House size and every House vote. Six Senators not in favor do not block it when every House Member is in favor, for every House size, so 7 is the least number that blocks. The model counts abstentions and absences as not in favor.",
+      "articles": ["const.art17.sec1", "const.art6.sec2"],
+      "names": [
+        "PhLaw.Findings.ConstAmendment.separate_seven_block",
+        "PhLaw.Findings.ConstAmendment.separate_six_do_not_block",
+        "PhLaw.Findings.ConstAmendment.sec1_three_fourths",
+        "PhLaw.Findings.ConstAmendment.senate_size"
+      ],
+      "file": "PhLaw/Findings/ConstAmendment.lean",
+      "quotes": [
+        { "article": "const.art17.sec1", "text": "The Congress, upon a vote of three-fourths of all its Members" },
+        { "article": "const.art6.sec2", "text": "The Senate shall be composed of twenty-four Senators" }
+      ]
+    },
+    {
+      "id": "const-amendment-two-thirds-not-three-fourths",
+      "instrument": ["const"],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Art. XVII Sec. 1(1) asks three-fourths of all Members to propose an amendment or revision, and Sec. 3 asks two-thirds of all Members to call a convention. Under the joint reading and under the separate reading, for all chamber sizes and all votes, every count that reaches three-fourths reaches two-thirds. With the named sizes (24 Senators and 250 House Members, the House size being 'unless otherwise fixed by law'), some counts reach two-thirds and not three-fourths under each reading: 183 House votes and no Senator in favor under the joint reading, and 16 Senators and 167 House Members in favor under the separate reading. The statement says nothing about which reading is right.",
+      "articles": ["const.art17.sec1", "const.art17.sec3", "const.art6.sec2", "const.art6.sec5"],
+      "names": [
+        "PhLaw.Findings.ConstAmendment.joint_three_fourths_two_thirds",
+        "PhLaw.Findings.ConstAmendment.separate_three_fourths_two_thirds",
+        "PhLaw.Findings.ConstAmendment.joint_two_thirds_only",
+        "PhLaw.Findings.ConstAmendment.separate_two_thirds_only",
+        "PhLaw.Findings.ConstAmendment.sec1_three_fourths",
+        "PhLaw.Findings.ConstAmendment.sec3_two_thirds",
+        "PhLaw.Findings.ConstAmendment.senate_size",
+        "PhLaw.Findings.ConstAmendment.house_size"
+      ],
+      "file": "PhLaw/Findings/ConstAmendment.lean",
+      "quotes": [
+        { "article": "const.art17.sec1", "text": "The Congress, upon a vote of three-fourths of all its Members" },
+        { "article": "const.art17.sec3", "text": "The Congress may, by a vote of two-thirds of all its Members, call a constitutional convention" },
+        { "article": "const.art6.sec2", "text": "The Senate shall be composed of twenty-four Senators" },
+        { "article": "const.art6.sec5", "text": "The House of Representatives shall be composed of not more than two hundred and fifty members, unless otherwise fixed by law" }
+      ]
+    },
+    {
+      "id": "const-amendment-initiative-percentages",
+      "instrument": ["const"],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Art. XVII Sec. 2 asks a petition for at least twelve per centum of the total number of registered voters, of which every legislative district must be represented by at least three per centum of the registered voters therein. The model sums registered voters over the districts and treats a petition as meeting Sec. 2 when both percentages hold. As a model assumption, not from the text, it also requires registered voters overall and in every district, so an empty list of districts passes nothing. The model proves that three per centum in every district does not give twelve per centum overall, and that twelve per centum overall does not give three per centum in every district, so neither condition replaces the other. The model does not check that signers are registered voters of their district.",
+      "articles": ["const.art17.sec2"],
+      "names": [
+        "PhLaw.Findings.ConstAmendment.petition_ok_iff",
+        "PhLaw.Findings.ConstAmendment.three_each_not_twelve",
+        "PhLaw.Findings.ConstAmendment.twelve_not_three_each",
+        "PhLaw.Findings.ConstAmendment.initiative_12",
+        "PhLaw.Findings.ConstAmendment.initiative_3"
+      ],
+      "file": "PhLaw/Findings/ConstAmendment.lean",
+      "quotes": [
+        { "article": "const.art17.sec2", "text": "upon a petition of at least twelve per centum of the total number of registered voters" },
+        { "article": "const.art17.sec2", "text": "of which every legislative district must be represented by at least three per centum of the registered voters therein" }
+      ]
+    },
+    {
+      "id": "const-amendment-initiative-five-years",
+      "instrument": ["const"],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Art. XVII Sec. 2 says no amendment under that section shall be authorized within five years following the ratification of the Constitution nor oftener than once every five years thereafter. The model counts whole years: authorized years r < y1 < y2 < ... with y1 at least r + 5 and each year at least 5 after the one before. The model proves that every authorized year is at least r + 5, and that when all authorized years are at most n, five times the number of authorized amendments is at most n - r. The text does not say how to count the boundary day, and the model does not model days for this rule.",
+      "articles": ["const.art17.sec2"],
+      "names": [
+        "PhLaw.Findings.ConstAmendment.five_years_after_ratification",
+        "PhLaw.Findings.ConstAmendment.five_years_count",
+        "PhLaw.Findings.ConstAmendment.five_years"
+      ],
+      "file": "PhLaw/Findings/ConstAmendment.lean",
+      "quotes": [
+        { "article": "const.art17.sec2", "text": "No amendment under this section shall be authorized within five years following the ratification of this Constitution nor oftener than once every five years thereafter." }
+      ]
+    },
+    {
+      "id": "const-amendment-plebiscite-window",
+      "instrument": ["const"],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Art. XVII Sec. 4 says the plebiscite shall be held not earlier than sixty days nor later than ninety days after the approval of the amendment or revision under Sec. 1, or after the certification by the Commission on Elections of the sufficiency of the petition under Sec. 2. The model reads both ends as included, so with a the day of approval or of certification the allowed days are a + 60 to a + 90. The model proves that this window has exactly 31 days, for every a, and that a day is in it exactly when it lies between the two ends. The model does not count the votes cast.",
+      "articles": ["const.art17.sec4"],
+      "names": [
+        "PhLaw.Findings.ConstAmendment.plebiscite_window_31",
+        "PhLaw.Findings.ConstAmendment.plebiscite_window_days",
+        "PhLaw.Findings.ConstAmendment.plebiscite_1",
+        "PhLaw.Findings.ConstAmendment.plebiscite_2"
+      ],
+      "file": "PhLaw/Findings/ConstAmendment.lean",
+      "quotes": [
+        { "article": "const.art17.sec4", "text": "which shall be held not earlier than sixty days nor later than ninety days after the approval of such amendment or revision" },
+        { "article": "const.art17.sec4", "text": "which shall be held not earlier than sixty days nor later than ninety days after the certification by the Commission on Elections of the sufficiency of the petition" }
+      ]
+    }
+  ]
+}

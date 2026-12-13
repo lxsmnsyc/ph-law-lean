@@ -5,6 +5,7 @@ import PhLaw.Act4103.Main
 import PhLaw.Bills.Examplefine
 import PhLaw.Bills.Examplerepeal
 import PhLaw.Const
+import PhLaw.Const.Amendment
 import PhLaw.Const.MartialLaw
 import PhLaw.Const.Part00Preamble
 import PhLaw.Const.Part01Art1
@@ -30,6 +31,7 @@ import PhLaw.Const.Part20Art17
 import PhLaw.Const.Part21Art18
 import PhLaw.Const.Part22Ordinance
 import PhLaw.Const.Refs
+import PhLaw.Findings.ConstAmendment
 import PhLaw.Findings.ConstMartialLaw
 import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
@@ -109,6 +111,32 @@ import PhLaw.Statutes.Ra9344
 import PhLaw.Statutes.Ra9346
 import PhLawTest.Mutation
 
+#print axioms PhLaw.Findings.ConstAmendment.sec1_three_fourths
+#print axioms PhLaw.Findings.ConstAmendment.sec3_two_thirds
+#print axioms PhLaw.Findings.ConstAmendment.jointly_art7
+#print axioms PhLaw.Findings.ConstAmendment.senate_size
+#print axioms PhLaw.Findings.ConstAmendment.house_size
+#print axioms PhLaw.Findings.ConstAmendment.joint_zero_senators
+#print axioms PhLaw.Findings.ConstAmendment.joint_zero_senators_iff
+#print axioms PhLaw.Findings.ConstAmendment.joint_named_sizes
+#print axioms PhLaw.Findings.ConstAmendment.separate_seven_block
+#print axioms PhLaw.Findings.ConstAmendment.separate_six_do_not_block
+#print axioms PhLaw.Findings.ConstAmendment.joint_three_fourths_two_thirds
+#print axioms PhLaw.Findings.ConstAmendment.separate_three_fourths_two_thirds
+#print axioms PhLaw.Findings.ConstAmendment.joint_two_thirds_only
+#print axioms PhLaw.Findings.ConstAmendment.separate_two_thirds_only
+#print axioms PhLaw.Findings.ConstAmendment.petition_ok_iff
+#print axioms PhLaw.Findings.ConstAmendment.three_each_not_twelve
+#print axioms PhLaw.Findings.ConstAmendment.twelve_not_three_each
+#print axioms PhLaw.Findings.ConstAmendment.initiative_12
+#print axioms PhLaw.Findings.ConstAmendment.initiative_3
+#print axioms PhLaw.Findings.ConstAmendment.five_years_after_ratification
+#print axioms PhLaw.Findings.ConstAmendment.five_years_count
+#print axioms PhLaw.Findings.ConstAmendment.five_years
+#print axioms PhLaw.Findings.ConstAmendment.plebiscite_window_31
+#print axioms PhLaw.Findings.ConstAmendment.plebiscite_window_days
+#print axioms PhLaw.Findings.ConstAmendment.plebiscite_1
+#print axioms PhLaw.Findings.ConstAmendment.plebiscite_2
 #print axioms PhLaw.Findings.ConstMartialLaw.first_proclamation
 #print axioms PhLaw.Findings.ConstMartialLaw.sixty_days
 #print axioms PhLaw.Findings.ConstMartialLaw.condition
