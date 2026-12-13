@@ -1,0 +1,112 @@
+{
+  "findings": [
+    {
+      "id": "const-art12-sec1-full-of-efficient",
+      "instrument": ["const"],
+      "category": "typo",
+      "proof": "read",
+      "statement": "The Lawphil copy (`data/const/sources/cons1987.html`) prints 'industries that make full of efficient use of human and natural resources' in Art. XII Sec. 1. The Wikisource copy (`data/const/sources/wikisource1987.html`) prints 'make full and efficient use'. 'Full of efficient use' does not parse, and 'full and efficient use' does. This may be a slip of the web copy and not of the official text; no scan of the Constitution was checked.",
+      "articles": ["const.art12.sec1"],
+      "names": ["PhLaw.Findings.ConstReadingB.art12_sec1_full_of_efficient_1"],
+      "file": "PhLaw/Findings/ConstReadingB.lean",
+      "quotes": [
+        { "article": "const.art12.sec1", "text": "through industries that make full of efficient use of human and natural resources" }
+      ]
+    },
+    {
+      "id": "const-art12-sec1-region-s",
+      "instrument": ["const"],
+      "category": "typo",
+      "proof": "read",
+      "statement": "The Lawphil copy (`data/const/sources/cons1987.html`) prints 'all region s of the country' in Art. XII Sec. 1, with a space before the final s. The Wikisource copy (`data/const/sources/wikisource1987.html`) prints 'all regions of the country'. This may be a slip of the web copy and not of the official text; no scan of the Constitution was checked.",
+      "articles": ["const.art12.sec1"],
+      "names": ["PhLaw.Findings.ConstReadingB.art12_sec1_region_s_1"],
+      "file": "PhLaw/Findings/ConstReadingB.lean",
+      "quotes": [
+        { "article": "const.art12.sec1", "text": "all region s of the country shall be given optimum opportunity to develop" }
+      ]
+    },
+    {
+      "id": "const-art13-sec13-disabled-person",
+      "instrument": ["const"],
+      "category": "typo",
+      "proof": "read",
+      "statement": "The Lawphil copy (`data/const/sources/cons1987.html`) prints 'a special agency for disabled person for their rehabilitation' in Art. XIII Sec. 13. The Wikisource copy (`data/const/sources/wikisource1987.html`) prints 'disabled persons'. The singular reads grammatically, but the plural 'their rehabilitation, self-development, and self-reliance, and their integration' that follows fits 'persons' as well. The claim rests on the Wikisource copy printing 'persons'. This may be a slip of the web copy and not of the official text; no scan of the Constitution was checked.",
+      "articles": ["const.art13.sec13"],
+      "names": ["PhLaw.Findings.ConstReadingB.art13_sec13_disabled_person_1"],
+      "file": "PhLaw/Findings/ConstReadingB.lean",
+      "quotes": [
+        { "article": "const.art13.sec13", "text": "The State shall establish a special agency for disabled person for their rehabilitation, self-development, and self-reliance, and their integration into the mainstream of society." }
+      ]
+    },
+    {
+      "id": "const-ordinance-sec1-cityl",
+      "instrument": ["const"],
+      "category": "typo",
+      "proof": "read",
+      "statement": "The Lawphil copy (`data/const/sources/cons1987.html`) prints 'between Manila and Quezon Cityl;' in the Sixth District of Manila, Ordinance Sec. 1. The Wikisource copy (`data/const/sources/wikisource1987.html`) prints the same, so both web copies agree. The text names the boundary between Manila and Quezon City, so the context needs 'City'. This may be a slip of the web copy and not of the official text; no scan of the Constitution was checked.",
+      "articles": ["const.ordinance.sec1"],
+      "names": ["PhLaw.Findings.ConstReadingB.ordinance_sec1_cityl_1"],
+      "file": "PhLaw/Findings/ConstReadingB.lean",
+      "quotes": [
+        { "article": "const.ordinance.sec1", "text": "City boundary between Manila and Quezon Cityl;" }
+      ]
+    },
+    {
+      "id": "const-ordinance-sec1-guazon",
+      "instrument": ["const"],
+      "category": "typo",
+      "proof": "read",
+      "statement": "The Lawphil copy (`data/const/sources/cons1987.html`) prints 'Paz M. Guazon Street' in the Sixth District of Manila, Ordinance Sec. 1, right after 'Paz M. Guanzon Street' in the same sentence, and 'Paz M. Guanzon Street' is also printed in the Fifth District. The Wikisource copy (`data/const/sources/wikisource1987.html`) prints the same, so both web copies agree. The same street is meant in the same sentence, so the context needs 'Guanzon'. This may be a slip of the web copy and not of the official text; no scan of the Constitution was checked.",
+      "articles": ["const.ordinance.sec1"],
+      "names": ["PhLaw.Findings.ConstReadingB.ordinance_sec1_guazon_1"],
+      "file": "PhLaw/Findings/ConstReadingB.lean",
+      "quotes": [
+        { "article": "const.ordinance.sec1", "text": "Estero de Pandacan going northward to Paz M. Guanzon Street, then northward on Paz M. Guazon Street up to Pasig River" }
+      ]
+    },
+    {
+      "id": "const-ordinance-sec1-laog",
+      "instrument": ["const"],
+      "category": "typo",
+      "proof": "read",
+      "statement": "The Lawphil copy (`data/const/sources/cons1987.html`) has no Ordinance beyond Metro Manila, so only the Wikisource copy (`data/const/sources/wikisource1987.html`), the source of `text.json` for this part, can be read. It prints 'ILOCOS NORTE, with Laog City' in Ordinance Sec. 1, and in the next clause names the First District as 'Laoag City'. The context needs 'Laoag'. This may be a slip of the web copy and not of the official text; no scan of the Constitution was checked.",
+      "articles": ["const.ordinance.sec1"],
+      "names": ["PhLaw.Findings.ConstReadingB.ordinance_sec1_laog_1"],
+      "file": "PhLaw/Findings/ConstReadingB.lean",
+      "quotes": [
+        { "article": "const.ordinance.sec1", "text": "ILOCOS NORTE, with Laog City, two (2) - First District: Laoag City and the Municipalities of Bacarra" }
+      ]
+    },
+    {
+      "id": "const-ordinance-sec1-distict",
+      "instrument": ["const"],
+      "category": "typo",
+      "proof": "read",
+      "statement": "The Lawphil copy (`data/const/sources/cons1987.html`) has no Ordinance beyond Metro Manila, so only the Wikisource copy (`data/const/sources/wikisource1987.html`), the source of `text.json` for this part, can be read. It prints 'Second Distict' for Bulacan in Ordinance Sec. 1, while the Third District of the same entry is written 'Third District'. The context needs 'District'. This may be a slip of the web copy and not of the official text; no scan of the Constitution was checked.",
+      "articles": ["const.ordinance.sec1"],
+      "names": [
+        "PhLaw.Findings.ConstReadingB.ordinance_sec1_distict_1",
+        "PhLaw.Findings.ConstReadingB.ordinance_sec1_distict_2"
+      ],
+      "file": "PhLaw/Findings/ConstReadingB.lean",
+      "quotes": [
+        { "article": "const.ordinance.sec1", "text": "Second Distict: Municipalities of Baliuag" },
+        { "article": "const.ordinance.sec1", "text": "Third District: Municipalities of San Miguel, San Ildefonso" }
+      ]
+    },
+    {
+      "id": "const-ordinance-sec3-entitiled",
+      "instrument": ["const"],
+      "category": "typo",
+      "proof": "read",
+      "statement": "The Lawphil copy (`data/const/sources/cons1987.html`) has no Ordinance beyond Metro Manila, so only the Wikisource copy (`data/const/sources/wikisource1987.html`), the source of `text.json` for this part, can be read. It prints 'shall be entitiled in the immediately following election' in Ordinance Sec. 3. The context needs 'entitled'. This may be a slip of the web copy and not of the official text; no scan of the Constitution was checked.",
+      "articles": ["const.ordinance.sec3"],
+      "names": ["PhLaw.Findings.ConstReadingB.ordinance_sec3_entitiled_1"],
+      "file": "PhLaw/Findings/ConstReadingB.lean",
+      "quotes": [
+        { "article": "const.ordinance.sec3", "text": "shall be entitiled in the immediately following election to at least one Member" }
+      ]
+    }
+  ]
+}
