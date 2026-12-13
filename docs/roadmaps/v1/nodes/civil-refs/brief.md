@@ -24,4 +24,4 @@ Findings in `data/findings/civil-refs.json` with a Lean module: a computed check
 
 - Typo leads, both copies agree but the accepted text differs: Art. 717 "some article or fraud" (accepted: "artifice"), Art. 1460 "physical segregated" (accepted: "physically"). A third copy is needed before a correction.
 - Art. 831: "later wills" (Lawphil) against "latter wills" (Corpus Juris). Unclear; either reading fits.
-- The other leads are in the outcomes of `civil-survey`, `civil-base` and `civil-edits`.
+- The other leads are in `nodes/civil-edits/outcome.md` and in the archived outcomes of `civil-survey` and `civil-base`: `git show 8ee5b81^:docs/roadmaps/v1/nodes/civil-survey/outcome.md` (same path for `civil-base`).
