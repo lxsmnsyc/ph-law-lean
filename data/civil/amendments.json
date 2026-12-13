@@ -1,0 +1,1319 @@
+{
+  "laws": [
+    {
+      "id": "ra6268",
+      "title": "Amending the second paragraph of Article 78 (marriages between Muslims and non-Christians)",
+      "kind": "RA",
+      "number": "6268",
+      "approved": "1971-06-19",
+      "effective": "1969-06-18",
+      "changes": [
+        {
+          "article": "78",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1971/ra_6268_1971.html",
+      "evidence": "Lawphil page; Sec. 1 amends the second paragraph of Article 78 of RA 386 (twenty years becomes thirty years). Found by the Lawphil index search for 'Civil Code'. Sec. 2 sets effect 'as of June 18, 1969', before the approval date (1971-06-19): the day the original twenty-year period ran out.",
+      "sha256": "e7cf6f92130ef7985849ddd286439904011fc2479e5f7487a65e445807164ad4"
+    },
+    {
+      "id": "ra6514",
+      "title": "Authorization to solemnize marriage valid for three years, amending Article 95",
+      "kind": "RA",
+      "number": "6514",
+      "approved": "1972-07-22",
+      "effective": "1972-07-22",
+      "changes": [
+        {
+          "article": "95",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1972/ra_6514_1972.html",
+      "evidence": "Lawphil page; Sec. 1 says 'Article 95 of Republic Act Numbered Three hundred and eight-six is hereby amended to read as follows'. Found by the Lawphil index search for 'Civil Code'. Sec. 2: takes effect upon its approval; publication date not needed (approved before 1986) and not found.",
+      "sha256": "8d914b135d9554590ff4eb19689fa120d94114ce51a7f4ae436f468e6cbdd060"
+    },
+    {
+      "id": "pd603",
+      "title": "The Child and Youth Welfare Code",
+      "kind": "PD",
+      "number": "603",
+      "approved": "1974-12-10",
+      "effective": "1975-06-10",
+      "changes": [
+        {
+          "article": "334",
+          "action": "repeal"
+        },
+        {
+          "article": "335",
+          "action": "repeal"
+        },
+        {
+          "article": "336",
+          "action": "repeal"
+        },
+        {
+          "article": "337",
+          "action": "repeal"
+        },
+        {
+          "article": "338",
+          "action": "repeal"
+        },
+        {
+          "article": "339",
+          "action": "repeal"
+        },
+        {
+          "article": "340",
+          "action": "repeal"
+        },
+        {
+          "article": "341",
+          "action": "repeal"
+        },
+        {
+          "article": "342",
+          "action": "repeal"
+        },
+        {
+          "article": "343",
+          "action": "repeal"
+        },
+        {
+          "article": "344",
+          "action": "repeal"
+        },
+        {
+          "article": "345",
+          "action": "repeal"
+        },
+        {
+          "article": "346",
+          "action": "repeal"
+        },
+        {
+          "article": "347",
+          "action": "repeal"
+        },
+        {
+          "article": "348",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1974/pd_603_1974.html",
+      "evidence": "Lawphil page; Art. 26 (Repealing Clause): 'Articles 334 up to 348 inclusive on Adoption, are hereby expressly repealed and replaced by Section B of this Chapter.' Also listed as an amending law of RA 386 by WIPO Lex. Art. 5 restates Art. 40 of the Civil Code without amending its text (not listed). Effectivity clause: 'six months after its approval'; effective date derived from the approval date 1974-12-10.",
+      "sha256": "b9a3c6a442136cfef46b9edd7482c682ea0297bb53d143a0adc1d4e8ae978882"
+    },
+    {
+      "id": "pd1755",
+      "title": "A Decree Amending Article 1146 of the Civil Code",
+      "kind": "PD",
+      "number": "1755",
+      "approved": "1980-12-24",
+      "effective": "1980-12-24",
+      "changes": [
+        {
+          "article": "1146",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1980/pd_1755_1980.html",
+      "evidence": "Lawphil page; item 1: 'Article 1146 of the Civil Code of the Philippines is hereby amended to read as follows'. The Lawphil RA 386 page already prints Art. 1146 as amended, with the note '(As amended by PD No. 1755, Dec. 24, 1980.)'; WIPO Lex lists it too. Item 2: 'This Decree takes effect immediately'; publication date not needed (approved before 1986) and not found.",
+      "sha256": "22d933b6fbc6e5fa1c0585ba5f152f7324e24c7ed53b3d521b8c52a242de4419"
+    },
+    {
+      "id": "eo200",
+      "title": "Providing for the publication of laws either in the Official Gazette or in a newspaper of general circulation",
+      "kind": "EO",
+      "number": "200",
+      "approved": "1987-06-18",
+      "effective": "1987-06-29",
+      "changes": [
+        {
+          "article": "2",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/executive/execord/eo1987/eo_200_1987.html",
+      "evidence": "Lawphil page; Sec. 1 restates the first sentence of Article 2 with 'either in the Official Gazette or in a newspaper of general circulation in the Philippines'; Sec. 2: 'Article 2 of Republic Act No. 386 ... and all other laws inconsistent with this Executive Order are hereby repealed or modified accordingly'. The whereas clause says Article 2 'should accordingly be amended'. Listed as amend, not repeal: Art. 2 is named as its own item and Sec. 1 gives its new rule; WIPO Lex lists EO 200 as an amending law. Sec. 3: takes effect immediately after publication in the Official Gazette. Published in 83 OG No. 26, 3038-A, issue of June 29, 1987 (Supreme Court E-Library citation); the release date of that issue was not confirmed.",
+      "sha256": "2ad23be7534589e7942943e9a2fbef3c6c870d706013a6d6ff0502d48847c918"
+    },
+    {
+      "id": "eo209",
+      "title": "The Family Code of the Philippines",
+      "kind": "EO",
+      "number": "209",
+      "approved": "1987-07-06",
+      "effective": "1988-08-03",
+      "changes": [
+        {
+          "article": "52",
+          "action": "repeal"
+        },
+        {
+          "article": "53",
+          "action": "repeal"
+        },
+        {
+          "article": "54",
+          "action": "repeal"
+        },
+        {
+          "article": "55",
+          "action": "repeal"
+        },
+        {
+          "article": "56",
+          "action": "repeal"
+        },
+        {
+          "article": "57",
+          "action": "repeal"
+        },
+        {
+          "article": "58",
+          "action": "repeal"
+        },
+        {
+          "article": "59",
+          "action": "repeal"
+        },
+        {
+          "article": "60",
+          "action": "repeal"
+        },
+        {
+          "article": "61",
+          "action": "repeal"
+        },
+        {
+          "article": "62",
+          "action": "repeal"
+        },
+        {
+          "article": "63",
+          "action": "repeal"
+        },
+        {
+          "article": "64",
+          "action": "repeal"
+        },
+        {
+          "article": "65",
+          "action": "repeal"
+        },
+        {
+          "article": "66",
+          "action": "repeal"
+        },
+        {
+          "article": "67",
+          "action": "repeal"
+        },
+        {
+          "article": "68",
+          "action": "repeal"
+        },
+        {
+          "article": "69",
+          "action": "repeal"
+        },
+        {
+          "article": "70",
+          "action": "repeal"
+        },
+        {
+          "article": "71",
+          "action": "repeal"
+        },
+        {
+          "article": "72",
+          "action": "repeal"
+        },
+        {
+          "article": "73",
+          "action": "repeal"
+        },
+        {
+          "article": "74",
+          "action": "repeal"
+        },
+        {
+          "article": "75",
+          "action": "repeal"
+        },
+        {
+          "article": "76",
+          "action": "repeal"
+        },
+        {
+          "article": "77",
+          "action": "repeal"
+        },
+        {
+          "article": "78",
+          "action": "repeal"
+        },
+        {
+          "article": "79",
+          "action": "repeal"
+        },
+        {
+          "article": "80",
+          "action": "repeal"
+        },
+        {
+          "article": "81",
+          "action": "repeal"
+        },
+        {
+          "article": "82",
+          "action": "repeal"
+        },
+        {
+          "article": "83",
+          "action": "repeal"
+        },
+        {
+          "article": "84",
+          "action": "repeal"
+        },
+        {
+          "article": "85",
+          "action": "repeal"
+        },
+        {
+          "article": "86",
+          "action": "repeal"
+        },
+        {
+          "article": "87",
+          "action": "repeal"
+        },
+        {
+          "article": "88",
+          "action": "repeal"
+        },
+        {
+          "article": "89",
+          "action": "repeal"
+        },
+        {
+          "article": "90",
+          "action": "repeal"
+        },
+        {
+          "article": "91",
+          "action": "repeal"
+        },
+        {
+          "article": "92",
+          "action": "repeal"
+        },
+        {
+          "article": "93",
+          "action": "repeal"
+        },
+        {
+          "article": "94",
+          "action": "repeal"
+        },
+        {
+          "article": "95",
+          "action": "repeal"
+        },
+        {
+          "article": "96",
+          "action": "repeal"
+        },
+        {
+          "article": "97",
+          "action": "repeal"
+        },
+        {
+          "article": "98",
+          "action": "repeal"
+        },
+        {
+          "article": "99",
+          "action": "repeal"
+        },
+        {
+          "article": "100",
+          "action": "repeal"
+        },
+        {
+          "article": "101",
+          "action": "repeal"
+        },
+        {
+          "article": "102",
+          "action": "repeal"
+        },
+        {
+          "article": "103",
+          "action": "repeal"
+        },
+        {
+          "article": "104",
+          "action": "repeal"
+        },
+        {
+          "article": "105",
+          "action": "repeal"
+        },
+        {
+          "article": "106",
+          "action": "repeal"
+        },
+        {
+          "article": "107",
+          "action": "repeal"
+        },
+        {
+          "article": "108",
+          "action": "repeal"
+        },
+        {
+          "article": "109",
+          "action": "repeal"
+        },
+        {
+          "article": "110",
+          "action": "repeal"
+        },
+        {
+          "article": "111",
+          "action": "repeal"
+        },
+        {
+          "article": "112",
+          "action": "repeal"
+        },
+        {
+          "article": "113",
+          "action": "repeal"
+        },
+        {
+          "article": "114",
+          "action": "repeal"
+        },
+        {
+          "article": "115",
+          "action": "repeal"
+        },
+        {
+          "article": "116",
+          "action": "repeal"
+        },
+        {
+          "article": "117",
+          "action": "repeal"
+        },
+        {
+          "article": "118",
+          "action": "repeal"
+        },
+        {
+          "article": "119",
+          "action": "repeal"
+        },
+        {
+          "article": "120",
+          "action": "repeal"
+        },
+        {
+          "article": "121",
+          "action": "repeal"
+        },
+        {
+          "article": "122",
+          "action": "repeal"
+        },
+        {
+          "article": "123",
+          "action": "repeal"
+        },
+        {
+          "article": "124",
+          "action": "repeal"
+        },
+        {
+          "article": "125",
+          "action": "repeal"
+        },
+        {
+          "article": "126",
+          "action": "repeal"
+        },
+        {
+          "article": "127",
+          "action": "repeal"
+        },
+        {
+          "article": "128",
+          "action": "repeal"
+        },
+        {
+          "article": "129",
+          "action": "repeal"
+        },
+        {
+          "article": "130",
+          "action": "repeal"
+        },
+        {
+          "article": "131",
+          "action": "repeal"
+        },
+        {
+          "article": "132",
+          "action": "repeal"
+        },
+        {
+          "article": "133",
+          "action": "repeal"
+        },
+        {
+          "article": "134",
+          "action": "repeal"
+        },
+        {
+          "article": "135",
+          "action": "repeal"
+        },
+        {
+          "article": "136",
+          "action": "repeal"
+        },
+        {
+          "article": "137",
+          "action": "repeal"
+        },
+        {
+          "article": "138",
+          "action": "repeal"
+        },
+        {
+          "article": "139",
+          "action": "repeal"
+        },
+        {
+          "article": "140",
+          "action": "repeal"
+        },
+        {
+          "article": "141",
+          "action": "repeal"
+        },
+        {
+          "article": "142",
+          "action": "repeal"
+        },
+        {
+          "article": "143",
+          "action": "repeal"
+        },
+        {
+          "article": "144",
+          "action": "repeal"
+        },
+        {
+          "article": "145",
+          "action": "repeal"
+        },
+        {
+          "article": "146",
+          "action": "repeal"
+        },
+        {
+          "article": "147",
+          "action": "repeal"
+        },
+        {
+          "article": "148",
+          "action": "repeal"
+        },
+        {
+          "article": "149",
+          "action": "repeal"
+        },
+        {
+          "article": "150",
+          "action": "repeal"
+        },
+        {
+          "article": "151",
+          "action": "repeal"
+        },
+        {
+          "article": "152",
+          "action": "repeal"
+        },
+        {
+          "article": "153",
+          "action": "repeal"
+        },
+        {
+          "article": "154",
+          "action": "repeal"
+        },
+        {
+          "article": "155",
+          "action": "repeal"
+        },
+        {
+          "article": "156",
+          "action": "repeal"
+        },
+        {
+          "article": "157",
+          "action": "repeal"
+        },
+        {
+          "article": "158",
+          "action": "repeal"
+        },
+        {
+          "article": "159",
+          "action": "repeal"
+        },
+        {
+          "article": "160",
+          "action": "repeal"
+        },
+        {
+          "article": "161",
+          "action": "repeal"
+        },
+        {
+          "article": "162",
+          "action": "repeal"
+        },
+        {
+          "article": "163",
+          "action": "repeal"
+        },
+        {
+          "article": "164",
+          "action": "repeal"
+        },
+        {
+          "article": "165",
+          "action": "repeal"
+        },
+        {
+          "article": "166",
+          "action": "repeal"
+        },
+        {
+          "article": "167",
+          "action": "repeal"
+        },
+        {
+          "article": "168",
+          "action": "repeal"
+        },
+        {
+          "article": "169",
+          "action": "repeal"
+        },
+        {
+          "article": "170",
+          "action": "repeal"
+        },
+        {
+          "article": "171",
+          "action": "repeal"
+        },
+        {
+          "article": "172",
+          "action": "repeal"
+        },
+        {
+          "article": "173",
+          "action": "repeal"
+        },
+        {
+          "article": "174",
+          "action": "repeal"
+        },
+        {
+          "article": "175",
+          "action": "repeal"
+        },
+        {
+          "article": "176",
+          "action": "repeal"
+        },
+        {
+          "article": "177",
+          "action": "repeal"
+        },
+        {
+          "article": "178",
+          "action": "repeal"
+        },
+        {
+          "article": "179",
+          "action": "repeal"
+        },
+        {
+          "article": "180",
+          "action": "repeal"
+        },
+        {
+          "article": "181",
+          "action": "repeal"
+        },
+        {
+          "article": "182",
+          "action": "repeal"
+        },
+        {
+          "article": "183",
+          "action": "repeal"
+        },
+        {
+          "article": "184",
+          "action": "repeal"
+        },
+        {
+          "article": "185",
+          "action": "repeal"
+        },
+        {
+          "article": "186",
+          "action": "repeal"
+        },
+        {
+          "article": "187",
+          "action": "repeal"
+        },
+        {
+          "article": "188",
+          "action": "repeal"
+        },
+        {
+          "article": "189",
+          "action": "repeal"
+        },
+        {
+          "article": "190",
+          "action": "repeal"
+        },
+        {
+          "article": "191",
+          "action": "repeal"
+        },
+        {
+          "article": "192",
+          "action": "repeal"
+        },
+        {
+          "article": "193",
+          "action": "repeal"
+        },
+        {
+          "article": "194",
+          "action": "repeal"
+        },
+        {
+          "article": "195",
+          "action": "repeal"
+        },
+        {
+          "article": "196",
+          "action": "repeal"
+        },
+        {
+          "article": "197",
+          "action": "repeal"
+        },
+        {
+          "article": "198",
+          "action": "repeal"
+        },
+        {
+          "article": "199",
+          "action": "repeal"
+        },
+        {
+          "article": "200",
+          "action": "repeal"
+        },
+        {
+          "article": "201",
+          "action": "repeal"
+        },
+        {
+          "article": "202",
+          "action": "repeal"
+        },
+        {
+          "article": "203",
+          "action": "repeal"
+        },
+        {
+          "article": "204",
+          "action": "repeal"
+        },
+        {
+          "article": "205",
+          "action": "repeal"
+        },
+        {
+          "article": "206",
+          "action": "repeal"
+        },
+        {
+          "article": "207",
+          "action": "repeal"
+        },
+        {
+          "article": "208",
+          "action": "repeal"
+        },
+        {
+          "article": "209",
+          "action": "repeal"
+        },
+        {
+          "article": "210",
+          "action": "repeal"
+        },
+        {
+          "article": "211",
+          "action": "repeal"
+        },
+        {
+          "article": "212",
+          "action": "repeal"
+        },
+        {
+          "article": "213",
+          "action": "repeal"
+        },
+        {
+          "article": "214",
+          "action": "repeal"
+        },
+        {
+          "article": "215",
+          "action": "repeal"
+        },
+        {
+          "article": "255",
+          "action": "repeal"
+        },
+        {
+          "article": "256",
+          "action": "repeal"
+        },
+        {
+          "article": "257",
+          "action": "repeal"
+        },
+        {
+          "article": "258",
+          "action": "repeal"
+        },
+        {
+          "article": "259",
+          "action": "repeal"
+        },
+        {
+          "article": "260",
+          "action": "repeal"
+        },
+        {
+          "article": "261",
+          "action": "repeal"
+        },
+        {
+          "article": "262",
+          "action": "repeal"
+        },
+        {
+          "article": "263",
+          "action": "repeal"
+        },
+        {
+          "article": "264",
+          "action": "repeal"
+        },
+        {
+          "article": "265",
+          "action": "repeal"
+        },
+        {
+          "article": "266",
+          "action": "repeal"
+        },
+        {
+          "article": "267",
+          "action": "repeal"
+        },
+        {
+          "article": "268",
+          "action": "repeal"
+        },
+        {
+          "article": "269",
+          "action": "repeal"
+        },
+        {
+          "article": "270",
+          "action": "repeal"
+        },
+        {
+          "article": "271",
+          "action": "repeal"
+        },
+        {
+          "article": "272",
+          "action": "repeal"
+        },
+        {
+          "article": "273",
+          "action": "repeal"
+        },
+        {
+          "article": "274",
+          "action": "repeal"
+        },
+        {
+          "article": "275",
+          "action": "repeal"
+        },
+        {
+          "article": "276",
+          "action": "repeal"
+        },
+        {
+          "article": "277",
+          "action": "repeal"
+        },
+        {
+          "article": "278",
+          "action": "repeal"
+        },
+        {
+          "article": "279",
+          "action": "repeal"
+        },
+        {
+          "article": "280",
+          "action": "repeal"
+        },
+        {
+          "article": "281",
+          "action": "repeal"
+        },
+        {
+          "article": "282",
+          "action": "repeal"
+        },
+        {
+          "article": "283",
+          "action": "repeal"
+        },
+        {
+          "article": "284",
+          "action": "repeal"
+        },
+        {
+          "article": "285",
+          "action": "repeal"
+        },
+        {
+          "article": "286",
+          "action": "repeal"
+        },
+        {
+          "article": "287",
+          "action": "repeal"
+        },
+        {
+          "article": "288",
+          "action": "repeal"
+        },
+        {
+          "article": "289",
+          "action": "repeal"
+        },
+        {
+          "article": "290",
+          "action": "repeal"
+        },
+        {
+          "article": "291",
+          "action": "repeal"
+        },
+        {
+          "article": "292",
+          "action": "repeal"
+        },
+        {
+          "article": "293",
+          "action": "repeal"
+        },
+        {
+          "article": "294",
+          "action": "repeal"
+        },
+        {
+          "article": "295",
+          "action": "repeal"
+        },
+        {
+          "article": "296",
+          "action": "repeal"
+        },
+        {
+          "article": "297",
+          "action": "repeal"
+        },
+        {
+          "article": "298",
+          "action": "repeal"
+        },
+        {
+          "article": "299",
+          "action": "repeal"
+        },
+        {
+          "article": "300",
+          "action": "repeal"
+        },
+        {
+          "article": "301",
+          "action": "repeal"
+        },
+        {
+          "article": "302",
+          "action": "repeal"
+        },
+        {
+          "article": "303",
+          "action": "repeal"
+        },
+        {
+          "article": "304",
+          "action": "repeal"
+        },
+        {
+          "article": "311",
+          "action": "repeal"
+        },
+        {
+          "article": "312",
+          "action": "repeal"
+        },
+        {
+          "article": "313",
+          "action": "repeal"
+        },
+        {
+          "article": "314",
+          "action": "repeal"
+        },
+        {
+          "article": "315",
+          "action": "repeal"
+        },
+        {
+          "article": "316",
+          "action": "repeal"
+        },
+        {
+          "article": "317",
+          "action": "repeal"
+        },
+        {
+          "article": "318",
+          "action": "repeal"
+        },
+        {
+          "article": "319",
+          "action": "repeal"
+        },
+        {
+          "article": "320",
+          "action": "repeal"
+        },
+        {
+          "article": "321",
+          "action": "repeal"
+        },
+        {
+          "article": "322",
+          "action": "repeal"
+        },
+        {
+          "article": "323",
+          "action": "repeal"
+        },
+        {
+          "article": "324",
+          "action": "repeal"
+        },
+        {
+          "article": "325",
+          "action": "repeal"
+        },
+        {
+          "article": "326",
+          "action": "repeal"
+        },
+        {
+          "article": "327",
+          "action": "repeal"
+        },
+        {
+          "article": "328",
+          "action": "repeal"
+        },
+        {
+          "article": "329",
+          "action": "repeal"
+        },
+        {
+          "article": "330",
+          "action": "repeal"
+        },
+        {
+          "article": "331",
+          "action": "repeal"
+        },
+        {
+          "article": "332",
+          "action": "repeal"
+        },
+        {
+          "article": "333",
+          "action": "repeal"
+        },
+        {
+          "article": "349",
+          "action": "repeal"
+        },
+        {
+          "article": "350",
+          "action": "repeal"
+        },
+        {
+          "article": "351",
+          "action": "repeal"
+        },
+        {
+          "article": "352",
+          "action": "repeal"
+        },
+        {
+          "article": "353",
+          "action": "repeal"
+        },
+        {
+          "article": "354",
+          "action": "repeal"
+        },
+        {
+          "article": "355",
+          "action": "repeal"
+        },
+        {
+          "article": "397",
+          "action": "repeal"
+        },
+        {
+          "article": "398",
+          "action": "repeal"
+        },
+        {
+          "article": "399",
+          "action": "repeal"
+        },
+        {
+          "article": "400",
+          "action": "repeal"
+        },
+        {
+          "article": "401",
+          "action": "repeal"
+        },
+        {
+          "article": "402",
+          "action": "repeal"
+        },
+        {
+          "article": "403",
+          "action": "repeal"
+        },
+        {
+          "article": "404",
+          "action": "repeal"
+        },
+        {
+          "article": "405",
+          "action": "repeal"
+        },
+        {
+          "article": "406",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/executive/execord/eo1987/eo_209_1987.html",
+      "evidence": "Lawphil page; the repealing clause (printed there as 'Article 253', commonly cited as Art. 254) repeals 'Titles III, IV, V, VI, VIII, IX, XI, and XV of Book 1 of Republic Act No. 386'. Each title expanded to its articles from the Lawphil RA 386 page: III 52-96, IV 97-108, V 109-117, VI 118-215, VIII 255-289, IX 290-304, XI 311-355 (less 334-348, already repealed by PD 603), XV 397-406. Titles VII, X, XII, XIII, XIV and XVI are not named. EO 227 amends Family Code articles only and changes no Civil Code text. Effectivity clause: one year after the completion of publication in a newspaper of general circulation. Published in the Manila Chronicle, completed August 4, 1987; Memorandum Circular No. 85 (1988-11-07) certifies that the Code took effect on August 3, 1988.",
+      "sha256": "73f6c4968d48e59b9d26d20f128189b0fd87ee06cee040f590e6682c01223b1e"
+    },
+    {
+      "id": "ra11057",
+      "title": "Personal Property Security Act",
+      "kind": "RA",
+      "number": "11057",
+      "approved": "2018-08-17",
+      "effective": "2018-08-17",
+      "changes": [
+        {
+          "article": "2093",
+          "action": "repeal"
+        },
+        {
+          "article": "2094",
+          "action": "repeal"
+        },
+        {
+          "article": "2095",
+          "action": "repeal"
+        },
+        {
+          "article": "2096",
+          "action": "repeal"
+        },
+        {
+          "article": "2097",
+          "action": "repeal"
+        },
+        {
+          "article": "2098",
+          "action": "repeal"
+        },
+        {
+          "article": "2099",
+          "action": "repeal"
+        },
+        {
+          "article": "2100",
+          "action": "repeal"
+        },
+        {
+          "article": "2101",
+          "action": "repeal"
+        },
+        {
+          "article": "2102",
+          "action": "repeal"
+        },
+        {
+          "article": "2103",
+          "action": "repeal"
+        },
+        {
+          "article": "2104",
+          "action": "repeal"
+        },
+        {
+          "article": "2105",
+          "action": "repeal"
+        },
+        {
+          "article": "2106",
+          "action": "repeal"
+        },
+        {
+          "article": "2107",
+          "action": "repeal"
+        },
+        {
+          "article": "2108",
+          "action": "repeal"
+        },
+        {
+          "article": "2109",
+          "action": "repeal"
+        },
+        {
+          "article": "2110",
+          "action": "repeal"
+        },
+        {
+          "article": "2111",
+          "action": "repeal"
+        },
+        {
+          "article": "2112",
+          "action": "repeal"
+        },
+        {
+          "article": "2113",
+          "action": "repeal"
+        },
+        {
+          "article": "2114",
+          "action": "repeal"
+        },
+        {
+          "article": "2115",
+          "action": "repeal"
+        },
+        {
+          "article": "2116",
+          "action": "repeal"
+        },
+        {
+          "article": "2117",
+          "action": "repeal"
+        },
+        {
+          "article": "2118",
+          "action": "repeal"
+        },
+        {
+          "article": "2119",
+          "action": "repeal"
+        },
+        {
+          "article": "2120",
+          "action": "repeal"
+        },
+        {
+          "article": "2121",
+          "action": "repeal"
+        },
+        {
+          "article": "2122",
+          "action": "repeal"
+        },
+        {
+          "article": "2123",
+          "action": "repeal"
+        },
+        {
+          "article": "2140",
+          "action": "repeal"
+        },
+        {
+          "article": "2141",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2018/ra_11057_2018.html",
+      "evidence": "Lawphil page; Sec. 66 (Repealing Clause): 'The following laws, and all laws ... which are inconsistent with the provisions of this Act, are hereby repealed, amended, or modified accordingly: ... (b) Articles 2085-2123, 2127, 2140-2141, 2241, 2243, and 2246-2247 of Republic Act No. 386'. Sec. 66 gives no new text. Listed as repeal only for the articles the Act wholly replaces: pledge (Arts. 2093-2123) and chattel mortgage (Arts. 2140-2141). Arts. 2085-2092 and 2127 still govern real estate mortgages, and Arts. 2241, 2243 and 2246-2247 cover preferences that are not security interests; those are modified, not repealed, and are leads for civil-refs (outcome.md). Sec. 67: effective fifteen days after publication in two newspapers of general circulation; newspaper publication date not found. The Official Gazette printed the law on 2018-09-03 (Vol. 114 No. 36), so the real effective date is after 2018-09-01 and likely about 2018-09-18. The contract requires a date and says to use the approval date when publication cannot be found, so effective is set to approval (2018-08-17). Sec. 68 defers implementation until the registry is operational.",
+      "sha256": "8db4b70bf94abe0114e829d26cb3aef530cd13ff7f4fbe2ce4bb61b73e63d736"
+    }
+  ]
+}
