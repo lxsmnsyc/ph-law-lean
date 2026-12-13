@@ -1,7 +1,7 @@
 ---
 id: const-refs
 title: Internal cross-references of the Constitution
-status: active
+status: done
 priority: should
 type: feature
 milestone: constitution
