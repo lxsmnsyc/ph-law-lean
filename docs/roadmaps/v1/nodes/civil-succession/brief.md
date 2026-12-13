@@ -9,7 +9,7 @@ outline: true
 size: M
 added: 2026-12-13
 depends_on:
-  - on: civil-replay
+  - on: civil-edits
     kind: hard
     why: cites the legitime articles as in force today, after Family Code changes
 ---

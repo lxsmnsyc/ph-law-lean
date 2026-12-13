@@ -52,3 +52,4 @@ Done nodes whose folders were removed. Their full text is in git history.
 - const-reading-b: Reading findings, Articles X to XVIII and the Ordinance (done, milestone constitution)
 - const-sunsets: Spent and transitory provisions of the Constitution (done, milestone constitution)
 - civil-code: Civil Code (dropped, split into civil-survey, civil-base, civil-edits, civil-replay, civil-refs, civil-succession, milestone civil)
+- civil-replay: Replay the Civil Code history (dropped, merged into civil-edits, milestone civil)
