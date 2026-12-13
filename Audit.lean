@@ -66,6 +66,7 @@ import PhLaw.Civil.Book4.Title17
 import PhLaw.Civil.Book4.Title18
 import PhLaw.Civil.Book4.Title19
 import PhLaw.Civil.Edits
+import PhLaw.Civil.Legitime
 import PhLaw.Civil.Preliminary
 import PhLaw.Civil.Transitional
 import PhLaw.Const
@@ -96,6 +97,7 @@ import PhLaw.Const.Part21Art18
 import PhLaw.Const.Part22Ordinance
 import PhLaw.Const.Refs
 import PhLaw.Const.Sunsets
+import PhLaw.Findings.CivilLegitime
 import PhLaw.Findings.CivilRefs
 import PhLaw.Findings.ConstAmendment
 import PhLaw.Findings.ConstMartialLaw
@@ -180,6 +182,15 @@ import PhLaw.Statutes.Ra9344
 import PhLaw.Statutes.Ra9346
 import PhLawTest.Mutation
 
+#print axioms PhLaw.Findings.CivilLegitime.overflow_without_cut
+#print axioms PhLaw.Findings.CivilLegitime.no_overflow_up_to_three
+#print axioms PhLaw.Findings.CivilLegitime.exactly_whole_three
+#print axioms PhLaw.Findings.CivilLegitime.cut_four_heirs
+#print axioms PhLaw.Findings.CivilLegitime.half888
+#print axioms PhLaw.Findings.CivilLegitime.quarter892
+#print axioms PhLaw.Findings.CivilLegitime.natural895
+#print axioms PhLaw.Findings.CivilLegitime.spurious895
+#print axioms PhLaw.Findings.CivilLegitime.cut895
 #print axioms PhLaw.Findings.CivilRefs.ref_308
 #print axioms PhLaw.Findings.CivilRefs.ref_2266_3
 #print axioms PhLaw.Findings.CivilRefs.ref_1358_comma

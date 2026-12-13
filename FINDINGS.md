@@ -10,17 +10,17 @@ Each finding is one entry in `data/findings/*.json`. It has a category, a kind a
 Many statements name their reading with the word "Reading". If you reject the reading, the finding falls.
 
 <!-- readme:summary -->
-158 findings in 17 files under `data/findings/`.
+159 findings in 18 files under `data/findings/`.
 
 | Category | Lean | Read | Total |
 |---|---:|---:|---:|
 | fossil | 17 | 3 | 20 |
 | contradiction | 3 | 11 | 14 |
-| model | 32 | 3 | 35 |
+| model | 33 | 3 | 36 |
 | history | 15 | 1 | 16 |
 | reference | 16 | 3 | 19 |
 | typo | 4 | 50 | 54 |
-| total | 87 | 71 | 158 |
+| total | 88 | 71 | 159 |
 <!-- /readme:summary -->
 
 ## Fossils
@@ -76,6 +76,7 @@ Two provisions that give different answers to the same question.
 Results about the penalty rules as Lean functions: the scale and periods (Arts. 25, 27, 71, 76), degrees (Art. 61), circumstances (Arts. 63, 64), the three-fold rule (Art. 70) and the Indeterminate Sentence Law. The model counts 1 month as 30 days and 1 year as 360 days. A range "from 12 years and 1 day to 20 years" is the closed day interval [4321, 7200]. The 40-year cap is 14400 days.
 
 <!-- readme:findings-model -->
+- **civil-legitime-cut-needed** (Lean, [PhLaw/Findings/CivilLegitime.lean](PhLaw/Findings/CivilLegitime.lean)). Without the limit in Art. 895 par. 3, the legitimes of one legitimate child (one-half, Art. 888), the surviving spouse (one-fourth, Art. 892) and two acknowledged natural children (one-half of a legitimate child's legitime each, Art. 895 par. 1) would add up to 5/4 of the estate. No combination of three or fewer compulsory heirs that includes a legitimate child goes over the whole estate (one legitimate child, the spouse and one natural child take exactly all of it), so these four heirs are a smallest combination that does. Par. 3 keeps the illegitimate children's total within the free portion after the spouse is fully satisfied: the model in PhLaw/Civil/Legitime.lean gives the spouse one-fourth, each natural child one-eighth, and leaves nothing free. The model follows the Civil Code as printed on 2018-08-17, not the Family Code's later shares.
 - **const-amendment-vote-phrase-two-readings** (Read, [PhLaw/Findings/ConstAmendment.lean](PhLaw/Findings/ConstAmendment.lean)). Art. XVII Sec. 1(1) lets Congress propose an amendment or revision 'upon a vote of three-fourths of all its Members', and Sec. 3 lets Congress call a convention 'by a vote of two-thirds of all its Members'. Neither section says whether the two Houses vote together or each alone. Art. VII Sec. 18 says 'voting jointly' outright for a majority vote of Congress, and Art. XVII has no such phrase. The wording supports two readings, a joint count of all Members of both Houses and a separate count in each House. The model gives both and does not say which is right. Art. VI Sec. 2 names the Senate as twenty-four Senators, and Art. VI Sec. 5 names the House as not more than two hundred and fifty members, unless otherwise fixed by law.
 - **const-amendment-joint-zero-senators** (Lean, [PhLaw/Findings/ConstAmendment.lean](PhLaw/Findings/ConstAmendment.lean)). If Art. XVII Sec. 1(1) is read as one joint count of 'all its Members' of both Houses, then for all chamber sizes s and h with 3(s+h) <= 4h, which is the same as 3s <= h, a vote with every House Member in favor and no Senator in favor reaches three-fourths of all Members. When 3s > h the same vote does not reach it. The model counts abstentions and absences as not in favor, takes all Members to be the full size of both Houses, and does not model vacancies. The theorem is for every pair of sizes, not an instance.
 - **const-amendment-joint-named-sizes** (Lean, [PhLaw/Findings/ConstAmendment.lean](PhLaw/Findings/ConstAmendment.lean)). Under the joint reading of Art. XVII Sec. 1(1), with the Senate at the twenty-four Senators that Art. VI Sec. 2 names and the House at 250, the largest size Art. VI Sec. 5 names ('not more than two hundred and fifty members, unless otherwise fixed by law'), a vote with all 24 Senators not in favor and all 250 House Members in favor reaches three-fourths of all 274 Members, so the vote passes with no Senator in favor. Law may have fixed another House size since, and the theorem uses no other number. It says nothing about the separate reading.

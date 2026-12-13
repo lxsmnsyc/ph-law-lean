@@ -66,6 +66,7 @@ import PhLaw.Civil.Book4.Title17
 import PhLaw.Civil.Book4.Title18
 import PhLaw.Civil.Book4.Title19
 import PhLaw.Civil.Edits
+import PhLaw.Civil.Legitime
 import PhLaw.Civil.Preliminary
 import PhLaw.Civil.Transitional
 import PhLaw.Const
@@ -96,6 +97,7 @@ import PhLaw.Const.Part21Art18
 import PhLaw.Const.Part22Ordinance
 import PhLaw.Const.Refs
 import PhLaw.Const.Sunsets
+import PhLaw.Findings.CivilLegitime
 import PhLaw.Findings.CivilRefs
 import PhLaw.Findings.ConstAmendment
 import PhLaw.Findings.ConstMartialLaw

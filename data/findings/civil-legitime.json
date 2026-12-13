@@ -1,0 +1,57 @@
+{
+  "findings": [
+    {
+      "id": "civil-legitime-cut-needed",
+      "instrument": [
+        "civil"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Without the limit in Art. 895 par. 3, the legitimes of one legitimate child (one-half, Art. 888), the surviving spouse (one-fourth, Art. 892) and two acknowledged natural children (one-half of a legitimate child's legitime each, Art. 895 par. 1) would add up to 5/4 of the estate. No combination of three or fewer compulsory heirs that includes a legitimate child goes over the whole estate (one legitimate child, the spouse and one natural child take exactly all of it), so these four heirs are a smallest combination that does. Par. 3 keeps the illegitimate children's total within the free portion after the spouse is fully satisfied: the model in PhLaw/Civil/Legitime.lean gives the spouse one-fourth, each natural child one-eighth, and leaves nothing free. The model follows the Civil Code as printed on 2018-08-17, not the Family Code's later shares.",
+      "articles": [
+        "civil.art888",
+        "civil.art892",
+        "civil.art895"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilLegitime.overflow_without_cut",
+        "PhLaw.Findings.CivilLegitime.no_overflow_up_to_three",
+        "PhLaw.Findings.CivilLegitime.exactly_whole_three",
+        "PhLaw.Findings.CivilLegitime.cut_four_heirs",
+        "PhLaw.Findings.CivilLegitime.half888",
+        "PhLaw.Findings.CivilLegitime.quarter892",
+        "PhLaw.Findings.CivilLegitime.natural895",
+        "PhLaw.Findings.CivilLegitime.spurious895",
+        "PhLaw.Findings.CivilLegitime.cut895"
+      ],
+      "file": "PhLaw/Findings/CivilLegitime.lean",
+      "quotes": [
+        {
+          "article": "civil.art888",
+          "at": "2018-08-17",
+          "text": "The legitime of legitimate children and descendants consists of one-half of the hereditary estate"
+        },
+        {
+          "article": "civil.art892",
+          "at": "2018-08-17",
+          "text": "If only one legitimate child or descendant of the deceased survives, the widow or widower shall be entitled to one-fourth of the hereditary estate."
+        },
+        {
+          "article": "civil.art895",
+          "at": "2018-08-17",
+          "text": "The legitime of each of the acknowledged natural children and each of the natural children by legal fiction shall consist of one-half of the legitime of each of the legitimate children or descendants."
+        },
+        {
+          "article": "civil.art895",
+          "at": "2018-08-17",
+          "text": "shall be equal in every case to four-fifths of the legitime of an acknowledged natural child."
+        },
+        {
+          "article": "civil.art895",
+          "at": "2018-08-17",
+          "text": "provided that in no case shall the total legitime of such illegitimate children exceed that free portion, and that the legitime of the surviving spouse must first be fully satisfied."
+        }
+      ]
+    }
+  ]
+}
