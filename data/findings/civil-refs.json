@@ -1,0 +1,716 @@
+{
+  "findings": [
+    {
+      "id": "civil-refs-computed-scan",
+      "instrument": [
+        "civil"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "A scan written in Lean and run by the kernel reads every 'article N' or 'articles N, M and K' list in the text of all 2270 articles of the Civil Code in force on 2018-08-17 (1968 of them have text). It reads 'article' or 'Article', an optional 's', one space and a list of numbers joined by ', ', ', and ', ', or ', ' and ', ' or ' or ' to ' (read as a range), and skips ', No. N' or ', paragraph N' after a number. It reads 224 lists that name 376 article numbers. 19 of the 376, in 13 articles, name one of 15 articles that have no text on that date; all 15 are Book I articles that had text in 1950 and that EO 209 (the Family Code) repealed (listed in civil-refs-dead-references). No list names a number outside 1 to 2270, and none names the pledge or chattel mortgage articles that RA 11057 repealed (Arts. 2093 to 2123, 2140 and 2141). Limits: words such as 'the preceding article' are not read, 'articles' followed by a comma is not read (Art. 1358 prints 'are governed by articles, 1403, No. 2 and 1405.', and that list is missed), numbers after 'Nos.' are not read, a list is read for at most 13 numbers, and the scan would read an article of another law named by number as an article of the Code (the text names none that way).",
+      "articles": [
+        "civil.art308",
+        "civil.art2266",
+        "civil.art1358"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilRefs.ref_308",
+        "PhLaw.Findings.CivilRefs.ref_2266_3",
+        "PhLaw.Findings.CivilRefs.ref_1358_comma",
+        "PhLaw.Findings.CivilRefs.ids_match",
+        "PhLaw.Findings.CivilRefs.groups_cover",
+        "PhLaw.Findings.CivilRefs.allRefs_ok",
+        "PhLaw.Findings.CivilRefs.report_table",
+        "PhLaw.Findings.CivilRefs.report_eq",
+        "PhLaw.Findings.CivilRefs.dead_targets_eo209",
+        "PhLaw.Findings.CivilRefs.no_reference_to_ra11057_repeals"
+      ],
+      "file": "PhLaw/Findings/CivilRefs.lean",
+      "quotes": [
+        {
+          "article": "civil.art308",
+          "at": "2018-08-17",
+          "text": "without the consent of the persons mentioned in articles 294 and 305."
+        },
+        {
+          "article": "civil.art2266",
+          "at": "2018-08-17",
+          "text": "(3) Articles 283, 284, and 289, concerning the proof of illegitimate filiation;"
+        },
+        {
+          "article": "civil.art1358",
+          "at": "2018-08-17",
+          "text": "are governed by articles, 1403, No. 2 and 1405."
+        }
+      ]
+    },
+    {
+      "id": "civil-refs-dead-references",
+      "instrument": [
+        "civil"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Thirteen articles in force on 2018-08-17 name Book I articles that EO 209 (the Family Code) repealed from 1988-08-03. Arts. 305 and 308 (Funerals) name Art. 294 (the order in which support is claimed); Arts. 368, 887 and 2264 name Art. 287 (illegitimate children other than natural children), and Art. 2264 also names Art. 89 (children of void marriages); Art. 1287 names Art. 301; Art. 1489 names Art. 290 (what support is) for the meaning of necessaries; Art. 1490 names Art. 191 (judicial separation of property); Arts. 1811 and 2206 name Art. 291 (who must support whom); Art. 2261 names Art. 302; Art. 2262 names Art. 320 (the parent as administrator of the child's property); and Art. 2266 gives retroactive effect to Arts. 315, 101, 88, 283, 284 and 289. A theorem shows that each of the 15 named articles had text on 1950-08-30 and has none on 2018-08-17, by EO 209, and that none of the 13 naming articles has been edited since 1950.",
+      "articles": [
+        "civil.art305",
+        "civil.art308",
+        "civil.art368",
+        "civil.art887",
+        "civil.art1287",
+        "civil.art1489",
+        "civil.art1490",
+        "civil.art1811",
+        "civil.art2206",
+        "civil.art2261",
+        "civil.art2262",
+        "civil.art2264",
+        "civil.art2266",
+        "civil.art294",
+        "civil.art287",
+        "civil.art315"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilRefs.ref_305",
+        "PhLaw.Findings.CivilRefs.ref_308",
+        "PhLaw.Findings.CivilRefs.ref_368",
+        "PhLaw.Findings.CivilRefs.ref_887",
+        "PhLaw.Findings.CivilRefs.ref_1287",
+        "PhLaw.Findings.CivilRefs.ref_1489",
+        "PhLaw.Findings.CivilRefs.ref_1490",
+        "PhLaw.Findings.CivilRefs.ref_1811",
+        "PhLaw.Findings.CivilRefs.ref_2206",
+        "PhLaw.Findings.CivilRefs.ref_2261",
+        "PhLaw.Findings.CivilRefs.ref_2262",
+        "PhLaw.Findings.CivilRefs.ref_2264",
+        "PhLaw.Findings.CivilRefs.ref_2266_1",
+        "PhLaw.Findings.CivilRefs.ref_2266_2",
+        "PhLaw.Findings.CivilRefs.ref_2266_3",
+        "PhLaw.Findings.CivilRefs.target_294_before",
+        "PhLaw.Findings.CivilRefs.target_294_gone",
+        "PhLaw.Findings.CivilRefs.target_287_gone",
+        "PhLaw.Findings.CivilRefs.target_315_gone",
+        "PhLaw.Findings.CivilRefs.report_eq",
+        "PhLaw.Findings.CivilRefs.dead_targets_eo209",
+        "PhLaw.Findings.CivilRefs.dead_sources_never_edited"
+      ],
+      "file": "PhLaw/Findings/CivilRefs.lean",
+      "quotes": [
+        {
+          "article": "civil.art305",
+          "at": "2018-08-17",
+          "text": "in accordance with the order established for support, under article 294."
+        },
+        {
+          "article": "civil.art308",
+          "at": "2018-08-17",
+          "text": "without the consent of the persons mentioned in articles 294 and 305."
+        },
+        {
+          "article": "civil.art368",
+          "at": "2018-08-17",
+          "text": "Illegitimate children referred to in article 287 shall bear the surname of the mother."
+        },
+        {
+          "article": "civil.art887",
+          "at": "2018-08-17",
+          "text": "(5) Other illegitimate children referred to in article 287."
+        },
+        {
+          "article": "civil.art1287",
+          "at": "2018-08-17",
+          "text": "without prejudice to the provisions of paragraph 2 of article 301."
+        },
+        {
+          "article": "civil.art1489",
+          "at": "2018-08-17",
+          "text": "Necessaries are those referred to in article 290."
+        },
+        {
+          "article": "civil.art1490",
+          "at": "2018-08-17",
+          "text": "(2) When there has been a judicial separation of property under article 191."
+        },
+        {
+          "article": "civil.art1811",
+          "at": "2018-08-17",
+          "text": "is not subject to legal support under article 291"
+        },
+        {
+          "article": "civil.art2206",
+          "at": "2018-08-17",
+          "text": "If the deceased was obliged to give support according to the provisions of article 291"
+        },
+        {
+          "article": "civil.art2261",
+          "at": "2018-08-17",
+          "text": "The exemption prescribed in article 302 shall also be applicable"
+        },
+        {
+          "article": "civil.art2262",
+          "at": "2018-08-17",
+          "text": "shall continue to act as such, notwithstanding the provisions of article 320."
+        },
+        {
+          "article": "civil.art2264",
+          "at": "2018-08-17",
+          "text": "natural children by legal fiction referred to in article 89 and illegitimate children mentioned in article 287"
+        },
+        {
+          "article": "civil.art2266",
+          "at": "2018-08-17",
+          "text": "(1) Article 315, whereby a descendant cannot be compelled, in a criminal case, to testify against his parents and ascendants;"
+        },
+        {
+          "article": "civil.art2266",
+          "at": "2018-08-17",
+          "text": "(2) Articles 101 and 88, providing against collusion in cases of legal separation and annulment of marriage;"
+        },
+        {
+          "article": "civil.art2266",
+          "at": "2018-08-17",
+          "text": "(3) Articles 283, 284, and 289, concerning the proof of illegitimate filiation;"
+        },
+        {
+          "article": "civil.art294",
+          "at": "1988-08-02",
+          "text": "The claim for support, when proper and two or more persons are obliged to give it"
+        }
+      ]
+    },
+    {
+      "id": "civil-twenty-one-after-ra6809",
+      "instrument": [
+        "civil"
+      ],
+      "category": "contradiction",
+      "proof": "read",
+      "statement": "Art. 39 says 'A married woman, twenty-one years of age or over, is qualified for all acts of civil life', and Arts. 1426 and 1427 speak of 'a minor between eighteen and twenty-one years of age'. The Code's own rule, Art. 402 ('Majority commences upon the attainment of the age of twenty-one years'), was repealed by EO 209 with Title XV of Book I. Family Code Art. 234, as amended by RA 6809 (1989) Sec. 1, reads: 'Unless otherwise provided, majority commences at the age of eighteen years.' RA 6809 Sec. 3 keeps twenty-one in two places: amended Family Code Art. 236 says 'Contracting marriage shall require parental consent until the age of twenty-one' and keeps the duty of parents and guardians for 'children and wards below twenty-one years of age mentioned in the second and third paragraphs of Article 2180 of the Civil Code'. Reading: read with the general rule, a person between eighteen and twenty-one is of age, so the class that Arts. 1426 and 1427 name is empty unless they are read as a case 'otherwise provided', and the age in Art. 39 is three years above majority. None of the three articles has been edited since 1950.",
+      "articles": [
+        "civil.art39",
+        "civil.art1426",
+        "civil.art1427",
+        "civil.art402"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilRefs.age_39",
+        "PhLaw.Findings.CivilRefs.age_1426",
+        "PhLaw.Findings.CivilRefs.age_1427",
+        "PhLaw.Findings.CivilRefs.age_402_before",
+        "PhLaw.Findings.CivilRefs.age_402_gone",
+        "PhLaw.Findings.CivilRefs.art402_eo209",
+        "PhLaw.Findings.CivilRefs.only_2_and_1146_edited"
+      ],
+      "file": "PhLaw/Findings/CivilRefs.lean",
+      "quotes": [
+        {
+          "article": "civil.art39",
+          "at": "2018-08-17",
+          "text": "A married woman, twenty-one years of age or over, is qualified for all acts of civil life, except in cases specified by law."
+        },
+        {
+          "article": "civil.art1426",
+          "at": "2018-08-17",
+          "text": "When a minor between eighteen and twenty-one years of age who has entered into a contract without the consent of the parent or guardian"
+        },
+        {
+          "article": "civil.art1427",
+          "at": "2018-08-17",
+          "text": "When a minor between eighteen and twenty-one years of age, who has entered into a contract without the consent of the parent or guardian"
+        },
+        {
+          "article": "civil.art402",
+          "at": "1988-08-02",
+          "text": "Majority commences upon the attainment of the age of twenty-one years."
+        }
+      ]
+    },
+    {
+      "id": "civil-fossil-abolished-courts",
+      "instrument": [
+        "civil",
+        "const"
+      ],
+      "category": "fossil",
+      "proof": "read",
+      "statement": "Arts. 225, 234, 247 and 252 (the family home and the family council) and Art. 1030 ('the approval of the Court of First Instance shall be necessary') name the Court of First Instance, and Arts. 35 and 1030 name the justice of the peace. BP 129 (approved 1981-08-14) creates Regional Trial Courts (Sec. 13) and Metropolitan, Municipal and Municipal Circuit Trial Courts (Sec. 25), and its Sec. 44 says the Courts of First Instance, the City Courts, the Municipal Courts and the Municipal Circuit Courts 'shall be deemed automatically abolished' once the President declares the reorganization complete. BP 129 does not use the words 'justice of the peace'. The 1987 Constitution vests judicial power in the Supreme Court and 'such lower courts as may be established by law'. None of the six articles has been edited since 1950.",
+      "articles": [
+        "civil.art225",
+        "civil.art234",
+        "civil.art247",
+        "civil.art252",
+        "civil.art1030",
+        "civil.art35",
+        "const.art8.sec1"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilRefs.cfi_225",
+        "PhLaw.Findings.CivilRefs.cfi_234",
+        "PhLaw.Findings.CivilRefs.cfi_247",
+        "PhLaw.Findings.CivilRefs.cfi_252",
+        "PhLaw.Findings.CivilRefs.cfi_1030",
+        "PhLaw.Findings.CivilRefs.cfi_1030_approval",
+        "PhLaw.Findings.CivilRefs.jp_35",
+        "PhLaw.Findings.CivilRefs.const_lower_courts",
+        "PhLaw.Findings.CivilRefs.only_2_and_1146_edited"
+      ],
+      "file": "PhLaw/Findings/CivilRefs.lean",
+      "quotes": [
+        {
+          "article": "civil.art225",
+          "at": "2018-08-17",
+          "text": "a verified petition to the Court of First Instance"
+        },
+        {
+          "article": "civil.art234",
+          "at": "2018-08-17",
+          "text": "may petition the Court of First Instance for the creation of the family home"
+        },
+        {
+          "article": "civil.art247",
+          "at": "2018-08-17",
+          "text": "he may apply to the Court of First Instance for an order directing the sale"
+        },
+        {
+          "article": "civil.art252",
+          "at": "2018-08-17",
+          "text": "The Court of First Instance may, upon application of any member of the family"
+        },
+        {
+          "article": "civil.art1030",
+          "at": "2018-08-17",
+          "text": "by the justice of the peace, the mayor, and the municipal treasurer"
+        },
+        {
+          "article": "civil.art1030",
+          "at": "2018-08-17",
+          "text": "In all these cases, the approval of the Court of First Instance shall be necessary."
+        },
+        {
+          "article": "civil.art35",
+          "at": "2018-08-17",
+          "text": "but the justice of the peace finds no reasonable grounds to believe that a crime has been committed"
+        },
+        {
+          "article": "const.art8.sec1",
+          "text": "such lower courts as may be established by law"
+        }
+      ]
+    },
+    {
+      "id": "civil-book1-titles-not-named-by-family-code",
+      "instrument": [
+        "civil"
+      ],
+      "category": "contradiction",
+      "proof": "read",
+      "statement": "In the replay, every article of Book I Titles III to VI (Arts. 52 to 215), VIII and IX (255 to 304), XI (311 to 355) and XV (397 to 406) has no text after EO 209 (the Family Code), except Arts. 334 to 348, which PD 603 repealed in 1975. Titles VII (The Family, Arts. 216 to 254, with the family home), X (Funerals, 305 to 310), XII (Care and Education of Children, 356 to 363), XIII (Use of Surnames, 364 to 380), XIV (Absence, 381 to 396) and XVI (Civil Register, 407 to 413) keep their 1950 text. The Family Code's repealing article (Art. 254; the Lawphil page numbers it 253) names 'Titles III, IV, V, VI, VIII, IX, XI, and XV of Book 1' and reaches other laws only where they are 'inconsistent herewith'. The Family Code covers part of the same ground without naming these articles. Its Art. 153 says 'The family home is deemed constituted on a house and lot from the time it is occupied as a family residence', while Civil Code Art. 224 still says 'The family home may be established judicially or extrajudicially'.",
+      "articles": [
+        "civil.art224",
+        "civil.art223",
+        "civil.art364",
+        "civil.art356"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilRefs.family_224",
+        "PhLaw.Findings.CivilRefs.family_223",
+        "PhLaw.Findings.CivilRefs.surname_364",
+        "PhLaw.Findings.CivilRefs.child_356",
+        "PhLaw.Findings.CivilRefs.book1_what_stands",
+        "PhLaw.Findings.CivilRefs.only_2_and_1146_edited"
+      ],
+      "file": "PhLaw/Findings/CivilRefs.lean",
+      "quotes": [
+        {
+          "article": "civil.art224",
+          "at": "2018-08-17",
+          "text": "The family home may be established judicially or extrajudicially."
+        },
+        {
+          "article": "civil.art223",
+          "at": "2018-08-17",
+          "text": "If constituted as herein provided, the family home shall be exempt from execution, forced sale or attachment"
+        },
+        {
+          "article": "civil.art364",
+          "at": "2018-08-17",
+          "text": "Legitimate and legitimated children shall principally use the surname of the father."
+        },
+        {
+          "article": "civil.art356",
+          "at": "2018-08-17",
+          "text": "(2) Shall receive at least elementary education;"
+        }
+      ]
+    },
+    {
+      "id": "civil-arts376-412-vs-ra9048",
+      "instrument": [
+        "civil"
+      ],
+      "category": "contradiction",
+      "proof": "read",
+      "statement": "Art. 376 says 'No person can change his name or surname without judicial authority', and Art. 412 says 'No entry in a civil register shall be changed or corrected, without a judicial order.' RA 9048 (2001), whose title ends 'AMENDING FOR THIS PURPOSE ARTICLES 376 AND 412 OF THE CIVIL CODE OF THE PHILIPPINES', says in Sec. 1 that no entry shall be changed or corrected without a judicial order 'except for clerical or typographical errors and change of first name or nickname which can be corrected or changed by the concerned city or municipal civil registrar or consul general'. RA 10172 (2012) Sec. 1 adds 'the day and month in the date of birth or sex of a person where it is patently clear that there was a clerical or typographical error'. Neither law prints new text for Art. 376 or 412, and both articles keep their 1950 text on 2018-08-17.",
+      "articles": [
+        "civil.art376",
+        "civil.art412"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilRefs.name_376",
+        "PhLaw.Findings.CivilRefs.register_412",
+        "PhLaw.Findings.CivilRefs.only_2_and_1146_edited"
+      ],
+      "file": "PhLaw/Findings/CivilRefs.lean",
+      "quotes": [
+        {
+          "article": "civil.art376",
+          "at": "2018-08-17",
+          "text": "No person can change his name or surname without judicial authority."
+        },
+        {
+          "article": "civil.art412",
+          "at": "2018-08-17",
+          "text": "No entry in a civil register shall be changed or corrected, without a judicial order."
+        }
+      ]
+    },
+    {
+      "id": "civil-waters-vs-water-code",
+      "instrument": [
+        "civil"
+      ],
+      "category": "contradiction",
+      "proof": "read",
+      "statement": "Art. 504 says the use of public waters is acquired by administrative concession or 'By prescription for ten years'. Arts. 507, 513 and 518 send matters to 'the Special Law of Waters of August 3, 1866' (with the Irrigation Law in 507 and 518), and Art. 648 leaves the servitudes of waters of its section to special laws. PD 1067, the Water Code (1976), Art. 100(a) repeals 'The provisions of the Spanish Law on Waters of August 3, 1866, the Civil Code of Spain of 1889 and the Civil Code of the Philippines (R.A. 386) on ownership of waters, easements relating to waters, use of public waters and acquisitive prescription on the use of waters, which are inconsistent with the provisions of this Code', and Art. 100(c) repeals provisions of Act No. 2152, the Irrigation Act. Among its underlying principles, Art. 3(b) says 'All waters that belong to the State can not be the subject to acquisitive prescription', against Art. 504(2), 'By prescription for ten years'. PD 1067 names no Civil Code article. The articles on waters (Arts. 502 to 518) and on easements relating to waters (Arts. 637 to 648) keep their 1950 text on 2018-08-17.",
+      "articles": [
+        "civil.art504",
+        "civil.art507",
+        "civil.art513",
+        "civil.art518",
+        "civil.art648"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilRefs.water_504",
+        "PhLaw.Findings.CivilRefs.water_507",
+        "PhLaw.Findings.CivilRefs.water_513",
+        "PhLaw.Findings.CivilRefs.water_518",
+        "PhLaw.Findings.CivilRefs.water_648",
+        "PhLaw.Findings.CivilRefs.only_2_and_1146_edited"
+      ],
+      "file": "PhLaw/Findings/CivilRefs.lean",
+      "quotes": [
+        {
+          "article": "civil.art504",
+          "at": "2018-08-17",
+          "text": "The use of public waters is acquired:\n(1) By administrative concession;\n(2) By prescription for ten years."
+        },
+        {
+          "article": "civil.art507",
+          "at": "2018-08-17",
+          "text": "their use shall be governed by the Special Law of Waters of August 3, 1866, and by the Irrigation Law."
+        },
+        {
+          "article": "civil.art513",
+          "at": "2018-08-17",
+          "text": "Waters artificially brought forth in accordance with the Special Law of Waters of August 3, 1866"
+        },
+        {
+          "article": "civil.art518",
+          "at": "2018-08-17",
+          "text": "All matters not expressly determined by the provisions of this Chapter shall be governed by the Special Law of Waters of August 3, 1866, and by the Irrigation Law."
+        },
+        {
+          "article": "civil.art648",
+          "at": "2018-08-17",
+          "text": "The establishment, extent, form and conditions of the servitudes of waters, to which this section refers"
+        }
+      ]
+    },
+    {
+      "id": "civil-art1673-vs-rent-control",
+      "instrument": [
+        "civil"
+      ],
+      "category": "contradiction",
+      "proof": "read",
+      "statement": "Art. 1673(1) lets the lessor judicially eject the lessee 'When the period agreed upon, or that which is fixed for the duration of leases under articles 1682 and 1687, has expired'. RA 9653, the Rent Control Act of 2009, Sec. 12 says: 'Except when the lease is for a definite period, the provision of paragraph (1) of Article 1673 of the Civil Code of the Philippines, insofar as they refer to residential units covered by this Act, shall be suspended during the effectivity of this Act'. Art. 1673 prints no such limit and keeps its 1950 text on 2018-08-17.",
+      "articles": [
+        "civil.art1673"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilRefs.lease_1673",
+        "PhLaw.Findings.CivilRefs.only_2_and_1146_edited"
+      ],
+      "file": "PhLaw/Findings/CivilRefs.lean",
+      "quotes": [
+        {
+          "article": "civil.art1673",
+          "at": "2018-08-17",
+          "text": "(1) When the period agreed upon, or that which is fixed for the duration of leases under articles 1682 and 1687, has expired;"
+        }
+      ]
+    },
+    {
+      "id": "civil-ra11057-named-articles-stand",
+      "instrument": [
+        "civil"
+      ],
+      "category": "fossil",
+      "proof": "read",
+      "statement": "RA 11057 Sec. 66 reads: 'The following laws, and all laws, decrees, orders, and issuances or portions thereof, which are inconsistent with the provisions of this Act, are hereby repealed, amended, or modified accordingly:', and its item (b) is 'Articles 2085-2123, 2127, 2140-2141, 2241, 2243, and 2246-2247 of Republic Act No. 386'. It gives no new text. This repo repeals only the articles RA 11057 replaces as a whole: pledge (Arts. 2093 to 2123) and chattel mortgage (Arts. 2140 and 2141). The other named articles keep their 1950 text and still speak of pledge and chattel mortgage: Art. 2085 lists the requisites 'essential to the contracts of pledge and mortgage', Art. 2092 governs 'A promise to constitute a pledge or mortgage', Art. 2241(4) prefers credits 'guaranteed with a pledge' or 'by a chattel mortgage', and Art. 2243 treats the preferred claims as 'mortgages or pledges'. Arts. 1484(3) and 2124, which Sec. 66(b) does not name, still provide for foreclosing a chattel mortgage and allow movables to be its object.",
+      "articles": [
+        "civil.art2085",
+        "civil.art2092",
+        "civil.art2241",
+        "civil.art2243",
+        "civil.art1484",
+        "civil.art2124",
+        "civil.art2093",
+        "civil.art2140"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilRefs.pledge_2085",
+        "PhLaw.Findings.CivilRefs.pledge_2092",
+        "PhLaw.Findings.CivilRefs.pledge_2241",
+        "PhLaw.Findings.CivilRefs.pledge_2243",
+        "PhLaw.Findings.CivilRefs.chattel_1484",
+        "PhLaw.Findings.CivilRefs.chattel_2124",
+        "PhLaw.Findings.CivilRefs.pledge_2093_before",
+        "PhLaw.Findings.CivilRefs.pledge_2093_gone",
+        "PhLaw.Findings.CivilRefs.chattel_2140_gone",
+        "PhLaw.Findings.CivilRefs.ra11057_named_articles",
+        "PhLaw.Findings.CivilRefs.only_2_and_1146_edited"
+      ],
+      "file": "PhLaw/Findings/CivilRefs.lean",
+      "quotes": [
+        {
+          "article": "civil.art2085",
+          "at": "2018-08-17",
+          "text": "The following requisites are essential to the contracts of pledge and mortgage:"
+        },
+        {
+          "article": "civil.art2092",
+          "at": "2018-08-17",
+          "text": "A promise to constitute a pledge or mortgage gives rise only to a personal action between the contracting parties"
+        },
+        {
+          "article": "civil.art2241",
+          "at": "2018-08-17",
+          "text": "(4) Credits guaranteed with a pledge so long as the things pledged are in the hands of the creditor, or those guaranteed by a chattel mortgage, upon the things pledged or mortgaged, up to the value thereof;"
+        },
+        {
+          "article": "civil.art2243",
+          "at": "2018-08-17",
+          "text": "shall be considered as mortgages or pledges of real or personal property"
+        },
+        {
+          "article": "civil.art1484",
+          "at": "2018-08-17",
+          "text": "(3) Foreclose the chattel mortgage on the thing sold, if one has been constituted"
+        },
+        {
+          "article": "civil.art2124",
+          "at": "2018-08-17",
+          "text": "Nevertheless, movables may be the object of a chattel mortgage."
+        },
+        {
+          "article": "civil.art2093",
+          "at": "2018-08-16",
+          "text": "In addition to the requisites prescribed in article 2085"
+        }
+      ]
+    },
+    {
+      "id": "civil-art2244-vs-labor-code-art110",
+      "instrument": [
+        "civil"
+      ],
+      "category": "contradiction",
+      "proof": "read",
+      "statement": "Art. 2244 lists the credits on the debtor's other property that 'shall be preferred in the order named': first, proper funeral expenses; second, 'Credits for services rendered the insolvent by employees, laborers, or household helpers for one year preceding the commencement of the proceedings in insolvency'; and ninth to eleventh, taxes and assessments due the national government, provinces and cities or municipalities. Labor Code (PD 442) Art. 110, as amended by RA 6715 (1989) Sec. 1, reads: 'In the event of bankruptcy or liquidation of an employer's business, his workers shall enjoy first preference as regards their unpaid wages and other monetary claims, any provision of law to the contrary notwithstanding. Such unpaid wages and monetary claims shall be paid in full before the claims of the Government and other creditors may be paid.' Art. 2244 keeps its 1950 text on 2018-08-17.",
+      "articles": [
+        "civil.art2244"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilRefs.pref_2244_intro",
+        "PhLaw.Findings.CivilRefs.pref_2244_funeral",
+        "PhLaw.Findings.CivilRefs.pref_2244_labor",
+        "PhLaw.Findings.CivilRefs.pref_2244_taxes",
+        "PhLaw.Findings.CivilRefs.only_2_and_1146_edited"
+      ],
+      "file": "PhLaw/Findings/CivilRefs.lean",
+      "quotes": [
+        {
+          "article": "civil.art2244",
+          "at": "2018-08-17",
+          "text": "the following claims or credits shall be preferred in the order named:"
+        },
+        {
+          "article": "civil.art2244",
+          "at": "2018-08-17",
+          "text": "(1) Proper funeral expenses for the debtor"
+        },
+        {
+          "article": "civil.art2244",
+          "at": "2018-08-17",
+          "text": "(2) Credits for services rendered the insolvent by employees, laborers, or household helpers for one year preceding the commencement of the proceedings in insolvency;"
+        },
+        {
+          "article": "civil.art2244",
+          "at": "2018-08-17",
+          "text": "(9) Taxes and assessments due the national government"
+        }
+      ]
+    },
+    {
+      "id": "civil-art13-vs-administrative-code-sec31",
+      "instrument": [
+        "civil"
+      ],
+      "category": "contradiction",
+      "proof": "read",
+      "statement": "Art. 13 says that when the laws speak of years, 'years are of three hundred sixty-five days each'. The Administrative Code of 1987 (EO 292), Book I, Sec. 31 says '\"Year\" shall be understood to be twelve calendar months'. The two differ on years only: on months, Art. 13 counts thirty days and, 'If months are designated by their name', the days each month has, and Sec. 31 does the same. Sec. 27 of EO 292's Final Provisions repeals laws 'inconsistent with this Code' and names no Civil Code article. Art. 13 keeps its 1950 text on 2018-08-17.",
+      "articles": [
+        "civil.art13"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilRefs.year_13",
+        "PhLaw.Findings.CivilRefs.year_13_months",
+        "PhLaw.Findings.CivilRefs.only_2_and_1146_edited"
+      ],
+      "file": "PhLaw/Findings/CivilRefs.lean",
+      "quotes": [
+        {
+          "article": "civil.art13",
+          "at": "2018-08-17",
+          "text": "years are of three hundred sixty-five days each; months, of thirty days"
+        },
+        {
+          "article": "civil.art13",
+          "at": "2018-08-17",
+          "text": "If months are designated by their name, they shall be computed by the number of days which they respectively have."
+        }
+      ]
+    },
+    {
+      "id": "civil-art2-such-publication-after-eo200",
+      "instrument": [
+        "civil"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "In the 1950 text of Art. 2, 'This Code shall take effect one year after such publication' follows a sentence on publication 'in the Official Gazette'. EO 200 Sec. 1 gives a new first sentence, publication 'either in the Official Gazette or in a newspaper of general circulation in the Philippines', and no text for the second sentence. This repo keeps the second sentence (civil-edits ruling), so on 2018-08-17 'such publication' points back to a sentence that allows a newspaper, a rule the 1950 text did not have. The second sentence fixed when the Code itself took effect. A theorem shows that EO 200 wrote the version in force and that the version before it was the 1950 text.",
+      "articles": [
+        "civil.art2"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilRefs.art2_1950",
+        "PhLaw.Findings.CivilRefs.art2_now",
+        "PhLaw.Findings.CivilRefs.art2_from_eo200"
+      ],
+      "file": "PhLaw/Findings/CivilRefs.lean",
+      "quotes": [
+        {
+          "article": "civil.art2",
+          "at": "1950-08-30",
+          "text": "Laws shall take effect after fifteen days following the completion of their publication in the Official Gazette, unless it is otherwise provided. This Code shall take effect one year after such publication."
+        },
+        {
+          "article": "civil.art2",
+          "at": "2018-08-17",
+          "text": "either in the Official Gazette or in a newspaper of general circulation in the Philippines, unless it is otherwise provided. This Code shall take effect one year after such publication."
+        }
+      ]
+    },
+    {
+      "id": "civil-art1146-martial-law-proviso",
+      "instrument": [
+        "civil"
+      ],
+      "category": "fossil",
+      "proof": "read",
+      "statement": "Art. 1146, as amended by PD 1755, says 'However, when the action arises from or out of any act, activity, or conduct of any public officer involving the exercise of powers or authority arising from Martial Law including the arrest, detention and/or trial of the plaintiff, the same must be brought within one (1) year.'. PD 1755 took effect on 1980-12-24. Proclamation No. 2045, done on 1981-01-17, 24 days later, revokes Proclamations Nos. 1081 and 1104 and proclaims 'the termination of the state of martial law throughout the Philippines'. The proviso stays in the text on 2018-08-17 with no date limit of its own. A theorem shows that PD 1755 wrote the version in force and that the text before 1980-12-24 has no 'Martial Law'.",
+      "articles": [
+        "civil.art1146"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilRefs.ml_1146",
+        "PhLaw.Findings.CivilRefs.ml_1146_before",
+        "PhLaw.Findings.CivilRefs.art1146_from_pd1755"
+      ],
+      "file": "PhLaw/Findings/CivilRefs.lean",
+      "quotes": [
+        {
+          "article": "civil.art1146",
+          "at": "2018-08-17",
+          "text": "However, when the action arises from or out of any act, activity, or conduct of any public officer involving the exercise of powers or authority arising from Martial Law including the arrest, detention and/or trial of the plaintiff, the same must be brought within one (1) year."
+        },
+        {
+          "article": "civil.art1146",
+          "at": "1980-12-23",
+          "text": "(2) Upon a quasi-delict."
+        }
+      ]
+    },
+    {
+      "id": "civil-art48-vs-constitution-art4",
+      "instrument": [
+        "civil",
+        "const"
+      ],
+      "category": "contradiction",
+      "proof": "lean",
+      "statement": "Art. 48 lists the citizens of the Philippines: those who were citizens 'at the time of the adoption of the Constitution of the Philippines', those elected to public office before 'said Constitution', 'Those whose fathers are citizens of the Philippines', and 'Those whose mothers are citizens of the Philippines and, upon reaching the age of majority, elect Philippine citizenship'. Art. IV, Sec. 1 of the 1987 Constitution counts 'Those whose fathers or mothers are citizens of the Philippines', limits the election to 'Those born before January 17, 1973, of Filipino mothers', and has no rule on persons elected to public office (a theorem shows its text contains neither 'elected' nor 'public office'). Art. 48 has one version, the 1950 text.",
+      "articles": [
+        "civil.art48",
+        "const.art4.sec1"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilRefs.cit_48_adoption",
+        "PhLaw.Findings.CivilRefs.cit_48_elected",
+        "PhLaw.Findings.CivilRefs.cit_48_fathers",
+        "PhLaw.Findings.CivilRefs.cit_48_mothers",
+        "PhLaw.Findings.CivilRefs.const_cit_adoption",
+        "PhLaw.Findings.CivilRefs.const_cit_parents",
+        "PhLaw.Findings.CivilRefs.const_cit_1973",
+        "PhLaw.Findings.CivilRefs.art48_never_edited",
+        "PhLaw.Findings.CivilRefs.const_art4_sec1_no_office"
+      ],
+      "file": "PhLaw/Findings/CivilRefs.lean",
+      "quotes": [
+        {
+          "article": "civil.art48",
+          "at": "2018-08-17",
+          "text": "(1) Those who were citizens of the Philippines at the time of the adoption of the Constitution of the Philippines;"
+        },
+        {
+          "article": "civil.art48",
+          "at": "2018-08-17",
+          "text": "(2) Those born in the Philippines of foreign parents who, before the adoption of said Constitution, had been elected to public office in the Philippines;"
+        },
+        {
+          "article": "civil.art48",
+          "at": "2018-08-17",
+          "text": "(3) Those whose fathers are citizens of the Philippines;"
+        },
+        {
+          "article": "civil.art48",
+          "at": "2018-08-17",
+          "text": "(4) Those whose mothers are citizens of the Philippines and, upon reaching the age of majority, elect Philippine citizenship;"
+        },
+        {
+          "article": "const.art4.sec1",
+          "text": "(1) Those who are citizens of the Philippines at the time of the adoption of this Constitution;"
+        },
+        {
+          "article": "const.art4.sec1",
+          "text": "(2) Those whose fathers or mothers are citizens of the Philippines;"
+        },
+        {
+          "article": "const.art4.sec1",
+          "text": "(3) Those born before January 17, 1973, of Filipino mothers, who elect Philippine Citizenship upon reaching the age of majority; and"
+        }
+      ]
+    }
+  ]
+}

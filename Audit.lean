@@ -96,6 +96,7 @@ import PhLaw.Const.Part21Art18
 import PhLaw.Const.Part22Ordinance
 import PhLaw.Const.Refs
 import PhLaw.Const.Sunsets
+import PhLaw.Findings.CivilRefs
 import PhLaw.Findings.ConstAmendment
 import PhLaw.Findings.ConstMartialLaw
 import PhLaw.Findings.ConstReadingA
@@ -179,6 +180,93 @@ import PhLaw.Statutes.Ra9344
 import PhLaw.Statutes.Ra9346
 import PhLawTest.Mutation
 
+#print axioms PhLaw.Findings.CivilRefs.ref_308
+#print axioms PhLaw.Findings.CivilRefs.ref_2266_3
+#print axioms PhLaw.Findings.CivilRefs.ref_1358_comma
+#print axioms PhLaw.Findings.CivilRefs.ids_match
+#print axioms PhLaw.Findings.CivilRefs.groups_cover
+#print axioms PhLaw.Findings.CivilRefs.allRefs_ok
+#print axioms PhLaw.Findings.CivilRefs.report_table
+#print axioms PhLaw.Findings.CivilRefs.report_eq
+#print axioms PhLaw.Findings.CivilRefs.dead_targets_eo209
+#print axioms PhLaw.Findings.CivilRefs.no_reference_to_ra11057_repeals
+#print axioms PhLaw.Findings.CivilRefs.ref_305
+#print axioms PhLaw.Findings.CivilRefs.ref_368
+#print axioms PhLaw.Findings.CivilRefs.ref_887
+#print axioms PhLaw.Findings.CivilRefs.ref_1287
+#print axioms PhLaw.Findings.CivilRefs.ref_1489
+#print axioms PhLaw.Findings.CivilRefs.ref_1490
+#print axioms PhLaw.Findings.CivilRefs.ref_1811
+#print axioms PhLaw.Findings.CivilRefs.ref_2206
+#print axioms PhLaw.Findings.CivilRefs.ref_2261
+#print axioms PhLaw.Findings.CivilRefs.ref_2262
+#print axioms PhLaw.Findings.CivilRefs.ref_2264
+#print axioms PhLaw.Findings.CivilRefs.ref_2266_1
+#print axioms PhLaw.Findings.CivilRefs.ref_2266_2
+#print axioms PhLaw.Findings.CivilRefs.target_294_before
+#print axioms PhLaw.Findings.CivilRefs.target_294_gone
+#print axioms PhLaw.Findings.CivilRefs.target_287_gone
+#print axioms PhLaw.Findings.CivilRefs.target_315_gone
+#print axioms PhLaw.Findings.CivilRefs.dead_sources_never_edited
+#print axioms PhLaw.Findings.CivilRefs.age_39
+#print axioms PhLaw.Findings.CivilRefs.age_1426
+#print axioms PhLaw.Findings.CivilRefs.age_1427
+#print axioms PhLaw.Findings.CivilRefs.age_402_before
+#print axioms PhLaw.Findings.CivilRefs.age_402_gone
+#print axioms PhLaw.Findings.CivilRefs.art402_eo209
+#print axioms PhLaw.Findings.CivilRefs.only_2_and_1146_edited
+#print axioms PhLaw.Findings.CivilRefs.cfi_225
+#print axioms PhLaw.Findings.CivilRefs.cfi_234
+#print axioms PhLaw.Findings.CivilRefs.cfi_247
+#print axioms PhLaw.Findings.CivilRefs.cfi_252
+#print axioms PhLaw.Findings.CivilRefs.cfi_1030
+#print axioms PhLaw.Findings.CivilRefs.cfi_1030_approval
+#print axioms PhLaw.Findings.CivilRefs.jp_35
+#print axioms PhLaw.Findings.CivilRefs.const_lower_courts
+#print axioms PhLaw.Findings.CivilRefs.family_224
+#print axioms PhLaw.Findings.CivilRefs.family_223
+#print axioms PhLaw.Findings.CivilRefs.surname_364
+#print axioms PhLaw.Findings.CivilRefs.child_356
+#print axioms PhLaw.Findings.CivilRefs.book1_what_stands
+#print axioms PhLaw.Findings.CivilRefs.name_376
+#print axioms PhLaw.Findings.CivilRefs.register_412
+#print axioms PhLaw.Findings.CivilRefs.water_504
+#print axioms PhLaw.Findings.CivilRefs.water_507
+#print axioms PhLaw.Findings.CivilRefs.water_513
+#print axioms PhLaw.Findings.CivilRefs.water_518
+#print axioms PhLaw.Findings.CivilRefs.water_648
+#print axioms PhLaw.Findings.CivilRefs.lease_1673
+#print axioms PhLaw.Findings.CivilRefs.pledge_2085
+#print axioms PhLaw.Findings.CivilRefs.pledge_2092
+#print axioms PhLaw.Findings.CivilRefs.pledge_2241
+#print axioms PhLaw.Findings.CivilRefs.pledge_2243
+#print axioms PhLaw.Findings.CivilRefs.chattel_1484
+#print axioms PhLaw.Findings.CivilRefs.chattel_2124
+#print axioms PhLaw.Findings.CivilRefs.pledge_2093_before
+#print axioms PhLaw.Findings.CivilRefs.pledge_2093_gone
+#print axioms PhLaw.Findings.CivilRefs.chattel_2140_gone
+#print axioms PhLaw.Findings.CivilRefs.ra11057_named_articles
+#print axioms PhLaw.Findings.CivilRefs.pref_2244_intro
+#print axioms PhLaw.Findings.CivilRefs.pref_2244_funeral
+#print axioms PhLaw.Findings.CivilRefs.pref_2244_labor
+#print axioms PhLaw.Findings.CivilRefs.pref_2244_taxes
+#print axioms PhLaw.Findings.CivilRefs.year_13
+#print axioms PhLaw.Findings.CivilRefs.year_13_months
+#print axioms PhLaw.Findings.CivilRefs.art2_1950
+#print axioms PhLaw.Findings.CivilRefs.art2_now
+#print axioms PhLaw.Findings.CivilRefs.art2_from_eo200
+#print axioms PhLaw.Findings.CivilRefs.ml_1146
+#print axioms PhLaw.Findings.CivilRefs.ml_1146_before
+#print axioms PhLaw.Findings.CivilRefs.art1146_from_pd1755
+#print axioms PhLaw.Findings.CivilRefs.cit_48_adoption
+#print axioms PhLaw.Findings.CivilRefs.cit_48_elected
+#print axioms PhLaw.Findings.CivilRefs.cit_48_fathers
+#print axioms PhLaw.Findings.CivilRefs.cit_48_mothers
+#print axioms PhLaw.Findings.CivilRefs.const_cit_adoption
+#print axioms PhLaw.Findings.CivilRefs.const_cit_parents
+#print axioms PhLaw.Findings.CivilRefs.const_cit_1973
+#print axioms PhLaw.Findings.CivilRefs.art48_never_edited
+#print axioms PhLaw.Findings.CivilRefs.const_art4_sec1_no_office
 #print axioms PhLaw.Findings.ConstAmendment.sec1_three_fourths
 #print axioms PhLaw.Findings.ConstAmendment.sec3_two_thirds
 #print axioms PhLaw.Findings.ConstAmendment.jointly_art7
