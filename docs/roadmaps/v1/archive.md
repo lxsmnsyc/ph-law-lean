@@ -43,3 +43,5 @@ Done nodes whose folders were removed. Their full text is in git history.
 - nirc-post2021: Add RA 12001 and check the post-2021 slip leads (done, 464000 tokens, milestone tax)
 - nirc-refs: NIRC references, fossils and reading findings (done, 365000 tokens, milestone tax)
 - nirc-timeline: NIRC history findings (done, 195000 tokens, milestone tax)
+- nirc-tax-model: Income tax schedules as Lean functions (done, 230000 tokens, milestone tax)
+- nirc-typos: NIRC typo findings, with second-copy checks (done, 436000 tokens, milestone tax)
