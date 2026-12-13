@@ -1,6 +1,6 @@
 # Findings
 
-What the Lean program found in the text of the Revised Penal Code, read against the 1987 Constitution and three outside laws. The README explains how the repo works and lists its limits. Read the limits before you rely on a finding.
+What the Lean program found in the text of the Revised Penal Code, read against the 1987 Constitution and three outside laws, and in the text of the National Internal Revenue Code of 1997. The README explains how the repo works and lists its limits. Read the limits before you rely on a finding.
 
 Each finding is one entry in `data/findings/*.json`. It has a category, a kind and a link to the Lean file that checks it.
 

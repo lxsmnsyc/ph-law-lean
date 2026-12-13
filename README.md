@@ -1,16 +1,26 @@
 # ph-law-lean
 
-The Revised Penal Code of the Philippines (Act No. 3815, 1930) as a Lean 4 program.
+Philippine law as Lean 4 programs.
 
-- Lean's kernel replays every amending law from the 1930 text to the text in force today.
-- The penalty rules and the Indeterminate Sentence Law (Act No. 4103) are Lean functions with proved properties.
-- A `cite` checks that a quoted passage is in an article on a given date. A wrong quote fails the build.
+| Instrument | Id | In Lean |
+|---|---|---|
+| Revised Penal Code (Act No. 3815, 1930) | `rpc` | Full history from 1930, penalty model |
+| National Internal Revenue Code of 1997 (RA 8424) | `nirc` | Full history from 1998, income tax schedules |
+| 1987 Constitution | `const` | One version |
+| RA 9346 (death penalty abolished) | `ra9346` | One version |
+| RA 9344, as amended by RA 10630 (juvenile justice) | `ra9344` | One version |
+| Act No. 4103 (Indeterminate Sentence Law) | `act4103` | One version, sentence model |
+
+- For the RPC and the NIRC, Lean's kernel replays every amending law from the base text to the text in force today.
+- The RPC penalty rules and the Indeterminate Sentence Law are Lean functions with proved properties.
+- The six graduated income tax schedules the NIRC has printed since 1998 (Sec. 24(A)(2)) are Lean functions. Each is checked against its text with a `cite` and proved continuous and monotone. Every schedule but one is proved to cover every income: the 2008 table, as RA 9504 printed it, has no row from P500,001 to P5,000,000.
+- A `cite` checks that a quoted passage is in an article or section on a given date. A wrong quote fails the build.
 
 This is not an official edition and gives no legal advice.
 
 ## Findings
 
-The program found fossils, contradictions, dangling references and typos in the text. They are listed in [FINDINGS.md](FINDINGS.md).
+The program found fossils, contradictions, dangling references and typos in the RPC and the NIRC. They are listed in [FINDINGS.md](FINDINGS.md).
 
 <!-- readme:summary -->
 109 findings in 11 files under `data/findings/`.
@@ -30,6 +40,8 @@ The program found fossils, contradictions, dangling references and typos in the 
 
 ## Data
 
+Revised Penal Code:
+
 <!-- readme:rpc-history -->
 - 83 amending laws in `data/rpc/amendments.json`, from act3999 (1932-12-05) to ra11926 (2022-08-23).
 - 78 dated versions in `data/rpc/versions/`, from 1932-01-01 to 2022-08-23.
@@ -37,7 +49,18 @@ The program found fossils, contradictions, dangling references and typos in the 
 - 39 corrections to the 1930 source text in `data/rpc/corrections.json`.
 <!-- /readme:rpc-history -->
 
+National Internal Revenue Code:
+
+<!-- readme:nirc-history -->
+- 33 amending laws in `data/nirc/amendments.json`, from ra9224 (2003-08-29) to ra12316 (2026-04-09).
+- 33 dated versions in `data/nirc/versions/`, from 1998-01-01 to 2026-04-09.
+- 339 sections in the 2026-04-09 version. 4 of them have no text.
+- 21 corrections to the 1997 source text in `data/nirc/corrections.json`.
+<!-- /readme:nirc-history -->
+
 The 1987 Constitution, RA 9346, RA 9344 (as amended by RA 10630) and Act No. 4103 are in Lean as one version each.
+
+Each instrument has an id that is both its `data/<id>/` folder and its Lean namespace. `PhLaw/Kernel/` holds the code they share and names no instrument.
 
 ## Run it
 
@@ -53,7 +76,7 @@ After a findings file changes, run `uv run python tools/readme.py` to rebuild th
 
 ## Check a bill
 
-A proposed amendment is a JSON file in `data/rpc/bills/`: the same `edits` as an amending law, with `"bill"` in place of `"law"` (see `examplefine.json`). The two files there are examples, not real bills.
+Bills work on the RPC only. A proposed amendment is a JSON file in `data/rpc/bills/`: the same `edits` as an amending law, with `"bill"` in place of `"law"` (see `examplefine.json`). The two files there are examples, not real bills.
 
 ```sh
 uv run python tools/bill.py data/rpc/bills/examplerepeal.json          # report
@@ -67,12 +90,13 @@ The report says whether every edit applies to today's text, which `Article <n>` 
 - No lawyer reviewed the readings.
 - Case law is not modeled.
 - The English text is used. The 1930 code was also enacted in Spanish, and this repo does not claim the English text controls.
-- The history is rebuilt from the amending laws and is not official. `data/rpc/compare.json` lists each difference from an unofficial consolidated edition.
+- Each history is rebuilt from the amending laws and is not official. `data/rpc/compare.json` and `data/nirc/compare.json` list each difference from an unofficial consolidated edition.
 - The penalty model makes choices, such as offsetting circumstances by count where Art. 64 says "relative weight". The model findings name them.
+- The income tax model takes taxable income in whole pesos. The 8% option, passive income, corporations, withholding and revenue regulations are left out.
 
 ## Sources
 
-The 1930 text, the amending laws and the outside laws come from [Lawphil](https://lawphil.net). Each amending law's source is in `data/rpc/amendments.json`, and each outside law's source is in `data/<id>/source.json`. The Constitution's Ordinance comes from [Wikisource](https://en.wikisource.org/wiki/Constitution_of_the_Philippines_(1987)).
+The 1930 RPC, the 1997 NIRC, the amending laws and the outside laws come from [Lawphil](https://lawphil.net), with one NIRC amending law from another site. Each amending law's source is in `data/<id>/amendments.json`, and each outside law's source is in `data/<id>/source.json`. The Constitution's Ordinance comes from [Wikisource](https://en.wikisource.org/wiki/Constitution_of_the_Philippines_(1987)).
 
 ## License
 

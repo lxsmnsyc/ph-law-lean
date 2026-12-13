@@ -73,19 +73,20 @@ def render_category(findings: list[dict], category: str) -> str:
     return "\n".join(lines)
 
 
-def render_history() -> str:
-    # Counts from the RPC data that the replay theorem covers
-    laws = load(DATA / "rpc" / "amendments.json")["laws"]
-    versions = sorted(p.stem for p in (DATA / "rpc" / "versions").glob("*.json"))
-    latest = load(DATA / "rpc" / "versions" / f"{versions[-1]}.json")["articles"]
+def render_history(inst: str, base: str) -> str:
+    # Counts from the data that the instrument's replay theorem covers
+    laws = load(DATA / inst / "amendments.json")["laws"]
+    versions = sorted(p.stem for p in (DATA / inst / "versions").glob("*.json"))
+    latest = load(DATA / inst / "versions" / f"{versions[-1]}.json")["articles"]
     no_text = sum(1 for a in latest if not a.get("text"))
-    corrections = load(DATA / "rpc" / "corrections.json")["corrections"]
+    unit = "articles" if inst == "rpc" else "sections"
+    corrections = load(DATA / inst / "corrections.json")["corrections"]
     return "\n".join([
-        f"- {len(laws)} amending laws in `data/rpc/amendments.json`,"
+        f"- {len(laws)} amending laws in `data/{inst}/amendments.json`,"
         f" from {laws[0]['id']} ({laws[0]['effective']}) to {laws[-1]['id']} ({laws[-1]['effective']}).",
-        f"- {len(versions)} dated versions in `data/rpc/versions/`, from {versions[0]} to {versions[-1]}.",
-        f"- {len(latest)} articles in the {versions[-1]} version. {no_text} of them have no text.",
-        f"- {len(corrections)} corrections to the 1930 source text in `data/rpc/corrections.json`.",
+        f"- {len(versions)} dated versions in `data/{inst}/versions/`, from {versions[0]} to {versions[-1]}.",
+        f"- {len(latest)} {unit} in the {versions[-1]} version. {no_text} of them have no text.",
+        f"- {len(corrections)} corrections to the {base} source text in `data/{inst}/corrections.json`.",
     ])
 
 
@@ -96,7 +97,11 @@ def render_blocks(findings: list[dict]) -> dict[Path, dict[str, str]]:
     for cat in categories(findings):
         findings_blocks[f"findings-{cat}"] = render_category(findings, cat)
     return {
-        README: {"summary": summary, "rpc-history": render_history()},
+        README: {
+            "summary": summary,
+            "rpc-history": render_history("rpc", "1930"),
+            "nirc-history": render_history("nirc", "1997"),
+        },
         FINDINGS: findings_blocks,
     }
 
