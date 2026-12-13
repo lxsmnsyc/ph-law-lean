@@ -1,7 +1,7 @@
 ---
 id: const-amendment
 title: Art. XVII vote counts, joint or separate
-status: active
+status: done
 priority: should
 type: feature
 milestone: constitution
