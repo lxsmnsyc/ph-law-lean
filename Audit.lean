@@ -31,8 +31,10 @@ import PhLaw.Const.Part20Art17
 import PhLaw.Const.Part21Art18
 import PhLaw.Const.Part22Ordinance
 import PhLaw.Const.Refs
+import PhLaw.Const.Sunsets
 import PhLaw.Findings.ConstAmendment
 import PhLaw.Findings.ConstMartialLaw
+import PhLaw.Findings.ConstSunsets
 import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
 import PhLaw.Findings.NircHistory
@@ -153,6 +155,63 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Findings.ConstMartialLaw.convene_24h
 #print axioms PhLaw.Findings.ConstMartialLaw.review_30d
 #print axioms PhLaw.Findings.ConstMartialLaw.charged_3d
+#print axioms PhLaw.Findings.ConstSunsets.art18_classified
+#print axioms PhLaw.Findings.ConstSunsets.classified_in_constitution
+#print axioms PhLaw.Findings.ConstSunsets.classified_unique
+#print axioms PhLaw.Findings.ConstSunsets.art18_spent
+#print axioms PhLaw.Findings.ConstSunsets.art18_partly
+#print axioms PhLaw.Findings.ConstSunsets.art18_live
+#print axioms PhLaw.Findings.ConstSunsets.spent_ids_years
+#print axioms PhLaw.Findings.ConstSunsets.partly_ids_years
+#print axioms PhLaw.Findings.ConstSunsets.live_ids_list
+#print axioms PhLaw.Findings.ConstSunsets.sec25_date
+#print axioms PhLaw.Findings.ConstSunsets.sec25_rule
+#print axioms PhLaw.Findings.ConstSunsets.sec1_elections
+#print axioms PhLaw.Findings.ConstSunsets.sec1_local
+#print axioms PhLaw.Findings.ConstSunsets.sec2_term
+#print axioms PhLaw.Findings.ConstSunsets.sec2_first_elected
+#print axioms PhLaw.Findings.ConstSunsets.sec2_senators
+#print axioms PhLaw.Findings.ConstSunsets.sec5_extended
+#print axioms PhLaw.Findings.ConstSunsets.sec5_elections
+#print axioms PhLaw.Findings.ConstSunsets.sec12_year
+#print axioms PhLaw.Findings.ConstSunsets.sec15_year
+#print axioms PhLaw.Findings.ConstSunsets.sec23_five
+#print axioms PhLaw.Findings.ConstSunsets.end_years_before_as_of
+#print axioms PhLaw.Findings.ConstSunsets.period_one_year
+#print axioms PhLaw.Findings.ConstSunsets.period_five_years
+#print axioms PhLaw.Findings.ConstSunsets.sec7_seats
+#print axioms PhLaw.Findings.ConstSunsets.art6_sec5_terms
+#print axioms PhLaw.Findings.ConstSunsets.art6_sec7_term
+#print axioms PhLaw.Findings.ConstSunsets.sec20_first_congress
+#print axioms PhLaw.Findings.ConstSunsets.art10_sec19_first
+#print axioms PhLaw.Findings.ConstSunsets.ordinance_sec4_effect
+#print axioms PhLaw.Findings.ConstSunsets.sectoral_seats_end
+#print axioms PhLaw.Findings.ConstSunsets.sec21_year
+#print axioms PhLaw.Findings.ConstSunsets.sec21_rule
+#print axioms PhLaw.Findings.ConstSunsets.sec26_six_months
+#print axioms PhLaw.Findings.ConstSunsets.sec26_months
+#print axioms PhLaw.Findings.ConstSunsets.sec27_effect
+#print axioms PhLaw.Findings.ConstSunsets.sec27_supersede
+#print axioms PhLaw.Findings.ConstSunsets.art17_sec2_five
+#print axioms PhLaw.Findings.ConstSunsets.art17_sec2_often
+#print axioms PhLaw.Findings.ConstSunsets.partly_count_all
+#print axioms PhLaw.Findings.ConstSunsets.sec6_until
+#print axioms PhLaw.Findings.ConstSunsets.sec8_until
+#print axioms PhLaw.Findings.ConstSunsets.sec17_until
+#print axioms PhLaw.Findings.ConstSunsets.sec13_practicable
+#print axioms PhLaw.Findings.ConstSunsets.sec18_earliest
+#print axioms PhLaw.Findings.ConstSunsets.sec22_earliest
+#print axioms PhLaw.Findings.ConstSunsets.art8_sec8_first
+#print axioms PhLaw.Findings.ConstSunsets.art9b_sec1_first
+#print axioms PhLaw.Findings.ConstSunsets.art9c_sec1_first
+#print axioms PhLaw.Findings.ConstSunsets.art9d_sec1_first
+#print axioms PhLaw.Findings.ConstSunsets.live_count_all
+#print axioms PhLaw.Findings.ConstSunsets.constitution_words
+#print axioms PhLaw.Findings.ConstSunsets.spent_words_count
+#print axioms PhLaw.Findings.ConstSunsets.partly_words_count
+#print axioms PhLaw.Findings.ConstSunsets.spent_share_floor_percent
+#print axioms PhLaw.Findings.ConstSunsets.spent_share_bp
+#print axioms PhLaw.Findings.ConstSunsets.spent_or_partly_share_floor_percent
 #print axioms PhLaw.Findings.Fossils.ra9346_prohibits
 #print axioms PhLaw.Findings.Fossils.ra9346_amended_accordingly
 #print axioms PhLaw.Findings.Fossils.art25_scale

@@ -1,0 +1,179 @@
+{
+  "findings": [
+    {
+      "id": "const-sunsets-art18-classified",
+      "instrument": ["const"],
+      "category": "model",
+      "proof": "lean",
+      "statement": "The model classifies all 27 sections of Art. XVIII (Transitory Provisions), art18.sec1 to art18.sec27 in order, as spent, partly-spent or live, judged from the wording alone against the as-of date 2026-12-13: 8 spent, 3 partly-spent, 16 live. It classifies 16 more provisions with a date, a period or a 'first' or 'until' rule (43 in all: 10 spent, 5 partly-spent, 28 live). Theorems fix which provisions are spent, partly-spent and live, with the latest year of each spent rule or spent part. Each classified provision is one of the 311 provisions of the Constitution, once each. Art. XVIII Sec. 25 is live: its date of 1991 only starts the rule against foreign military bases, so no text of the section is spent. The classification is in data/const/sunsets.json with the quoted words for each section.",
+      "articles": ["const.art18.sec1", "const.art18.sec25", "const.art18.sec27"],
+      "names": [
+        "PhLaw.Findings.ConstSunsets.art18_classified",
+        "PhLaw.Findings.ConstSunsets.classified_in_constitution",
+        "PhLaw.Findings.ConstSunsets.classified_unique",
+        "PhLaw.Findings.ConstSunsets.art18_spent",
+        "PhLaw.Findings.ConstSunsets.art18_partly",
+        "PhLaw.Findings.ConstSunsets.art18_live",
+        "PhLaw.Findings.ConstSunsets.spent_ids_years",
+        "PhLaw.Findings.ConstSunsets.partly_ids_years",
+        "PhLaw.Findings.ConstSunsets.live_ids_list",
+        "PhLaw.Findings.ConstSunsets.sec25_date",
+        "PhLaw.Findings.ConstSunsets.sec25_rule"
+      ],
+      "file": "PhLaw/Findings/ConstSunsets.lean",
+      "quotes": [
+        { "article": "const.art18.sec25", "text": "After the expiration in 1991 of the Agreement between the Republic of the Philippines and the United States of America concerning military bases" },
+        { "article": "const.art18.sec25", "text": "foreign military bases, troops, or facilities shall not be allowed in the Philippines except under a treaty duly concurred in by the Senate" }
+      ]
+    },
+    {
+      "id": "const-sunsets-spent-dated",
+      "instrument": ["const"],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Six sections of Art. XVIII are spent because their own words give a date or a period that ends before 2026: Sec. 1 (first elections on the second Monday of May, 1987, and the first local elections), Sec. 2 (terms until noon of June 30, 1992, and six years for the first twelve Senators elected in 1992), Sec. 5 (term extended to noon of June 30, 1992, and the first regular elections in May, 1992), Sec. 12 (one year after ratification), Sec. 15 (one year after ratification) and Sec. 23 (five years from ratification). The model takes ratification to fall no later than 1987, because Sec. 1 puts the first elections 'under this Constitution' in May, 1987 and Sec. 27 gives effect upon ratification (Sec. 27 is quoted in the partly-spent finding); the text does not state the date of ratification. It rounds a period up to whole years. Under that assumption the latest year in which each rule can operate is 1992, 1998, 1992, 1988, 1988 and 1992, and a theorem checks that each is before 2026 and that every live entry has no end year. The Sec. 1 bound of 1992 for the first local elections comes from Sec. 2, since Sec. 1 gives them no date.",
+      "articles": ["const.art18.sec1", "const.art18.sec2", "const.art18.sec5", "const.art18.sec12", "const.art18.sec15", "const.art18.sec23"],
+      "names": [
+        "PhLaw.Findings.ConstSunsets.sec1_elections",
+        "PhLaw.Findings.ConstSunsets.sec1_local",
+        "PhLaw.Findings.ConstSunsets.sec2_term",
+        "PhLaw.Findings.ConstSunsets.sec2_first_elected",
+        "PhLaw.Findings.ConstSunsets.sec2_senators",
+        "PhLaw.Findings.ConstSunsets.sec5_extended",
+        "PhLaw.Findings.ConstSunsets.sec5_elections",
+        "PhLaw.Findings.ConstSunsets.sec12_year",
+        "PhLaw.Findings.ConstSunsets.sec15_year",
+        "PhLaw.Findings.ConstSunsets.sec23_five",
+        "PhLaw.Findings.ConstSunsets.spent_ids_years",
+        "PhLaw.Findings.ConstSunsets.end_years_before_as_of",
+        "PhLaw.Findings.ConstSunsets.period_one_year",
+        "PhLaw.Findings.ConstSunsets.period_five_years"
+      ],
+      "file": "PhLaw/Findings/ConstSunsets.lean",
+      "quotes": [
+        { "article": "const.art18.sec1", "text": "shall be held on the second Monday of May, 1987" },
+        { "article": "const.art18.sec1", "text": "The first local elections shall be held on a date to be determined by the President" },
+        { "article": "const.art18.sec2", "text": "shall serve until noon of June 30, 1992" },
+        { "article": "const.art18.sec2", "text": "The Senators, Members of the House of Representatives, and the local officials first elected under this Constitution shall serve until noon of June 30, 1992" },
+        { "article": "const.art18.sec2", "text": "the first twelve obtaining the highest number of votes shall serve for six years and the remaining twelve for three years" },
+        { "article": "const.art18.sec5", "text": "is, for purposes of synchronization of elections, hereby extended to noon of June 30, 1992" },
+        { "article": "const.art18.sec5", "text": "shall be held on the second Monday of May, 1992" },
+        { "article": "const.art18.sec12", "text": "within one year after the ratification of this Constitution" },
+        { "article": "const.art18.sec15", "text": "shall continue in office for one year after the ratification of this Constitution" },
+        { "article": "const.art18.sec23", "text": "shall have five years from its ratification to comply on a graduated and proportionate basis with the minimum Filipino ownership requirement therein" }
+      ]
+    },
+    {
+      "id": "const-sunsets-spent-derived",
+      "instrument": ["const"],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Four more provisions are spent through the date or period of another section, under stated assumptions. Art. XVIII Sec. 7 lets the President fill the seats reserved for sectoral representation in Art. VI Sec. 5(2), which lasts 'three consecutive terms after the ratification'; the first term ends in 1992 (Art. XVIII Sec. 2) and each later House term is three years (Art. VI Sec. 7), so the third term ends in 1998 and the power has no seats to fill after that. Art. XVIII Sec. 20 and Art. X Sec. 19 put a duty on 'the first Congress', taken to be the Congress of the Members first elected, whose Members serve until noon of June 30, 1992; Art. X Sec. 19 also gives eighteen months from organization. The Ordinance Sec. 4 plebiscite and effect upon ratification are one-time acts that the text places no later than 1987 through Art. XVIII Sec. 1. A theorem proves the 1998 arithmetic. The model does not model early dissolution of a Congress or a different start day for a term, which Art. VI Sec. 7 lets law change. It does not say whether the organic acts were passed or the period of education was set: only that the text imposes nothing more on the first Congress.",
+      "articles": ["const.art18.sec7", "const.art6.sec5", "const.art6.sec7", "const.art18.sec20", "const.art10.sec19", "const.ordinance.sec4"],
+      "names": [
+        "PhLaw.Findings.ConstSunsets.sec7_seats",
+        "PhLaw.Findings.ConstSunsets.art6_sec5_terms",
+        "PhLaw.Findings.ConstSunsets.art6_sec7_term",
+        "PhLaw.Findings.ConstSunsets.sec20_first_congress",
+        "PhLaw.Findings.ConstSunsets.art10_sec19_first",
+        "PhLaw.Findings.ConstSunsets.ordinance_sec4_effect",
+        "PhLaw.Findings.ConstSunsets.spent_ids_years",
+        "PhLaw.Findings.ConstSunsets.sectoral_seats_end"
+      ],
+      "file": "PhLaw/Findings/ConstSunsets.lean",
+      "quotes": [
+        { "article": "const.art18.sec7", "text": "the seats reserved for sectoral representation in paragraph (2), Section 5 of Article VI of this Constitution" },
+        { "article": "const.art6.sec5", "text": "For three consecutive terms after the ratification of this Constitution, one-half of the seats allocated to party-list representatives shall be filled" },
+        { "article": "const.art6.sec7", "text": "for a term of three years" },
+        { "article": "const.art18.sec20", "text": "The first Congress shall give priority to the determination of the period for the full implementation of free public secondary education" },
+        { "article": "const.art10.sec19", "text": "The first Congress elected under this Constitution shall, within eighteen months from the time of organization of both Houses, pass the organic acts for the autonomous regions in Muslim Mindanao and the Cordilleras." },
+        { "article": "const.ordinance.sec4", "text": "shall be submitted to a plebiscite simultaneously with such Constitution, and shall take effect upon its ratification by a majority of the votes cast in such plebiscite" }
+      ]
+    },
+    {
+      "id": "const-sunsets-partly-spent",
+      "instrument": ["const"],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Five provisions have a part that a date or period in their own words ends before 2026, and a rule that stays, so the model classes them partly-spent and does not count them as spent: Art. XVIII Sec. 21 (the one-year bar on transfer of lands, end year 1988; the Congress's duty to provide for reversion stays), Sec. 26 (the six-month deadline for judicial action on orders issued before ratification, end year 1988 with six months rounded up; the authority to issue orders for 'not more than eighteen months' stays, because the Congress may extend that period, which is an event outside the text, and so it is extendable and not shown spent, and the conditions on orders stay), Sec. 27 (the moment of effect on ratification, end year 1987 under the ratification assumption; the supersession of all previous Constitutions stays), Art. VI Sec. 5(2) (the three terms of sectoral seats, end year 1998; the rest of the section stays) and Art. XVII Sec. 2 (the five-year bar after ratification, end year 1992; the initiative and the bar of once every five years stay). Theorems fix this list with the end years, check that each end year is before 2026 under the same assumptions as the spent entries, and count 5 partly-spent entries.",
+      "articles": ["const.art18.sec21", "const.art18.sec26", "const.art18.sec27", "const.art6.sec5", "const.art17.sec2"],
+      "names": [
+        "PhLaw.Findings.ConstSunsets.sec21_year",
+        "PhLaw.Findings.ConstSunsets.sec21_rule",
+        "PhLaw.Findings.ConstSunsets.sec26_six_months",
+        "PhLaw.Findings.ConstSunsets.sec26_months",
+        "PhLaw.Findings.ConstSunsets.sec27_effect",
+        "PhLaw.Findings.ConstSunsets.sec27_supersede",
+        "PhLaw.Findings.ConstSunsets.art17_sec2_five",
+        "PhLaw.Findings.ConstSunsets.art17_sec2_often",
+        "PhLaw.Findings.ConstSunsets.partly_ids_years",
+        "PhLaw.Findings.ConstSunsets.partly_count_all",
+        "PhLaw.Findings.ConstSunsets.end_years_before_as_of"
+      ],
+      "file": "PhLaw/Findings/ConstSunsets.lean",
+      "quotes": [
+        { "article": "const.art18.sec21", "text": "No transfer or disposition of such lands or real rights shall be allowed until after the lapse of one year from the ratification of this Constitution." },
+        { "article": "const.art18.sec21", "text": "The Congress shall provide efficacious procedures and adequate remedies for the reversion to the State of all lands of the public domain" },
+        { "article": "const.art18.sec26", "text": "For orders issued before the ratification of this Constitution, the corresponding judicial action or proceeding shall be filed within six months from its ratification." },
+        { "article": "const.art18.sec26", "text": "shall remain operative for not more than eighteen months after the ratification of this Constitution. However, in the national interest, as certified by the President, the Congress may extend such period." },
+        { "article": "const.art18.sec27", "text": "shall take effect immediately upon its ratification by a majority of the votes cast in a plebiscite held for the purpose" },
+        { "article": "const.art18.sec27", "text": "shall supersede all previous Constitutions" },
+        { "article": "const.art17.sec2", "text": "No amendment under this section shall be authorized within five years following the ratification of this Constitution" },
+        { "article": "const.art17.sec2", "text": "nor oftener than once every five years thereafter" }
+      ]
+    },
+    {
+      "id": "const-sunsets-event-ends-stay-live",
+      "instrument": ["const"],
+      "category": "model",
+      "proof": "read",
+      "statement": "Some transitional provisions end on an event or a time that the text does not date, so the model classes them live and does not count them as spent, whatever happened outside the text. Art. XVIII Sec. 6 runs 'until the first Congress is convened'; Sec. 8 and Sec. 17 run until the Congress provides otherwise; Sec. 13 sets 'as soon as practicable', and Sec. 18 and Sec. 22 set 'at the earliest possible time'; the staggered first terms of the Judicial and Bar Council (Art. VIII Sec. 8) and of the Civil Service Commission, the Commission on Elections and the Commission on Audit (Art. IX-B, IX-C, IX-D Sec. 1) run from the appointment of those 'first appointed', which the text does not date. The model has 28 live entries in all, among them these; a theorem lists them by id.",
+      "articles": ["const.art18.sec6", "const.art18.sec8", "const.art18.sec13", "const.art18.sec17", "const.art18.sec18", "const.art18.sec22", "const.art8.sec8", "const.art9B.sec1", "const.art9C.sec1", "const.art9D.sec1"],
+      "names": [
+        "PhLaw.Findings.ConstSunsets.sec6_until",
+        "PhLaw.Findings.ConstSunsets.sec8_until",
+        "PhLaw.Findings.ConstSunsets.sec17_until",
+        "PhLaw.Findings.ConstSunsets.sec13_practicable",
+        "PhLaw.Findings.ConstSunsets.sec18_earliest",
+        "PhLaw.Findings.ConstSunsets.sec22_earliest",
+        "PhLaw.Findings.ConstSunsets.art8_sec8_first",
+        "PhLaw.Findings.ConstSunsets.art9b_sec1_first",
+        "PhLaw.Findings.ConstSunsets.art9c_sec1_first",
+        "PhLaw.Findings.ConstSunsets.art9d_sec1_first",
+        "PhLaw.Findings.ConstSunsets.live_ids_list",
+        "PhLaw.Findings.ConstSunsets.live_count_all"
+      ],
+      "file": "PhLaw/Findings/ConstSunsets.lean",
+      "quotes": [
+        { "article": "const.art18.sec6", "text": "until the first Congress is convened" },
+        { "article": "const.art18.sec8", "text": "Until otherwise provided by the Congress" },
+        { "article": "const.art18.sec17", "text": "Until the Congress provides otherwise" },
+        { "article": "const.art18.sec13", "text": "shall be determined by the Supreme Court as soon as practicable" },
+        { "article": "const.art18.sec18", "text": "At the earliest possible time" },
+        { "article": "const.art18.sec22", "text": "At the earliest possible time" },
+        { "article": "const.art8.sec8", "text": "Of the Members first appointed, the representative of the Integrated Bar shall serve for four years" },
+        { "article": "const.art9B.sec1", "text": "Of those first appointed, the Chairman shall hold office for seven years, a Commissioner for five years, and another Commissioner for three years, without reappointment." },
+        { "article": "const.art9C.sec1", "text": "Of those first appointed, three Members shall hold office for seven years, two Members for five years, and the last Members for three years, without reappointment." },
+        { "article": "const.art9D.sec1", "text": "Of those first appointed, the Chairman shall hold office for seven years, one Commissioner for five years, and the other Commissioner for three years, without reappointment." }
+      ]
+    },
+    {
+      "id": "const-sunsets-spent-word-share",
+      "instrument": ["const"],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Counting a word as a maximal run of bytes other than space and line feed, the 311 provisions of the Constitution have 25059 words. The 10 provisions classed spent have 475 words, which is 1 per cent of the whole rounded down (189 basis points, 1.89 per cent). The 5 partly-spent provisions have 560 words more; counting them in full as an upper bound, the share is at most 4 per cent rounded down (1035 of 25059). Whole sections are counted: the spent part of a partly-spent section is not cut out. The counts depend on the classification and its assumptions (ratification no later than 1987, the first Congress as the Members first elected, three-year House terms), and on the as-of date 2026-12-13.",
+      "articles": ["const.art18.sec1", "const.art18.sec2", "const.art18.sec5", "const.art18.sec7", "const.art18.sec12", "const.art18.sec15", "const.art18.sec20", "const.art18.sec23", "const.art10.sec19", "const.ordinance.sec4"],
+      "names": [
+        "PhLaw.Findings.ConstSunsets.constitution_words",
+        "PhLaw.Findings.ConstSunsets.spent_words_count",
+        "PhLaw.Findings.ConstSunsets.partly_words_count",
+        "PhLaw.Findings.ConstSunsets.spent_share_floor_percent",
+        "PhLaw.Findings.ConstSunsets.spent_share_bp",
+        "PhLaw.Findings.ConstSunsets.spent_or_partly_share_floor_percent"
+      ],
+      "file": "PhLaw/Findings/ConstSunsets.lean",
+      "quotes": []
+    }
+  ]
+}
