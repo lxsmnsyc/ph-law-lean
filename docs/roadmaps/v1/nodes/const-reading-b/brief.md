@@ -1,7 +1,7 @@
 ---
 id: const-reading-b
 title: Reading findings, Articles X to XVIII and the Ordinance
-status: active
+status: done
 priority: should
 type: feature
 milestone: constitution
