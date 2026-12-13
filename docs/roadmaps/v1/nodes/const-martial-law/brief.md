@@ -1,7 +1,7 @@
 ---
 id: const-martial-law
 title: Art. VII Sec. 18 puts no cap on extensions
-status: active
+status: done
 priority: should
 type: feature
 milestone: constitution
