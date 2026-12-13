@@ -5,6 +5,7 @@ import PhLaw.Act4103.Main
 import PhLaw.Bills.Examplefine
 import PhLaw.Bills.Examplerepeal
 import PhLaw.Const
+import PhLaw.Const.MartialLaw
 import PhLaw.Const.Part00Preamble
 import PhLaw.Const.Part01Art1
 import PhLaw.Const.Part02Art2
@@ -29,6 +30,7 @@ import PhLaw.Const.Part20Art17
 import PhLaw.Const.Part21Art18
 import PhLaw.Const.Part22Ordinance
 import PhLaw.Const.Refs
+import PhLaw.Findings.ConstMartialLaw
 import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
 import PhLaw.Findings.NircHistory
@@ -107,6 +109,22 @@ import PhLaw.Statutes.Ra9344
 import PhLaw.Statutes.Ra9346
 import PhLawTest.Mutation
 
+#print axioms PhLaw.Findings.ConstMartialLaw.first_proclamation
+#print axioms PhLaw.Findings.ConstMartialLaw.sixty_days
+#print axioms PhLaw.Findings.ConstMartialLaw.condition
+#print axioms PhLaw.Findings.ConstMartialLaw.no_cap
+#print axioms PhLaw.Findings.ConstMartialLaw.extension_conditions
+#print axioms PhLaw.Findings.ConstMartialLaw.extend_period
+#print axioms PhLaw.Findings.ConstMartialLaw.extend_initiative
+#print axioms PhLaw.Findings.ConstMartialLaw.revoke_majority
+#print axioms PhLaw.Findings.ConstMartialLaw.no_cap_with_capped_extensions
+#print axioms PhLaw.Findings.ConstMartialLaw.revocation_stands
+#print axioms PhLaw.Findings.ConstMartialLaw.revoked_no_extension
+#print axioms PhLaw.Findings.ConstMartialLaw.revoke_final
+#print axioms PhLaw.Findings.ConstMartialLaw.report_48h
+#print axioms PhLaw.Findings.ConstMartialLaw.convene_24h
+#print axioms PhLaw.Findings.ConstMartialLaw.review_30d
+#print axioms PhLaw.Findings.ConstMartialLaw.charged_3d
 #print axioms PhLaw.Findings.Fossils.ra9346_prohibits
 #print axioms PhLaw.Findings.Fossils.ra9346_amended_accordingly
 #print axioms PhLaw.Findings.Fossils.art25_scale

@@ -1,0 +1,166 @@
+{
+  "findings": [
+    {
+      "id": "const-martial-law-first-proclamation-60",
+      "instrument": [
+        "const"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "In Art. VII Sec. 18, one proclamation of martial law or suspension of the privilege of the writ, with no extension, covers at most sixty days. The model proves, for every sequence of steps that has no second proclamation and no extension, that the days run plus the days left never pass 60. The wording gives the 60-day bound for the proclamation and sets no bound for extensions.",
+      "articles": [
+        "const.art7.sec18"
+      ],
+      "names": [
+        "PhLaw.Findings.ConstMartialLaw.first_proclamation",
+        "PhLaw.Findings.ConstMartialLaw.sixty_days",
+        "PhLaw.Findings.ConstMartialLaw.condition"
+      ],
+      "file": "PhLaw/Findings/ConstMartialLaw.lean",
+      "quotes": [
+        {
+          "article": "const.art7.sec18",
+          "text": "for a period not exceeding sixty days"
+        },
+        {
+          "article": "const.art7.sec18",
+          "text": "In case of invasion or rebellion, when the public safety requires it"
+        }
+      ]
+    },
+    {
+      "id": "const-martial-law-no-cap-on-extensions",
+      "instrument": [
+        "const"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Art. VII Sec. 18 lets Congress extend a proclamation 'for a period to be determined by the Congress' and sets no limit on the length of an extension. The number of extensions is covered by const-martial-law-no-cap-with-sixty-day-extensions. The model proves that for every n there is a lawful sequence after which the proclamation is in force and has run more than n days. One extension of n days is enough. Each extension still needs the President's initiative, the persisting invasion or rebellion, and the joint majority vote of all Members, which the text applies to extension through 'in the same manner'. The model puts no timing rule on an extension: the sequence extends at day 0. The model does not say who decides that condition.",
+      "articles": [
+        "const.art7.sec18"
+      ],
+      "names": [
+        "PhLaw.Findings.ConstMartialLaw.no_cap",
+        "PhLaw.Findings.ConstMartialLaw.extension_conditions",
+        "PhLaw.Findings.ConstMartialLaw.extend_period",
+        "PhLaw.Findings.ConstMartialLaw.extend_initiative",
+        "PhLaw.Findings.ConstMartialLaw.revoke_majority"
+      ],
+      "file": "PhLaw/Findings/ConstMartialLaw.lean",
+      "quotes": [
+        {
+          "article": "const.art7.sec18",
+          "text": "for a period to be determined by the Congress, if the invasion or rebellion shall persist and public safety requires it"
+        },
+        {
+          "article": "const.art7.sec18",
+          "text": "Upon the initiative of the President, the Congress may, in the same manner, extend such proclamation or suspension"
+        },
+        {
+          "article": "const.art7.sec18",
+          "text": "The Congress, voting jointly, by a vote of at least a majority of all its Members in regular or special session, may revoke such proclamation or suspension"
+        }
+      ]
+    },
+    {
+      "id": "const-martial-law-no-cap-with-sixty-day-extensions",
+      "instrument": [
+        "const"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Art. VII Sec. 18 gives Congress no limit on how many times it extends, and the wording has no limit on the number of extensions. The model proves that if every extension is at most 60 days, an extension limit equal to the first limit, then for every n there is still a lawful sequence that keeps the proclamation in force more than n days. A limit on each extension does not limit the total.",
+      "articles": [
+        "const.art7.sec18"
+      ],
+      "names": [
+        "PhLaw.Findings.ConstMartialLaw.no_cap_with_capped_extensions",
+        "PhLaw.Findings.ConstMartialLaw.extend_period",
+        "PhLaw.Findings.ConstMartialLaw.sixty_days"
+      ],
+      "file": "PhLaw/Findings/ConstMartialLaw.lean",
+      "quotes": [
+        {
+          "article": "const.art7.sec18",
+          "text": "for a period to be determined by the Congress, if the invasion or rebellion shall persist and public safety requires it"
+        },
+        {
+          "article": "const.art7.sec18",
+          "text": "for a period not exceeding sixty days"
+        }
+      ]
+    },
+    {
+      "id": "const-martial-law-revocation-needs-new-proclamation",
+      "instrument": [
+        "const"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Under Art. VII Sec. 18, after Congress revokes a proclamation, no lawful step puts it in force again except a new proclamation of at most 60 days, which again needs invasion or rebellion when the public safety requires it. No extension is lawful after a revocation. The wording does not bar a new proclamation on the same facts, and the model allows one. The President has no step in the model that sets a revocation aside.",
+      "articles": [
+        "const.art7.sec18"
+      ],
+      "names": [
+        "PhLaw.Findings.ConstMartialLaw.revocation_stands",
+        "PhLaw.Findings.ConstMartialLaw.revoked_no_extension",
+        "PhLaw.Findings.ConstMartialLaw.revoke_majority",
+        "PhLaw.Findings.ConstMartialLaw.revoke_final",
+        "PhLaw.Findings.ConstMartialLaw.condition"
+      ],
+      "file": "PhLaw/Findings/ConstMartialLaw.lean",
+      "quotes": [
+        {
+          "article": "const.art7.sec18",
+          "text": "The Congress, voting jointly, by a vote of at least a majority of all its Members in regular or special session, may revoke such proclamation or suspension"
+        },
+        {
+          "article": "const.art7.sec18",
+          "text": "which revocation shall not be set aside by the President"
+        },
+        {
+          "article": "const.art7.sec18",
+          "text": "In case of invasion or rebellion, when the public safety requires it"
+        }
+      ]
+    },
+    {
+      "id": "const-martial-law-report-not-a-stop",
+      "instrument": [
+        "const"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Art. VII Sec. 18 requires a report to Congress within forty-eight hours, requires Congress, if not in session, to convene within twenty-four hours, and requires the Supreme Court to decide a review within thirty days, but it says no proclamation ends if these are not done. The model treats them as duties, not as stops. Only the report is a model step: convening, the 30-day review and the 3-day charge are cited but not modeled. The no-limit sequence of the theorem has no report step. The 3-day rule for persons arrested during a suspension is a duty of the same kind and is not modeled.",
+      "articles": [
+        "const.art7.sec18"
+      ],
+      "names": [
+        "PhLaw.Findings.ConstMartialLaw.no_cap",
+        "PhLaw.Findings.ConstMartialLaw.report_48h",
+        "PhLaw.Findings.ConstMartialLaw.convene_24h",
+        "PhLaw.Findings.ConstMartialLaw.review_30d",
+        "PhLaw.Findings.ConstMartialLaw.charged_3d"
+      ],
+      "file": "PhLaw/Findings/ConstMartialLaw.lean",
+      "quotes": [
+        {
+          "article": "const.art7.sec18",
+          "text": "Within forty-eight hours from the proclamation of martial law or the suspension of the privilege of the writ of habeas corpus, the President shall submit a report in person or in writing to the Congress."
+        },
+        {
+          "article": "const.art7.sec18",
+          "text": "The Congress, if not in session, shall, within twenty-four hours following such proclamation or suspension, convene in accordance with its rules without need of a call"
+        },
+        {
+          "article": "const.art7.sec18",
+          "text": "must promulgate its decision thereon within thirty days from its filing"
+        },
+        {
+          "article": "const.art7.sec18",
+          "text": "shall be judicially charged within three days, otherwise he shall be released"
+        }
+      ]
+    }
+  ]
+}

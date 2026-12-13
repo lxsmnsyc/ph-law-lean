@@ -10,17 +10,17 @@ Each finding is one entry in `data/findings/*.json`. It has a category, a kind a
 Many statements name their reading with the word "Reading". If you reject the reading, the finding falls.
 
 <!-- readme:summary -->
-109 findings in 11 files under `data/findings/`.
+114 findings in 12 files under `data/findings/`.
 
 | Category | Lean | Read | Total |
 |---|---:|---:|---:|
 | fossil | 12 | 0 | 12 |
 | contradiction | 2 | 4 | 6 |
-| model | 19 | 1 | 20 |
+| model | 24 | 1 | 25 |
 | history | 15 | 1 | 16 |
 | reference | 14 | 3 | 17 |
 | typo | 4 | 34 | 38 |
-| total | 66 | 43 | 109 |
+| total | 71 | 43 | 114 |
 <!-- /readme:summary -->
 
 ## Fossils
@@ -60,6 +60,11 @@ Two provisions that give different answers to the same question.
 Results about the penalty rules as Lean functions: the scale and periods (Arts. 25, 27, 71, 76), degrees (Art. 61), circumstances (Arts. 63, 64), the three-fold rule (Art. 70) and the Indeterminate Sentence Law. The model counts 1 month as 30 days and 1 year as 360 days. A range "from 12 years and 1 day to 20 years" is the closed day interval [4321, 7200]. The 40-year cap is 14400 days.
 
 <!-- readme:findings-model -->
+- **const-martial-law-first-proclamation-60** (Lean, [PhLaw/Findings/ConstMartialLaw.lean](PhLaw/Findings/ConstMartialLaw.lean)). In Art. VII Sec. 18, one proclamation of martial law or suspension of the privilege of the writ, with no extension, covers at most sixty days. The model proves, for every sequence of steps that has no second proclamation and no extension, that the days run plus the days left never pass 60. The wording gives the 60-day bound for the proclamation and sets no bound for extensions.
+- **const-martial-law-no-cap-on-extensions** (Lean, [PhLaw/Findings/ConstMartialLaw.lean](PhLaw/Findings/ConstMartialLaw.lean)). Art. VII Sec. 18 lets Congress extend a proclamation 'for a period to be determined by the Congress' and sets no limit on the length of an extension. The number of extensions is covered by const-martial-law-no-cap-with-sixty-day-extensions. The model proves that for every n there is a lawful sequence after which the proclamation is in force and has run more than n days. One extension of n days is enough. Each extension still needs the President's initiative, the persisting invasion or rebellion, and the joint majority vote of all Members, which the text applies to extension through 'in the same manner'. The model puts no timing rule on an extension: the sequence extends at day 0. The model does not say who decides that condition.
+- **const-martial-law-no-cap-with-sixty-day-extensions** (Lean, [PhLaw/Findings/ConstMartialLaw.lean](PhLaw/Findings/ConstMartialLaw.lean)). Art. VII Sec. 18 gives Congress no limit on how many times it extends, and the wording has no limit on the number of extensions. The model proves that if every extension is at most 60 days, an extension limit equal to the first limit, then for every n there is still a lawful sequence that keeps the proclamation in force more than n days. A limit on each extension does not limit the total.
+- **const-martial-law-revocation-needs-new-proclamation** (Lean, [PhLaw/Findings/ConstMartialLaw.lean](PhLaw/Findings/ConstMartialLaw.lean)). Under Art. VII Sec. 18, after Congress revokes a proclamation, no lawful step puts it in force again except a new proclamation of at most 60 days, which again needs invasion or rebellion when the public safety requires it. No extension is lawful after a revocation. The wording does not bar a new proclamation on the same facts, and the model allows one. The President has no step in the model that sets a revocation aside.
+- **const-martial-law-report-not-a-stop** (Lean, [PhLaw/Findings/ConstMartialLaw.lean](PhLaw/Findings/ConstMartialLaw.lean)). Art. VII Sec. 18 requires a report to Congress within forty-eight hours, requires Congress, if not in session, to convene within twenty-four hours, and requires the Supreme Court to decide a review within thirty days, but it says no proclamation ends if these are not done. The model treats them as duties, not as stops. Only the report is a model step: convening, the 30-day review and the 3-day charge are cited but not modeled. The no-limit sequence of the theorem has no report step. The 3-day rule for persons arrested during a suspension is a duty of the same kind and is not modeled.
 - **isl-minimum-below-maximum** (Lean, [PhLaw/Isl.lean](PhLaw/Isl.lean)). For reclusion temporal, prision mayor and prision correccional, when circumstances leave the penalty in one of its periods, the minimum range of Sec. 1 lies wholly below the maximum range, so every minimum is at most every maximum.
 - **isl-rule5-minimum-range-covers-maximum** (Lean, [PhLaw/Isl.lean](PhLaw/Isl.lean)). When two mitigating circumstances and no aggravating one lower the penalty (Art. 64, rule 5), the minimum range of Sec. 1 covers the maximum's period. The model takes the maximum range to be the whole lower penalty, where the text puts the maximum in the period the court deems applicable. So the minimum range reaches above some maximums: for prision mayor, 6 years is a possible minimum and 6 months and 1 day a possible maximum. The model admits only pairs with minimum at most maximum.
 - **isl-arresto-mayor-no-minimum** (Lean, [PhLaw/Isl.lean](PhLaw/Isl.lean)). Sec. 1 gives arresto mayor no minimum: its next lower penalty on the Art. 71 scale is destierro, which is not imprisonment. In any case every maximum for arresto mayor is at most one year, and Sec. 2 excludes it.
