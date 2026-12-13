@@ -32,6 +32,7 @@ import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
 import PhLaw.Findings.NircHistory
 import PhLaw.Findings.NircRefs
+import PhLaw.Findings.NircTax
 import PhLaw.Findings.NircTypos
 import PhLaw.Findings.ReadingBook1
 import PhLaw.Findings.ReadingBook2a
@@ -44,6 +45,7 @@ import PhLaw.Kernel.Replay
 import PhLaw.Kernel.Text
 import PhLaw.Nirc
 import PhLaw.Nirc.Edits
+import PhLaw.Nirc.IncomeTax
 import PhLaw.Nirc.Title01
 import PhLaw.Nirc.Title02.Chapter01
 import PhLaw.Nirc.Title02.Chapter02

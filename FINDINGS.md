@@ -10,17 +10,17 @@ Each finding is one entry in `data/findings/*.json`. It has a category, a kind a
 Many statements name their reading with the word "Reading". If you reject the reading, the finding falls.
 
 <!-- readme:summary -->
-106 findings in 10 files under `data/findings/`.
+109 findings in 11 files under `data/findings/`.
 
 | Category | Lean | Read | Total |
 |---|---:|---:|---:|
 | fossil | 12 | 0 | 12 |
 | contradiction | 2 | 4 | 6 |
-| model | 16 | 1 | 17 |
+| model | 19 | 1 | 20 |
 | history | 15 | 1 | 16 |
 | reference | 14 | 3 | 17 |
 | typo | 4 | 34 | 38 |
-| total | 63 | 43 | 106 |
+| total | 66 | 43 | 109 |
 <!-- /readme:summary -->
 
 ## Fossils
@@ -67,6 +67,9 @@ Results about the penalty rules as Lean functions: the scale and periods (Arts. 
 - **isl-sec2-excluded-penalties** (Lean, [PhLaw/Isl.lean](PhLaw/Isl.lean)). Sec. 2 excludes offenses punished with death or life imprisonment. In the model these are the indivisible penalties and pairs of them: death, reclusion perpetua and reclusion perpetua to death. The model gives them no span, so Sec. 1 gives them no maximum range.
 - **isl-sec2-offender-clauses** (Lean, [PhLaw/Isl.lean](PhLaw/Isl.lean)). Each other clause of Sec. 2 bars the Act by itself: treason, misprision and its kin, piracy, habitual delinquents, escape, violation of a conditional pardon, a maximum term of one year or less, and a final judgment before the Act. A clean offender is barred only by the penalty and the one-year clause.
 - **isl-sec1-scope** (Read, [PhLaw/Isl.lean](PhLaw/Isl.lean)). Sec. 1 covers a prison sentence for an offense punished by the Revised Penal Code or its amendments. The model gives no maximum for banishment (destierro) or for the other non-prison penalties.
+- **nirc-tax-2023-below-2018** (Lean, [PhLaw/Findings/NircTax.lean](PhLaw/Findings/NircTax.lean)). On taxable income, the Sec. 24(A)(2) schedule from taxable year 2023 taxes no income more than the schedule for 2018 to 2022, and every income above P250,000 less. The theorem holds for all incomes, not samples. Example: P1,000,000 pays P190,000.00 under the 2018 schedule and P152,500.00 under the 2023 one. Personal exemptions, the 8% option and withholding are not in the model. Both tables are still in Sec. 24 on 2026-04-09.
+- **nirc-tax-2018-above-2000-from-11833334** (Lean, [PhLaw/Findings/NircTax.lean](PhLaw/Findings/NircTax.lean)). Compare the 2018 to 2022 schedule of Sec. 24(A)(2)(a) with the 1997 text at its last top rate of 32% (taxable years 2000 to 2007), on taxable income. The 2018 schedule taxes no income more than the 2000 one up to P11,833,333, and taxes every income from P11,833,334 more. At P11,833,333 the 2018 tax is P3,751,666.55 and the 2000 tax is P3,751,666.56. At P11,833,334 they are P3,751,666.90 and P3,751,666.88. The theorem holds for all incomes. The crossover is the taxable income, after exemptions, which the model leaves out.
+- **nirc-tax-2008-table-gap** (Lean, [PhLaw/Findings/NircTax.lean](PhLaw/Findings/NircTax.lean)). Read as printed, the Sec. 24(A)(2) table that RA 9504 reprints has no row for taxable incomes from P500,001 to P5,000,000. The row before ends at 'not over P500,000'. The last row begins 'Over P5000,000' and its formula counts the excess over P500,000. The model keeps both numbers as printed, so `tax` is `none` for exactly those incomes. P500,000 pays P125,000.00 and P5,000,001 pays P1,565,000.32. Only web copies were checked, so the print may be a slip of the web copies: see nirc-typo-ra9504-sec24-rate-row.
 - **penalty-periods-tile** (Lean, [PhLaw/Penalty/Theorems.lean](PhLaw/Penalty/Theorems.lean)). For reclusion temporal, prision mayor, prision correccional, destierro and arresto menor, the three periods of Art. 76 cover the Art. 27 range with no gap and no overlap.
 - **penalty-arresto-mayor-minimum-starts-early** (Lean, [PhLaw/Penalty/Theorems.lean](PhLaw/Penalty/Theorems.lean)). Art. 76 gives the minimum period of arresto mayor as 'From 1 to 2 months', which starts one day before the range of Art. 27 ('one month and one day'). The same row's 'entirety' column says 'From 1 month and 1 day to 6 months', so the row contradicts itself. Day 30 is also the last day of arresto menor. Read as written, the periods do not tile the range.
 - **penalty-ranges-adjacent** (Lean, [PhLaw/Penalty/Theorems.lean](PhLaw/Penalty/Theorems.lean)). The Art. 27 ranges of reclusion temporal, prision mayor, prision correccional, arresto mayor and arresto menor join day after day, and destierro has the range of prision correccional.

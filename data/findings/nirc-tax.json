@@ -1,0 +1,115 @@
+{
+  "findings": [
+    {
+      "id": "nirc-tax-2023-below-2018",
+      "instrument": [
+        "nirc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "On taxable income, the Sec. 24(A)(2) schedule from taxable year 2023 taxes no income more than the schedule for 2018 to 2022, and every income above P250,000 less. The theorem holds for all incomes, not samples. Example: P1,000,000 pays P190,000.00 under the 2018 schedule and P152,500.00 under the 2023 one. Personal exemptions, the 8% option and withholding are not in the model. Both tables are still in Sec. 24 on 2026-04-09.",
+      "articles": [
+        "nirc.sec24"
+      ],
+      "names": [
+        "PhLaw.Findings.NircTax.schedule_2023_below_2018",
+        "PhLaw.Findings.NircTax.million_2018_and_2023",
+        "PhLaw.Findings.NircTax.train2018_first",
+        "PhLaw.Findings.NircTax.train2018_top",
+        "PhLaw.Findings.NircTax.train2023_first",
+        "PhLaw.Findings.NircTax.train2023_top"
+      ],
+      "file": "PhLaw/Findings/NircTax.lean",
+      "quotes": [
+        {
+          "article": "nirc.sec24",
+          "at": "2026-04-09",
+          "text": "Over ₱250,000 but not over ₱400,000 | 20% of the excess over ₱250,000"
+        },
+        {
+          "article": "nirc.sec24",
+          "at": "2026-04-09",
+          "text": "Over ₱8,000,000 | ₱2,410,000 + 35% of the excess over ₱8,000,000"
+        },
+        {
+          "article": "nirc.sec24",
+          "at": "2026-04-09",
+          "text": "Over ₱250,000 but not over ₱400,000 | 15% of the excess over ₱250,000"
+        },
+        {
+          "article": "nirc.sec24",
+          "at": "2026-04-09",
+          "text": "Over ₱8,000,000 | ₱2,202,500 + 35% of the excess over ₱8,000,000"
+        }
+      ]
+    },
+    {
+      "id": "nirc-tax-2018-above-2000-from-11833334",
+      "instrument": [
+        "nirc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Compare the 2018 to 2022 schedule of Sec. 24(A)(2)(a) with the 1997 text at its last top rate of 32% (taxable years 2000 to 2007), on taxable income. The 2018 schedule taxes no income more than the 2000 one up to P11,833,333, and taxes every income from P11,833,334 more. At P11,833,333 the 2018 tax is P3,751,666.55 and the 2000 tax is P3,751,666.56. At P11,833,334 they are P3,751,666.90 and P3,751,666.88. The theorem holds for all incomes. The crossover is the taxable income, after exemptions, which the model leaves out.",
+      "articles": [
+        "nirc.sec24"
+      ],
+      "names": [
+        "PhLaw.Findings.NircTax.schedule_2018_against_2000",
+        "PhLaw.Findings.NircTax.crossover_values",
+        "PhLaw.Findings.NircTax.s2000_top",
+        "PhLaw.Findings.NircTax.s2000_proviso",
+        "PhLaw.Findings.NircTax.train2018_top_again"
+      ],
+      "file": "PhLaw/Findings/NircTax.lean",
+      "quotes": [
+        {
+          "article": "nirc.sec24",
+          "at": "1998-01-01",
+          "text": "Over P500,000 | P125,000+34% of the excess over P500,000 in 1998."
+        },
+        {
+          "article": "nirc.sec24",
+          "at": "1998-01-01",
+          "text": "effective January 1, 1999, the top marginal rate shall be thirty-three percent (33%) and effective January 1, 2000, the said rate shall be thirty-two percent (32%)"
+        },
+        {
+          "article": "nirc.sec24",
+          "at": "2018-01-01",
+          "text": "Over ₱8,000,000 | ₱2,410,000 + 35% of the excess over ₱8,000,000"
+        }
+      ]
+    },
+    {
+      "id": "nirc-tax-2008-table-gap",
+      "instrument": [
+        "nirc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Read as printed, the Sec. 24(A)(2) table that RA 9504 reprints has no row for taxable incomes from P500,001 to P5,000,000. The row before ends at 'not over P500,000'. The last row begins 'Over P5000,000' and its formula counts the excess over P500,000. The model keeps both numbers as printed, so `tax` is `none` for exactly those incomes. P500,000 pays P125,000.00 and P5,000,001 pays P1,565,000.32. Only web copies were checked, so the print may be a slip of the web copies: see nirc-typo-ra9504-sec24-rate-row.",
+      "articles": [
+        "nirc.sec24"
+      ],
+      "names": [
+        "PhLaw.Findings.NircTax.schedule_2008_gap",
+        "PhLaw.Findings.NircTax.schedule_2008_gap_edges",
+        "PhLaw.Findings.NircTax.s2008_gap_row",
+        "PhLaw.Findings.NircTax.s2008_gap_row_before"
+      ],
+      "file": "PhLaw/Findings/NircTax.lean",
+      "quotes": [
+        {
+          "article": "nirc.sec24",
+          "at": "2008-06-17",
+          "text": "Over P5000,000 | P125,000+32% of the excess over P500,000"
+        },
+        {
+          "article": "nirc.sec24",
+          "at": "2008-06-17",
+          "text": "Over P250,000 but not over P500,000 | P50,000+30% of the excess over P250,000"
+        }
+      ]
+    }
+  ]
+}

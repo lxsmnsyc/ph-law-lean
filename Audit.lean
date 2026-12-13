@@ -32,6 +32,7 @@ import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
 import PhLaw.Findings.NircHistory
 import PhLaw.Findings.NircRefs
+import PhLaw.Findings.NircTax
 import PhLaw.Findings.NircTypos
 import PhLaw.Findings.ReadingBook1
 import PhLaw.Findings.ReadingBook2a
@@ -44,6 +45,7 @@ import PhLaw.Kernel.Replay
 import PhLaw.Kernel.Text
 import PhLaw.Nirc
 import PhLaw.Nirc.Edits
+import PhLaw.Nirc.IncomeTax
 import PhLaw.Nirc.Title01
 import PhLaw.Nirc.Title02.Chapter01
 import PhLaw.Nirc.Title02.Chapter02
@@ -395,6 +397,21 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Findings.NircRefs.tobacco_21
 #print axioms PhLaw.Findings.NircRefs.vapor_minors
 #print axioms PhLaw.Findings.NircRefs.vapor_21
+#print axioms PhLaw.Findings.NircTax.schedule_2023_below_2018
+#print axioms PhLaw.Findings.NircTax.million_2018_and_2023
+#print axioms PhLaw.Findings.NircTax.train2018_first
+#print axioms PhLaw.Findings.NircTax.train2018_top
+#print axioms PhLaw.Findings.NircTax.train2023_first
+#print axioms PhLaw.Findings.NircTax.train2023_top
+#print axioms PhLaw.Findings.NircTax.schedule_2018_against_2000
+#print axioms PhLaw.Findings.NircTax.crossover_values
+#print axioms PhLaw.Findings.NircTax.s2000_top
+#print axioms PhLaw.Findings.NircTax.s2000_proviso
+#print axioms PhLaw.Findings.NircTax.train2018_top_again
+#print axioms PhLaw.Findings.NircTax.schedule_2008_gap
+#print axioms PhLaw.Findings.NircTax.schedule_2008_gap_edges
+#print axioms PhLaw.Findings.NircTax.s2008_gap_row
+#print axioms PhLaw.Findings.NircTax.s2008_gap_row_before
 #print axioms PhLaw.Findings.NircTypos.sec24_ra9504_row
 #print axioms PhLaw.Findings.NircTypos.sec24_ra9504_row_last
 #print axioms PhLaw.Findings.NircTypos.sec24_ra9504_proviso
