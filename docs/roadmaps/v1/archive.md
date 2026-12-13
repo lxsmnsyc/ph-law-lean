@@ -48,3 +48,6 @@ Done nodes whose folders were removed. Their full text is in git history.
 - const-refs: Internal cross-references of the Constitution (done, milestone constitution)
 - const-martial-law: Art. VII Sec. 18 puts no cap on extensions (done, milestone constitution)
 - const-amendment: Art. XVII vote counts, joint or separate (done, milestone constitution)
+- const-reading-a: Reading findings, the Preamble and Articles I to IX [including IX-A to IX-D] (done, milestone constitution)
+- const-reading-b: Reading findings, Articles X to XVIII and the Ordinance (done, milestone constitution)
+- const-sunsets: Spent and transitory provisions of the Constitution (done, milestone constitution)
