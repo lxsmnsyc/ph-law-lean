@@ -39,127 +39,189 @@ def art2092 : Article := article "2092" [
 
 def art2093 : Article := article "2093" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "In addition to the requisites prescribed in article 2085, it is necessary, in order to constitute the contract of pledge, that the thing pledged be placed in the possession of the creditor, or of a third person by common agreement."))]
+    (some (text! "In addition to the requisites prescribed in article 2085, it is necessary, in order to constitute the contract of pledge, that the thing pledged be placed in the possession of the creditor, or of a third person by common agreement.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2094 : Article := article "2094" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "All movables which are within commerce may be pledged, provided they are susceptible of possession."))]
+    (some (text! "All movables which are within commerce may be pledged, provided they are susceptible of possession.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2095 : Article := article "2095" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Incorporeal rights, evidenced by negotiable instruments, bills of lading, shares of stock, bonds, warehouse receipts and similar documents may also be pledged. The instrument proving the right pledged shall be delivered to the creditor, and if negotiable, must be indorsed."))]
+    (some (text! "Incorporeal rights, evidenced by negotiable instruments, bills of lading, shares of stock, bonds, warehouse receipts and similar documents may also be pledged. The instrument proving the right pledged shall be delivered to the creditor, and if negotiable, must be indorsed.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2096 : Article := article "2096" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "A pledge shall not take effect against third persons if a description of the thing pledged and the date of the pledge do not appear in a public instrument."))]
+    (some (text! "A pledge shall not take effect against third persons if a description of the thing pledged and the date of the pledge do not appear in a public instrument.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2097 : Article := article "2097" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "With the consent of the pledgee, the thing pledged may be alienated by the pledgor or owner, subject to the pledge. The ownership of the thing pledged is transmitted to the vendee or transferee as soon as the pledgee consents to the alienation, but the latter shall continue in possession."))]
+    (some (text! "With the consent of the pledgee, the thing pledged may be alienated by the pledgor or owner, subject to the pledge. The ownership of the thing pledged is transmitted to the vendee or transferee as soon as the pledgee consents to the alienation, but the latter shall continue in possession.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2098 : Article := article "2098" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The contract of pledge gives a right to the creditor to retain the thing in his possession or in that of a third person to whom it has been delivered, until the debt is paid."))]
+    (some (text! "The contract of pledge gives a right to the creditor to retain the thing in his possession or in that of a third person to whom it has been delivered, until the debt is paid.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2099 : Article := article "2099" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The creditor shall take care of the thing pledged with the diligence of a good father of a family; he has a right to the reimbursement of the expenses made for its preservation, and is liable for its loss or deterioration, in conformity with the provisions of this Code."))]
+    (some (text! "The creditor shall take care of the thing pledged with the diligence of a good father of a family; he has a right to the reimbursement of the expenses made for its preservation, and is liable for its loss or deterioration, in conformity with the provisions of this Code.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2100 : Article := article "2100" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The pledgee cannot deposit the thing pledged with a third person, unless there is a stipulation authorizing him to do so.\nThe pledgee is responsible for the acts of his agents or employees with respect to the thing pledged."))]
+    (some (text! "The pledgee cannot deposit the thing pledged with a third person, unless there is a stipulation authorizing him to do so.\nThe pledgee is responsible for the acts of his agents or employees with respect to the thing pledged.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2101 : Article := article "2101" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The pledgor has the same responsibility as a bailor in commodatum in the case under article 1951."))]
+    (some (text! "The pledgor has the same responsibility as a bailor in commodatum in the case under article 1951.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2102 : Article := article "2102" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "If the pledge earns or produces fruits, income, dividends, or interests, the creditor shall compensate what he receives with those which are owing him; but if none are owing him, or insofar as the amount may exceed that which is due, he shall apply it to the principal. Unless there is a stipulation to the contrary, the pledge shall extend to the interest and earnings of the right pledged.\nIn case of a pledge of animals, their offspring shall pertain to the pledgor or owner of animals pledged, but shall be subject to the pledge, if there is no stipulation to the contrary."))]
+    (some (text! "If the pledge earns or produces fruits, income, dividends, or interests, the creditor shall compensate what he receives with those which are owing him; but if none are owing him, or insofar as the amount may exceed that which is due, he shall apply it to the principal. Unless there is a stipulation to the contrary, the pledge shall extend to the interest and earnings of the right pledged.\nIn case of a pledge of animals, their offspring shall pertain to the pledgor or owner of animals pledged, but shall be subject to the pledge, if there is no stipulation to the contrary.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2103 : Article := article "2103" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Unless the thing pledged is expropriated, the debtor continues to be the owner thereof.\nNevertheless, the creditor may bring the actions which pertain to the owner of the thing pledged in order to recover it from, or defend it against a third person."))]
+    (some (text! "Unless the thing pledged is expropriated, the debtor continues to be the owner thereof.\nNevertheless, the creditor may bring the actions which pertain to the owner of the thing pledged in order to recover it from, or defend it against a third person.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2104 : Article := article "2104" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The creditor cannot use the thing pledged, without the authority of the owner, and if he should do so, or should misuse the thing in any other way, the owner may ask that it be judicially or extrajudicially deposited. When the preservation of the thing pledged requires its use, it must be used by the creditor but only for that purpose."))]
+    (some (text! "The creditor cannot use the thing pledged, without the authority of the owner, and if he should do so, or should misuse the thing in any other way, the owner may ask that it be judicially or extrajudicially deposited. When the preservation of the thing pledged requires its use, it must be used by the creditor but only for that purpose.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2105 : Article := article "2105" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The debtor cannot ask for the return of the thing pledged against the will of the creditor, unless and until he has paid the debt and its interest, with expenses in a proper case."))]
+    (some (text! "The debtor cannot ask for the return of the thing pledged against the will of the creditor, unless and until he has paid the debt and its interest, with expenses in a proper case.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2106 : Article := article "2106" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "If through the negligence or wilful act of the pledgee, the thing pledged is in danger of being lost or impaired, the pledgor may require that it be deposited with a third person."))]
+    (some (text! "If through the negligence or wilful act of the pledgee, the thing pledged is in danger of being lost or impaired, the pledgor may require that it be deposited with a third person.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2107 : Article := article "2107" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "If there are reasonable grounds to fear the destruction or impairment of the thing pledged, without the fault of the pledgee, the pledgor may demand the return of the thing, upon offering another thing in pledge, provided the latter is of the same kind as the former and not of inferior quality, and without prejudice to the right of the pledgee under the provisions of the following article.\nThe pledgee is bound to advise the pledgor, without delay, of any danger to the thing pledged."))]
+    (some (text! "If there are reasonable grounds to fear the destruction or impairment of the thing pledged, without the fault of the pledgee, the pledgor may demand the return of the thing, upon offering another thing in pledge, provided the latter is of the same kind as the former and not of inferior quality, and without prejudice to the right of the pledgee under the provisions of the following article.\nThe pledgee is bound to advise the pledgor, without delay, of any danger to the thing pledged.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2108 : Article := article "2108" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "If, without the fault of the pledgee, there is danger of destruction, impairment, or diminution in value of the thing pledged, he may cause the same to be sold at a public sale. The proceeds of the auction shall be a security for the principal obligation in the same manner as the thing originally pledged."))]
+    (some (text! "If, without the fault of the pledgee, there is danger of destruction, impairment, or diminution in value of the thing pledged, he may cause the same to be sold at a public sale. The proceeds of the auction shall be a security for the principal obligation in the same manner as the thing originally pledged.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2109 : Article := article "2109" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "If the creditor is deceived on the substance or quality of the thing pledged, he may either claim another thing in its stead, or demand immediate payment of the principal obligation."))]
+    (some (text! "If the creditor is deceived on the substance or quality of the thing pledged, he may either claim another thing in its stead, or demand immediate payment of the principal obligation.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2110 : Article := article "2110" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "If the thing pledged is returned by the pledgee to the pledgor or owner, the pledge is extinguished. Any stipulation to the contrary shall be void.\nIf subsequent to the perfection of the pledge, the thing is in the possession of the pledgor or owner, there is a prima facie presumption that the same has been returned by the pledgee. This same presumption exists if the thing pledged is in the possession of a third person who has received it from the pledgor or owner after the constitution of the pledge."))]
+    (some (text! "If the thing pledged is returned by the pledgee to the pledgor or owner, the pledge is extinguished. Any stipulation to the contrary shall be void.\nIf subsequent to the perfection of the pledge, the thing is in the possession of the pledgor or owner, there is a prima facie presumption that the same has been returned by the pledgee. This same presumption exists if the thing pledged is in the possession of a third person who has received it from the pledgor or owner after the constitution of the pledge.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2111 : Article := article "2111" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "A statement in writing by the pledgee that he renounces or abandons the pledge is sufficient to extinguish the pledge. For this purpose, neither the acceptance by the pledgor or owner, nor the return of the thing pledged is necessary, the pledgee becoming a depositary."))]
+    (some (text! "A statement in writing by the pledgee that he renounces or abandons the pledge is sufficient to extinguish the pledge. For this purpose, neither the acceptance by the pledgor or owner, nor the return of the thing pledged is necessary, the pledgee becoming a depositary.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2112 : Article := article "2112" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The creditor to whom the credit has not been satisfied in due time, may proceed before a Notary Public to the sale of the thing pledged. This sale shall be made at a public auction, and with notification to the debtor and the owner of the thing pledged in a proper case, stating the amount for which the public sale is to be held. If at the first auction the thing is not sold, a second one with the same formalities shall be held; and if at the second auction there is no sale either, the creditor may appropriate the thing pledged. In this case he shall be obliged to give an acquittance for his entire claim."))]
+    (some (text! "The creditor to whom the credit has not been satisfied in due time, may proceed before a Notary Public to the sale of the thing pledged. This sale shall be made at a public auction, and with notification to the debtor and the owner of the thing pledged in a proper case, stating the amount for which the public sale is to be held. If at the first auction the thing is not sold, a second one with the same formalities shall be held; and if at the second auction there is no sale either, the creditor may appropriate the thing pledged. In this case he shall be obliged to give an acquittance for his entire claim.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2113 : Article := article "2113" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "At the public auction, the pledgor or owner may bid. He shall, moreover, have a better right if he should offer the same terms as the highest bidder.\nThe pledgee may also bid, but his offer shall not be valid if he is the only bidder."))]
+    (some (text! "At the public auction, the pledgor or owner may bid. He shall, moreover, have a better right if he should offer the same terms as the highest bidder.\nThe pledgee may also bid, but his offer shall not be valid if he is the only bidder.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2114 : Article := article "2114" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "All bids at the public auction shall offer to pay the purchase price at once. If any other bid is accepted, the pledgee is deemed to have been received the purchase price, as far as the pledgor or owner is concerned."))]
+    (some (text! "All bids at the public auction shall offer to pay the purchase price at once. If any other bid is accepted, the pledgee is deemed to have been received the purchase price, as far as the pledgor or owner is concerned.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2115 : Article := article "2115" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The sale of the thing pledged shall extinguish the principal obligation, whether or not the proceeds of the sale are equal to the amount of the principal obligation, interest and expenses in a proper case. If the price of the sale is more than said amount, the debtor shall not be entitled to the excess, unless it is otherwise agreed. If the price of the sale is less, neither shall the creditor be entitled to recover the deficiency, notwithstanding any stipulation to the contrary."))]
+    (some (text! "The sale of the thing pledged shall extinguish the principal obligation, whether or not the proceeds of the sale are equal to the amount of the principal obligation, interest and expenses in a proper case. If the price of the sale is more than said amount, the debtor shall not be entitled to the excess, unless it is otherwise agreed. If the price of the sale is less, neither shall the creditor be entitled to recover the deficiency, notwithstanding any stipulation to the contrary.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2116 : Article := article "2116" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "After the public auction, the pledgee shall promptly advise the pledgor or owner of the result thereof."))]
+    (some (text! "After the public auction, the pledgee shall promptly advise the pledgor or owner of the result thereof.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2117 : Article := article "2117" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Any third person who has any right in or to the thing pledged may satisfy the principal obligation as soon as the latter becomes due and demandable."))]
+    (some (text! "Any third person who has any right in or to the thing pledged may satisfy the principal obligation as soon as the latter becomes due and demandable.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2118 : Article := article "2118" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "If a credit which has been pledged becomes due before it is redeemed, the pledgee may collect and receive the amount due. He shall apply the same to the payment of his claim, and deliver the surplus, should there be any, to the pledgor."))]
+    (some (text! "If a credit which has been pledged becomes due before it is redeemed, the pledgee may collect and receive the amount due. He shall apply the same to the payment of his claim, and deliver the surplus, should there be any, to the pledgor.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2119 : Article := article "2119" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "If two or more things are pledged, the pledgee may choose which he will cause to be sold, unless there is a stipulation to the contrary. He may demand the sale of only as many of the things as are necessary for the payment of the debt."))]
+    (some (text! "If two or more things are pledged, the pledgee may choose which he will cause to be sold, unless there is a stipulation to the contrary. He may demand the sale of only as many of the things as are necessary for the payment of the debt.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2120 : Article := article "2120" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "If a third party secures an obligation by pledging his own movable property under the provisions of article 2085 he shall have the same rights as a guarantor under articles 2066 to 2070, and articles 2077 to 2081. He is not prejudiced by any waiver of defense by the principal obligor."))]
+    (some (text! "If a third party secures an obligation by pledging his own movable property under the provisions of article 2085 he shall have the same rights as a guarantor under articles 2066 to 2070, and articles 2077 to 2081. He is not prejudiced by any waiver of defense by the principal obligor.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2121 : Article := article "2121" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Pledges created by operation of law, such as those referred to in articles 546, 1731, and 1994, are governed by the foregoing articles on the possession, care and sale of the thing as well as on the termination of the pledge. However, after payment of the debt and expenses, the remainder of the price of the sale shall be delivered to the obligor."))]
+    (some (text! "Pledges created by operation of law, such as those referred to in articles 546, 1731, and 1994, are governed by the foregoing articles on the possession, care and sale of the thing as well as on the termination of the pledge. However, after payment of the debt and expenses, the remainder of the price of the sale shall be delivered to the obligor.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2122 : Article := article "2122" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "A thing under a pledge by operation of law may be sold only after demand of the amount for which the thing is retained. The public auction shall take place within one month after such demand. If, without just grounds, the creditor does not cause the public sale to be held within such period, the debtor may require the return of the thing."))]
+    (some (text! "A thing under a pledge by operation of law may be sold only after demand of the amount for which the thing is retained. The public auction shall take place within one month after such demand. If, without just grounds, the creditor does not cause the public sale to be held within such period, the debtor may require the return of the thing.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2123 : Article := article "2123" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "With regard to pawnshops and other establishments, which are engaged in making loans secured by pledges, the special laws and regulations concerning them shall be observed, and subsidiarily, the provisions of this Title."))]
+    (some (text! "With regard to pawnshops and other establishments, which are engaged in making loans secured by pledges, the special laws and regulations concerning them shall be observed, and subsidiarily, the provisions of this Title.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2124 : Article := article "2124" [
   version (date! 1950-08-30) "ra386" ""
@@ -227,11 +289,15 @@ def art2139 : Article := article "2139" [
 
 def art2140 : Article := article "2140" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "By a chattel mortgage, personal property is recorded in the Chattel Mortgage Register as a security for the performance of an obligation. If the movable, instead of being recorded, is delivered to the creditor or a third person, the contract is a pledge and not a chattel mortgage."))]
+    (some (text! "By a chattel mortgage, personal property is recorded in the Chattel Mortgage Register as a security for the performance of an obligation. If the movable, instead of being recorded, is delivered to the creditor or a third person, the contract is a pledge and not a chattel mortgage.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 def art2141 : Article := article "2141" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The provisions of this Code on pledge, insofar as they are not in conflict with the Chattel Mortgage Law shall be applicable to chattel mortgages."))]
+    (some (text! "The provisions of this Code on pledge, insofar as they are not in conflict with the Chattel Mortgage Law shall be applicable to chattel mortgages.")),
+  version (date! 2018-08-17) "ra11057" ""
+    none]
 
 register_instrument "civil" [art2085, art2086, art2087, art2088, art2089, art2090, art2091, art2092, art2093, art2094, art2095, art2096, art2097, art2098, art2099, art2100, art2101, art2102, art2103, art2104, art2105, art2106, art2107, art2108, art2109, art2110, art2111, art2112, art2113, art2114, art2115, art2116, art2117, art2118, art2119, art2120, art2121, art2122, art2123, art2124, art2125, art2126, art2127, art2128, art2129, art2130, art2131, art2132, art2133, art2134, art2135, art2136, art2137, art2138, art2139, art2140, art2141]
 end PhLaw.civil

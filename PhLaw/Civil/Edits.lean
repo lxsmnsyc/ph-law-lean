@@ -6,4 +6,637 @@ import PhLaw.Kernel.Replay
 namespace PhLaw.civil.law
 open PhLaw PhLaw.civil
 
+/-- RA No. 6268, effective 1969-06-18. -/
+def ra6268 : List Edit := [
+  -- Art. 78, replace
+  .replace 77 (text! "Marriages between Mohammedans or pagans who live in the non-Christian provinces may be performed in accordance with their customs, rites or practices. No marriage license or formal requisites shall be necessary. Nor shall the persons solemnizing these marriages be obliged to comply with article 92.\nHowever, thirty years after the approval of this Code, all marriages performed between Muslims or other non-Christians shall be solemnized in accordance with the provisions of this Code. But the President of the Philippines, upon recommendation of the Commissioner of National Integration, may at any time before the expiration of said period, by proclamation, make any of said provisions applicable to the Muslims and non-Christian inhabitants of any of the non-Christian provinces.")]
+
+/-- RA No. 6514, effective 1972-07-22. -/
+def ra6514 : List Edit := [
+  -- Art. 95, replace
+  .replace 94 (text! "The public official in charge of registration of priests, ministers or rabbis with the approval of the proper head of department, is hereby authorized to prepare the necessary forms and to promulgate rules and regulations for the purpose of enforcing the provisions of this Title: Provided, That the authorization to solemnize marriages shall be valid for a period of three years, shall expire on the thirty-first day of December of every third year, and shall be renewable within the said month December: Provided, further, That the authorization to solemnize marriage issued prior to and valid on the date of the approval of this amendatory Act shall continue to be valid until the thirty-first day of December of the year, when this amendatory Act takes effect, any regulation to the contrary notwithstanding: Provided, finally, That the words \"my authority to solemnize marriage expires on December 31, 196 ........\" shall be indicated in all marriage contracts just below the title of the person so authorize to solemnize marriages.\nPriests or ministers, or rabbis belonging to one diocese religious order or congregation, or sect, may apply for authorization and or renewal of such authorization through their bishop, head of religious order or congregation chief of ministers, or duly authorized representative.\nThe public official who is in charge of registration may also by regulations fix and collect fees for the authorization to solemnize marriage.")]
+
+/-- PD No. 603, effective 1975-06-10. -/
+def pd603 : List Edit := [
+  -- Art. 334, repeal
+  .repeal 333,
+  -- Art. 335, repeal
+  .repeal 334,
+  -- Art. 336, repeal
+  .repeal 335,
+  -- Art. 337, repeal
+  .repeal 336,
+  -- Art. 338, repeal
+  .repeal 337,
+  -- Art. 339, repeal
+  .repeal 338,
+  -- Art. 340, repeal
+  .repeal 339,
+  -- Art. 341, repeal
+  .repeal 340,
+  -- Art. 342, repeal
+  .repeal 341,
+  -- Art. 343, repeal
+  .repeal 342,
+  -- Art. 344, repeal
+  .repeal 343,
+  -- Art. 345, repeal
+  .repeal 344,
+  -- Art. 346, repeal
+  .repeal 345,
+  -- Art. 347, repeal
+  .repeal 346,
+  -- Art. 348, repeal
+  .repeal 347]
+
+/-- PD No. 1755, effective 1980-12-24. -/
+def pd1755 : List Edit := [
+  -- Art. 1146, replace
+  .replace 1145 (text! "The following actions must be instituted within four years:\n(1) Upon injury to the rights of the plaintiff;\n(2) Upon a quasi-delict;\nHowever, when the action arises from or out of any act, activity, or conduct of any public officer involving the exercise of powers or authority arising from Martial Law including the arrest, detention and/or trial of the plaintiff, the same must be brought within one (1) year.")]
+
+/-- EO No. 200, effective 1987-06-29. -/
+def eo200 : List Edit := [
+  -- Art. 2, replace
+  .replace 1 (text! "Laws shall take effect after fifteen days following the completion of their publication either in the Official Gazette or in a newspaper of general circulation in the Philippines, unless it is otherwise provided. This Code shall take effect one year after such publication.")]
+
+/-- EO No. 209, effective 1988-08-03. -/
+def eo209 : List Edit := [
+  -- Art. 52, repeal
+  .repeal 51,
+  -- Art. 53, repeal
+  .repeal 52,
+  -- Art. 54, repeal
+  .repeal 53,
+  -- Art. 55, repeal
+  .repeal 54,
+  -- Art. 56, repeal
+  .repeal 55,
+  -- Art. 57, repeal
+  .repeal 56,
+  -- Art. 58, repeal
+  .repeal 57,
+  -- Art. 59, repeal
+  .repeal 58,
+  -- Art. 60, repeal
+  .repeal 59,
+  -- Art. 61, repeal
+  .repeal 60,
+  -- Art. 62, repeal
+  .repeal 61,
+  -- Art. 63, repeal
+  .repeal 62,
+  -- Art. 64, repeal
+  .repeal 63,
+  -- Art. 65, repeal
+  .repeal 64,
+  -- Art. 66, repeal
+  .repeal 65,
+  -- Art. 67, repeal
+  .repeal 66,
+  -- Art. 68, repeal
+  .repeal 67,
+  -- Art. 69, repeal
+  .repeal 68,
+  -- Art. 70, repeal
+  .repeal 69,
+  -- Art. 71, repeal
+  .repeal 70,
+  -- Art. 72, repeal
+  .repeal 71,
+  -- Art. 73, repeal
+  .repeal 72,
+  -- Art. 74, repeal
+  .repeal 73,
+  -- Art. 75, repeal
+  .repeal 74,
+  -- Art. 76, repeal
+  .repeal 75,
+  -- Art. 77, repeal
+  .repeal 76,
+  -- Art. 78, repeal
+  .repeal 77,
+  -- Art. 79, repeal
+  .repeal 78,
+  -- Art. 80, repeal
+  .repeal 79,
+  -- Art. 81, repeal
+  .repeal 80,
+  -- Art. 82, repeal
+  .repeal 81,
+  -- Art. 83, repeal
+  .repeal 82,
+  -- Art. 84, repeal
+  .repeal 83,
+  -- Art. 85, repeal
+  .repeal 84,
+  -- Art. 86, repeal
+  .repeal 85,
+  -- Art. 87, repeal
+  .repeal 86,
+  -- Art. 88, repeal
+  .repeal 87,
+  -- Art. 89, repeal
+  .repeal 88,
+  -- Art. 90, repeal
+  .repeal 89,
+  -- Art. 91, repeal
+  .repeal 90,
+  -- Art. 92, repeal
+  .repeal 91,
+  -- Art. 93, repeal
+  .repeal 92,
+  -- Art. 94, repeal
+  .repeal 93,
+  -- Art. 95, repeal
+  .repeal 94,
+  -- Art. 96, repeal
+  .repeal 95,
+  -- Art. 97, repeal
+  .repeal 96,
+  -- Art. 98, repeal
+  .repeal 97,
+  -- Art. 99, repeal
+  .repeal 98,
+  -- Art. 100, repeal
+  .repeal 99,
+  -- Art. 101, repeal
+  .repeal 100,
+  -- Art. 102, repeal
+  .repeal 101,
+  -- Art. 103, repeal
+  .repeal 102,
+  -- Art. 104, repeal
+  .repeal 103,
+  -- Art. 105, repeal
+  .repeal 104,
+  -- Art. 106, repeal
+  .repeal 105,
+  -- Art. 107, repeal
+  .repeal 106,
+  -- Art. 108, repeal
+  .repeal 107,
+  -- Art. 109, repeal
+  .repeal 108,
+  -- Art. 110, repeal
+  .repeal 109,
+  -- Art. 111, repeal
+  .repeal 110,
+  -- Art. 112, repeal
+  .repeal 111,
+  -- Art. 113, repeal
+  .repeal 112,
+  -- Art. 114, repeal
+  .repeal 113,
+  -- Art. 115, repeal
+  .repeal 114,
+  -- Art. 116, repeal
+  .repeal 115,
+  -- Art. 117, repeal
+  .repeal 116,
+  -- Art. 118, repeal
+  .repeal 117,
+  -- Art. 119, repeal
+  .repeal 118,
+  -- Art. 120, repeal
+  .repeal 119,
+  -- Art. 121, repeal
+  .repeal 120,
+  -- Art. 122, repeal
+  .repeal 121,
+  -- Art. 123, repeal
+  .repeal 122,
+  -- Art. 124, repeal
+  .repeal 123,
+  -- Art. 125, repeal
+  .repeal 124,
+  -- Art. 126, repeal
+  .repeal 125,
+  -- Art. 127, repeal
+  .repeal 126,
+  -- Art. 128, repeal
+  .repeal 127,
+  -- Art. 129, repeal
+  .repeal 128,
+  -- Art. 130, repeal
+  .repeal 129,
+  -- Art. 131, repeal
+  .repeal 130,
+  -- Art. 132, repeal
+  .repeal 131,
+  -- Art. 133, repeal
+  .repeal 132,
+  -- Art. 134, repeal
+  .repeal 133,
+  -- Art. 135, repeal
+  .repeal 134,
+  -- Art. 136, repeal
+  .repeal 135,
+  -- Art. 137, repeal
+  .repeal 136,
+  -- Art. 138, repeal
+  .repeal 137,
+  -- Art. 139, repeal
+  .repeal 138,
+  -- Art. 140, repeal
+  .repeal 139,
+  -- Art. 141, repeal
+  .repeal 140,
+  -- Art. 142, repeal
+  .repeal 141,
+  -- Art. 143, repeal
+  .repeal 142,
+  -- Art. 144, repeal
+  .repeal 143,
+  -- Art. 145, repeal
+  .repeal 144,
+  -- Art. 146, repeal
+  .repeal 145,
+  -- Art. 147, repeal
+  .repeal 146,
+  -- Art. 148, repeal
+  .repeal 147,
+  -- Art. 149, repeal
+  .repeal 148,
+  -- Art. 150, repeal
+  .repeal 149,
+  -- Art. 151, repeal
+  .repeal 150,
+  -- Art. 152, repeal
+  .repeal 151,
+  -- Art. 153, repeal
+  .repeal 152,
+  -- Art. 154, repeal
+  .repeal 153,
+  -- Art. 155, repeal
+  .repeal 154,
+  -- Art. 156, repeal
+  .repeal 155,
+  -- Art. 157, repeal
+  .repeal 156,
+  -- Art. 158, repeal
+  .repeal 157,
+  -- Art. 159, repeal
+  .repeal 158,
+  -- Art. 160, repeal
+  .repeal 159,
+  -- Art. 161, repeal
+  .repeal 160,
+  -- Art. 162, repeal
+  .repeal 161,
+  -- Art. 163, repeal
+  .repeal 162,
+  -- Art. 164, repeal
+  .repeal 163,
+  -- Art. 165, repeal
+  .repeal 164,
+  -- Art. 166, repeal
+  .repeal 165,
+  -- Art. 167, repeal
+  .repeal 166,
+  -- Art. 168, repeal
+  .repeal 167,
+  -- Art. 169, repeal
+  .repeal 168,
+  -- Art. 170, repeal
+  .repeal 169,
+  -- Art. 171, repeal
+  .repeal 170,
+  -- Art. 172, repeal
+  .repeal 171,
+  -- Art. 173, repeal
+  .repeal 172,
+  -- Art. 174, repeal
+  .repeal 173,
+  -- Art. 175, repeal
+  .repeal 174,
+  -- Art. 176, repeal
+  .repeal 175,
+  -- Art. 177, repeal
+  .repeal 176,
+  -- Art. 178, repeal
+  .repeal 177,
+  -- Art. 179, repeal
+  .repeal 178,
+  -- Art. 180, repeal
+  .repeal 179,
+  -- Art. 181, repeal
+  .repeal 180,
+  -- Art. 182, repeal
+  .repeal 181,
+  -- Art. 183, repeal
+  .repeal 182,
+  -- Art. 184, repeal
+  .repeal 183,
+  -- Art. 185, repeal
+  .repeal 184,
+  -- Art. 186, repeal
+  .repeal 185,
+  -- Art. 187, repeal
+  .repeal 186,
+  -- Art. 188, repeal
+  .repeal 187,
+  -- Art. 189, repeal
+  .repeal 188,
+  -- Art. 190, repeal
+  .repeal 189,
+  -- Art. 191, repeal
+  .repeal 190,
+  -- Art. 192, repeal
+  .repeal 191,
+  -- Art. 193, repeal
+  .repeal 192,
+  -- Art. 194, repeal
+  .repeal 193,
+  -- Art. 195, repeal
+  .repeal 194,
+  -- Art. 196, repeal
+  .repeal 195,
+  -- Art. 197, repeal
+  .repeal 196,
+  -- Art. 198, repeal
+  .repeal 197,
+  -- Art. 199, repeal
+  .repeal 198,
+  -- Art. 200, repeal
+  .repeal 199,
+  -- Art. 201, repeal
+  .repeal 200,
+  -- Art. 202, repeal
+  .repeal 201,
+  -- Art. 203, repeal
+  .repeal 202,
+  -- Art. 204, repeal
+  .repeal 203,
+  -- Art. 205, repeal
+  .repeal 204,
+  -- Art. 206, repeal
+  .repeal 205,
+  -- Art. 207, repeal
+  .repeal 206,
+  -- Art. 208, repeal
+  .repeal 207,
+  -- Art. 209, repeal
+  .repeal 208,
+  -- Art. 210, repeal
+  .repeal 209,
+  -- Art. 211, repeal
+  .repeal 210,
+  -- Art. 212, repeal
+  .repeal 211,
+  -- Art. 213, repeal
+  .repeal 212,
+  -- Art. 214, repeal
+  .repeal 213,
+  -- Art. 215, repeal
+  .repeal 214,
+  -- Art. 255, repeal
+  .repeal 254,
+  -- Art. 256, repeal
+  .repeal 255,
+  -- Art. 257, repeal
+  .repeal 256,
+  -- Art. 258, repeal
+  .repeal 257,
+  -- Art. 259, repeal
+  .repeal 258,
+  -- Art. 260, repeal
+  .repeal 259,
+  -- Art. 261, repeal
+  .repeal 260,
+  -- Art. 262, repeal
+  .repeal 261,
+  -- Art. 263, repeal
+  .repeal 262,
+  -- Art. 264, repeal
+  .repeal 263,
+  -- Art. 265, repeal
+  .repeal 264,
+  -- Art. 266, repeal
+  .repeal 265,
+  -- Art. 267, repeal
+  .repeal 266,
+  -- Art. 268, repeal
+  .repeal 267,
+  -- Art. 269, repeal
+  .repeal 268,
+  -- Art. 270, repeal
+  .repeal 269,
+  -- Art. 271, repeal
+  .repeal 270,
+  -- Art. 272, repeal
+  .repeal 271,
+  -- Art. 273, repeal
+  .repeal 272,
+  -- Art. 274, repeal
+  .repeal 273,
+  -- Art. 275, repeal
+  .repeal 274,
+  -- Art. 276, repeal
+  .repeal 275,
+  -- Art. 277, repeal
+  .repeal 276,
+  -- Art. 278, repeal
+  .repeal 277,
+  -- Art. 279, repeal
+  .repeal 278,
+  -- Art. 280, repeal
+  .repeal 279,
+  -- Art. 281, repeal
+  .repeal 280,
+  -- Art. 282, repeal
+  .repeal 281,
+  -- Art. 283, repeal
+  .repeal 282,
+  -- Art. 284, repeal
+  .repeal 283,
+  -- Art. 285, repeal
+  .repeal 284,
+  -- Art. 286, repeal
+  .repeal 285,
+  -- Art. 287, repeal
+  .repeal 286,
+  -- Art. 288, repeal
+  .repeal 287,
+  -- Art. 289, repeal
+  .repeal 288,
+  -- Art. 290, repeal
+  .repeal 289,
+  -- Art. 291, repeal
+  .repeal 290,
+  -- Art. 292, repeal
+  .repeal 291,
+  -- Art. 293, repeal
+  .repeal 292,
+  -- Art. 294, repeal
+  .repeal 293,
+  -- Art. 295, repeal
+  .repeal 294,
+  -- Art. 296, repeal
+  .repeal 295,
+  -- Art. 297, repeal
+  .repeal 296,
+  -- Art. 298, repeal
+  .repeal 297,
+  -- Art. 299, repeal
+  .repeal 298,
+  -- Art. 300, repeal
+  .repeal 299,
+  -- Art. 301, repeal
+  .repeal 300,
+  -- Art. 302, repeal
+  .repeal 301,
+  -- Art. 303, repeal
+  .repeal 302,
+  -- Art. 304, repeal
+  .repeal 303,
+  -- Art. 311, repeal
+  .repeal 310,
+  -- Art. 312, repeal
+  .repeal 311,
+  -- Art. 313, repeal
+  .repeal 312,
+  -- Art. 314, repeal
+  .repeal 313,
+  -- Art. 315, repeal
+  .repeal 314,
+  -- Art. 316, repeal
+  .repeal 315,
+  -- Art. 317, repeal
+  .repeal 316,
+  -- Art. 318, repeal
+  .repeal 317,
+  -- Art. 319, repeal
+  .repeal 318,
+  -- Art. 320, repeal
+  .repeal 319,
+  -- Art. 321, repeal
+  .repeal 320,
+  -- Art. 322, repeal
+  .repeal 321,
+  -- Art. 323, repeal
+  .repeal 322,
+  -- Art. 324, repeal
+  .repeal 323,
+  -- Art. 325, repeal
+  .repeal 324,
+  -- Art. 326, repeal
+  .repeal 325,
+  -- Art. 327, repeal
+  .repeal 326,
+  -- Art. 328, repeal
+  .repeal 327,
+  -- Art. 329, repeal
+  .repeal 328,
+  -- Art. 330, repeal
+  .repeal 329,
+  -- Art. 331, repeal
+  .repeal 330,
+  -- Art. 332, repeal
+  .repeal 331,
+  -- Art. 333, repeal
+  .repeal 332,
+  -- Art. 349, repeal
+  .repeal 348,
+  -- Art. 350, repeal
+  .repeal 349,
+  -- Art. 351, repeal
+  .repeal 350,
+  -- Art. 352, repeal
+  .repeal 351,
+  -- Art. 353, repeal
+  .repeal 352,
+  -- Art. 354, repeal
+  .repeal 353,
+  -- Art. 355, repeal
+  .repeal 354,
+  -- Art. 397, repeal
+  .repeal 396,
+  -- Art. 398, repeal
+  .repeal 397,
+  -- Art. 399, repeal
+  .repeal 398,
+  -- Art. 400, repeal
+  .repeal 399,
+  -- Art. 401, repeal
+  .repeal 400,
+  -- Art. 402, repeal
+  .repeal 401,
+  -- Art. 403, repeal
+  .repeal 402,
+  -- Art. 404, repeal
+  .repeal 403,
+  -- Art. 405, repeal
+  .repeal 404,
+  -- Art. 406, repeal
+  .repeal 405]
+
+/-- RA No. 11057, effective 2018-08-17. -/
+def ra11057 : List Edit := [
+  -- Art. 2093, repeal
+  .repeal 2092,
+  -- Art. 2094, repeal
+  .repeal 2093,
+  -- Art. 2095, repeal
+  .repeal 2094,
+  -- Art. 2096, repeal
+  .repeal 2095,
+  -- Art. 2097, repeal
+  .repeal 2096,
+  -- Art. 2098, repeal
+  .repeal 2097,
+  -- Art. 2099, repeal
+  .repeal 2098,
+  -- Art. 2100, repeal
+  .repeal 2099,
+  -- Art. 2101, repeal
+  .repeal 2100,
+  -- Art. 2102, repeal
+  .repeal 2101,
+  -- Art. 2103, repeal
+  .repeal 2102,
+  -- Art. 2104, repeal
+  .repeal 2103,
+  -- Art. 2105, repeal
+  .repeal 2104,
+  -- Art. 2106, repeal
+  .repeal 2105,
+  -- Art. 2107, repeal
+  .repeal 2106,
+  -- Art. 2108, repeal
+  .repeal 2107,
+  -- Art. 2109, repeal
+  .repeal 2108,
+  -- Art. 2110, repeal
+  .repeal 2109,
+  -- Art. 2111, repeal
+  .repeal 2110,
+  -- Art. 2112, repeal
+  .repeal 2111,
+  -- Art. 2113, repeal
+  .repeal 2112,
+  -- Art. 2114, repeal
+  .repeal 2113,
+  -- Art. 2115, repeal
+  .repeal 2114,
+  -- Art. 2116, repeal
+  .repeal 2115,
+  -- Art. 2117, repeal
+  .repeal 2116,
+  -- Art. 2118, repeal
+  .repeal 2117,
+  -- Art. 2119, repeal
+  .repeal 2118,
+  -- Art. 2120, repeal
+  .repeal 2119,
+  -- Art. 2121, repeal
+  .repeal 2120,
+  -- Art. 2122, repeal
+  .repeal 2121,
+  -- Art. 2123, repeal
+  .repeal 2122,
+  -- Art. 2140, repeal
+  .repeal 2139,
+  -- Art. 2141, repeal
+  .repeal 2140]
+
 end PhLaw.civil.law

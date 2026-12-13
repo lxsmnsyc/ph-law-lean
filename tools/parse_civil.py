@@ -34,9 +34,11 @@ LIMIT = 70000  # a module holds at most this many characters of text (nirc's lar
 BR = "\x01"
 ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50}
 SMALL_WORDS = {"of", "on", "in", "and", "or", "the", "to", "for", "a", "an", "by", "with", "at", "from"}
-# The note at the end of an article: (n), (1a), (10a. Act 2710), (Rule 13a), (437).
+# The note at the end of an article: (n), (1a), (10a. Act 2710), (Rule 13a), (437),
+# (Sec. 2a, Act No. 2710). The page sometimes prints a period after it: "(474)."
 NOTE_RE = re.compile(
-    r"\s*\(\s*(?:n|Rule\s*\d+a?|\d[\dA-Za-z\-]*(?:\s*(?:and|,|;)\s*\d[\dA-Za-z\-]*)*(?:[.,;]\s*[^()]*)?)\s*\)\s*$",
+    r"\s*\(\s*(?:n|Rule\s*\d+a?|Sec\.\s*\d+a?(?:[.,;]\s*[^()]*)?"
+    r"|\d[\dA-Za-z\-]*(?:\s*(?:and|,|;)\s*\d[\dA-Za-z\-]*)*(?:[.,;]\s*[^()]*)?)\s*\)\s*\.?\s*$",
     re.I,
 )
 # Titles the page misprints.
@@ -172,7 +174,12 @@ def finish(text: str) -> str:
     """Cut the source note from the end of each paragraph and from the article."""
     lines = []
     for line in text.split("\n"):
-        line = NOTE_RE.sub("", line).strip()
+        cut = NOTE_RE.sub("", line).strip()
+        # "character (Sec. 1a, art. 3613)." puts the sentence's period after the note.
+        if cut != line.strip() and line.rstrip().endswith(")."):
+            if not cut.endswith((".", ":", ";", ",")):
+                cut += "."
+        line = cut
         if line:
             lines.append(line)
     return "\n".join(lines)

@@ -167,7 +167,9 @@ def art1145 : Article := article "1145" [
 
 def art1146 : Article := article "1146" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The following actions must be instituted within four years:\n(1) Upon an injury to the rights of the plaintiff;\n(2) Upon a quasi-delict."))]
+    (some (text! "The following actions must be instituted within four years:\n(1) Upon an injury to the rights of the plaintiff;\n(2) Upon a quasi-delict.")),
+  version (date! 1980-12-24) "pd1755" ""
+    (some (text! "The following actions must be instituted within four years:\n(1) Upon injury to the rights of the plaintiff;\n(2) Upon a quasi-delict;\nHowever, when the action arises from or out of any act, activity, or conduct of any public officer involving the exercise of powers or authority arising from Martial Law including the arrest, detention and/or trial of the plaintiff, the same must be brought within one (1) year."))]
 
 def art1147 : Article := article "1147" [
   version (date! 1950-08-30) "ra386" ""

@@ -7,395 +7,591 @@ open PhLaw
 
 def art118 : Article := article "118" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The property relations between husband and wife shall be governed in the following order:\n(1) By contract executed before the marriage;\n(2) By the provisions of this Code; and\n(3) By custom."))]
+    (some (text! "The property relations between husband and wife shall be governed in the following order:\n(1) By contract executed before the marriage;\n(2) By the provisions of this Code; and\n(3) By custom.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art119 : Article := article "119" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The future spouses may in the marriage settlements agree upon absolute or relative community of property, or upon complete separation of property, or upon any other regime. In the absence of marriage settlements, or when the same are void, the system of relative community or conjugal partnership of gains as established in this Code, shall govern the property relations between husband and wife."))]
+    (some (text! "The future spouses may in the marriage settlements agree upon absolute or relative community of property, or upon complete separation of property, or upon any other regime. In the absence of marriage settlements, or when the same are void, the system of relative community or conjugal partnership of gains as established in this Code, shall govern the property relations between husband and wife.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art120 : Article := article "120" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "A minor who according to law may contract marriage, may also execute his or her marriage settlements; but they shall be valid only if the persons designated by law to give consent to the marriage of the minor take part in the ante-nuptial agreement. In the absence of the parents or of a guardian, the consent to the marriage settlements will be given by the family council."))]
+    (some (text! "A minor who according to law may contract marriage, may also execute his or her marriage settlements; but they shall be valid only if the persons designated by law to give consent to the marriage of the minor take part in the ante-nuptial agreement. In the absence of the parents or of a guardian, the consent to the marriage settlements will be given by the family council.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art121 : Article := article "121" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "In order that any modification in the marriage settlements may be valid, it must be made before the celebration of the marriage, subject to the provisions of Art. 191."))]
+    (some (text! "In order that any modification in the marriage settlements may be valid, it must be made before the celebration of the marriage, subject to the provisions of Art. 191.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art122 : Article := article "122" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The marriage settlements and any modification thereof shall be governed by the Statute of Frauds, and executed before the celebration of the marriage. They shall not prejudice third persons unless they are recorded in the Registry of Property."))]
+    (some (text! "The marriage settlements and any modification thereof shall be governed by the Statute of Frauds, and executed before the celebration of the marriage. They shall not prejudice third persons unless they are recorded in the Registry of Property.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art123 : Article := article "123" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "For the validity of marriage settlements executed by any person upon whom a sentence of civil interdiction has been pronounced, the presence and participation of the guardian shall be indispensable, who for this purpose shall be designated by a competent court, in accordance with the provisions of the Rules of Court."))]
+    (some (text! "For the validity of marriage settlements executed by any person upon whom a sentence of civil interdiction has been pronounced, the presence and participation of the guardian shall be indispensable, who for this purpose shall be designated by a competent court, in accordance with the provisions of the Rules of Court.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art124 : Article := article "124" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "If the marriage is between a citizen of the Philippines and a foreigner, whether celebrated in the Philippines or abroad, the following rules shall prevail:\n(1) If the husband is a citizen of the Philippines while the wife is a foreigner, the provisions of this Code shall govern their relations;\n(2) If the husband is a foreigner and the wife is a citizen of the Philippines, the laws of the husband's country shall be followed, without prejudice to the provisions of this Code with regard to immovable property."))]
+    (some (text! "If the marriage is between a citizen of the Philippines and a foreigner, whether celebrated in the Philippines or abroad, the following rules shall prevail:\n(1) If the husband is a citizen of the Philippines while the wife is a foreigner, the provisions of this Code shall govern their relations;\n(2) If the husband is a foreigner and the wife is a citizen of the Philippines, the laws of the husband's country shall be followed, without prejudice to the provisions of this Code with regard to immovable property.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art125 : Article := article "125" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Everything stipulated in the settlements or contracts referred to in the preceding articles in consideration of a future marriage shall be rendered void and without effect whatever, if the marriage should not take place. However, those stipulations that do not depend upon the celebration of the marriage shall be valid."))]
+    (some (text! "Everything stipulated in the settlements or contracts referred to in the preceding articles in consideration of a future marriage shall be rendered void and without effect whatever, if the marriage should not take place. However, those stipulations that do not depend upon the celebration of the marriage shall be valid.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art126 : Article := article "126" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Donations by reasons of marriage are those which are made before its celebration, in consideration of the same and in favor of one or both of the future spouses."))]
+    (some (text! "Donations by reasons of marriage are those which are made before its celebration, in consideration of the same and in favor of one or both of the future spouses.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art127 : Article := article "127" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "These donations are governed by the rules on ordinary donations established in Title III of Book III, except as to their form which shall be regulated by the Statute of Frauds; and insofar as they are not modified by the following articles."))]
+    (some (text! "These donations are governed by the rules on ordinary donations established in Title III of Book III, except as to their form which shall be regulated by the Statute of Frauds; and insofar as they are not modified by the following articles.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art128 : Article := article "128" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Minors may make and receive donations in their ante-nuptial contract, provided they are authorized by the persons who are to give their consent to the marriage of said minors."))]
+    (some (text! "Minors may make and receive donations in their ante-nuptial contract, provided they are authorized by the persons who are to give their consent to the marriage of said minors.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art129 : Article := article "129" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Express acceptance is not necessary for the validity of these donations."))]
+    (some (text! "Express acceptance is not necessary for the validity of these donations.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art130 : Article := article "130" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The future spouses may give each other in their marriage settlements as much as one-fifth of their present property, and with respect to their future property, only in the event of death, to the extent laid down by the provisions of this Code referring to testamentary succession."))]
+    (some (text! "The future spouses may give each other in their marriage settlements as much as one-fifth of their present property, and with respect to their future property, only in the event of death, to the extent laid down by the provisions of this Code referring to testamentary succession.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art131 : Article := article "131" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The donor by reason of marriage shall release the property donated from mortgages and all other encumbrances upon the same, with the exception of easements, unless in the marriage settlements or in the contracts the contrary has been stipulated."))]
+    (some (text! "The donor by reason of marriage shall release the property donated from mortgages and all other encumbrances upon the same, with the exception of easements, unless in the marriage settlements or in the contracts the contrary has been stipulated.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art132 : Article := article "132" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "A donation by reason of marriage is not revocable, save in the following cases:\n(1) If it is conditional and the condition is not complied with;\n(2) If the marriage is not celebrated;\n(3) When the marriage takes place without the consent of the parents or guardian, as required by law;\n(4) When the marriage is annulled, and the donee acted in bad faith;\n(5) Upon legal separation, the donee being the guilty spouse;\n(6) When the donee has committed an act of ingratitude as specified by the provisions of this Code on donations in general."))]
+    (some (text! "A donation by reason of marriage is not revocable, save in the following cases:\n(1) If it is conditional and the condition is not complied with;\n(2) If the marriage is not celebrated;\n(3) When the marriage takes place without the consent of the parents or guardian, as required by law;\n(4) When the marriage is annulled, and the donee acted in bad faith;\n(5) Upon legal separation, the donee being the guilty spouse;\n(6) When the donee has committed an act of ingratitude as specified by the provisions of this Code on donations in general.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art133 : Article := article "133" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Every donation between the spouses during the marriage shall be void. This prohibition does not apply when the donation takes effect after the death of the donor.\nNeither does this prohibition apply to moderate gifts which the spouses may give each other on the occasion of any family rejoicing."))]
+    (some (text! "Every donation between the spouses during the marriage shall be void. This prohibition does not apply when the donation takes effect after the death of the donor.\nNeither does this prohibition apply to moderate gifts which the spouses may give each other on the occasion of any family rejoicing.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art134 : Article := article "134" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Donations during the marriage by one of the spouses to the children whom the other spouse had by another marriage, or to persons of whom the other spouse is a presumptive heir at the time of the donation are voidable, at the instance of the donor's heirs after his death."))]
+    (some (text! "Donations during the marriage by one of the spouses to the children whom the other spouse had by another marriage, or to persons of whom the other spouse is a presumptive heir at the time of the donation are voidable, at the instance of the donor's heirs after his death.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art135 : Article := article "135" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "All property brought by the wife to the marriage, as well as all property she acquires during the marriage, in accordance with article 148, is paraphernal."))]
+    (some (text! "All property brought by the wife to the marriage, as well as all property she acquires during the marriage, in accordance with article 148, is paraphernal.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art136 : Article := article "136" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The wife retains the ownership of the paraphernal property."))]
+    (some (text! "The wife retains the ownership of the paraphernal property.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art137 : Article := article "137" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The wife shall have the administration of the paraphernal property, unless she delivers the same to the husband by means of a public instrument empowering him to administer it.\nIn this case, the public instrument shall be recorded in the Registry of Property. As for the movables, the husband shall give adequate security."))]
+    (some (text! "The wife shall have the administration of the paraphernal property, unless she delivers the same to the husband by means of a public instrument empowering him to administer it.\nIn this case, the public instrument shall be recorded in the Registry of Property. As for the movables, the husband shall give adequate security.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art138 : Article := article "138" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The fruits of the paraphernal property form part of the assets of the conjugal partnership, and shall be subject to the payment of the expenses of the marriage.\nThe property itself shall also be subject to the daily expenses of the family, if the property of the conjugal partnership and the husband's capital are not sufficient therefor."))]
+    (some (text! "The fruits of the paraphernal property form part of the assets of the conjugal partnership, and shall be subject to the payment of the expenses of the marriage.\nThe property itself shall also be subject to the daily expenses of the family, if the property of the conjugal partnership and the husband's capital are not sufficient therefor.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art139 : Article := article "139" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The personal obligations of the husband can not be enforced against the fruits of the paraphernal property, unless it be proved that they redounded to the benefit of the family."))]
+    (some (text! "The personal obligations of the husband can not be enforced against the fruits of the paraphernal property, unless it be proved that they redounded to the benefit of the family.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art140 : Article := article "140" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "A married woman of age may mortgage, encumber, alienate or otherwise dispose of her paraphernal property, without the permission of the husband, and appear alone in court to litigate with regard to the same."))]
+    (some (text! "A married woman of age may mortgage, encumber, alienate or otherwise dispose of her paraphernal property, without the permission of the husband, and appear alone in court to litigate with regard to the same.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art141 : Article := article "141" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The alienation of any paraphernal property administered by the husband gives a right to the wife to require the constitution of a mortgage or any other security for the amount of the price which the husband may have received."))]
+    (some (text! "The alienation of any paraphernal property administered by the husband gives a right to the wife to require the constitution of a mortgage or any other security for the amount of the price which the husband may have received.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art142 : Article := article "142" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "By means of the conjugal partnership of gains the husband and wife place in a common fund the fruits of their separate property and the income from their work or industry, and divide equally, upon the dissolution of the marriage or of the partnership, the net gains or benefits obtained indiscriminately by either spouse during the marriage."))]
+    (some (text! "By means of the conjugal partnership of gains the husband and wife place in a common fund the fruits of their separate property and the income from their work or industry, and divide equally, upon the dissolution of the marriage or of the partnership, the net gains or benefits obtained indiscriminately by either spouse during the marriage.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art143 : Article := article "143" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "All property of the conjugal partnership of gains is owned in common by the husband and wife."))]
+    (some (text! "All property of the conjugal partnership of gains is owned in common by the husband and wife.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art144 : Article := article "144" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "When a man and a woman live together as husband and wife, but they are not married, or their marriage is void from the beginning, the property acquired by either or both of them through their work or industry or their wages and salaries shall be governed by the rules on co-ownership."))]
+    (some (text! "When a man and a woman live together as husband and wife, but they are not married, or their marriage is void from the beginning, the property acquired by either or both of them through their work or industry or their wages and salaries shall be governed by the rules on co-ownership.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art145 : Article := article "145" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The conjugal partnership shall commence precisely on the date of the celebration of the marriage. Any stipulation to the contrary shall be void."))]
+    (some (text! "The conjugal partnership shall commence precisely on the date of the celebration of the marriage. Any stipulation to the contrary shall be void.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art146 : Article := article "146" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Waiver of the gains or of the effects of this partnership during marriage cannot be made except in case of judicial separation.\nWhen the waiver takes place by reason of separation, or after the marriage has been dissolved or annulled, the same shall appear in a public instrument, and the creditors shall have the right which article 1052 grants them."))]
+    (some (text! "Waiver of the gains or of the effects of this partnership during marriage cannot be made except in case of judicial separation.\nWhen the waiver takes place by reason of separation, or after the marriage has been dissolved or annulled, the same shall appear in a public instrument, and the creditors shall have the right which article 1052 grants them.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art147 : Article := article "147" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The conjugal partnership shall be governed by the rules on the contract of partnership in all that is not in conflict with what is expressly determined in this Chapter."))]
+    (some (text! "The conjugal partnership shall be governed by the rules on the contract of partnership in all that is not in conflict with what is expressly determined in this Chapter.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art148 : Article := article "148" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The following shall be the exclusive property of each spouse:\n(1) That which is brought to the marriage as his or her own;\n(2) That which each acquires, during the marriage, by lucrative title;\n(3) That which is acquired by right of redemption or by exchange with other property belonging to only one of the spouses;\n(4) That which is purchased with exclusive money of the wife or of the husband."))]
+    (some (text! "The following shall be the exclusive property of each spouse:\n(1) That which is brought to the marriage as his or her own;\n(2) That which each acquires, during the marriage, by lucrative title;\n(3) That which is acquired by right of redemption or by exchange with other property belonging to only one of the spouses;\n(4) That which is purchased with exclusive money of the wife or of the husband.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art149 : Article := article "149" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Whoever gives or promises capital to the husband shall not be subject to warranty against eviction, except in case of fraud."))]
+    (some (text! "Whoever gives or promises capital to the husband shall not be subject to warranty against eviction, except in case of fraud.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art150 : Article := article "150" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Property donated or left by will to the spouses, jointly and with designation of determinate shares, shall pertain to the wife as paraphernal property, and to the husband as capital, in the proportion specified by the donor or testator, and in the absence of designation, share and share alike, without prejudice to what is provided in article 753."))]
+    (some (text! "Property donated or left by will to the spouses, jointly and with designation of determinate shares, shall pertain to the wife as paraphernal property, and to the husband as capital, in the proportion specified by the donor or testator, and in the absence of designation, share and share alike, without prejudice to what is provided in article 753.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art151 : Article := article "151" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "If the donations are onerous, the amount of the charges shall be deducted from the paraphernal property or from the husband's capital, whenever they have been borne by the conjugal partnership."))]
+    (some (text! "If the donations are onerous, the amount of the charges shall be deducted from the paraphernal property or from the husband's capital, whenever they have been borne by the conjugal partnership.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art152 : Article := article "152" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "If some credit payable in a certain number of years, or a life pension, should pertain to one of the spouses, the provisions of articles 156 and 157 shall be observed to determine what constitutes the paraphernal property and what forms the capital of the husband."))]
+    (some (text! "If some credit payable in a certain number of years, or a life pension, should pertain to one of the spouses, the provisions of articles 156 and 157 shall be observed to determine what constitutes the paraphernal property and what forms the capital of the husband.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art153 : Article := article "153" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The following are conjugal partnership property:\n(1) That which is acquired by onerous title during the marriage at the expense of the common fund, whether the acquisition be for the partnership, or for only one of the spouses;\n(2) That which is obtained by the industry, or work, or as salary of the spouses, or of either of them;\n(3) The fruits, rents or interests received or due during the marriage, coming from the common property or from the exclusive property of each spouse."))]
+    (some (text! "The following are conjugal partnership property:\n(1) That which is acquired by onerous title during the marriage at the expense of the common fund, whether the acquisition be for the partnership, or for only one of the spouses;\n(2) That which is obtained by the industry, or work, or as salary of the spouses, or of either of them;\n(3) The fruits, rents or interests received or due during the marriage, coming from the common property or from the exclusive property of each spouse.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art154 : Article := article "154" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "That share of the hidden treasure which the law awards to the finder or the proprietor belongs to the conjugal partnership."))]
+    (some (text! "That share of the hidden treasure which the law awards to the finder or the proprietor belongs to the conjugal partnership.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art155 : Article := article "155" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Things acquired by occupation, such as fishing and hunting, pertain to the conjugal partnership of gains."))]
+    (some (text! "Things acquired by occupation, such as fishing and hunting, pertain to the conjugal partnership of gains.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art156 : Article := article "156" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Whenever an amount or credit payable in a certain number of years belongs to one of the spouses, the sums which may be collected by installments due during the marriage shall not pertain to the conjugal partnership, but shall be considered capital of the husband or of the wife, as the credit may belong to one or the other spouse."))]
+    (some (text! "Whenever an amount or credit payable in a certain number of years belongs to one of the spouses, the sums which may be collected by installments due during the marriage shall not pertain to the conjugal partnership, but shall be considered capital of the husband or of the wife, as the credit may belong to one or the other spouse.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art157 : Article := article "157" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The right to an annuity, whether perpetual or of life, and the right of usufruct, belonging to one of the spouses shall form a part of his or her separate property, but the fruits, pensions and interests due during the marriage shall belong to the partnership.\nThe usufruct which the spouses have over the property of their children, though of another marriage, shall be included in this provision."))]
+    (some (text! "The right to an annuity, whether perpetual or of life, and the right of usufruct, belonging to one of the spouses shall form a part of his or her separate property, but the fruits, pensions and interests due during the marriage shall belong to the partnership.\nThe usufruct which the spouses have over the property of their children, though of another marriage, shall be included in this provision.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art158 : Article := article "158" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Improvements, whether for utility or adornment, made on the separate property of the spouses through advancements from the partnership or through the industry of either the husband or the wife, belong to the conjugal partnership.\nBuildings constructed, at the expense of the partnership, during the marriage on land belonging to one of the spouses, also pertain to the partnership, but the value of the land shall be reimbursed to the spouse who owns the same."))]
+    (some (text! "Improvements, whether for utility or adornment, made on the separate property of the spouses through advancements from the partnership or through the industry of either the husband or the wife, belong to the conjugal partnership.\nBuildings constructed, at the expense of the partnership, during the marriage on land belonging to one of the spouses, also pertain to the partnership, but the value of the land shall be reimbursed to the spouse who owns the same.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art159 : Article := article "159" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Whenever the paraphernal property or the husband's capital consists, in whole or in part, of livestock existing upon the dissolution of the partnership, the number of animals exceeding that brought to the marriage shall be deemed to be of the conjugal partnership."))]
+    (some (text! "Whenever the paraphernal property or the husband's capital consists, in whole or in part, of livestock existing upon the dissolution of the partnership, the number of animals exceeding that brought to the marriage shall be deemed to be of the conjugal partnership.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art160 : Article := article "160" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "All property of the marriage is presumed to belong to the conjugal partnership, unless it be proved that it pertains exclusively to the husband or to the wife."))]
+    (some (text! "All property of the marriage is presumed to belong to the conjugal partnership, unless it be proved that it pertains exclusively to the husband or to the wife.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art161 : Article := article "161" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The conjugal partnership shall be liable for:\n(1) All debts and obligations contracted by the husband for the benefit of the conjugal partnership, and those contracted by the wife, also for the same purpose, in the cases where she may legally bind the partnership;\n(2) Arrears or income due, during the marriage, from obligations which constitute a charge upon property of either spouse or of the partnership;\n(3) Minor repairs or for mere preservation made during the marriage upon the separate property of either the husband or the wife; major repairs shall not be charged to the partnership;\n(4) Major or minor repairs upon the conjugal partnership property;\n(5) The maintenance of the family and the education of the children of both husband and wife, and of legitimate children of one of the spouses;\n(6) Expenses to permit the spouses to complete a professional, vocational or other course."))]
+    (some (text! "The conjugal partnership shall be liable for:\n(1) All debts and obligations contracted by the husband for the benefit of the conjugal partnership, and those contracted by the wife, also for the same purpose, in the cases where she may legally bind the partnership;\n(2) Arrears or income due, during the marriage, from obligations which constitute a charge upon property of either spouse or of the partnership;\n(3) Minor repairs or for mere preservation made during the marriage upon the separate property of either the husband or the wife; major repairs shall not be charged to the partnership;\n(4) Major or minor repairs upon the conjugal partnership property;\n(5) The maintenance of the family and the education of the children of both husband and wife, and of legitimate children of one of the spouses;\n(6) Expenses to permit the spouses to complete a professional, vocational or other course.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art162 : Article := article "162" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The value of what is donated or promised to the common children by the husband, only for securing their future or the finishing of a career, or by both spouses through a common agreement, shall also be charged to the conjugal partnership, when they have not stipulated that it is to be satisfied from the property of one of them, in whole or in part."))]
+    (some (text! "The value of what is donated or promised to the common children by the husband, only for securing their future or the finishing of a career, or by both spouses through a common agreement, shall also be charged to the conjugal partnership, when they have not stipulated that it is to be satisfied from the property of one of them, in whole or in part.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art163 : Article := article "163" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The payment of debts contracted by the husband or the wife before the marriage shall not be charged to the conjugal partnership.\nNeither shall the fines and pecuniary indemnities imposed upon them be charged to the partnership.\nHowever, the payment of debts contracted by the husband or the wife before the marriage, and that of fines and indemnities imposed upon them, may be enforced against the partnership assets after the responsibilities enumerated in article 161 have been covered, if the spouse who is bound should have no exclusive property or if it should be insufficient; but at the time of the liquidation of the partnership such spouse shall be charged for what has been paid for the purpose above-mentioned."))]
+    (some (text! "The payment of debts contracted by the husband or the wife before the marriage shall not be charged to the conjugal partnership.\nNeither shall the fines and pecuniary indemnities imposed upon them be charged to the partnership.\nHowever, the payment of debts contracted by the husband or the wife before the marriage, and that of fines and indemnities imposed upon them, may be enforced against the partnership assets after the responsibilities enumerated in article 161 have been covered, if the spouse who is bound should have no exclusive property or if it should be insufficient; but at the time of the liquidation of the partnership such spouse shall be charged for what has been paid for the purpose above-mentioned.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art164 : Article := article "164" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Whatever may be lost during the marriage in any kind of gambling, betting or game, whether permitted or prohibited by law, shall be borne by the loser, and shall not be charged to the conjugal partnership."))]
+    (some (text! "Whatever may be lost during the marriage in any kind of gambling, betting or game, whether permitted or prohibited by law, shall be borne by the loser, and shall not be charged to the conjugal partnership.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art165 : Article := article "165" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The husband is the administrator of the conjugal partnership."))]
+    (some (text! "The husband is the administrator of the conjugal partnership.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art166 : Article := article "166" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Unless the wife has been declared a non compos mentis or a spendthrift, or is under civil interdiction or is confined in a leprosarium, the husband cannot alienate or encumber any real property of the conjugal partnership without the wife's consent. If she refuses unreasonably to give her consent, the court may compel her to grant the same.\nThis article shall not apply to property acquired by the conjugal partnership before the effective date of this Code."))]
+    (some (text! "Unless the wife has been declared a non compos mentis or a spendthrift, or is under civil interdiction or is confined in a leprosarium, the husband cannot alienate or encumber any real property of the conjugal partnership without the wife's consent. If she refuses unreasonably to give her consent, the court may compel her to grant the same.\nThis article shall not apply to property acquired by the conjugal partnership before the effective date of this Code.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art167 : Article := article "167" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "In case of abuse of powers of administration of the conjugal partnership property by the husband, the courts, on petition of the wife, may provide for receivership, or administration by the wife, or separation of property."))]
+    (some (text! "In case of abuse of powers of administration of the conjugal partnership property by the husband, the courts, on petition of the wife, may provide for receivership, or administration by the wife, or separation of property.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art168 : Article := article "168" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The wife may, by express authority of the husband embodied in a public instrument, administer the conjugal partnership property."))]
+    (some (text! "The wife may, by express authority of the husband embodied in a public instrument, administer the conjugal partnership property.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art169 : Article := article "169" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The wife may also by express authority of the husband appearing in a public instrument, administer the latter's estate."))]
+    (some (text! "The wife may also by express authority of the husband appearing in a public instrument, administer the latter's estate.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art170 : Article := article "170" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The husband or the wife may dispose by will of his or her half of the conjugal partnership profits."))]
+    (some (text! "The husband or the wife may dispose by will of his or her half of the conjugal partnership profits.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art171 : Article := article "171" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The husband may dispose of the conjugal partnership property for the purposes specified in articles 161 and 162."))]
+    (some (text! "The husband may dispose of the conjugal partnership property for the purposes specified in articles 161 and 162.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art172 : Article := article "172" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The wife cannot bind the conjugal partnership without the husband's consent except in cases provided by law."))]
+    (some (text! "The wife cannot bind the conjugal partnership without the husband's consent except in cases provided by law.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art173 : Article := article "173" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The wife may, during the marriage, and within ten years from the transaction questioned, ask the courts for the annulment of any contract of the husband entered into without her consent, when such consent is required, or any act or contract of the husband which tends to defraud her or impair her interest in the conjugal partnership property. Should the wife fail to exercise this right, she or her heirs, after the dissolution of the marriage, may demand the value of property fraudulently alienated by the husband."))]
+    (some (text! "The wife may, during the marriage, and within ten years from the transaction questioned, ask the courts for the annulment of any contract of the husband entered into without her consent, when such consent is required, or any act or contract of the husband which tends to defraud her or impair her interest in the conjugal partnership property. Should the wife fail to exercise this right, she or her heirs, after the dissolution of the marriage, may demand the value of property fraudulently alienated by the husband.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art174 : Article := article "174" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "With the exception of moderate donations for charity, neither husband nor wife can donate any property of the conjugal partnership without the consent of the other."))]
+    (some (text! "With the exception of moderate donations for charity, neither husband nor wife can donate any property of the conjugal partnership without the consent of the other.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art175 : Article := article "175" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The conjugal partnership of gains terminates:\n(1) Upon the death of either spouse;\n(2) When there is a decree of legal separation;\n(3) When the marriage is annulled;\n(4) In case of judicial separation of property under article 191."))]
+    (some (text! "The conjugal partnership of gains terminates:\n(1) Upon the death of either spouse;\n(2) When there is a decree of legal separation;\n(3) When the marriage is annulled;\n(4) In case of judicial separation of property under article 191.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art176 : Article := article "176" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "In case of legal separation, the guilty spouse shall forfeit his or her share of the conjugal partnership profits, which shall be awarded to the children of both, and the children of the guilty spouse had by a prior marriage. However, if the conjugal partnership property came mostly or entirely from the work or industry, or from the wages and salaries, or from the fruits of the separate property of the guilty spouse, this forfeiture shall not apply.\nIn case there are no children, the innocent spouse shall be entitled to all the net profits."))]
+    (some (text! "In case of legal separation, the guilty spouse shall forfeit his or her share of the conjugal partnership profits, which shall be awarded to the children of both, and the children of the guilty spouse had by a prior marriage. However, if the conjugal partnership property came mostly or entirely from the work or industry, or from the wages and salaries, or from the fruits of the separate property of the guilty spouse, this forfeiture shall not apply.\nIn case there are no children, the innocent spouse shall be entitled to all the net profits.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art177 : Article := article "177" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "In case of annulment of the marriage, the spouse who acted in bad faith or gave cause for annulment shall forfeit his or her share of the conjugal partnership profits. The provision of the preceding article shall govern."))]
+    (some (text! "In case of annulment of the marriage, the spouse who acted in bad faith or gave cause for annulment shall forfeit his or her share of the conjugal partnership profits. The provision of the preceding article shall govern.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art178 : Article := article "178" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The separation in fact between husband and wife without judicial approval, shall not affect the conjugal partnership, except that:\n(1) The spouse who leaves the conjugal home or refuses to live therein, without just cause, shall not have a right to be supported;\n(2) When the consent of one spouse to any transaction of the other is required by law, judicial authorization shall be necessary;\n(3) If the husband has abandoned the wife without just cause for at least one year, she may petition the court for a receivership, or administration by her of the conjugal partnership property, or separation of property."))]
+    (some (text! "The separation in fact between husband and wife without judicial approval, shall not affect the conjugal partnership, except that:\n(1) The spouse who leaves the conjugal home or refuses to live therein, without just cause, shall not have a right to be supported;\n(2) When the consent of one spouse to any transaction of the other is required by law, judicial authorization shall be necessary;\n(3) If the husband has abandoned the wife without just cause for at least one year, she may petition the court for a receivership, or administration by her of the conjugal partnership property, or separation of property.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art179 : Article := article "179" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Upon the dissolution of the conjugal partnership, an inventory shall be formed, but such inventory shall not be necessary:\n(1) If, after the dissolution of the partnership, one of the spouses should have renounced its effects and consequences in due time; or\n(2) When separation of property has preceded the dissolution of the partnership."))]
+    (some (text! "Upon the dissolution of the conjugal partnership, an inventory shall be formed, but such inventory shall not be necessary:\n(1) If, after the dissolution of the partnership, one of the spouses should have renounced its effects and consequences in due time; or\n(2) When separation of property has preceded the dissolution of the partnership.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art180 : Article := article "180" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The bed and bedding which the spouses ordinarily use shall not be included in the inventory. These effects, as well as the clothing for their ordinary use, shall be delivered to the surviving spouse."))]
+    (some (text! "The bed and bedding which the spouses ordinarily use shall not be included in the inventory. These effects, as well as the clothing for their ordinary use, shall be delivered to the surviving spouse.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art181 : Article := article "181" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The inventory having been completed, the paraphernal property shall first be paid. Then, the debts and charges against the conjugal partnership shall be paid."))]
+    (some (text! "The inventory having been completed, the paraphernal property shall first be paid. Then, the debts and charges against the conjugal partnership shall be paid.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art182 : Article := article "182" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The debts, charges and obligations of the conjugal partnership having been paid; the capital of the husband shall be liquidated and paid to the amount of the property inventoried."))]
+    (some (text! "The debts, charges and obligations of the conjugal partnership having been paid; the capital of the husband shall be liquidated and paid to the amount of the property inventoried.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art183 : Article := article "183" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The deductions from the inventoried property having been made as provided in the two preceding articles, the remainder of said property shall constitute the credit of the conjugal partnership."))]
+    (some (text! "The deductions from the inventoried property having been made as provided in the two preceding articles, the remainder of said property shall constitute the credit of the conjugal partnership.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art184 : Article := article "184" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The loss or deterioration of the movables belonging to either spouse, although through fortuitous event, shall be paid from the conjugal partnership of gains, should there be any.\nThose suffered by real property shall not be reimbursable in any case, except those on paraphernal property administered by the husband, when the losses were due to his fault. He shall pay for the same."))]
+    (some (text! "The loss or deterioration of the movables belonging to either spouse, although through fortuitous event, shall be paid from the conjugal partnership of gains, should there be any.\nThose suffered by real property shall not be reimbursable in any case, except those on paraphernal property administered by the husband, when the losses were due to his fault. He shall pay for the same.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art185 : Article := article "185" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The net remainder of the conjugal partnership of gains shall be divided equally between the husband and the wife or their respective heirs, unless a different basis of division was agreed upon in the marriage settlements."))]
+    (some (text! "The net remainder of the conjugal partnership of gains shall be divided equally between the husband and the wife or their respective heirs, unless a different basis of division was agreed upon in the marriage settlements.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art186 : Article := article "186" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The mourning apparel of the widow shall be paid for out of the estate of the deceased husband."))]
+    (some (text! "The mourning apparel of the widow shall be paid for out of the estate of the deceased husband.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art187 : Article := article "187" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "With regard to the formation of the inventory, rules for appraisal and sale of property of the conjugal partnership, and other matters which are not expressly determined in the present Chapter, the Rules of Court on the administration of estates of deceased persons shall be observed."))]
+    (some (text! "With regard to the formation of the inventory, rules for appraisal and sale of property of the conjugal partnership, and other matters which are not expressly determined in the present Chapter, the Rules of Court on the administration of estates of deceased persons shall be observed.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art188 : Article := article "188" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "From the common mass of property support shall be given to the surviving spouse and to the children during the liquidation of the inventoried property and until what belongs to them is delivered; but from this shall be deducted that amount received for support which exceeds the fruits or rents pertaining to them."))]
+    (some (text! "From the common mass of property support shall be given to the surviving spouse and to the children during the liquidation of the inventoried property and until what belongs to them is delivered; but from this shall be deducted that amount received for support which exceeds the fruits or rents pertaining to them.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art189 : Article := article "189" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Whenever the liquidation of the partnership of two or more marriages contracted by the same person should be carried out at the same time, in order to determine the capital of each partnership all kinds of proof in the absence of inventories shall be admitted; and in case of doubt, the partnership property shall be divided between the different partnerships in proportion to the duration of each and to the property belonging to the respective spouses."))]
+    (some (text! "Whenever the liquidation of the partnership of two or more marriages contracted by the same person should be carried out at the same time, in order to determine the capital of each partnership all kinds of proof in the absence of inventories shall be admitted; and in case of doubt, the partnership property shall be divided between the different partnerships in proportion to the duration of each and to the property belonging to the respective spouses.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art190 : Article := article "190" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "In the absence of an express declaration in the marriage settlements, the separation of property between spouses during the marriage shall not take place save in virtue of a judicial order."))]
+    (some (text! "In the absence of an express declaration in the marriage settlements, the separation of property between spouses during the marriage shall not take place save in virtue of a judicial order.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art191 : Article := article "191" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The husband or the wife may ask for the separation of property, and it shall be decreed when the spouse of the petitioner has been sentenced to a penalty which carries with it civil interdiction, or has been declared absent, or when legal separation has been granted.\nIn case of abuse of powers of administration of the conjugal partnership property by the husband, or in case of abandonment by the husband, separation of property may also be ordered by the court, according to the provisions of articles 167 and 178, No. 3.\nIn all these cases, it is sufficient to present the final judgment which has been entered against the guilty or absent spouse.\nThe husband and the wife may agree upon the dissolution of the conjugal partnership during the marriage, subject to judicial approval. All the creditors of the husband and of the wife, as well as of the conjugal partnership shall be notified of any petition for judicial approval or the voluntary dissolution of the conjugal partnership, so that any such creditors may appear at the hearing to safeguard his interests. Upon approval of the petition for dissolution of the conjugal partnership, the court shall take such measures as may protect the creditors and other third persons.\nAfter dissolution of the conjugal partnership, the provisions of articles 214 and 215 shall apply. The provisions of this Code concerning the effect of partition stated in articles 498 to 501 shall be applicable."))]
+    (some (text! "The husband or the wife may ask for the separation of property, and it shall be decreed when the spouse of the petitioner has been sentenced to a penalty which carries with it civil interdiction, or has been declared absent, or when legal separation has been granted.\nIn case of abuse of powers of administration of the conjugal partnership property by the husband, or in case of abandonment by the husband, separation of property may also be ordered by the court, according to the provisions of articles 167 and 178, No. 3.\nIn all these cases, it is sufficient to present the final judgment which has been entered against the guilty or absent spouse.\nThe husband and the wife may agree upon the dissolution of the conjugal partnership during the marriage, subject to judicial approval. All the creditors of the husband and of the wife, as well as of the conjugal partnership shall be notified of any petition for judicial approval or the voluntary dissolution of the conjugal partnership, so that any such creditors may appear at the hearing to safeguard his interests. Upon approval of the petition for dissolution of the conjugal partnership, the court shall take such measures as may protect the creditors and other third persons.\nAfter dissolution of the conjugal partnership, the provisions of articles 214 and 215 shall apply. The provisions of this Code concerning the effect of partition stated in articles 498 to 501 shall be applicable.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art192 : Article := article "192" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Once the separation of property has been ordered, the conjugal partnership shall be dissolved, and its liquidation shall be made in conformity with what has been established by this Code.\nHowever, without prejudice to the provisions of article 292, the husband and the wife shall be reciprocally liable for their support during the separation, and for the support and education of their children; all in proportion to their respective property.\nThe share of the spouse who is under civil interdiction or absent shall be administered in accordance with the Rules of Court."))]
+    (some (text! "Once the separation of property has been ordered, the conjugal partnership shall be dissolved, and its liquidation shall be made in conformity with what has been established by this Code.\nHowever, without prejudice to the provisions of article 292, the husband and the wife shall be reciprocally liable for their support during the separation, and for the support and education of their children; all in proportion to their respective property.\nThe share of the spouse who is under civil interdiction or absent shall be administered in accordance with the Rules of Court.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art193 : Article := article "193" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The complaint for separation and the final judgment declaring the same, shall be noted and recorded in the proper registers of property, if the judgment should refer to immovable property."))]
+    (some (text! "The complaint for separation and the final judgment declaring the same, shall be noted and recorded in the proper registers of property, if the judgment should refer to immovable property.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art194 : Article := article "194" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The separation of property shall not prejudice the rights previously acquired by creditors."))]
+    (some (text! "The separation of property shall not prejudice the rights previously acquired by creditors.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art195 : Article := article "195" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The separation of property ceases:\n(1) Upon reconciliation of the spouses, in case of legal separation;\n(2) When the civil interdiction terminates;\n(3) When the absent spouse appears;\n(4) When the court, at the instance of the wife, authorizes the husband to resume the administration of the conjugal partnership, the court being satisfied that the husband will not again abuse his powers as an administrator;\n(5) When the husband, who has abandoned the wife, rejoins her.\nIn the above cases, the property relations between the spouses shall be governed by the same rules as before the separation, without prejudice to the acts and contracts legally executed during the separation.\nThe spouses shall state, in a public document, all the property which they return to the marriage and which shall constitute the separate property of each.\nThis public document shall be recorded in the Registry of Property.\nIn the cases referred to in this article, all the property brought in shall be deemed to be newly contributed, even though all or some may be the same which existed before the liquidation effected by reason of the separation."))]
+    (some (text! "The separation of property ceases:\n(1) Upon reconciliation of the spouses, in case of legal separation;\n(2) When the civil interdiction terminates;\n(3) When the absent spouse appears;\n(4) When the court, at the instance of the wife, authorizes the husband to resume the administration of the conjugal partnership, the court being satisfied that the husband will not again abuse his powers as an administrator;\n(5) When the husband, who has abandoned the wife, rejoins her.\nIn the above cases, the property relations between the spouses shall be governed by the same rules as before the separation, without prejudice to the acts and contracts legally executed during the separation.\nThe spouses shall state, in a public document, all the property which they return to the marriage and which shall constitute the separate property of each.\nThis public document shall be recorded in the Registry of Property.\nIn the cases referred to in this article, all the property brought in shall be deemed to be newly contributed, even though all or some may be the same which existed before the liquidation effected by reason of the separation.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art196 : Article := article "196" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "With the conjugal partnership subsisting, the administration of all classes of property in the marriage may be transferred by the courts to the wife:\n(1) When she becomes the guardian of her husband;\n(2) When she asks for the declaration of his absence;\n(3) In case of civil interdiction of the husband.\nThe courts may also confer the administration to the wife, with such limitation as they may deem advisable, if the husband should become a fugitive from justice or be in hiding as a defendant in a criminal case, or if, being absolutely unable to administer, he should have failed to provide for administration."))]
+    (some (text! "With the conjugal partnership subsisting, the administration of all classes of property in the marriage may be transferred by the courts to the wife:\n(1) When she becomes the guardian of her husband;\n(2) When she asks for the declaration of his absence;\n(3) In case of civil interdiction of the husband.\nThe courts may also confer the administration to the wife, with such limitation as they may deem advisable, if the husband should become a fugitive from justice or be in hiding as a defendant in a criminal case, or if, being absolutely unable to administer, he should have failed to provide for administration.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art197 : Article := article "197" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The wife to whom the administration of all the property of the marriage is transferred shall have, with respect to said property, the same powers and responsibility which the husband has when he is the administrator, but always subject to the provisions of the last paragraph of the preceding article."))]
+    (some (text! "The wife to whom the administration of all the property of the marriage is transferred shall have, with respect to said property, the same powers and responsibility which the husband has when he is the administrator, but always subject to the provisions of the last paragraph of the preceding article.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art198 : Article := article "198" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "In case the future spouses agree in the marriage settlements that the system of absolute community shall govern their property relations during marriage, the following provisions shall be of supplementary application."))]
+    (some (text! "In case the future spouses agree in the marriage settlements that the system of absolute community shall govern their property relations during marriage, the following provisions shall be of supplementary application.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art199 : Article := article "199" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "In the absence of stipulation to the contrary, the community shall consist of all present and future property of the spouses not excepted by law."))]
+    (some (text! "In the absence of stipulation to the contrary, the community shall consist of all present and future property of the spouses not excepted by law.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art200 : Article := article "200" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Neither spouse may renounce any inheritance without the consent of the other. In case of conflict, the court shall decide the question, after consulting the family council, if there is any."))]
+    (some (text! "Neither spouse may renounce any inheritance without the consent of the other. In case of conflict, the court shall decide the question, after consulting the family council, if there is any.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art201 : Article := article "201" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The following shall be excluded from the community:\n(1) Property acquired by gratuitous title by either spouse, when it is provided by the donor or testator that it shall not become a part of the community;\n(2) Property inherited by either husband or wife through the death of a child by a former marriage, there being brothers or sisters of the full blood of the deceased child;\n(3) A portion of the property of either spouse equivalent to the presumptive legitime of the children by a former marriage;\n(4) Personal belongings of either spouse.\nHowever, all the fruits and income of the foregoing classes of property shall be included in the community."))]
+    (some (text! "The following shall be excluded from the community:\n(1) Property acquired by gratuitous title by either spouse, when it is provided by the donor or testator that it shall not become a part of the community;\n(2) Property inherited by either husband or wife through the death of a child by a former marriage, there being brothers or sisters of the full blood of the deceased child;\n(3) A portion of the property of either spouse equivalent to the presumptive legitime of the children by a former marriage;\n(4) Personal belongings of either spouse.\nHowever, all the fruits and income of the foregoing classes of property shall be included in the community.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art202 : Article := article "202" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Antenuptial debts of either spouse shall not be paid from the community, unless the same have redounded to the benefit of the family."))]
+    (some (text! "Antenuptial debts of either spouse shall not be paid from the community, unless the same have redounded to the benefit of the family.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art203 : Article := article "203" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Debts contracted by both spouses or by one of them with the consent of the other shall be paid from the community. If the common property is insufficient to cover common debts, the same may be enforced against the separate property of the spouses, who shall be equally liable."))]
+    (some (text! "Debts contracted by both spouses or by one of them with the consent of the other shall be paid from the community. If the common property is insufficient to cover common debts, the same may be enforced against the separate property of the spouses, who shall be equally liable.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art204 : Article := article "204" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Debts contracted by either spouse without the consent of the other shall be chargeable against the community to the extent that the family may have been benefited thereby."))]
+    (some (text! "Debts contracted by either spouse without the consent of the other shall be chargeable against the community to the extent that the family may have been benefited thereby.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art205 : Article := article "205" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Indemnities that must be paid by either spouse on account of a crime or of a quasi-delict shall be paid from the common assets, without any obligation to make reimbursement."))]
+    (some (text! "Indemnities that must be paid by either spouse on account of a crime or of a quasi-delict shall be paid from the common assets, without any obligation to make reimbursement.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art206 : Article := article "206" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The ownership, administration, possession and enjoyment of the common property belong to both spouses jointly. In case of disagreement, the courts shall settle the difficulty."))]
+    (some (text! "The ownership, administration, possession and enjoyment of the common property belong to both spouses jointly. In case of disagreement, the courts shall settle the difficulty.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art207 : Article := article "207" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Neither spouse may alienate or encumber any common property without the consent of the other. In case of unjustifiable refusal by the other spouse, the courts may grant the necessary consent."))]
+    (some (text! "Neither spouse may alienate or encumber any common property without the consent of the other. In case of unjustifiable refusal by the other spouse, the courts may grant the necessary consent.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art208 : Article := article "208" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The absolute community of property shall be dissolved on any of the grounds specified in article 175."))]
+    (some (text! "The absolute community of property shall be dissolved on any of the grounds specified in article 175.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art209 : Article := article "209" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "When there is a separation in fact between husband and wife, without judicial approval, the provisions of article 178 shall apply."))]
+    (some (text! "When there is a separation in fact between husband and wife, without judicial approval, the provisions of article 178 shall apply.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art210 : Article := article "210" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Upon the dissolution and liquidation of the community, the net assets shall be divided equally between the husband and the wife or their heirs. In case of legal separation or annulment of marriage, the provisions of articles 176 and 177 shall apply to the net profits acquired during the marriage."))]
+    (some (text! "Upon the dissolution and liquidation of the community, the net assets shall be divided equally between the husband and the wife or their heirs. In case of legal separation or annulment of marriage, the provisions of articles 176 and 177 shall apply to the net profits acquired during the marriage.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art211 : Article := article "211" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Liquidation of the absolute community shall be governed by the Rules of Court on the administration of the estate of deceased persons."))]
+    (some (text! "Liquidation of the absolute community shall be governed by the Rules of Court on the administration of the estate of deceased persons.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art212 : Article := article "212" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Should the future spouses agree in the marriage settlements that their property relations during marriage shall be based upon the system of complete separation of property, the following provisions shall supplement the marriage settlements."))]
+    (some (text! "Should the future spouses agree in the marriage settlements that their property relations during marriage shall be based upon the system of complete separation of property, the following provisions shall supplement the marriage settlements.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art213 : Article := article "213" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Separation of property may refer to present or future property or both. It may be total or partial. In the latter case, the property not agreed upon as separate shall pertain to the conjugal partnership of gains."))]
+    (some (text! "Separation of property may refer to present or future property or both. It may be total or partial. In the latter case, the property not agreed upon as separate shall pertain to the conjugal partnership of gains.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art214 : Article := article "214" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Each spouse shall own, dispose of, possess, administer and enjoy his or her own separate estate, without the consent of the other. All earnings from any profession, business or industry shall likewise belong to each spouse."))]
+    (some (text! "Each spouse shall own, dispose of, possess, administer and enjoy his or her own separate estate, without the consent of the other. All earnings from any profession, business or industry shall likewise belong to each spouse.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art215 : Article := article "215" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Each spouse shall proportionately bear the family expenses."))]
+    (some (text! "Each spouse shall proportionately bear the family expenses.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 register_instrument "civil" [art118, art119, art120, art121, art122, art123, art124, art125, art126, art127, art128, art129, art130, art131, art132, art133, art134, art135, art136, art137, art138, art139, art140, art141, art142, art143, art144, art145, art146, art147, art148, art149, art150, art151, art152, art153, art154, art155, art156, art157, art158, art159, art160, art161, art162, art163, art164, art165, art166, art167, art168, art169, art170, art171, art172, art173, art174, art175, art176, art177, art178, art179, art180, art181, art182, art183, art184, art185, art186, art187, art188, art189, art190, art191, art192, art193, art194, art195, art196, art197, art198, art199, art200, art201, art202, art203, art204, art205, art206, art207, art208, art209, art210, art211, art212, art213, art214, art215]
 end PhLaw.civil

@@ -303,15 +303,22 @@ def articles : List Article := [
   art2261, art2262, art2263, art2264, art2265, art2266, art2267, art2268, art2269, art2270]
 
 /-- The amending laws grouped by the date they took effect. -/
-def steps : List Step := []
+def steps : List Step := [
+  ⟨(date! 1969-06-18), law.ra6268⟩,
+  ⟨(date! 1972-07-22), law.ra6514⟩,
+  ⟨(date! 1975-06-10), law.pd603⟩,
+  ⟨(date! 1980-12-24), law.pd1755⟩,
+  ⟨(date! 1987-06-29), law.eo200⟩,
+  ⟨(date! 1988-08-03), law.eo209⟩,
+  ⟨(date! 2018-08-17), law.ra11057⟩]
 
 /-- Every edit of every law, in the order they apply. -/
 def edits : List Edit := steps.flatMap (·.edits)
 
 /-- Replaying every edit from the base text of 1950-08-30 gives the text in force on the
-latest date, 1950-08-30. -/
+latest date, 2018-08-17. -/
 theorem replay_ok :
-    replay (stateAt articles (date! 1950-08-30)) edits = some (stateAt articles (date! 1950-08-30)) := by
+    replay (stateAt articles (date! 1950-08-30)) edits = some (stateAt articles (date! 2018-08-17)) := by
   decide +kernel
 
 /-- After each date's laws, the replayed text equals the articles' text on
@@ -320,7 +327,14 @@ theorem history_ok : checkSteps articles (stateAt articles (date! 1950-08-30)) s
   decide +kernel
 
 /-- Each law with the positions of the articles `amendments.json` lists for it. -/
-def listed : List (List Edit × List Nat) := []
+def listed : List (List Edit × List Nat) := [
+  (law.ra6268, [77]),
+  (law.ra6514, [94]),
+  (law.pd603, [333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347]),
+  (law.pd1755, [1145]),
+  (law.eo200, [1]),
+  (law.eo209, [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 348, 349, 350, 351, 352, 353, 354, 396, 397, 398, 399, 400, 401, 402, 403, 404, 405]),
+  (law.ra11057, [2092, 2093, 2094, 2095, 2096, 2097, 2098, 2099, 2100, 2101, 2102, 2103, 2104, 2105, 2106, 2107, 2108, 2109, 2110, 2111, 2112, 2113, 2114, 2115, 2116, 2117, 2118, 2119, 2120, 2121, 2122, 2139, 2140])]
 
 /-- Every article a law lists in `amendments.json` is touched by an edit of
 that law. -/

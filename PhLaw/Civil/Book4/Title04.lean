@@ -15,7 +15,7 @@ def art1432 : Article := article "1432" [
 
 def art1433 : Article := article "1433" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Estoppel may in pais or by deed."))]
+    (some (text! "Estoppel may be in pais or by deed."))]
 
 def art1434 : Article := article "1434" [
   version (date! 1950-08-30) "ra386" ""

@@ -46,9 +46,19 @@ def test_no_page_debris(articles):
         text = art["text"]
         assert "<" not in text and "&nbsp" not in text and "\x01" not in text
         assert not re.search(r"\(As amended", text)
-        assert not re.search(r"\s\((?:n|Rule \d+a?|\d[\dA-Za-z\-]*(?:\s*(?:and|,|;)\s*\d[\dA-Za-z\-]*)*)\)\s*$", text, re.M), art["id"]
+        assert not re.search(r"\s\((?:n|Rule \d+a?|\d[\dA-Za-z\-]*(?:\s*(?:and|,|;)\s*\d[\dA-Za-z\-]*)*)\)\.?\s*$", text, re.M), art["id"]
+        # A note with a period after it, or one naming a section: "(474).", "(Sec. 2a, Act No. 2710)."
+        assert not re.search(r"\((?:\d+[a-z]?|Sec\.[^()]*)\)\.\s*$", text, re.M), art["id"]
+        assert not re.search(r"\(Sec\. \d", text), art["id"]
         assert not re.search(r"\(\s[a-z0-9]+\s?\)|\([a-z0-9]+\s\)", text), art["id"]
         assert "ARTICLE " not in text, art["id"]
+
+
+def test_notes_followed_by_a_period_are_cut(articles):
+    by_id = {a["id"]: a["text"] for a in articles}
+    assert by_id["53"].endswith("except in a marriage of exceptional character.")
+    assert by_id["99"].endswith("within the territory of this Republic.")
+    assert by_id["569"].endswith("in proportion to the time the usufruct may last.")
 
 
 def test_enacted_text_not_consolidated(articles):

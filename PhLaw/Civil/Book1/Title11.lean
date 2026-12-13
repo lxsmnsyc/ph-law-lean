@@ -7,183 +7,273 @@ open PhLaw
 
 def art311 : Article := article "311" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The father and mother jointly exercise parental authority over their legitimate children who are not emancipated. In case of disagreement, the father's decision shall prevail, unless there is a judicial order to the contrary.\nChildren are obliged to obey their parents so long as they are under parental power, and to observe respect and reverence toward them always.\nRecognized natural and adopted children who are under the age of majority are under the parental authority of the father or mother recognizing or adopting them, and are under the same obligation stated in the preceding paragraph.\nNatural children by legal fiction are under the joint authority of the father and mother, as provided in the first paragraph of this article."))]
+    (some (text! "The father and mother jointly exercise parental authority over their legitimate children who are not emancipated. In case of disagreement, the father's decision shall prevail, unless there is a judicial order to the contrary.\nChildren are obliged to obey their parents so long as they are under parental power, and to observe respect and reverence toward them always.\nRecognized natural and adopted children who are under the age of majority are under the parental authority of the father or mother recognizing or adopting them, and are under the same obligation stated in the preceding paragraph.\nNatural children by legal fiction are under the joint authority of the father and mother, as provided in the first paragraph of this article.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art312 : Article := article "312" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Grandparents shall be consulted by all members of the family on all important family questions."))]
+    (some (text! "Grandparents shall be consulted by all members of the family on all important family questions.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art313 : Article := article "313" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Parental authority cannot be renounced or transferred, except in cases of guardianship or adoption approved by the courts, or emancipation by concession.\nThe courts may, in cases specified by law, deprive parents of their authority."))]
+    (some (text! "Parental authority cannot be renounced or transferred, except in cases of guardianship or adoption approved by the courts, or emancipation by concession.\nThe courts may, in cases specified by law, deprive parents of their authority.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art314 : Article := article "314" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "A foundling shall be under the parental authority of the person or institution that has reared the same."))]
+    (some (text! "A foundling shall be under the parental authority of the person or institution that has reared the same.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art315 : Article := article "315" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "No descendant can be compelled, in a criminal case, to testify against his parents and ascendants."))]
+    (some (text! "No descendant can be compelled, in a criminal case, to testify against his parents and ascendants.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art316 : Article := article "316" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The father and the mother have, with respect to their unemancipated children:\n(1) The duty to support them, to have them in their company, educate and instruct them in keeping with their means, and to represent them in all actions which may redound to their benefit;\n(2) The power to correct them and to punish them moderately."))]
+    (some (text! "The father and the mother have, with respect to their unemancipated children:\n(1) The duty to support them, to have them in their company, educate and instruct them in keeping with their means, and to represent them in all actions which may redound to their benefit;\n(2) The power to correct them and to punish them moderately.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art317 : Article := article "317" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The courts may appoint a guardian of the child's property, or a guardian ad litem when the best interest of the child so requires."))]
+    (some (text! "The courts may appoint a guardian of the child's property, or a guardian ad litem when the best interest of the child so requires.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art318 : Article := article "318" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Upon cause being shown by the parents, the local mayor may aid them in the exercise of their authority over the child. If the child is to be kept in a children's home or similar institution for not more than one month, an order of the justice of the peace or municipal judge shall be necessary, after due hearing, where the child shall be heard. For his purpose, the court may appoint a guardian ad litem."))]
+    (some (text! "Upon cause being shown by the parents, the local mayor may aid them in the exercise of their authority over the child. If the child is to be kept in a children's home or similar institution for not more than one month, an order of the justice of the peace or municipal judge shall be necessary, after due hearing, where the child shall be heard. For his purpose, the court may appoint a guardian ad litem.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art319 : Article := article "319" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The father and the mother shall satisfy the support for the detained child; but they shall not have any intervention in the regime of the institution where the child is detained. They may lift the detention when they deem it opportune, with the approval of the court."))]
+    (some (text! "The father and the mother shall satisfy the support for the detained child; but they shall not have any intervention in the regime of the institution where the child is detained. They may lift the detention when they deem it opportune, with the approval of the court.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art320 : Article := article "320" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The father, or in his absence the mother, is the legal administrator of the property pertaining to the child under parental authority. If the property is worth more than two thousand pesos, the father or mother shall give a bond subject to the approval of the Court of First Instance."))]
+    (some (text! "The father, or in his absence the mother, is the legal administrator of the property pertaining to the child under parental authority. If the property is worth more than two thousand pesos, the father or mother shall give a bond subject to the approval of the Court of First Instance.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art321 : Article := article "321" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The property which the unemancipated child has acquired or may acquire with his work or industry, or by any lucrative title, belongs to the child in ownership, and in usufruct to the father or mother under whom he is under parental authority and in whose company he lives; but if the child, with the parent's consent, should live independently from them, he shall be considered as emancipated for all purposes relative to said property, and he shall have over it dominion, usufruct and administration."))]
+    (some (text! "The property which the unemancipated child has acquired or may acquire with his work or industry, or by any lucrative title, belongs to the child in ownership, and in usufruct to the father or mother under whom he is under parental authority and in whose company he lives; but if the child, with the parent's consent, should live independently from them, he shall be considered as emancipated for all purposes relative to said property, and he shall have over it dominion, usufruct and administration.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art322 : Article := article "322" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "A child who earns money or acquires property with his own work or industry shall be entitled to a reasonable allowance from the earnings, in addition to the expenses made by the parents for his support and education."))]
+    (some (text! "A child who earns money or acquires property with his own work or industry shall be entitled to a reasonable allowance from the earnings, in addition to the expenses made by the parents for his support and education.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art323 : Article := article "323" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The fruits and interest of the child's property referred to in article 321 shall be applied first to the expenses for the support and education of the child. After they have been fully met, the debts of the conjugal partnership which have redounded to the benefit of the family may be paid from said fruits and interest."))]
+    (some (text! "The fruits and interest of the child's property referred to in article 321 shall be applied first to the expenses for the support and education of the child. After they have been fully met, the debts of the conjugal partnership which have redounded to the benefit of the family may be paid from said fruits and interest.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art324 : Article := article "324" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Whatever the child may acquire with the capital or property of the parents belongs to the latter in ownership and in usufruct. But if the parents should expressly grant him all or part of the profits that he may obtain, such profits shall not be charged against his legitime."))]
+    (some (text! "Whatever the child may acquire with the capital or property of the parents belongs to the latter in ownership and in usufruct. But if the parents should expressly grant him all or part of the profits that he may obtain, such profits shall not be charged against his legitime.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art325 : Article := article "325" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The property or income donated, bequeathed or devised to the unemancipated child for the expenses of his education and instruction shall pertain to him in ownership and usufruct; but the father or mother shall administer the same, if in the donation or testamentary provision the contrary has not been stated."))]
+    (some (text! "The property or income donated, bequeathed or devised to the unemancipated child for the expenses of his education and instruction shall pertain to him in ownership and usufruct; but the father or mother shall administer the same, if in the donation or testamentary provision the contrary has not been stated.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art326 : Article := article "326" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "When the property of the child is worth more than two thousand pesos, the father or mother shall be considered a guardian of the child's property, subject to the duties and obligations of guardians under the Rules of Court."))]
+    (some (text! "When the property of the child is worth more than two thousand pesos, the father or mother shall be considered a guardian of the child's property, subject to the duties and obligations of guardians under the Rules of Court.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art327 : Article := article "327" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Parental authority terminates:\n(1) Upon the death of the parents or of the child;\n(2) Upon emancipation;\n(3) Upon adoption of the child;\n(4) Upon the appointment of a general guardian."))]
+    (some (text! "Parental authority terminates:\n(1) Upon the death of the parents or of the child;\n(2) Upon emancipation;\n(3) Upon adoption of the child;\n(4) Upon the appointment of a general guardian.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art328 : Article := article "328" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The mother who contracts a subsequent marriage loses the parental authority over her children, unless the deceased husband, father of the latter, has expressly provided in his will that his widow might marry again, and has ordered that in such case she should keep and exercise parental authority over their children.\nThe court may also appoint a guardian of the child's property in case the father should contract a subsequent marriage."))]
+    (some (text! "The mother who contracts a subsequent marriage loses the parental authority over her children, unless the deceased husband, father of the latter, has expressly provided in his will that his widow might marry again, and has ordered that in such case she should keep and exercise parental authority over their children.\nThe court may also appoint a guardian of the child's property in case the father should contract a subsequent marriage.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art329 : Article := article "329" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "When the mother of an illegitimate child marries a man other than its father, the court may appoint a guardian for the child."))]
+    (some (text! "When the mother of an illegitimate child marries a man other than its father, the court may appoint a guardian for the child.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art330 : Article := article "330" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The father and in a proper case the mother, shall lose authority over their children:\n(1) When by final judgment in a criminal case the penalty of deprivation of said authority is imposed upon him or her;\n(2) When by a final judgment in legal separation proceedings such loss of authority is declared."))]
+    (some (text! "The father and in a proper case the mother, shall lose authority over their children:\n(1) When by final judgment in a criminal case the penalty of deprivation of said authority is imposed upon him or her;\n(2) When by a final judgment in legal separation proceedings such loss of authority is declared.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art331 : Article := article "331" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Parental authority is suspended by the incapacity or absence of the father, or in a proper case of the mother, judicially declared, and also by civil interdiction."))]
+    (some (text! "Parental authority is suspended by the incapacity or absence of the father, or in a proper case of the mother, judicially declared, and also by civil interdiction.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art332 : Article := article "332" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The courts may deprive the parents of their authority or suspend the exercise of the same if they should treat their children with excessive harshness or should give them corrupting orders, counsels, or examples, or should make them beg or abandon them. In these cases, the courts may also deprive the parents in whole or in part, of the usufruct over the child's property, or adopt such measures as they may deem advisable in the interest of the child."))]
+    (some (text! "The courts may deprive the parents of their authority or suspend the exercise of the same if they should treat their children with excessive harshness or should give them corrupting orders, counsels, or examples, or should make them beg or abandon them. In these cases, the courts may also deprive the parents in whole or in part, of the usufruct over the child's property, or adopt such measures as they may deem advisable in the interest of the child.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art333 : Article := article "333" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "If the widowed mother who has contracted a subsequent marriage should again become a widow, she shall recover from this moment her parental authority over all her unemancipated children."))]
+    (some (text! "If the widowed mother who has contracted a subsequent marriage should again become a widow, she shall recover from this moment her parental authority over all her unemancipated children.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art334 : Article := article "334" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Every person of age, who is in full possession of his civil rights, may adopt."))]
+    (some (text! "Every person of age, who is in full possession of his civil rights, may adopt.")),
+  version (date! 1975-06-10) "pd603" ""
+    none]
 
 def art335 : Article := article "335" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The following cannot adopt:\n(1) Those who have legitimate, legitimated, acknowledged natural children, or natural children by legal fiction;\n(2) The guardian, with respect to the ward, before the final approval of his accounts;\n(3) A married person, without the consent of the other spouse;\n(4) Non-resident aliens;\n(5) Resident aliens with whose government the Republic of the Philippines has broken diplomatic relations;\n(6) Any person who has been convicted of a crime involving moral turpitude, when the penalty imposed was six months' imprisonment or more."))]
+    (some (text! "The following cannot adopt:\n(1) Those who have legitimate, legitimated, acknowledged natural children, or natural children by legal fiction;\n(2) The guardian, with respect to the ward, before the final approval of his accounts;\n(3) A married person, without the consent of the other spouse;\n(4) Non-resident aliens;\n(5) Resident aliens with whose government the Republic of the Philippines has broken diplomatic relations;\n(6) Any person who has been convicted of a crime involving moral turpitude, when the penalty imposed was six months' imprisonment or more.")),
+  version (date! 1975-06-10) "pd603" ""
+    none]
 
 def art336 : Article := article "336" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The husband and wife may jointly adopt. Parental authority shall, in such case, be exercised as if the child were their own by nature."))]
+    (some (text! "The husband and wife may jointly adopt. Parental authority shall, in such case, be exercised as if the child were their own by nature.")),
+  version (date! 1975-06-10) "pd603" ""
+    none]
 
 def art337 : Article := article "337" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Any person, even if of age, may be adopted, provided the adopter is sixteen years older."))]
+    (some (text! "Any person, even if of age, may be adopted, provided the adopter is sixteen years older.")),
+  version (date! 1975-06-10) "pd603" ""
+    none]
 
 def art338 : Article := article "338" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The following may be adopted:\n(1) The natural child, by the natural father or mother;\n(2) Other illegitimate children, by the father or mother;\n(3) A step-child, by the step-father or step-mother."))]
+    (some (text! "The following may be adopted:\n(1) The natural child, by the natural father or mother;\n(2) Other illegitimate children, by the father or mother;\n(3) A step-child, by the step-father or step-mother.")),
+  version (date! 1975-06-10) "pd603" ""
+    none]
 
 def art339 : Article := article "339" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The following cannot be adopted:\n(1) A married person, without the written consent of the other spouse;\n(2) An alien with whose government the Republic of the Philippines has broken diplomatic relations;\n(3) A person who has already been adopted."))]
+    (some (text! "The following cannot be adopted:\n(1) A married person, without the written consent of the other spouse;\n(2) An alien with whose government the Republic of the Philippines has broken diplomatic relations;\n(3) A person who has already been adopted.")),
+  version (date! 1975-06-10) "pd603" ""
+    none]
 
 def art340 : Article := article "340" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The written consent of the following to the adoption shall be necessary:\n(1) The person to be adopted, if fourteen years of age or over;\n(2) The parents, guardian or person in charge of the person to be adopted."))]
+    (some (text! "The written consent of the following to the adoption shall be necessary:\n(1) The person to be adopted, if fourteen years of age or over;\n(2) The parents, guardian or person in charge of the person to be adopted.")),
+  version (date! 1975-06-10) "pd603" ""
+    none]
 
 def art341 : Article := article "341" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The adoption shall:\n(1) Give to the adopted person the same rights and duties as if he were a legitimate child of the adopter;\n(2) Dissolve the authority vested in the parents by nature;\n(3) Make the adopted person a legal heir of the adopter;\n(4) Entitle the adopted person to use the adopter's surname."))]
+    (some (text! "The adoption shall:\n(1) Give to the adopted person the same rights and duties as if he were a legitimate child of the adopter;\n(2) Dissolve the authority vested in the parents by nature;\n(3) Make the adopted person a legal heir of the adopter;\n(4) Entitle the adopted person to use the adopter's surname.")),
+  version (date! 1975-06-10) "pd603" ""
+    none]
 
 def art342 : Article := article "342" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The adopter shall not be a legal heir of the adopted person, whose parents by nature shall inherit from him."))]
+    (some (text! "The adopter shall not be a legal heir of the adopted person, whose parents by nature shall inherit from him.")),
+  version (date! 1975-06-10) "pd603" ""
+    none]
 
 def art343 : Article := article "343" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "If the adopter is survived by legitimate parents or ascendants and by an adopted person, the latter shall not have more successional rights than an acknowledged natural child."))]
+    (some (text! "If the adopter is survived by legitimate parents or ascendants and by an adopted person, the latter shall not have more successional rights than an acknowledged natural child.")),
+  version (date! 1975-06-10) "pd603" ""
+    none]
 
 def art344 : Article := article "344" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The adopter may donate property, by an act inter vivos or by will, to the adopted person, who shall acquire ownership thereof."))]
+    (some (text! "The adopter may donate property, by an act inter vivos or by will, to the adopted person, who shall acquire ownership thereof.")),
+  version (date! 1975-06-10) "pd603" ""
+    none]
 
 def art345 : Article := article "345" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The proceedings for adoption shall be governed by the Rules of Court insofar as they are not in conflict with this Code."))]
+    (some (text! "The proceedings for adoption shall be governed by the Rules of Court insofar as they are not in conflict with this Code.")),
+  version (date! 1975-06-10) "pd603" ""
+    none]
 
 def art346 : Article := article "346" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The adoption shall be recorded in the local civil register."))]
+    (some (text! "The adoption shall be recorded in the local civil register.")),
+  version (date! 1975-06-10) "pd603" ""
+    none]
 
 def art347 : Article := article "347" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "A minor or other incapacitated person may, through a guardian ad litem, ask for the rescission of the adoption on the same grounds that cause the loss of parental authority."))]
+    (some (text! "A minor or other incapacitated person may, through a guardian ad litem, ask for the rescission of the adoption on the same grounds that cause the loss of parental authority.")),
+  version (date! 1975-06-10) "pd603" ""
+    none]
 
 def art348 : Article := article "348" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The adopter may petition the court for revocation of the adoption in any of these cases:\n(1) If the adopted person has attempted against the life of the adopter;\n(2) When the adopted minor has abandoned the home of the adopter for more than three years;\n(3) When by other acts the adopted person has definitely repudiated the adoption."))]
+    (some (text! "The adopter may petition the court for revocation of the adoption in any of these cases:\n(1) If the adopted person has attempted against the life of the adopter;\n(2) When the adopted minor has abandoned the home of the adopter for more than three years;\n(3) When by other acts the adopted person has definitely repudiated the adoption.")),
+  version (date! 1975-06-10) "pd603" ""
+    none]
 
 def art349 : Article := article "349" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The following persons shall exercise substitute parental authority:\n(1) Guardians;\n(2) Teachers and professors;\n(3) Heads of children's homes, orphanages, and similar institutions;\n(4) Directors of trade establishments, with regard to apprentices;\n(5) Grandparents;\n(6) The oldest brother or sister."))]
+    (some (text! "The following persons shall exercise substitute parental authority:\n(1) Guardians;\n(2) Teachers and professors;\n(3) Heads of children's homes, orphanages, and similar institutions;\n(4) Directors of trade establishments, with regard to apprentices;\n(5) Grandparents;\n(6) The oldest brother or sister.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art350 : Article := article "350" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The persons named in the preceding article shall exercise reasonable supervision over the conduct of the child."))]
+    (some (text! "The persons named in the preceding article shall exercise reasonable supervision over the conduct of the child.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art351 : Article := article "351" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "A general guardian or a guardian over the person shall have the same authority over the ward's person as the parents. With regard to the child's property, the Rules of Court on guardianship shall govern."))]
+    (some (text! "A general guardian or a guardian over the person shall have the same authority over the ward's person as the parents. With regard to the child's property, the Rules of Court on guardianship shall govern.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art352 : Article := article "352" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The relations between teacher and pupil, professor and student, are fixed by government regulations and those of each school or institution. In no case shall corporal punishment be countenanced. The teacher or professor shall cultivate the best potentialities of the heart and mind of the pupil or student."))]
+    (some (text! "The relations between teacher and pupil, professor and student, are fixed by government regulations and those of each school or institution. In no case shall corporal punishment be countenanced. The teacher or professor shall cultivate the best potentialities of the heart and mind of the pupil or student.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art353 : Article := article "353" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Apprentices shall be treated humanely. No corporal punishment against the apprentice shall be permitted."))]
+    (some (text! "Apprentices shall be treated humanely. No corporal punishment against the apprentice shall be permitted.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art354 : Article := article "354" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Grandparents and in their default the oldest brother or sister shall exercise parental authority in case of death or absence of the child's parents. If the parents are living, or if the child is under guardianship, the grandparents may give advice and counsel to the child, to the parents or to the guardian."))]
+    (some (text! "Grandparents and in their default the oldest brother or sister shall exercise parental authority in case of death or absence of the child's parents. If the parents are living, or if the child is under guardianship, the grandparents may give advice and counsel to the child, to the parents or to the guardian.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art355 : Article := article "355" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Substitute parental authority shall be exercised by the grandparents in the following order:\n(1) Paternal grandparents;\n(2) Maternal grandparents."))]
+    (some (text! "Substitute parental authority shall be exercised by the grandparents in the following order:\n(1) Paternal grandparents;\n(2) Maternal grandparents.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 register_instrument "civil" [art311, art312, art313, art314, art315, art316, art317, art318, art319, art320, art321, art322, art323, art324, art325, art326, art327, art328, art329, art330, art331, art332, art333, art334, art335, art336, art337, art338, art339, art340, art341, art342, art343, art344, art345, art346, art347, art348, art349, art350, art351, art352, art353, art354, art355]
 end PhLaw.civil

@@ -35,7 +35,7 @@ def art568 : Article := article "568" [
 
 def art569 : Article := article "569" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Civil fruits are deemed to accrue daily, and belong to the usufructuary in proportion to the time the usufruct may last. (474)."))]
+    (some (text! "Civil fruits are deemed to accrue daily, and belong to the usufructuary in proportion to the time the usufruct may last."))]
 
 def art570 : Article := article "570" [
   version (date! 1950-08-30) "ra386" ""

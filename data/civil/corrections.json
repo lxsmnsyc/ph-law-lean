@@ -9,6 +9,30 @@
       "note": "Lawphil prints Art. 1146 as amended by PD 1755 (1980), including its paragraph and a note, in place of the enacted source note. The paragraph is cut and the item ends with a period, as the last item of a list does. The period is inferred: PD 1755 quotes the item with a semicolon because its new paragraph follows. No as-enacted copy of Art. 1146 was found to confirm it."
     },
     {
+      "article": "21",
+      "field": "text",
+      "from": "another in manner that",
+      "to": "another in a manner that",
+      "source": "corpusjuris-ra386",
+      "note": "Lawphil drops \"a\". The Corpus Juris copy prints \"in a manner\"; found by civil-edits."
+    },
+    {
+      "article": "32",
+      "field": "text",
+      "from": "The right to be a free from",
+      "to": "The right to be free from",
+      "source": "corpusjuris-ra386",
+      "note": "Item (14). Lawphil has a stray \"a\". The Corpus Juris copy prints \"to be free\"; found by civil-edits."
+    },
+    {
+      "article": "1433",
+      "field": "text",
+      "from": "Estoppel may in pais",
+      "to": "Estoppel may be in pais",
+      "source": "corpusjuris-ra386",
+      "note": "Lawphil drops \"be\". The Corpus Juris copy prints \"may be in pais\"; found by civil-edits."
+    },
+    {
       "article": "1679",
       "field": "text",
       "from": "provisions or article 1251",

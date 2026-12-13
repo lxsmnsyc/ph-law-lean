@@ -7,43 +7,63 @@ open PhLaw
 
 def art397 : Article := article "397" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Emancipation takes place:\n(1) By the marriage of the minor;\n(2) By the attainment of majority;\n(3) By the concession of the father or of the mother who exercise parental authority."))]
+    (some (text! "Emancipation takes place:\n(1) By the marriage of the minor;\n(2) By the attainment of majority;\n(3) By the concession of the father or of the mother who exercise parental authority.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art398 : Article := article "398" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Emancipation treated of in No. 3 of the preceding article shall be effected in a public instrument which shall be recorded in the Civil Register, and unless so recorded, it shall take no effect against third persons."))]
+    (some (text! "Emancipation treated of in No. 3 of the preceding article shall be effected in a public instrument which shall be recorded in the Civil Register, and unless so recorded, it shall take no effect against third persons.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art399 : Article := article "399" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Emancipation by marriage or by voluntary concession shall terminate parental authority over the child's person. It shall enable the minor to administer his property as though he were of age, but he cannot borrow money or alienate or encumber real property without the consent of his father or mother, or guardian. He can sue and be sued in court only with the assistance of his father, mother or guardian."))]
+    (some (text! "Emancipation by marriage or by voluntary concession shall terminate parental authority over the child's person. It shall enable the minor to administer his property as though he were of age, but he cannot borrow money or alienate or encumber real property without the consent of his father or mother, or guardian. He can sue and be sued in court only with the assistance of his father, mother or guardian.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art400 : Article := article "400" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "In order that emancipation by concession of the father or of the mother may take place, it is required that the minor be eighteen years of age, and that he give his consent thereto."))]
+    (some (text! "In order that emancipation by concession of the father or of the mother may take place, it is required that the minor be eighteen years of age, and that he give his consent thereto.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art401 : Article := article "401" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Emancipation is final or irrevocable."))]
+    (some (text! "Emancipation is final or irrevocable.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art402 : Article := article "402" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Majority commences upon the attainment of the age of twenty-one years.\nThe person who has reached majority is qualified for all acts of civil life, save the exceptions established by this Code in special cases."))]
+    (some (text! "Majority commences upon the attainment of the age of twenty-one years.\nThe person who has reached majority is qualified for all acts of civil life, save the exceptions established by this Code in special cases.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art403 : Article := article "403" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "Notwithstanding the provisions of the preceding article, a daughter above twenty-one but below twenty-three years of age cannot leave the parental home without the consent of the father or mother in whose company she lives, except to become a wife, or when she exercises a profession or calling, or when the father or mother has contracted a subsequent marriage."))]
+    (some (text! "Notwithstanding the provisions of the preceding article, a daughter above twenty-one but below twenty-three years of age cannot leave the parental home without the consent of the father or mother in whose company she lives, except to become a wife, or when she exercises a profession or calling, or when the father or mother has contracted a subsequent marriage.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art404 : Article := article "404" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "An orphan who is minor may, at the instance of any relative or other person, obtain emancipation by concession upon an order of the Court of First Instance."))]
+    (some (text! "An orphan who is minor may, at the instance of any relative or other person, obtain emancipation by concession upon an order of the Court of First Instance.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art405 : Article := article "405" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "For the concession and approval referred to in the preceding article it is necessary:\n(1) That the minor be eighteen years of age;\n(2) That he consent thereto; and\n(3) That the concession be deemed convenient for the minor.\nThe concession shall be recorded in the Civil Register."))]
+    (some (text! "For the concession and approval referred to in the preceding article it is necessary:\n(1) That the minor be eighteen years of age;\n(2) That he consent thereto; and\n(3) That the concession be deemed convenient for the minor.\nThe concession shall be recorded in the Civil Register.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 def art406 : Article := article "406" [
   version (date! 1950-08-30) "ra386" ""
-    (some (text! "The provisions of article 399 are applicable to an orphan who has been emancipated according to article 404. The court will give the necessary approval with respect to the contracts mentioned in article 399. In litigations, a guardian ad litem for the minor shall be appointed by the court."))]
+    (some (text! "The provisions of article 399 are applicable to an orphan who has been emancipated according to article 404. The court will give the necessary approval with respect to the contracts mentioned in article 399. In litigations, a guardian ad litem for the minor shall be appointed by the court.")),
+  version (date! 1988-08-03) "eo209" ""
+    none]
 
 register_instrument "civil" [art397, art398, art399, art400, art401, art402, art403, art404, art405, art406]
 end PhLaw.civil

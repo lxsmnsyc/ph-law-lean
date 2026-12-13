@@ -206,8 +206,10 @@ def test_sums_file_matches_pages():
         page = SOURCES / name.strip()
         assert page.exists(), name
         assert hashlib.sha256(page.read_bytes()).hexdigest() == digest, name
-        # ra386.html is written by civil-base; every other page must be a listed law
-        assert name.strip() in listed or name.strip() == "ra386.html", f"{name} is saved but not listed"
+        # ra386.html is written by civil-base and corpusjuris-ra386.html (a second copy of the
+        # Code, for the comparison) by civil-edits; every other page must be a listed law
+        extra = {"ra386.html", "corpusjuris-ra386.html"}
+        assert name.strip() in listed or name.strip() in extra, f"{name} is saved but not listed"
     for name in listed:
         assert any(line.endswith(f"  {name}") for line in lines), f"{name} missing from SHA256SUMS"
 
