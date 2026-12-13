@@ -46,3 +46,4 @@ Done nodes whose folders were removed. Their full text is in git history.
 - nirc-tax-model: Income tax schedules as Lean functions (done, 230000 tokens, milestone tax)
 - nirc-typos: NIRC typo findings, with second-copy checks (done, 436000 tokens, milestone tax)
 - const-refs: Internal cross-references of the Constitution (done, milestone constitution)
+- const-martial-law: Art. VII Sec. 18 puts no cap on extensions (done, milestone constitution)
