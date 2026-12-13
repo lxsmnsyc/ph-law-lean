@@ -1,7 +1,7 @@
 ---
 id: const-reading-a
 title: Reading findings, the Preamble and Articles I to IX (including IX-A to IX-D)
-status: active
+status: done
 priority: should
 type: feature
 milestone: constitution
