@@ -4,7 +4,7 @@ version: 1
 status: draft
 audience: public
 defined_by: nirc-tax-model
-approved:
+approved: 2026-12-13  # the user approved on 2026-12-13
 ---
 
 # Contract: tax-model
