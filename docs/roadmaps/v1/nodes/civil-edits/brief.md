@@ -1,7 +1,7 @@
 ---
 id: civil-edits
 title: Civil Code edits and replayed history
-status: active
+status: done
 priority: should
 type: feature
 milestone: civil
@@ -9,6 +9,7 @@ size: M
 risk: medium
 gate: true
 added: 2026-12-13
+spent: 292000
 verify: uv run pytest -q tests/test_instrument.py tests/test_civil_base.py tests/test_civil_survey.py tests/test_civil_edits.py
 owns:
   - data/civil/edits/**

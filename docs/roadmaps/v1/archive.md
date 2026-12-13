@@ -53,3 +53,5 @@ Done nodes whose folders were removed. Their full text is in git history.
 - const-sunsets: Spent and transitory provisions of the Constitution (done, milestone constitution)
 - civil-code: Civil Code (dropped, split into civil-survey, civil-base, civil-edits, civil-replay, civil-refs, civil-succession, milestone civil)
 - civil-replay: Replay the Civil Code history (dropped, merged into civil-edits, milestone civil)
+- civil-base: Parse the 1950 Civil Code text (done, 276000 tokens, milestone civil)
+- civil-survey: List every law that changed the Civil Code text (done, 278000 tokens, milestone civil)
