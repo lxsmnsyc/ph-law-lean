@@ -1,7 +1,7 @@
 ---
 id: civil-base
 title: Parse the 1950 Civil Code text
-status: active
+status: todo
 priority: should
 type: feature
 milestone: civil
