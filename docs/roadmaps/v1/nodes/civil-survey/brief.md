@@ -1,7 +1,7 @@
 ---
 id: civil-survey
 title: List every law that changed the Civil Code text
-status: active
+status: done
 priority: should
 type: feature
 milestone: civil
@@ -9,6 +9,7 @@ size: M
 risk: medium
 gate: true
 added: 2026-12-13
+spent: 278000
 verify: uv run pytest -q tests/test_civil_survey.py
 owns:
   - data/civil/amendments.json
