@@ -6,7 +6,7 @@ Philippine law as Lean 4 programs.
 |---|---|---|
 | Revised Penal Code (Act No. 3815, 1930) | `rpc` | Full history from 1930, penalty model |
 | National Internal Revenue Code of 1997 (RA 8424) | `nirc` | Full history from 1998, income tax schedules |
-| 1987 Constitution | `const` | One version |
+| 1987 Constitution | `const` | One version, cross-references, vote and martial law models, spent provisions |
 | RA 9346 (death penalty abolished) | `ra9346` | One version |
 | RA 9344, as amended by RA 10630 (juvenile justice) | `ra9344` | One version |
 | Act No. 4103 (Indeterminate Sentence Law) | `act4103` | One version, sentence model |
@@ -20,7 +20,7 @@ This is not an official edition and gives no legal advice.
 
 ## Findings
 
-The program found fossils, contradictions, dangling references and typos in the RPC and the NIRC. They are listed in [FINDINGS.md](FINDINGS.md).
+The program found fossils, contradictions, dangling references and typos in the RPC, the NIRC and the Constitution. They are listed in [FINDINGS.md](FINDINGS.md).
 
 <!-- readme:summary -->
 144 findings in 16 files under `data/findings/`.
