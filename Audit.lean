@@ -4,6 +4,70 @@ import PhLaw.Act4103.Edits
 import PhLaw.Act4103.Main
 import PhLaw.Bills.Examplefine
 import PhLaw.Bills.Examplerepeal
+import PhLaw.Civil
+import PhLaw.Civil.Book1.Title01
+import PhLaw.Civil.Book1.Title02
+import PhLaw.Civil.Book1.Title03
+import PhLaw.Civil.Book1.Title04
+import PhLaw.Civil.Book1.Title05
+import PhLaw.Civil.Book1.Title06
+import PhLaw.Civil.Book1.Title07
+import PhLaw.Civil.Book1.Title08
+import PhLaw.Civil.Book1.Title09
+import PhLaw.Civil.Book1.Title10
+import PhLaw.Civil.Book1.Title11
+import PhLaw.Civil.Book1.Title12
+import PhLaw.Civil.Book1.Title13
+import PhLaw.Civil.Book1.Title14
+import PhLaw.Civil.Book1.Title15
+import PhLaw.Civil.Book1.Title16
+import PhLaw.Civil.Book2.Title01
+import PhLaw.Civil.Book2.Title02
+import PhLaw.Civil.Book2.Title03
+import PhLaw.Civil.Book2.Title04
+import PhLaw.Civil.Book2.Title05
+import PhLaw.Civil.Book2.Title06
+import PhLaw.Civil.Book2.Title07
+import PhLaw.Civil.Book2.Title08
+import PhLaw.Civil.Book2.Title09
+import PhLaw.Civil.Book3.Title01
+import PhLaw.Civil.Book3.Title02
+import PhLaw.Civil.Book3.Title03
+import PhLaw.Civil.Book3.Title04.Chapter01
+import PhLaw.Civil.Book3.Title04.Chapter02
+import PhLaw.Civil.Book3.Title04.Chapter03
+import PhLaw.Civil.Book3.Title04.Chapter04
+import PhLaw.Civil.Book3.Title05
+import PhLaw.Civil.Book4.Title01
+import PhLaw.Civil.Book4.Title02
+import PhLaw.Civil.Book4.Title03
+import PhLaw.Civil.Book4.Title04
+import PhLaw.Civil.Book4.Title05
+import PhLaw.Civil.Book4.Title06.Chapter01
+import PhLaw.Civil.Book4.Title06.Chapter02
+import PhLaw.Civil.Book4.Title06.Chapter03
+import PhLaw.Civil.Book4.Title06.Chapter04
+import PhLaw.Civil.Book4.Title06.Chapter05
+import PhLaw.Civil.Book4.Title06.Chapter06
+import PhLaw.Civil.Book4.Title06.Chapter07
+import PhLaw.Civil.Book4.Title06.Chapter08
+import PhLaw.Civil.Book4.Title06.Chapter09
+import PhLaw.Civil.Book4.Title07
+import PhLaw.Civil.Book4.Title08
+import PhLaw.Civil.Book4.Title09
+import PhLaw.Civil.Book4.Title10
+import PhLaw.Civil.Book4.Title11
+import PhLaw.Civil.Book4.Title12
+import PhLaw.Civil.Book4.Title13
+import PhLaw.Civil.Book4.Title14
+import PhLaw.Civil.Book4.Title15
+import PhLaw.Civil.Book4.Title16
+import PhLaw.Civil.Book4.Title17
+import PhLaw.Civil.Book4.Title18
+import PhLaw.Civil.Book4.Title19
+import PhLaw.Civil.Edits
+import PhLaw.Civil.Preliminary
+import PhLaw.Civil.Transitional
 import PhLaw.Const
 import PhLaw.Const.Amendment
 import PhLaw.Const.MartialLaw
@@ -738,6 +802,9 @@ import PhLawTest.Mutation
 #print axioms PhLaw.act4103.replay_ok
 #print axioms PhLaw.act4103.history_ok
 #print axioms PhLaw.act4103.listed_ok
+#print axioms PhLaw.civil.replay_ok
+#print axioms PhLaw.civil.history_ok
+#print axioms PhLaw.civil.listed_ok
 #print axioms PhLaw.nirc.replay_ok
 #print axioms PhLaw.nirc.history_ok
 #print axioms PhLaw.nirc.listed_ok

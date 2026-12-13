@@ -1,0 +1,40 @@
+{
+  "source": "data/civil/sources/ra386.html",
+  "corrections": [
+    {
+      "article": "1146",
+      "field": "text",
+      "from": ";\nHowever, when the action arises from or out of any act, activity, or conduct of any public officer involving the exercise of powers or authority arising from Martial Law including the arrest, detention and/or trial of the plaintiff, the same must be brought within one (1) year. (As amended by PD No. 1755, Dec. 24, 1980.)",
+      "to": ".",
+      "note": "Lawphil prints Art. 1146 as amended by PD 1755 (1980), including its paragraph and a note, in place of the enacted source note. The paragraph is cut and the item ends with a period, as the last item of a list does. The period is inferred: PD 1755 quotes the item with a semicolon because its new paragraph follows. No as-enacted copy of Art. 1146 was found to confirm it."
+    },
+    {
+      "article": "1679",
+      "field": "text",
+      "from": "provisions or article 1251",
+      "to": "provisions of article 1251",
+      "note": "OCR or typing slip on the page."
+    },
+    {
+      "article": "1403",
+      "field": "text",
+      "from": "( f ) A represe",
+      "to": "(f) A represe",
+      "note": "Stray spaces in the item label."
+    },
+    {
+      "article": "1844",
+      "field": "text",
+      "from": "( f ) The amoun",
+      "to": "(f) The amoun",
+      "note": "Stray spaces in the item label."
+    },
+    {
+      "article": "1844",
+      "field": "text",
+      "from": "( j) The right",
+      "to": "(j) The right",
+      "note": "Stray space in the item label."
+    }
+  ]
+}
