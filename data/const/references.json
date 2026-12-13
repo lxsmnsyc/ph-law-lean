@@ -1,0 +1,153 @@
+{
+  "references": [
+    {
+      "source": "art3.sec3",
+      "quote": "this or the preceding section",
+      "target": "art3.sec2",
+      "note": "the section before the source in the same Article"
+    },
+    {
+      "source": "art3.sec12",
+      "quote": "Section 17 hereof",
+      "target": "art3.sec17",
+      "note": "Section of the source's own Article"
+    },
+    {
+      "source": "art3.sec12",
+      "quote": "this Section",
+      "target": "art3.sec12",
+      "note": "self reference"
+    },
+    {
+      "source": "art4.sec2",
+      "quote": "paragraph (3), Section 1 hereof",
+      "target": "art4.sec1",
+      "note": "Section of the source's own Article; paragraph (3) of the target"
+    },
+    {
+      "source": "art6.sec5",
+      "quote": "this section",
+      "target": "art6.sec5",
+      "note": "self reference"
+    },
+    {
+      "source": "art7.sec7",
+      "quote": "the next preceding paragraph",
+      "target": "art7.sec7",
+      "note": "the paragraph before the one the phrase is in, same section"
+    },
+    {
+      "source": "art7.sec10",
+      "quote": "paragraph 2, Section 26, Article VI of this Constitution",
+      "target": "art6.sec26",
+      "note": "paragraph (2) of the target"
+    },
+    {
+      "source": "art7.sec10",
+      "quote": "paragraph 4, Section 25, Article VI of this Constitution",
+      "target": "art6.sec25",
+      "note": "paragraph (4) of the target"
+    },
+    {
+      "source": "art8.sec2",
+      "quote": "Section 5 hereof",
+      "target": "art8.sec5",
+      "note": "Section of the source's own Article"
+    },
+    {
+      "source": "art9C.sec6",
+      "quote": "this Article",
+      "target": "art9C",
+      "note": "the Article of the source"
+    },
+    {
+      "source": "art9D.sec2",
+      "quote": "this Article",
+      "target": "art9D",
+      "note": "the Article of the source"
+    },
+    {
+      "source": "art10.sec11",
+      "quote": "Section 10 hereof",
+      "target": "art10.sec10",
+      "note": "Section of the source's own Article"
+    },
+    {
+      "source": "art11.sec3",
+      "quote": "this section",
+      "target": "art11.sec3",
+      "note": "self reference"
+    },
+    {
+      "source": "art11.sec8",
+      "quote": "Section 2 of Article IX-A of this Constitution",
+      "target": "art9A.sec2"
+    },
+    {
+      "source": "art12.sec2",
+      "quote": "this provision",
+      "target": "art12.sec2",
+      "note": "self reference"
+    },
+    {
+      "source": "art12.sec8",
+      "quote": "Section 7 of this Article",
+      "target": "art12.sec7",
+      "note": "Section of the source's own Article"
+    },
+    {
+      "source": "art12.sec22",
+      "quote": "this Article",
+      "target": "art12",
+      "note": "the Article of the source"
+    },
+    {
+      "source": "art14.sec4",
+      "quote": "this subsection",
+      "target": "art14.sec4",
+      "note": "self reference"
+    },
+    {
+      "source": "art17.sec2",
+      "quote": "this section",
+      "target": "art17.sec2",
+      "note": "self reference"
+    },
+    {
+      "source": "art17.sec4",
+      "quote": "Section 1 hereof",
+      "target": "art17.sec1",
+      "note": "Section of the source's own Article"
+    },
+    {
+      "source": "art17.sec4",
+      "quote": "Section 2 hereof",
+      "target": "art17.sec2",
+      "note": "Section of the source's own Article"
+    },
+    {
+      "source": "art18.sec7",
+      "quote": "paragraph (2), Section 5 of Article VI of this Constitution",
+      "target": "art6.sec5",
+      "note": "paragraph (2) of the target"
+    },
+    {
+      "source": "art18.sec14",
+      "quote": "paragraphs (3) and (4), Section 15 of Article VIII of this Constitution",
+      "target": "art8.sec15",
+      "note": "paragraph (3) and (4) of the target"
+    },
+    {
+      "source": "art18.sec23",
+      "quote": "paragraph (2), Section 11 of Article XVI of this Constitution",
+      "target": "art16.sec11",
+      "note": "paragraph (2) of the target"
+    },
+    {
+      "source": "ordinance.sec3",
+      "quote": "paragraph (3), Section 5 of Article VI of the Constitution",
+      "target": "art6.sec5",
+      "note": "paragraph (3) of the target"
+    }
+  ]
+}
