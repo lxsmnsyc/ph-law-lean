@@ -1,13 +1,14 @@
 ---
 id: civil-refs
 title: Civil Code references, fossils and reading findings
-status: active
+status: done
 priority: should
 type: feature
 milestone: civil
 size: M
 risk: low
 added: 2026-12-13
+spent: 430000
 verify: lake build PhLaw.Findings.CivilRefs && uv run pytest -q tests/test_findings.py
 owns:
   - PhLaw/Findings/CivilRefs.lean
