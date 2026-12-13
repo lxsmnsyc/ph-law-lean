@@ -1,7 +1,7 @@
 ---
 id: civil-survey
 title: List every law that changed the Civil Code text
-status: active
+status: todo
 priority: should
 type: feature
 milestone: civil
