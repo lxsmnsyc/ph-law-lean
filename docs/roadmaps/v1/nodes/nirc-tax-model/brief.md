@@ -1,13 +1,14 @@
 ---
 id: nirc-tax-model
 title: Income tax schedules as Lean functions
-status: active
+status: done
 priority: should
 type: feature
 milestone: tax
 size: M
 risk: low
 added: 2026-12-12
+spent: 230000
 verify: lake build PhLaw.Nirc.IncomeTax PhLaw.Findings.NircTax && uv run pytest -q tests/test_findings.py
 owns:
   - PhLaw/Nirc/IncomeTax.lean
