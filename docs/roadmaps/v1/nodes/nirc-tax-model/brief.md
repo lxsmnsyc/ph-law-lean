@@ -1,7 +1,7 @@
 ---
 id: nirc-tax-model
 title: Income tax schedules as Lean functions
-status: todo
+status: active
 priority: should
 type: feature
 milestone: tax
