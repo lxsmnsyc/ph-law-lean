@@ -1,0 +1,189 @@
+{
+  "findings": [
+    {
+      "id": "const-art4-sec1-the-accordance",
+      "instrument": [
+        "const"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "The Lawphil copy (`data/const/sources/cons1987.html`) prints 'in the accordance with law' in Art. IV Sec. 1(4). The Wikisource copy (`data/const/sources/wikisource1987.html`) prints 'in accordance with law'. Art. IV Sec. 2 also writes 'in accordance with paragraph (3)'. This may be a slip of the web copy and not of the official text; no scan of the Constitution was checked.",
+      "articles": [
+        "const.art4.sec1",
+        "const.art4.sec2"
+      ],
+      "names": [
+        "PhLaw.Findings.ConstReadingA.art4_sec1_the_accordance_1"
+      ],
+      "file": "PhLaw/Findings/ConstReadingA.lean",
+      "quotes": [
+        {
+          "article": "const.art4.sec1",
+          "text": "(4) Those who are naturalized in the accordance with law."
+        }
+      ]
+    },
+    {
+      "id": "const-art6-sec28-personages",
+      "instrument": [
+        "const"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "The Lawphil copy (`data/const/sources/cons1987.html`) prints 'churches and personages or convents appurtenant thereto' in Art. VI Sec. 28(3). The Wikisource copy prints 'personages' too, so both web copies agree. The list names buildings and lands (convents, cemeteries, lands, buildings), so the context needs a word for a building next to a church, 'parsonages'; 'personages' means persons. This may be a slip of the web copy and not of the official text; no scan of the Constitution was checked.",
+      "articles": [
+        "const.art6.sec28"
+      ],
+      "names": [
+        "PhLaw.Findings.ConstReadingA.art6_sec28_personages_1"
+      ],
+      "file": "PhLaw/Findings/ConstReadingA.lean",
+      "quotes": [
+        {
+          "article": "const.art6.sec28",
+          "text": "Charitable institutions, churches and personages or convents appurtenant thereto, mosques, non-profit cemeteries, and all lands, buildings, and improvements"
+        }
+      ]
+    },
+    {
+      "id": "const-art8-sec9-shall-issued",
+      "instrument": [
+        "const"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "The Lawphil copy (`data/const/sources/cons1987.html`) prints 'the President shall issued the appointment' in Art. VIII Sec. 9. The Wikisource copy prints 'shall issue the appointments'. After 'shall' the verb takes its base form. This may be a slip of the web copy and not of the official text; no scan of the Constitution was checked.",
+      "articles": [
+        "const.art8.sec9"
+      ],
+      "names": [
+        "PhLaw.Findings.ConstReadingA.art8_sec9_shall_issued_1"
+      ],
+      "file": "PhLaw/Findings/ConstReadingA.lean",
+      "quotes": [
+        {
+          "article": "const.art8.sec9",
+          "text": "the President shall issued the appointment within ninety days from the submission of the list"
+        }
+      ]
+    },
+    {
+      "id": "const-art8-sec9-preferred",
+      "instrument": [
+        "const"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "The Lawphil copy (`data/const/sources/cons1987.html`) prints 'a list of at least three nominees preferred by the Judicial and Bar Council' in Art. VIII Sec. 9. The Wikisource copy prints 'nominees prepared by the Judicial and Bar Council'. Art. VIII Sec. 8(5) gives the Council the function of 'recommending appointees', so a list the Council draws up reads as 'prepared'. This may be a slip of the web copy and not of the official text; no scan of the Constitution was checked.",
+      "articles": [
+        "const.art8.sec9",
+        "const.art8.sec8"
+      ],
+      "names": [
+        "PhLaw.Findings.ConstReadingA.art8_sec9_preferred_1"
+      ],
+      "file": "PhLaw/Findings/ConstReadingA.lean",
+      "quotes": [
+        {
+          "article": "const.art8.sec9",
+          "text": "from a list of at least three nominees preferred by the Judicial and Bar Council for every vacancy"
+        }
+      ]
+    },
+    {
+      "id": "const-art8-sec11-voted-in-thereon",
+      "instrument": [
+        "const"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "The Lawphil copy (`data/const/sources/cons1987.html`) prints 'voted in thereon' in Art. VIII Sec. 11. The Wikisource copy prints 'voted thereon', the phrase Art. VIII Sec. 4(2) and 4(3) use in both copies. This may be a slip of the web copy and not of the official text; no scan of the Constitution was checked.",
+      "articles": [
+        "const.art8.sec11",
+        "const.art8.sec4"
+      ],
+      "names": [
+        "PhLaw.Findings.ConstReadingA.art8_sec11_voted_in_thereon_1"
+      ],
+      "file": "PhLaw/Findings/ConstReadingA.lean",
+      "quotes": [
+        {
+          "article": "const.art8.sec11",
+          "text": "voted in thereon"
+        }
+      ]
+    },
+    {
+      "id": "const-art8-sec13-the-case-the-case",
+      "instrument": [
+        "const"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "The Lawphil copy (`data/const/sources/cons1987.html`) prints 'before the case the case assigned to a Member' in Art. VIII Sec. 13. The Wikisource copy prints 'before the case is assigned to a Member'. The printed clause doubles 'the case' and has no verb. This may be a slip of the web copy and not of the official text; no scan of the Constitution was checked.",
+      "articles": [
+        "const.art8.sec13"
+      ],
+      "names": [
+        "PhLaw.Findings.ConstReadingA.art8_sec13_the_case_the_case_1"
+      ],
+      "file": "PhLaw/Findings/ConstReadingA.lean",
+      "quotes": [
+        {
+          "article": "const.art8.sec13",
+          "text": "before the case the case assigned to a Member for the writing of the opinion of the Court"
+        }
+      ]
+    },
+    {
+      "id": "const-art8-sec13-lower-collegiate-court",
+      "instrument": [
+        "const"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "The Lawphil copy (`data/const/sources/cons1987.html`) prints 'all lower collegiate court' in Art. VIII Sec. 13. The Wikisource copy prints 'all lower collegiate courts'. Art. VIII Sec. 15 writes 'all lower collegiate courts' in the Lawphil copy. This may be a slip of the web copy and not of the official text; no scan of the Constitution was checked.",
+      "articles": [
+        "const.art8.sec13",
+        "const.art8.sec15"
+      ],
+      "names": [
+        "PhLaw.Findings.ConstReadingA.art8_sec13_lower_collegiate_court_1",
+        "PhLaw.Findings.ConstReadingA.art8_sec13_lower_collegiate_court_2"
+      ],
+      "file": "PhLaw/Findings/ConstReadingA.lean",
+      "quotes": [
+        {
+          "article": "const.art8.sec13",
+          "text": "The same requirements shall be observed by all lower collegiate court."
+        },
+        {
+          "article": "const.art8.sec15",
+          "text": "twelve months for all lower collegiate courts"
+        }
+      ]
+    },
+    {
+      "id": "const-art9c-sec4-space-comma",
+      "instrument": [
+        "const"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "The Lawphil copy (`data/const/sources/cons1987.html`) prints 'time, and space ,and the right to reply' in Art. IX-C Sec. 4: a space before the comma and none after it. The Wikisource copy prints 'time and space, and the right to reply'. This may be a slip of the web copy and not of the official text; no scan of the Constitution was checked.",
+      "articles": [
+        "const.art9C.sec4"
+      ],
+      "names": [
+        "PhLaw.Findings.ConstReadingA.art9c_sec4_space_comma_1"
+      ],
+      "file": "PhLaw/Findings/ConstReadingA.lean",
+      "quotes": [
+        {
+          "article": "const.art9C.sec4",
+          "text": "equal opportunity, time, and space ,and the right to reply"
+        }
+      ]
+    }
+  ]
+}

@@ -34,6 +34,7 @@ import PhLaw.Const.Refs
 import PhLaw.Const.Sunsets
 import PhLaw.Findings.ConstAmendment
 import PhLaw.Findings.ConstMartialLaw
+import PhLaw.Findings.ConstReadingA
 import PhLaw.Findings.ConstSunsets
 import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
@@ -155,6 +156,15 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Findings.ConstMartialLaw.convene_24h
 #print axioms PhLaw.Findings.ConstMartialLaw.review_30d
 #print axioms PhLaw.Findings.ConstMartialLaw.charged_3d
+#print axioms PhLaw.Findings.ConstReadingA.art4_sec1_the_accordance_1
+#print axioms PhLaw.Findings.ConstReadingA.art6_sec28_personages_1
+#print axioms PhLaw.Findings.ConstReadingA.art8_sec9_shall_issued_1
+#print axioms PhLaw.Findings.ConstReadingA.art8_sec9_preferred_1
+#print axioms PhLaw.Findings.ConstReadingA.art8_sec11_voted_in_thereon_1
+#print axioms PhLaw.Findings.ConstReadingA.art8_sec13_the_case_the_case_1
+#print axioms PhLaw.Findings.ConstReadingA.art8_sec13_lower_collegiate_court_1
+#print axioms PhLaw.Findings.ConstReadingA.art8_sec13_lower_collegiate_court_2
+#print axioms PhLaw.Findings.ConstReadingA.art9c_sec4_space_comma_1
 #print axioms PhLaw.Findings.ConstSunsets.art18_classified
 #print axioms PhLaw.Findings.ConstSunsets.classified_in_constitution
 #print axioms PhLaw.Findings.ConstSunsets.classified_unique
