@@ -1,7 +1,7 @@
 ---
 id: const-sunsets
 title: Spent and transitory provisions of the Constitution
-status: active
+status: done
 priority: should
 type: feature
 milestone: constitution
