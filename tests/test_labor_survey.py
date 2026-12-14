@@ -25,7 +25,7 @@ PROMULGATED = date(1974, 5, 1)
 CODE_EFFECTIVE = date(1974, 11, 1)
 
 # Pages saved to support a left-out decision (outcome.md says why each law is not in the list).
-LEFT_OUT = {"pd608", "pd823", "pd865", "pd1391", "eo247", "eo797", "eo950", "ra6640", "ra8042", "ra11058", "ra11210"}
+LEFT_OUT = {"pd608", "pd865", "pd1391", "eo247", "eo797", "eo950", "ra6640", "ra8042", "ra11058", "ra11210"}
 
 pytestmark = pytest.mark.skipif(not PATH.exists(), reason="no amendments.json yet")
 
@@ -77,7 +77,7 @@ PRINTED = {
     "eo111": {"238": "239", "240": "241", "244": "245", "256": "257", "257": "258", "263": "264", "264": "265"},
 }
 # Laws whose ids are checked by their own tests below.
-OWN_TESTS = {"eo126", "pd643", "ra10151", "ra10361", "ra10741", "ra10757", "ra10789"}
+OWN_TESTS = {"eo126", "pd643", "pd823", "ra10151", "ra10361", "ra10741", "ra10757", "ra10789"}
 
 
 def test_top_level():
@@ -181,6 +181,27 @@ def test_eo126_names_no_article():
     assert "Section 19 [c], Executive Order No. 126" in page_text("pd442")
 
 
+def test_eo126_takes_effect_on_gazette_publication():
+    """The clause says 'immediately upon its approval'; the repo reads it from Official Gazette publication."""
+    law = by_id()["eo126"]
+    assert law["effective"] == "1987-03-30" and law["approved"] == "1987-01-30"
+    assert "83 OG No. 13, 1420 (March 30, 1987)" in page_text("sc-elibrary-eo126")
+
+
+def test_pd823_is_placed_by_section_14():
+    """PD 823 names no article; Sec. 14 makes it part of the Code and Lawphil's PD 442 page prints Secs. 4 to 9 and 12 as Arts. 266 to 272."""
+    law = by_id()["pd823"]
+    text = page_text("pd823")
+    assert "This Decree shall form part of the Labor Code of the Philippines" in text
+    assert [c["article"] for c in law["changes"]] == ["266", "267", "268", "269", "270", "271", "272"]
+    assert {c["action"] for c in law["changes"]} == {"insert"}
+    assert (law["approved"], law["effective"]) == ("1975-11-03", "1975-11-03")
+    assert not re.search(r"\bArticles?\s+\d", text.split("RULES AND REGULATIONS IMPLEMENTING")[0], re.I)
+    consolidated = page_text("pd442")
+    for heading in ("Requirement for arrest and detention.", "Regulation of foreign assistance.", "Applicability to farm tenants and rural workers."):
+        assert heading in consolidated
+
+
 def test_pd570a_clauses():
     text = page_text("pd570a")
     assert "Section 71. This Decree shall take effect on November 1, 1974" in text
@@ -205,15 +226,16 @@ def test_pd643_amends_two_pd570a_sections():
 def test_bp130_repeals():
     text = page_text("bp130")
     assert re.search(r"Articles 220, 228, paragraph \(f\) of Article 251, Article 266, paragraph \(b\) of Article 273 of the Labor Code.{0,200}are hereby repealed", text)
-    # labor-edits-a drops the repeal of 265: no listed law creates that article before
-    assert articles("bp130", "repeal") == {"220", "228"}
+    # the repeal of Art. 266 (id 265, improved offer balloting) is not listed: no listed law creates it before.
+    # Paragraph (b) of Art. 273 is id 272, created by PD 823 Sec. 9, so it is repealed.
+    assert articles("bp130", "repeal") == {"220", "228", "272"}
 
 
 def test_ra6715_inserts_after_bp130_repeal():
     text = page_text("ra6715")
     assert "in lieu of Article 265 of the same Code , which was repealed by Batas Pambansa Blg. 130" in text.replace(" ,", " ,")
     # 269 does not exist before the Act (the base holds none), so its Sec. 29 is an insert too
-    assert {"253-A", "262", "262-A", "262-B", "265", "269"} == articles("ra6715", "insert")
+    assert {"253-A", "262", "262-A", "262-B", "265"} == articles("ra6715", "insert")
 
 
 def test_ra6727_articles():

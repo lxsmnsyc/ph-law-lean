@@ -2,23 +2,24 @@
 
 ## Built
 
-- `data/labor/edits/<law>.json` for the 22 laws from EO 47 (1986-10-13) to RA 11360 (2019-10-01) and EO 126: 125 edits (86 replace, 22 insert, 17 repeal; the 86 include RA 10396's restore of 228). Whole articles only.
-- 23 version files `data/labor/versions/1986-10-13.json` to `2019-10-01.json`, written by `tools/replay.py labor` on the full list of 42 laws (the first 19 are unchanged). 39 versions in all, 388 articles at the end, 87 without text (repealed).
-- `tools/gen_lean.py labor` on the full list: the kernel proves the replay from the 1974 base to 2019-10-01 (`step1` to `step38`, `history_ok`, `replay_ok`, `listed_ok` in `PhLaw/Labor.lean`). No driver trims the list; `labor-edits-a`'s driver is history only.
-- `PhLawTest/LaborEdits.lean`: 19 earlier cites and 20 new ones (EO 47, EO 126, EO 111, RA 6715, RA 6727, RA 10151, RA 10361, RA 10396, RA 10789, RA 11360, each on both sides of the change), one guarded error. `tests/test_labor_edits.py` (17 tests) reads back every one of the 39 dates from Lean (`lake exe dump labor --at <date>`) and compares it with the version file, byte for byte in text and heading.
-- `README.md`: the Labor Code row says "Full history from 1974"; the `labor-history` block (rendered by `tools/readme.py`) counts 42 laws, 39 versions, 388 articles.
+- `data/labor/edits/<law>.json` for the 22 laws from EO 47 (1986-10-13) to RA 11360 (2019-10-01), EO 126 and, added by the orchestrator, PD 823 (1975-11-03): 132 edits for these 24 laws (7 inserts for PD 823 and 125 for the others: 86 replace, 22 insert, 17 repeal; RA 10396's restore of 228 is one of the 86). The follow-up changed three edits of laws outside the range: RA 6715 Art. 269 (insert becomes replace), BP 227 Art. 272 (insert becomes replace, a restore) and BP 130 (repeal of 272 added). Whole articles only.
+- 23 version files `data/labor/versions/1986-10-13.json` to `2019-10-01.json`, written by `tools/replay.py labor` on the full list of 43 laws. 40 versions in all (new: 1975-11-03, the PD 823 date; EO 126 moved from 1987-01-31 to 1987-03-30), 393 articles at the end, 87 without text (repealed).
+- `tools/gen_lean.py labor` on the full list: the kernel proves the replay from the 1974 base to 2019-10-01 (`step1` to `step39`, `history_ok`, `replay_ok`, `listed_ok` in `PhLaw/Labor.lean`). No driver trims the list; `labor-edits-a`'s driver is history only.
+- `PhLawTest/LaborEdits.lean`: 19 earlier cites and 26 new ones (PD 823, BP 130 and BP 227 for 272, EO 47, EO 126, EO 111, RA 6715, RA 6727, RA 10151, RA 10361, RA 10396, RA 10789, RA 11360, each on both sides of the change), one guarded error. `tests/test_labor_edits.py` (18 tests) reads back every one of the 40 dates from Lean (`lake exe dump labor --at <date>`) and compares it with the version file, byte for byte in text and heading.
+- `README.md`: the Labor Code row says "Full history from 1974"; the `labor-history` block (rendered by `tools/readme.py`) counts 43 laws, 40 versions, 393 articles.
 - `build_edits.py` and `update_amendments.py` (this folder) rebuild the edits and the list. `log.md` has the reading choices.
 
 ## Edits per law
 
 | Law | Effective | Edits | Replace | Insert | Repeal | Ids |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
+| PD 823 | 1975-11-03 | 7 | 0 | 7 | 0 | insert 266 to 272 |
 | EO 47 | 1986-10-13 | 4 | 4 | 0 | 0 | 213, 214, 215, 216 |
-| EO 126 | 1987-01-31 | 1 | 1 | 0 | 0 | 176 |
 | EO 111 | 1987-03-03 | 13 | 12 | 0 | 1 | 60, 61, 128, 211, 234, 238, 240, 244, 256, 257, 263, 264; repeal 237-a |
+| EO 126 | 1987-03-30 | 1 | 1 | 0 | 0 | 176 |
 | EO 179 | 1987-06-08 | 3 | 3 | 0 | 0 | 167, 191, 194 |
 | EO 252 | 1987-08-03 | 3 | 3 | 0 | 0 | 213, 214, 215 |
-| RA 6715 | 1989-03-21 | 41 | 34 | 6 | 1 | 110, 129, 211 to 218, 221, 223, 224, 226, 230 to 232, 241, 242, 245, 247, 250, 255 to 257, 259, 260, 261, 263, 272, 274, 275, 277, 279; insert 253-A, 262, 262-A, 262-B, 265, 269; repeal 259-a |
+| RA 6715 | 1989-03-21 | 41 | 35 | 5 | 1 | 110, 129, 211 to 218, 221, 223, 224, 226, 230 to 232, 241, 242, 245, 247, 250, 255 to 257, 259, 260, 261, 263, 272, 274, 275, 277, 279; 269; insert 253-A, 262, 262-A, 262-B, 265; repeal 259-a |
 | RA 6725 | 1989-06-01 | 1 | 1 | 0 | 0 | 135 |
 | RA 6727 | 1989-06-30 | 9 | 7 | 1 | 1 | 99, 120, 121, 123, 124, 126, 127; insert 122; repeal 124-a |
 | RA 7641 | 1992-12-29 | 1 | 1 | 0 | 0 | 287 |
@@ -39,16 +40,30 @@
 
 Partial amendments (the law prints some paragraphs; the rest stay): EO 111 Secs. 2, 3, 4, 8, 9; EO 126; EO 179; RA 6715 Secs. 10, 14, 16, 19, 27, 30, 33; RA 7655; RA 7730; RA 7700.
 
-## Changes to `amendments.json` (42 laws now, 404 changes)
+## Changes to `amendments.json` (43 laws now)
 
-1. Added `eo126` (`176 amend`, effective 1987-01-31, the approval date), as the brief says. `data/dates-check.json` has an `unsettled` entry (lexifina 1987-03-30). `tests/test_labor_survey.py` took it out of the left-out set and has `test_eo126_names_no_article`.
-2. EO 111: the amend entries 239 and 241 become repeal 237-a and amend 238 and 240 (Sec. 5 read by subject; see below).
-3. RA 6715: 269 is an insert (the base has no id 269); 259-a is a repeal (the new Art. 260 takes over its subject).
-4. RA 6727: 122 is an insert; 124-a is a repeal (the new Art. 123 carries a Wage Order's effectivity).
-5. RA 10396: 228 is `restore` (BP 130 repealed it).
-6. Evidence text of changed laws got a `labor-edits-b:` sentence.
+1. Added `pd823` (1975-11-03, 7 inserts: 266 to 272), see "PD 823" below.
+2. Added `eo126` (`176 amend`), effective 1987-03-30 (see "EO 126" below). Its `dates-check.json` entry is gone: lexifina agrees with the Official Gazette date. `tests/test_labor_survey.py` took it out of the left-out set and has `test_eo126_names_no_article` and `test_eo126_takes_effect_on_gazette_publication`.
+3. EO 111: the amend entries 239 and 241 become repeal 237-a and amend 238 and 240 (Sec. 5 read by subject; see below).
+4. RA 6715: 269 is an amend (PD 823 creates it); 259-a is a repeal (the new Art. 260 takes over its subject).
+5. RA 6727: 122 is an insert; 124-a is a repeal (the new Art. 123 carries a Wage Order's effectivity).
+6. RA 10396: 228 is `restore` (BP 130 repealed it).
+7. BP 130: `272 repeal` added (Sec. 16, paragraph (b) of Art. 273). BP 227: `272` is `restore` (was insert). Both edit files are `labor-edits-a`'s and were changed on the orchestrator's instruction.
+8. Evidence text of changed laws got a `labor-edits-b:` sentence.
 
 The three legacy lower-case ids that `labor-edits-a` left (124-a, 237-a, 259-a) are all repealed, so no lower-case id has text at the end.
+
+## PD 823
+
+- Placement: the decree names no Code article and prints no heading. Sec. 14 ("This Decree shall form part of the Labor Code of the Philippines") makes it part of the Code; Lawphil's consolidated text prints Secs. 4, 5, 6, 7, 8 and 12 as Arts. 266 to 271 and Sec. 9 as paragraph (b) of Art. 272. Ids and headings come from the consolidated text, the words from the decree (Lawphil page `pd823.html`, one paragraph per section, section numbers removed). The edit notes say so.
+- Date: 1975-11-03. The decree has no effectivity clause; the saved E-Library copy (`sc-elibrary-pd823.html`, `showdocs/26/17331`) has no Official Gazette line and lexifina has no row for it, so no publication date was found. The date of the decree is used, as for PD 865-A. `data/dates-check.json` has a `missing` entry for it (like PD 2018).
+- Edits (all inserts, in order after 260): 266 (Sec. 4), 267 (Sec. 5), 268 (Sec. 6), 269 (Sec. 7), 270 (Sec. 8), 271 (Sec. 12), 272 (Sec. 9). 272 holds Sec. 9 alone, as the first law that prints any of it; no listed law before BP 130 prints paragraph (a) of Art. 272 (the penalties). Its heading "Penalties." is the consolidated text's.
+- Later edits that touch 266 to 272: RA 6715 Art. 269 is a replace (was an insert; the base had no 269). BP 130 Sec. 16 repeals paragraph (b) of Art. 273 (id 272): the article, which holds that paragraph alone, is repealed, and BP 227 Sec. 7 prints Art. 273 whole, so its edit is a replace of a repealed article (a restore). BP 130's repeal of Art. 266 (id 265, improved offer balloting) stays out: PD 823 does not create 265 (it enters with a law that is not in the list, PD 1391 is the lead) and RA 6715's 265 stays an insert. No other later edit touches 266 to 272 (RA 6715's 269 is the only one; checked).
+- Leads, not added: PD 835 (1975-11-27) and PD 849 (1975-12-16) amend PD 823 and say it forms part of the Code. PD 835 Sec. 2 and PD 849 Sec. 2 replace Sec. 8 (Art. 270): "No foreign individual, organization or entity ..." and PD 849 Sec. 3 defines "trade union activities". Lawphil's Art. 270 reads like PD 849 (and PD 835's third paragraph is not in it), so our 270 (PD 823's text) differs from Lawphil's by those words. PD 835 Sec. 3 and PD 849 Secs. 4 and 5 amend Secs. 10 and 11 (penalties). These two decrees are the next missed laws, and 270 and the 1975-81 text of 272 stay as PD 823 prints them until they are listed. PD 823 also differs from Lawphil's 266 in word order ("or the commission of a crime"), 271 ("Decree" for "Title"), and 269 ("normal contacts ... Philippine trade unions", "all foreign organizations"); each later law or consolidation edits those, not this node.
+
+## EO 126
+
+"Immediately upon its approval" runs from Official Gazette publication (repo rule, EO 47, EO 179, EO 191, EO 252). The E-Library line reads "83 OG No. 13, 1420 (March 30, 1987)" (saved as `sc-elibrary-eo126.html`, sha256 in `SHA256SUMS`), so the effective date is 1987-03-30; lexifina agrees. The order's date is January 30, 1987 on E-Library and in lexifina; the Lawphil page prints January 31, so `approved` is 1987-01-30. EO 126 now follows EO 111 (1987-03-03) in replay; the Art. 176 edit is independent of it.
 
 ## Id map, 2015 numbers
 
@@ -67,9 +82,9 @@ RA 6715 to RA 9481 print the final pre-2015 numbers.
 
 ## Differences from Lawphil's consolidated text (`pd442.html`)
 
-The text of every live article at 2019-10-01 was compared word by word with the consolidated page (labels and the trivial classes below left out). Lawphil's copy carries amendment notes only for laws to RA 7730 (1994); all of them are in the list now (EO 126 was the one missing).
+The text of every live article at 2019-10-01 was compared word by word with the consolidated page (labels and the trivial classes below left out). Lawphil's copy carries amendment notes only for laws to RA 7730 (1994); all of them are in the list now (EO 126 and PD 823 were missing).
 
-1. Missed law, not added (lead): PD 823 (1975, left out by `labor-survey`). Sec. 14: "This Decree shall form part of the Labor Code". Its Secs. 4 to 9 and 12 are the text of Lawphil's Arts. 266 (arrest and detention), 267 (assistance by the Department), 268 (Institute of Labor and Manpower Studies), 269 (aliens), 270 (foreign assistance), 271 (farm tenants) and of 272(b). Our base has none of 266 to 268, 270, 271, and no list law prints them, so five articles live in Lawphil are missing here; 269 enters with RA 6715 (insert) and carries RA 6715's words only. The decree names no Code article, which is why `labor-survey` left it out; with Sec. 14 it should be listed (its effective date is 1975-11-03) and the five articles inserted. It needs a decision from the orchestrator.
+1. PD 823 is in the list now (see "PD 823"). Lawphil's Arts. 266 to 272(b) are all live here. The differences that remain are of PD 823's own words from Lawphil's consolidated copy, and the leads are PD 835 and PD 849 (Art. 270 and the penalties).
 2. Lawphil copy not updated (laws after 1994): 96 (RA 11360), 130, 131 (RA 10151; Lawphil still prints them), 141 to 152 (RA 10361), 155-A to 155-H, 234-A, 238-A, 239-A, 242-A, 245-A, 258-A (new; Lawphil has none), 213 to 216 (RA 9347, RA 10741; Lawphil has RA 6715's 14 members and five divisions), 228 (RA 10396; Lawphil prints BP 130's old text, ours is the restored article), 234, 238, 239, 245, 256, 257 (RA 9481), 275 (RA 10395), 287 (RA 8558, RA 10757), 287-A (RA 10789). Also 220: both repealed.
 3. Lawphil copy not updated, laws it does cite: Art. 167(w) (EO 179 Sec. 1 is not applied there).
 4. Lawphil's page prints the Act, ours follows the Act's own page and the E-Library copy: RA 6715 Art. 224 (Lawphil drops "or panel of voluntary arbitrators" and the two fines), 241(c), 263(g), 231, 260, 261 ("Voluntary Arbitrator" singular, words moved), 212 (words dropped or added), 277(h) ("Department of Labor and Management" is on the Act's page, Lawphil prints "Employment"), 265 (same), 124 ("with" for "within"). Each is a difference of Lawphil's copy from the Act's page. RA 6715's "Management" for "Employment" is on the Lawphil Act page and not in the E-Library copy; kept as printed on the Act's page (lead for `labor-typos`).
@@ -79,7 +94,7 @@ The text of every live article at 2019-10-01 was compared word by word with the 
 8. Base differences that no law of this node touches (OCR, spelling, plurals, "Minister" for "Secretary", "and employment" added by Lawphil after 1987, labels such as "B."): 30 articles with only the base's own wording (14, 29, 34, 40, 51, 55, 59, 63, 71, 80, 97, 103, 105, 108, 112, 114, 116, 132, 153, 154, 155, 157, 210, 227, 253, 284, 290, 292, 295, 301) and 48 that `labor-edits-a`'s laws set (12, 13, 15, 16, 18, 21, 23, 32, 33, 35, 38, 39, 41, 45, 52, 54, 68, 82, 83, 91, 92, 93, 139, 168, 173, 174, 177, 178, 180, 181, 189, 190, 192, 193, 198, 199, 200, 205, 222, 243, 248, 249, 280, 282, 288, 291, 296, 299). Most are the base copy's OCR slips (`labor-base` kept about 25 on one confirming copy), plurals, hyphenation, and the 1987 renaming (Ministry to Department) that Lawphil applies silently. I did not read each one. Some differ by whole clauses and may hide an amendment that no listed law makes or an earlier misreading: 16, 21, 35, 41, 45 (composition of the Manpower Council), 83, 93, 139, 168, 193, 296. They are leads for `labor-typos` and `labor-refs`, not edits of this node. One suspect word in a touched law's base: Art. 263(b) ("lifetime labor organizations", Lawphil "legitimate"), BP 130's own print.
 9. Article 253: base text from BP 130 ("exists", "or"); Lawphil reads "is", "nor". Lead.
 
-No difference is a missed amendment inside the list, apart from PD 823 (item 1).
+No difference is a missed amendment inside the list, apart from the leads PD 835 and PD 849 (item 1) and the later-law lag in item 2.
 
 ## Missing text
 
@@ -92,11 +107,11 @@ None. EO 126 prints no article text (see the reading choice); the Art. 176 edit 
 | Book02 | 667 MB | 0.33 s |
 | Book03 | 679 MB | 0.51 s |
 | Book04/Title02 | 683 MB | 0.61 s |
-| Book05 | 668 MB | 0.74 s |
+| Book05 | 679 MB | 0.67 s |
 | Book06 | 664 MB | 0.27 s |
-| Edits (418 KB) | 684 MB | 0.82 s |
-| PhLaw.Labor (replay root) | 901 MB | 7.63 s |
-| PhLawTest.LaborEdits | 668 MB | 0.29 s |
+| Edits (431 KB) | 686 MB | 0.71 s |
+| PhLaw.Labor (replay root) | 966 MB | 6.39 s |
+| PhLawTest.LaborEdits | 671 MB | 0.30 s |
 
 `lake build` (full, 507 jobs, warm): 22 s wall, 17 s user, 806 MB peak.
 

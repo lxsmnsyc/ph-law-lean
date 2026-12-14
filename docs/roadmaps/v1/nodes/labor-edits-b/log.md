@@ -27,6 +27,7 @@
 ## Other notes
 
 - `tests/test_labor_survey.py`: EO 126 left the left-out set and has its own test; EO 111's printed numbers gained 238 and 240; the RA 6715 and RA 6727 tests follow the new list.
-- `data/dates-check.json`: one `unsettled` entry for EO 126 (lexifina 1987-03-30).
+- `data/dates-check.json`: a `missing` entry for PD 823 was added; the `unsettled` entry for EO 126 went when the date moved to the Official Gazette publication, 1987-03-30 (lexifina's date).
+- PD 823 follow-up: `data/labor/edits/pd823.json` was written once by a short script from `pd823.html` (lines 13 to 18 and 22 of the walker dump; one paragraph per section, section number removed). The list entry is built in `update_amendments.py`, which also adds BP 130's `272 repeal` and sets BP 227's 272 to `restore`. RA 6715's 269 edit is a replace with its own heading.
 - `tests/test_instrument.py`: the labor skip is gone.
 - `labor-edits-a/build_edits.py` and `update_amendments.py` stay as history; the build path uses neither (the tools read only the edit files).
