@@ -1,7 +1,8 @@
 ---
 id: family-refs
 title: Family Code references, conflicts and reading findings
-status: active
+status: done
+spent: 230000
 priority: should
 type: feature
 milestone: civil
