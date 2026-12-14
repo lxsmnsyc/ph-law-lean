@@ -64,3 +64,4 @@ Done nodes whose folders were removed. Their full text is in git history.
 - build-speed: Cut the peak memory of the Lean build (done, 282508 tokens, milestone integrity)
 - family-edits: Family Code edits and replayed history (done, 203000 tokens, milestone civil)
 - family-legitime: Legitimes under the Family Code (done, 96754 tokens, milestone civil)
+- heavy-modules: Cut the peak memory of the four modules build-speed left heavy (done, 263167 tokens, milestone integrity)
