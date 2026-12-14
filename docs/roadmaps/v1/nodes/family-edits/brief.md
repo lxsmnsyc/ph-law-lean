@@ -23,6 +23,7 @@ shared:
   - PhLaw/Family.lean
   - PhLaw/Family/**
   - README.md
+  - tools/readme.py
 depends_on:
   - on: family-base
     kind: hard
@@ -47,6 +48,7 @@ Write `data/family/edits/<law>.json` for every law in `data/family/amendments.js
 - [ ] A Lean test proves that the replay of every edit equals today's text.
 - [ ] Today's text read back from Lean equals the latest version JSON, byte for byte, in pytest.
 - [ ] Every difference from the consolidated copy is explained in `outcome.md`.
+- [ ] README.md covers the Family Code: a row in the instrument table, a `family-history` block rendered by `tools/readme.py` (like `civil-history`), and its sources and limits.
 - [ ] Full check passes: `lake build && uv run pytest -q && bash tools/audit.sh`
 
 ## Sizing
