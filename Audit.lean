@@ -119,6 +119,7 @@ import PhLaw.Findings.ConstMartialLaw
 import PhLaw.Findings.ConstReadingA
 import PhLaw.Findings.ConstReadingB
 import PhLaw.Findings.ConstSunsets
+import PhLaw.Findings.FamilyRefs
 import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
 import PhLaw.Findings.NircHistory
@@ -429,6 +430,67 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Findings.ConstSunsets.spent_share_floor_percent
 #print axioms PhLaw.Findings.ConstSunsets.spent_share_bp
 #print axioms PhLaw.Findings.ConstSunsets.spent_or_partly_share_floor_percent
+#print axioms PhLaw.Findings.FamilyRefs.art249_names
+#print axioms PhLaw.Findings.FamilyRefs.art235_before
+#print axioms PhLaw.Findings.FamilyRefs.art235_after
+#print axioms PhLaw.Findings.FamilyRefs.art223_now
+#print axioms PhLaw.Findings.FamilyRefs.art225_now
+#print axioms PhLaw.Findings.FamilyRefs.art249_names_repealed
+#print axioms PhLaw.Findings.FamilyRefs.art254_titles
+#print axioms PhLaw.Findings.FamilyRefs.art254_pd603
+#print axioms PhLaw.Findings.FamilyRefs.art254_inconsistent
+#print axioms PhLaw.Findings.FamilyRefs.art254_titles_match_civil
+#print axioms PhLaw.Findings.FamilyRefs.fc_family_home
+#print axioms PhLaw.Findings.FamilyRefs.fc_family_home_old
+#print axioms PhLaw.Findings.FamilyRefs.cc_family_home
+#print axioms PhLaw.Findings.FamilyRefs.cc_family_home_extra
+#print axioms PhLaw.Findings.FamilyRefs.cc_family_council
+#print axioms PhLaw.Findings.FamilyRefs.fc176_now
+#print axioms PhLaw.Findings.FamilyRefs.cc895_par1
+#print axioms PhLaw.Findings.FamilyRefs.cc895_par2
+#print axioms PhLaw.Findings.FamilyRefs.cc287_1988
+#print axioms PhLaw.Findings.FamilyRefs.cc287_repealed
+#print axioms PhLaw.Findings.FamilyRefs.cc887_5
+#print axioms PhLaw.Findings.FamilyRefs.civil_model_spurious_not_half
+#print axioms PhLaw.Findings.FamilyRefs.art895_never_edited_art176_edited
+#print axioms PhLaw.Findings.FamilyRefs.fc176_2003
+#print axioms PhLaw.Findings.FamilyRefs.fc176_2004
+#print axioms PhLaw.Findings.FamilyRefs.cc366
+#print axioms PhLaw.Findings.FamilyRefs.cc368
+#print axioms PhLaw.Findings.FamilyRefs.fc176_mother
+#print axioms PhLaw.Findings.FamilyRefs.fc176_father
+#print axioms PhLaw.Findings.FamilyRefs.fc234
+#print axioms PhLaw.Findings.FamilyRefs.fc5
+#print axioms PhLaw.Findings.FamilyRefs.fc11
+#print axioms PhLaw.Findings.FamilyRefs.fc14
+#print axioms PhLaw.Findings.FamilyRefs.fc15
+#print axioms PhLaw.Findings.FamilyRefs.fc45
+#print axioms PhLaw.Findings.FamilyRefs.fc47
+#print axioms PhLaw.Findings.FamilyRefs.fc216
+#print axioms PhLaw.Findings.FamilyRefs.fc236_consent
+#print axioms PhLaw.Findings.FamilyRefs.fc236_wards
+#print axioms PhLaw.Findings.FamilyRefs.cc2180
+#print axioms PhLaw.Findings.FamilyRefs.fc26_now
+#print axioms PhLaw.Findings.FamilyRefs.fc26_base
+#print axioms PhLaw.Findings.FamilyRefs.fc73_1988
+#print axioms PhLaw.Findings.FamilyRefs.fc73_now
+#print axioms PhLaw.Findings.FamilyRefs.fc103
+#print axioms PhLaw.Findings.FamilyRefs.fc130
+#print axioms PhLaw.Findings.FamilyRefs.fc103_void
+#print axioms PhLaw.Findings.FamilyRefs.fc130_void
+#print axioms PhLaw.Findings.FamilyRefs.fc183
+#print axioms PhLaw.Findings.FamilyRefs.fc190
+#print axioms PhLaw.Findings.FamilyRefs.fc191
+#print axioms PhLaw.Findings.FamilyRefs.fc192
+#print axioms PhLaw.Findings.FamilyRefs.adoption_articles_never_edited
+#print axioms PhLaw.Findings.FamilyRefs.fc58
+#print axioms PhLaw.Findings.FamilyRefs.fc41
+#print axioms PhLaw.Findings.FamilyRefs.cc391
+#print axioms PhLaw.Findings.FamilyRefs.fc174
+#print axioms PhLaw.Findings.FamilyRefs.fc219
+#print axioms PhLaw.Findings.FamilyRefs.fc86
+#print axioms PhLaw.Findings.FamilyRefs.fc83
+#print axioms PhLaw.Findings.FamilyRefs.civil_targets_have_text
 #print axioms PhLaw.Findings.Fossils.ra9346_prohibits
 #print axioms PhLaw.Findings.Fossils.ra9346_amended_accordingly
 #print axioms PhLaw.Findings.Fossils.art25_scale
