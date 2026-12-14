@@ -1,0 +1,608 @@
+ 
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-US">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>EXECUTIVE ORDER NO. 126 - REORGANIZING THE MINISTRY OF LABOR AND EMPLOYMENT AND FOR OTHER PURPOSES - Supreme Court E-Library</title>
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/style.css" type="text/css" media="screen" />
+    <link rel="alternate" type="application/rss+xml" title="RSS Feed" href="feed/" />
+    <link rel="pingback" href="xmlrpc.php" />
+    <link rel="shortcut icon" href="https://elibrary.judiciary.gov.ph/assets/images/favicon.ico"/>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/jquery.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/superfish.min.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/supersubs.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/cookies.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/fontResizer.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/theme.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/section_menu.js"></script>
+
+    <!-- START DataTable -->
+
+        <!-- START LOAD SCRIPTS -->
+        
+        <!-- ✅ load jQuery ✅ -->
+        <!-- <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/jquery-3.7.1.min.js"></script> -->
+        <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/DataTables/datatables.css" type="text/css" media="screen" />
+        <!-- ✅ load DataTables ✅ -->
+        <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/DataTables/datatables.js"></script>
+
+        <!-- END LOAD SCRIPTS -->
+    
+        <!-- START RA -->
+        <script>
+            jQuery( function ($) {
+                $('#ra').DataTable({
+                    // Options go here
+                    "processing": true,
+                    //"stateSave": true,
+                    "serverSide": true,
+                    "order":[],
+                    "pagingType": "full_numbers",
+                    "ajax": {
+                        url: "https://elibrary.judiciary.gov.ph/republic_acts/fetch_ra",
+                        type: "POST",
+                        data:{  'csrf_test_name' : 'dbe1829f3892f3ed7daae8cc44711b00' },
+                    },
+                    "columnDefs":[{
+                        "targets":[0, 2],
+                        "orderable":false,
+                        /*'targets': [2,],    // this will invoke the below function on all cells
+                        'createdCell': function(td, cellData, rowData, row, col) {
+                            // this will give each cell an ID
+                            $(td).attr('id', 'cms_default_document_title');
+                        },*/
+                    },],
+                });
+            });
+        </script>
+        <!-- END RA -->
+
+             <!-- START PHILREP -->
+        <script>
+            jQuery( function ($) {
+                $('#volumes').DataTable({
+                    "pagingType": "full_numbers",
+                    "order":[[0], "desc"],
+                    "columnDefs":[
+                        {
+							//Targets column 2 (Files column) and prevents from being
+							//orderable
+                            "targets":[2],
+                            "orderable":false,
+                        },
+                        {
+                            // Target column 1 and tells DataTables to order column 1
+							//using data from Column0
+                            "targets": [1],
+                            "orderData": [0],
+                        },
+						
+						{
+							//Hides column 0 and prevents it from being searchable.
+							target: [0],
+							visible: false,
+							searchable: false,
+						},
+                    ],
+                });
+            });
+        </script>
+
+        <!-- START CASE INDEX -->
+        <script>
+            jQuery( function ($) {
+                $('#caseindex').DataTable({
+                    "pagingType": "full_numbers",
+                    "order":[],
+                    "columnDefs":[{
+                        "targets":[0,1],
+                        "orderable":false,
+                    },],
+                });
+            });
+        </script>
+        <!-- END CASEINDEX -->
+
+        <!-- START LAWYERS LIST -->
+        <script>
+            jQuery( function ($) {
+                $('#lawlist').DataTable({
+                    // INITIALIZATION OPTIONS GO HERE.
+                    "processing": true,
+                    //"stateSave": true,
+                    "serverSide": true,
+                    // ORDERING IS ENABLED BUT THERE IS NO DEFAULT ORDER.
+                    "order":[],
+                    "pagingType": "full_numbers",
+                    "ajax": {
+                        url: "https://elibrary.judiciary.gov.ph/lawyers_list/fetch_lawlist",
+                        type: "POST",
+                        data:{  'csrf_test_name' : 'dbe1829f3892f3ed7daae8cc44711b00' },
+                    },
+                    "columnDefs":[{
+                        // "targets" ARE THE TABLE COLUMNS THAT ARE TO BE INITIALIZED.
+                        // STARTING WITH 0 AS THE FIRST COLUMN. HERE, TARGETED COLUMNS ARE
+                        // 2, 3, 4.
+                        "targets":[2, 3, 4],
+                        // TARGETED COLUMNS ARE NOT ORDERABLE.
+                        "orderable":false,
+                        /*'targets': [2,],    // this will invoke the below function on all cells
+                        'createdCell': function(td, cellData, rowData, row, col) {
+                            // this will give each cell an ID
+                            $(td).attr('id', 'cms_default_document_title');
+                        },*/
+                    },],
+                });
+            });
+        </script>
+        <!-- END LAWYERS LIST -->
+
+        <!-- START DataTables STYLES -->
+    
+        <!-- START REPUBLIC ACTS STYLES-->
+        <style>
+            table#ra {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+            td#cms_default_document_title {
+                text-align: justify;
+            }
+        
+            td#cms_default_document_title:after {
+                content: "";
+                display: inline-block;
+                width: 100%;
+            }
+        </style>
+        <!-- END REPUBLIC ACTS START STYLES -->
+
+        <!-- START PHILREP STYLES -->
+        <style>
+            table#volumes {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+        </style>
+        <!-- END PHILREP STYLES -->
+
+        <!-- START CASEINDEX STYLES -->
+        <style>
+            table#caseindex {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+        </style>
+        <!-- END CASEINDEX STYLES -->
+
+        <!-- START LAWYERS LIST STYLES -->
+        <style>
+            table#lawlist {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.2em;
+            }
+            
+        </style>
+        <!-- END LAWYERS LIST STYLES -->
+
+        <!-- END DataTables STYLES -->
+    
+    <!-- END DataTable -->
+
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/mystyle.css" type="text/css" media="screen" />
+
+    
+    
+    <!-- remove 04.29.19 for console search-->
+    <!-- <meta name='robots' content='noindex,nofollow' /> -->
+
+    <link rel='stylesheet' id='wp_sidebarlogin_css_styles-css'  href='https://elibrary.judiciary.gov.ph/assets/css/style_login.css?ver=3.3.1' type='text/css' media='all' />
+
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/all.css">
+    <!-- jquery confirm -->
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/jquery-confirm.min.css">
+    <!-- jconfirm modal custom theme -->
+    <style>
+        .jconfirm.jconfirm-custom .jconfirm-bg{
+            background-color: rgba(13,0,45,0.95);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box{
+            color: #ccc;
+            text-align: center;
+            background-color: transparent;
+        }
+
+        /* Exclamation animation start */
+        .jconfirm.jconfirm-custom.jconfirm-open .jconfirm-box .jconfirm-title-c .jconfirm-icon-c {
+            -webkit-transform: scale(1);
+            transform: scale(1);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box div.jconfirm-title-c .jconfirm-icon-c {
+            -webkit-transition: -webkit-transform .5s;
+            transition: -webkit-transform .5s;
+            transition: transform .5s;
+            transition: transform .5s,-webkit-transform .5s;
+            -webkit-transform: scale(0);
+            transform: scale(0);
+            display: block;
+            margin-right: 0;
+            margin-left: 0;
+            margin-bottom: 10px;
+            font-size: 69px;
+            color: #ccc;
+        }
+        /* Exclamation animation end */
+
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-buttons button{
+            font-size: 16px;
+            border-radius: 2px;
+            background: rgb(13,0,45);
+            text-shadow: none;
+            border: none;
+            color: #ccc;
+            padding: 10px;
+            min-width: 100px;
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-buttons button:hover{
+            background: #ccc;
+            color: rgb(13,0,45);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-title-c{
+            font-family: Tahoma, Verdana, serif;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-content{
+            font-family: Tahoma, Verdana, serif;
+            text-align: justify;
+            font-size: 18px;
+        }
+        /* Targets content list item */
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-content li{
+            margin: 20px;
+        }
+        .jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-content-pane{
+        }
+    </style>
+
+<!-- FOR DTSEARCH -->
+<!-- START -->
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_help.html">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_pdfhelp.pdf">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_WebSearchForm.css">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_SearchResults.css">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_Utilities.js">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_SearchResults.js">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_WebSearchForm.js">
+<!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <!-- <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/searchforms/custom.css"> -->
+
+    <style type='text/css'>
+        body{
+            /*background-image:url(searchforms/images/bg-blue.jpg);*/
+            /*background-size: 100% auto;*/
+            background-position:center top;
+            background-color: #193C74;
+            background-repeat:no-repeat;
+            background-position:fixed;
+            /*font-family: "Trebuchet MS";*/
+            font-size:10px;
+            /*color:#FFFFFF;*/
+            margin:0px 0px 0px 0px;
+        }
+        .forms{
+            font-size:10px;
+            border:1px solid #000000;
+        }
+        #cont_left{
+            width: 250px;
+            height: 400px;
+            background-color: #fff;
+            margin-left: 3%;
+            margin-top: 12%;
+            position: relative;
+        }
+        #cont_main{
+            width: 900px;
+            height: 400px;
+            background-color: #fff;
+            top:153px;
+            left: 300px;
+            position: absolute;
+        }
+        table{
+            position: relative;
+            top: 3px;
+        }
+        #copyright{
+            position: fixed;
+            bottom:-1%;
+            right: 1%;
+            z-index: -10;
+        }
+        #bared{
+            position: fixed;
+            bottom:0px;
+            right: 0px;
+            z-index: -9;
+            background-color: #000;
+            width: 2000px;
+            height: 20px;
+            padding-bottom: 2px;
+            padding-right: 2px;
+        }
+        iframe{
+            display:block;
+        }
+        /*change font size from 60px to 40px*/
+        div#blog-line h1 a {font-family: Georgia, serif; font-size:40px;  color:#fff;} 
+
+        /*change font size from 40px to 14px, letter spacing from -2px to 1px*/
+        div#blog-line h1 {font:14px Arial, serif; padding:20px 0; margin:0; color:#fff; letter-spacing:1px;}
+    </style>
+    <script>
+        // this deletes the cookie when called
+        function Delete_Cookie( name, path, domain ) {
+        if ( Get_Cookie( name ) ) document.cookie = name + "=" +
+        ( ( path ) ? ";path=" + path : "") +
+        ( ( domain ) ? ";domain=" + domain : "" ) +
+        ";expires=Thu, 01-Jan-1970 00:00:01 GMT";
+        }
+    </script>
+<!-- FOR DTSEARCH -->
+<!-- END -->
+<script>
+
+</script>
+
+</head>
+<!-- <body onLoad="Delete_Cookie( name, path, domain )"> -->
+<body>
+
+<div id="outline">
+<div id="blog-line">
+    <!-- blog title and tag line -->
+    <h1><a href="https://elibrary.judiciary.gov.ph/">Supreme Court E-Library</a> <br /> Information At Your Fingertips</h1> 
+</div>
+
+<!-- page navigation -->
+<div id="nav" class="clearfix">
+    <ul class="sf-menu">
+        <!--Comment out to remove Home in the header
+        <li class="page_item "><a href="http://10.10.100.51">Home</a></li>-->
+        <li class="page_item page-item-11 current_page_item"><a href="https://elibrary.judiciary.gov.ph/">HOME</a></li>
+        <!-- <li class=""><a href="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/2023 Bar Passers.pdf">2023 Bar Passers</a></li> -->
+        <!-- <li class="page_item page-item-92"><a href="https://elibrary.judiciary.gov.ph/secquestion/secquestion_main">REGISTER HERE</a></li> -->
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/philippinereports">PHILIPPINE REPORTS E-BOOKS</a>
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/republic_acts">REPUBLIC ACTS</a>
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/chiefjusticelist/">CHIEF JUSTICES</a> 
+   <!-- <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/scjmain">JUDICIARY MEMORABILIA HALL</a> -->
+            <ul class="children">
+				 <!--<li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/incumbentjusticelist/">Incumbent Justices</a></li>-->
+				 <!--<li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/chiefjusticelist/">Chief Justices</a></li>-->
+                <!-- <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/associatejusticelist">Associate Justices</a></li> -->
+            </ul> 
+        </li>
+        <li class="page_item page-item-94"><a href="https://elibrary.judiciary.gov.ph/advisory/newsandadvisories/">NEWS & ADVISORIES</a></li>
+        <!--<li class="page_item page-item-544"><a href="links/">Links</a></li>-->
+        <li class="page_item page-item-546"><a href="https://elibrary.judiciary.gov.ph/sitemap/sitemap_main">SITE MAP</a></li>
+        <!--<li class="page_item page-item-548"><a href="feedback/">Feedback</a></li>-->
+        <li class="page_item page-item-84"><a href="https://elibrary.judiciary.gov.ph/aboutus/aboutus_main">ABOUT US</a>
+            <ul class='children'>
+                <li class="page_item page-item-86"><a href="https://elibrary.judiciary.gov.ph/aboutus/scelibrary">The Supreme Court E-Library</a></li>
+            <!-- <li class="page_item page-item-88"><a href="https://elibrary.judiciary.gov.ph/aboutus/elib_history">History of the E-Library</a></li> -->
+                <li class="page_item page-item-90"><a href="https://elibrary.judiciary.gov.ph/aboutus/elibrary_team">The E-Library Development Team</a></li>
+            </ul>
+        </li>
+        <!-- <li class="page_item page-item-548"><a href="https://elibrary.judiciary.gov.ph/contactus/contactus_main">CONTACT US</a></li> -->
+         
+    </ul>
+    <ul id="mail_rss">
+    <!--<li><a href="feed/">RSS</a></li>-->
+    </ul>           
+    <!-- ending header template -->
+</div>
+
+<div id="content" class="clearfix">
+<div id="right">
+<!-- FOR Toggle posts-->
+<p id="toggle-all"><a href="#" id="toggle" class="hide-all">Toggle posts</a></p>
+<!-- For FONT-SIZE changer  -->
+<p id="font-resize">
+<a id="default" href="#">A </a><a id="larger" href="#">A+ </a><a id="largest" href="#">A++</a>
+</p>
+<!-- widget -->
+
+<!---02/28/2022--->
+<!-- Search button only appears when not in the search page. -->
+<div id="wp_sidebarlogin-3" class="widget">
+    <p>
+        <!-- <STRONG>TO START</STRONG> click <STRONG>E-Library Search</STRONG>. -->
+        <center>
+            <b>CLICK THE IMAGE TO SEARCH</b>
+            <a href="https://elibrary.judiciary.gov.ph/search" target="_self">
+                <img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/search_button.png"  alt="Elibrary Search"  title="E-Library Search" />
+            </a>
+        </center>
+  </p>
+</div>
+
+<!-- For Advisory
+<div id="container_faq">
+
+    <table border='0'>
+    <tr valign='center'>
+        <td>ADVISORY:</td>
+    </tr>
+    <tr valign='center'>
+        <td><div align='justify'>The Supreme Court E-Library will undergo a system
+		maintenance on March 28-31, 2024 and will be inaccessible during this period.<br><br>
+		Thank you for your understanding!<br><br></div></td>
+		
+    </tr>   
+</table>
+</div>
+<br>
+-->
+
+
+<div id="container_faq">
+    <center>
+        <!--[<A HREF="https://elibrary.judiciary.gov.ph/secquestion/secquestion_main"><b>REGISTER</b></A>]  | [<A HREF="https://elibrary.judiciary.gov.ph/aboutus/faq"><b>FAQs</b></A>]
+        <b>CONTACT US</b><br>
+        <STRONG>(02)8524-2706</STRONG>-->
+    </center>
+    <table border='0'>
+    <tr valign='center'>
+        <td>CONTACT:</td>
+    </tr>
+    <tr valign='center'>
+        <td>Supreme Court of the Philippines <br>
+		    Library Services,<br> 
+			Padre Faura, Ermita, Manila, Philippines 1000</td>
+    </tr>
+    <tr valign='center'>
+        <td>(632) 8524-2706</td>
+    </tr>
+    <tr valign='center'>
+        <td>libraryservices.sc@judiciary.gov.ph<br></td>
+    </tr>
+</table>
+</div>
+
+<br>
+<div id="container_seal">
+
+<center><a href="https://npcregistration.privacy.gov.ph/certificate/organizationRegistration/64a7c5e47c2074390ec3ccb5" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/CORSeal.jpg"/></a></center>
+   
+</div>
+
+<div class="widget_quick">
+    
+<img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/header.png"/></a>
+    
+<a href="http://sc.judiciary.gov.ph/" title="Supreme Court of the Philippines" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/sc.png"  alt="Supreme Court of the Philippines"  title="Supreme Court of the Philippines" /></a>
+
+<a href="http://ca.judiciary.gov.ph/" title="Cour of Appeals" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/ca.png"  alt="Cour of Appeals"  title="Cour of Appeals" /></a>
+
+<a href="http://sb.judiciary.gov.ph/" title="Sandiganbayan" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/sb.png"  alt="Sandiganbayan"  title="Sandiganbayan" /></a>
+
+<a href="http://cta.judiciary.gov.ph/" title="Court of Tax Appeals" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/cta.png"  alt="Court of Tax Appeals"  title="Court of Tax Appeals" /></a></li>
+
+<a href="http://jbc.judiciary.gov.ph/" title="Judicial and Bar Council" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/jbc.png"  alt="Judicial and Bar Council"  title="Judicial and Bar Council" /></a>
+
+<a href="http://oca.judiciary.gov.ph/" title="Office of the Court Administrator" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/oca.png"  alt="Office of the Court Administrator"  title="Office of the Court Administrator" /></a>
+
+<a href="http://philja.judiciary.gov.ph/" title="Philippine Judicial Academy" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/philja.png"  alt="Philippine Judicial Academy"  title="Philippine Judicial Academy" /></a>
+
+<!--
+<a href="http://pmc.judiciary.gov.ph/" title="Philippine Meditation Center" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/pmc.png"  alt="Philippine Meditation Center"  title="Philippine Meditation Center" /></a>
+-->
+
+</div>
+
+<div id="linkcat-5" class="widget"><h4>Foreign Supreme Courts</h4>
+    <ul class='xoxo blogroll'>
+<li><a href="http://www.scourt.go.kr" target="_blank">Korea, South</a></li>
+<li><a href="http://www.kehakiman.gov.my/jugdment/fc/latest.shtml" target="_blank">Malaysia</a></li>
+<li><a href="http://www.supcourt.gov.sg/" target="_blank">Singapore</a></li>
+<li><a href="http://www.supremecourtus.gov/" target="_blank">United States of America</a></li>
+
+    </ul>
+</div>
+</div>
+<div id="left">
+<div class="single_content">
+<br>    
+<div align='right'><img src='https://elibrary.judiciary.gov.ph/assets/images/printer.png'>&nbsp;&nbsp;<a href='https://elibrary.judiciary.gov.ph/thebookshelf/showdocsfriendly/5/7796' target='_blank'>View printer friendly version</a></div>
+<br>
+   
+				83 OG No. 13, 1420 (March 30, 1987)
+				<BR><BR>
+				<CENTER>
+				<H2 style='background-color:#cccccc;padding-top:10px;padding-bottom:10px;'>[ EXECUTIVE ORDER NO. 126, January 30, 1987 ]</H2>
+				<H3>REORGANIZING THE MINISTRY OF LABOR AND EMPLOYMENT AND FOR OTHER PURPOSES</H3>
+				</CENTER>
+				<BR><BR><div align="justify">RECALLING that the reorganization of the government is mandated expressly in Article III of the Freedom Constitution;<br><br>HAVING IN MIND that pursuant to Executive Order No. 5 (1986), it is directed that necessary and proper changes in the organizational and functional structures of the government, its agencies and instrumentalities, be effected in order to promote efficiency and effectiveness in the delivery of public services;<br><br>CONSIDERING that it has become necessary to introduce critical structural and functional changes in the Ministry of Labor and Employment to make it more responsive to the urgent demands of national economic recovery;<br><br>BELIEVING that the same Ministry has to streamline its operation by rationalizing its functions, structure and organization to make it more efficient and effective in undertaking its principal mission of translating the declared policy of the state on labor into meaningful programs on employment promotion, manpower development and utilization, advancement of workers welfare, provision for a decent living wage and other just and humane conditions of work and promotion of sound and stable industrial harmony as essential components of national economic recovery and developments;<br><br>RECOGNIZING that women and rural workers have a vital role in nation-building, the same Ministry has to create, promote and develop the conditions for their full utilization, including their protection and welfare.<br><br>NOW, THEREFORE, I, CORAZON C. AQUINO, by the powers vested in me by the sovereign will of the Filipino People and the Freedom Constitution, do hereby order:<br><br>SECTION 1. <span style="text-decoration: underline;">Title</span>. This Executive Order shall otherwise be known as the Reorganization Act of the Ministry of Labor and Employment.<br><br>SECTION 2. <span style="text-decoration: underline;">Reorganization</span>. The Ministry of Labor and Employment, hereinafter referred to as Ministry, is hereby reorganized, structurally and functionally in accordance with the provisions of this Executive Order.<br><br>SECTION 3. <span style="text-decoration: underline;">Declaration of Policy</span>. It is the declared policy of the State to afford protection to labor, promote full employment, ensure equal work opportunities regardless of sex, race, or creed, and regulate the relations between workers and employers. The State shall assure the rights of the workers to self-organization, collective bargaining, security of tenure, and just and humane conditions of work.<br><br>SECTION 4. <span style="text-decoration: underline;">Mandate and Objectives</span>. The Ministry shall be the primary policy, programming, coordinating and administrative entity of the Executive Branch of the government in the field of labor and employment. It shall assume primary responsibility for:<br><br><table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="85%"><tbody><tr><td valign="top" width="25">(a)</td><td valign="top"><div align="justify">The promotion of gainful employment opportunities and the optimization of the development and utilization of the country?s manpower resources;<br><br></div></td></tr><tr><td valign="top" width="25">(b)</td><td valign="top"><div align="justify">The advancement of workers welfare by providing for just and humane working conditions and terms of employment;<br><br></div></td></tr><tr><td valign="top" width="25">(c)</td><td valign="top"><div align="justify">The maintenance of industrial peace by promoting harmonious, equitable, and stable employment relations that assure equal protection for the rights of all concerned parties.</div></td></tr></tbody></table><br>SECTION 5. <span style="text-decoration: underline;">Powers and Functions</span>. In pursuit of its mandate, the Ministry shall have the following powers and functions:<br><br><table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="85%"><tbody><tr><td valign="top" width="25">(a)<br></td><td valign="top"><div align="justify">Formulate and recommend policies, plans and programs for manpower development, training, allocation, and utilization;<br><br></div></td></tr><tr><td valign="top" width="25">(b)<br></td><td valign="top"><div align="justify">Protect and promote the interest of every citizen desiring to work locally or overseas by securing for him the most equitable terms and conditions of employment, and by providing social and welfare services;<br><br></div></td></tr><tr><td valign="top" width="25">(c)<br></td><td valign="top"><div align="justify">Regulate the employment of aliens, including the establishment of a registration and/or permit system for such aliens;<br><br></div></td></tr><tr><td valign="top" width="25">(d)<br></td><td valign="top"><div align="justify">Formulate general guidelines concerning wage and income policy;<br><br></div></td></tr><tr><td valign="top" width="25">(e)<br></td><td valign="top"><div align="justify">Recommend necessary adjustments in wage structures with a view to developing a wage system that is consistent with national economic and social development plans;<br><br></div></td></tr><tr><td valign="top" width="25">(f)</td><td valign="top"><div align="justify">Provide for safe, decent, humane and improved working conditions and environment for all workers, particularly women and young workers;<br><br></div></td></tr><tr><td valign="top" width="25">(g)</td><td valign="top"><div align="justify">Maintain harmonious, equitable and stable labor relations system that is supportive of the national economic policies and programs;<br><br></div></td></tr><tr><td valign="top" width="25">(h)</td><td valign="top"><div align="justify">Uphold the right of workers and employers to organize and to promote free collective bargaining as the foundation of the labor relations system;<br><br></div></td></tr><tr><td valign="top" width="25">(i)<br></td><td valign="top"><div align="justify">Provide and ensure the fair and expeditious settlement and disposition of labor and industrial disputes through collective bargaining, grievance machinery, conciliation, mediation, voluntary arbitration, compulsory arbitration as may be provided by law, and other modes that may be voluntarily agreed upon by the parties concerned.</div></td></tr></tbody></table><br>SECTION 6. <span style="text-decoration: underline;">Minister of Labor and Employment.</span> The authority and responsibility for the exercise of the mandate of the Ministry and for the discharge of its powers and functions shall be vested in the Minister of Labor and Employment, hereinafter referred to as the Minister, who shall be appointed by the President and who shall have supervision and control over the Ministry. For such purposes, the Minister shall have the following powers and functions:<br><br><table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="85%"><tbody><tr><td valign="top" width="25">(a) </td><td valign="top"><div align="justify">Advise the President on the promulgation of executive/administrative orders, other regulative issuances and legislative proposals on matters pertaining to labor and employment;<br><br></div></td></tr><tr><td valign="top" width="25">(b)</td><td valign="top"><div align="justify">Formulate policies, guidelines, rules and regulations and other issuances necessary to carry out Ministry policies, plans, programs and projects;<br><br></div></td></tr><tr><td valign="top" width="25">(c)</td><td valign="top"><div align="justify">Issue orders, directives, rules and regulations and other issuances to carry out labor and employment policies, plans, programs and projects;<br><br></div></td></tr><tr><td valign="top" width="25">(d)</td><td valign="top"><div align="justify">Provide overall direction, supervision, and control over all offices under the Ministry to ensure effective and efficient implementation of its policies, plans, programs and projects;<br><br></div></td></tr><tr><td valign="top" width="25">(e) <br></td><td valign="top"><div align="justify">Coordinate with other government offices, labor organizations, employers associations, and any other group to carry out the mandate of the Ministry;<br><br></div></td></tr><tr><td valign="top" width="25">(f)</td><td valign="top"><div align="justify">Evaluate the policy, plans, programs and project accomplishment of the Ministry;<br><br></div></td></tr><tr><td valign="top" width="25">(g)</td><td valign="top"><div align="justify">Prepare reports for the President and for the public;<br><br></div></td></tr><tr><td valign="top" width="25">(h)</td><td valign="top"><div align="justify">Delegate authority for the performance of any function to officers and employees of the Ministry;<br><br></div></td></tr><tr><td valign="top" width="25">.(i)</td><td valign="top"><div align="justify">Exercise such other powers and functions as may be provided by law or assigned by the President.</div></td></tr></tbody></table><br>SECTION 7. <span style="text-decoration: underline;">Office of the Minister</span>. The Office of the Minister shall consist of the Minister and his immediate staff.<br><br>SECTION 8. <span style="text-decoration: underline;">Deputy Minister</span>. The Minister shall be assisted by not more than four (4) Deputy Ministers who shall be appointed by the President upon the recommendation of the Minister. The Minister is hereby authorized to delineate and assign the respective functional areas of responsibility of the Deputy Ministers, provided, that such responsibility, a Deputy Minister shall have the following functions:<br><br><table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="85%"><tbody><tr><td valign="top" width="25">(a)<br></td><td valign="top"><div align="justify">Advise and assist the Minister in the formulation and implementation of the Ministry's policies, plans, programs and projects;<br><br></div></td></tr><tr><td valign="top" width="25">(b)<br></td><td valign="top"><div align="justify">Oversee the operational activities of the Ministry<br><br></div></td></tr><tr><td valign="top" width="25">(c)</td><td valign="top"><div align="justify">Coordinate the programs and projects of the Ministry for efficient and effective administration;<br><br></div></td></tr><tr><td valign="top" width="25">(d)<br></td><td valign="top"><div align="justify">Serve as deputy for the Minister;<br><br></div></td></tr><tr><td valign="top" width="25">(e)<br></td><td valign="top"><div align="justify">Perform, when so designated, the power and functions of the Minister, during the latter's absence or incapacity;<br><br></div></td></tr><tr><td valign="top" width="25">(f)</td><td valign="top"><div align="justify">Perform such other functions as may be provided by law or assigned by the Minister to promote the efficiency and effectiveness in the delivery of public services.</div></td></tr></tbody></table><br>SECTION 9. <span style="text-decoration: underline;">Assistant Ministers.</span> The Minister shall likewise be assisted by not more than four (4) Assistant Ministers who shall be appointed by the President upon the recommendation of the Minister. The Minister is hereby authorized to delineate and assign the respective areas of functional responsibility of the Assistant Minister shall assist the Minister and Deputy Ministers in the formulation, determination and implementation of laws, policies, plans, programs and projects on labor and shall oversee the day-to-day administration and supervision of the constituent units of the Ministry.<br><br>SECTION 10. <span style="text-decoration: underline;">Structural Organization</span>. The Ministry shall consist of the Ministry proper comprising the Office of the Minister, the Office of the Deputy and Assistant Ministers, the Services and the Staff Bureau, and its Regional Offices.<br><br>SECTION 11. <span style="text-decoration: underline;">Planning Service</span>. The Planning Service shall provide the Ministry with efficient, effective and economical services relating to planning, programming, project development and evaluation, and the development and implementation of a management information system.<br><br>SECTION 12. <span style="text-decoration: underline;">Administrative Service</span>. The Administrative Service shall provide the Ministry with efficient, effective and economical services relating to records, management, supplies, equipment, collections, disbursements, building administration and maintenance, security and custodial work.<br><br>SECTION 13. <span style="text-decoration: underline;">Human Resource Development Service.</span> The Human Resource Development Service shall provide the Ministry with a program and corresponding projects that shall make available training, education and development opportunities needed to upgrade the levels of competence and productivity of Ministry managers and personnel. It shall absorb the powers and functions of the Administrative Service in relation to the development and administration of personnel programs including selection and placement, development, performance evaluation, employee relations and welfare.<br><br>SECTION 14. <span style="text-decoration: underline;">Financial Management Service</span>. The Financial and Management Service shall be responsible for providing the Ministry with efficient, effective and economical services relating to budgetary, financial, management improvement and internal control matters.<br><br>SECTION 15. <span style="text-decoration: underline;">Legal Service.</span> The Legal Service shall provide legal advice and service to Ministry officers and employees; prepare informative or clarificatory opinions on labor laws, rules and regulations for uniform interpretation thereof; answer legal queries from the public; assist the Office of the Solicitor General in suits involving the Ministry or its officers or employees or acts as their principal counsel in all actions taken in their official capacity of other causes before judicial or administrative bodies.<br><br>SECTION 16. <span style="text-decoration: underline;">International Labor Affairs Service</span>. The International Labor Affairs Service shall be responsible for monitoring the observance and implementation of all obligations, courtesies, and facilities required by international labor affairs, particularly the International Labor Organization, the Conference of Asian Pacific Labor Ministries, the ASEAN Labor Ministers Meeting of which the Philippines is a member, and related international labor standards and agreements reached in various international labor forums, treaties, and other multilateral, bilateral or multi-bilateral agreements in the are of labor and employment; provide staff support and policy guidelines to the Minister in the supervision, monitoring and reporting of the activities of the Philippine overseas labor officers assigned in different countries; serve as the instrumentality of the Ministry for technical cooperation programs and activities with other countries and international institutions.<br><br>SECTION 17. <span style="text-decoration: underline;">Information and Publications Service</span>. The Information and Publication Service shall be responsible for promoting rapport and understanding between the Ministry and the public through the development of public relations programs and the dissemination of accurate and updated information on labor and employment, by means of publications and media coverages of special events and related matters on the Ministry's policies, plans, programs, and projects; shall likewise be responsible for providing answers to queries from the public regarding the Ministry's policies, rules, regulations, programs, activities and services.<br><br>SECTION 18. <span style="text-decoration: underline;">Bureaus</span>. The following staff bureaus of the Ministry are hereby retained and shall continue to have the same functions, except as otherwise provided herein:<br><br><table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="85%"><tbody><tr><td valign="top" width="25"> (a) </td><td valign="top"> Bureau of Local Employment <br><br></td></tr><tr><td valign="top" width="25"> (b) </td><td valign="top"> Bureau of Women and Young Workers' <br><br></td></tr><tr><td valign="top" width="25"> (c) </td><td valign="top"> Bureau of Rural Workers; <br><br></td></tr><tr><td valign="top" width="25"> (d) </td><td valign="top"> Bureau of Labor Relations, which shall continue to performs its present functions except those to be absorbed by the National Mediation and Conciliation Board as provided under Section 29 (c) hereof; and <br><br></td></tr><tr><td valign="top" width="25"> (e) </td><td valign="top"> Bureau of Working Conditions. </td></tr></tbody></table><br>SECTION 19. <span style="text-decoration: underline;">Attached Agencies</span>. The following agencies shall continue to be attached to the Ministry for policy and program coordination and administrative supervision:<br><br><table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="85%"><tbody><tr><td valign="top" width="25">(a)</td><td valign="top"><div align="justify">National Wages Council;<br><br></div></td></tr><tr><td valign="top" width="25">(b)</td><td valign="top"><div align="justify">Philippine Overseas Employment Administration;<br><br></div></td></tr><tr><td valign="top" width="25">(c)</td><td valign="top"><div align="justify">Employees' Compensation Commission which is hereby reorganized to include the Executive Director of the ECC as an ex-officio member of the Commission;<br><br></div></td></tr><tr><td valign="top" width="25">(d)</td><td valign="top"><div align="justify">The National Manpower and Youth Council;<br><br></div></td></tr><tr><td valign="top" width="25">(e)</td><td valign="top"><div align="justify">The National Labor Relations Commission; <br><br></div></td></tr><tr><td valign="top" width="25">(f)</td><td valign="top"><div align="justify">The Welfare Fund for Overseas Workers' administration which is hereby renamed as the Overseas Workers' Welfare Administration;<br><br></div></td></tr><tr><td valign="top" width="25">(g)</td><td valign="top"><div align="justify">Maritime Training Council; and<br><br></div></td></tr><tr><td valign="top" width="25">(h)</td><td valign="top"><div align="justify">National Maritime Polytechnic</div></td></tr></tbody></table><br>SECTION 20. <span style="text-decoration: underline;">Center for Labor Studies</span>. There is hereby created a Center for Labor Studies, hereinafter referred to as the Center, which shall be under the administrative supervision of the Minister. The Center shall absorb the research and publication functions of the Institute of Labor and Manpower Studies which is hereby abolished in accordance with Section 29 (b). The Center, to be headed by an Executive Director, assisted by a Deputy Executive Director, shall have the following functions:<br><br><table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="85%"><tbody><tr><td valign="top" width="25">(a)</td><td valign="top"><div align="justify">Undertake research and studies in all areas of labor and manpower policy and administration;<br><br></div></td></tr><tr><td valign="top" width="25">(b)</td><td valign="top"><div align="justify">Review the rationale of existing legislation and regulations and analyze the costs involved in the implementation of such legislation against the benefits expected to be derived;<br><br></div></td></tr><tr><td valign="top" width="25">(c)</td><td valign="top"><div align="justify">Study and develop innovative and indigenous approaches towards the promotion of harmonious and productive labor-management relations and the improvement of workers' welfare services;<br><br></div></td></tr><tr><td valign="top" width="25">(d)</td><td valign="top"><div align="justify">Develop and undertake research programs and projects in collaboration with other national agencies to enhance the Ministry's capability to participate in national decision and policy making;<br><br></div></td></tr><tr><td valign="top" width="25">(e)</td><td valign="top"><div align="justify">Enter into agreements with international or bilateral agencies for the carrying out of the foregoing functions;<br><br></div></td></tr><tr><td valign="top" width="25">(f)</td><td valign="top"><div align="justify">Expand the scope of its research interests into other countries and regions;<br><br></div></td></tr><tr><td valign="top" width="25">(g)</td><td valign="top"><div align="justify">Publish its research studies for dissemination to government as well as to all concerned parties; and<br><br></div></td></tr><tr><td valign="top" width="25">(h)</td><td valign="top"><div align="justify">Perform such other functions as may be provided by law or assigned by the Minister.</div></td></tr></tbody></table><br>SECTION 21. <span style="text-decoration: underline;">Bureau of Labor and Employment Statistics</span>. A Bureau of Labor and Employment Statistics is hereby created and shall absorb the functions of the Labor Statistics Service which is hereby abolished in accordance with Section 29 (b). The Bureau shall have the following functions:<br><br><table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="85%"><tbody><tr><td valign="top" width="25">(a)</td><td valign="top"><div align="justify"> Formulate, develop and implement plans and programs on the labor statistical system in order to provide the government with timely, accurate and reliable data on labor and employment.<br><br></div></td><td valign="top"><br></td><td valign="top"><br></td></tr><tr><td valign="top" width="25">(b)</td><td valign="top"> <div align="justify">Conduct nationwide surveys and studies which will generate trends and structures on labor and employment.<br><br></div></td></tr><tr><td valign="top" width="25">(c)</td><td valign="top"> <div align="justify">Develop and prescribe uniform statistical standards, nomenclatures and methodologies for the collection, processing, presentation and analysis of labor and employment data. <br><br></div></td></tr><tr><td valign="top" width="25">(d)</td><td valign="top"> <div align="justify">Establish appropriate mechanism for the coordination of all statistical activities in the Ministry and for collaboration with other government and private agencies including international research organizations in the conduct of surveys and studies in the area of labor and employment. <br><br></div></td></tr><tr><td valign="top" width="25">(e)</td><td valign="top"> <div align="justify">Disseminate statistical information and provide statistical services/advice to the users by establishing and provide statistical services/advice to the users by establishing a data bank and issuing the Bureau's statistical materials and research findings. <br><br></div></td></tr><tr><td valign="top" width="25">(f)</td><td valign="top"> <div align="justify">Develop and undertake programs and projects geared towards the enhancement of the technical competence of the Ministry on theories, techniques and methodologies for the improvement of the labor statistical system.<br><br> </div></td></tr><tr><td valign="top" width="25"> (g) </td><td valign="top"> <div align="justify">Monitor and exercise technical supervision over the statistical units in the Ministry and its agencies. <br><br></div></td></tr><tr><td valign="top" width="25"> (h) </td><td valign="top"> <div align="justify">Perform such other functions as may be provided by law or assigned by the Minister. </div></td></tr></tbody></table><br>SECTION 22. <span style="text-decoration: underline;">National Conciliation and Mediation Board</span>. A National Conciliation and Mediation Board, herein referred to as the ?Board?, is hereby created and which shall absorb the conciliation, mediation and voluntary arbitration functions of the Bureau shall be composed of an Administrator and two (2) Deputy Administrators. It shall be an attached agency under the administrative supervision of the Minister of Labor and Employment.<br><br>The Administrator and the Deputy Administrator shall be appointed by the President upon recommendation of the Minister of Labor and Employment. There shall be as many Conciliators-Mediators as the needs of the public service require, who shall have at least three (3) years of experience in handling labor relations and who shall be appointed by the President upon recommendation of the Minister.<br><br>The Board shall have its main office in Metropolitan Manila and its Administrator shall exercise supervision over Conciliators-Mediators and all its personnel. It shall establish as many branches as there are administrative regions in the country, with as many Conciliators-Mediators as shall be necessary for its effective operation. Each branch of the Board shall be headed by an Executive Conciliator-Mediator.<br><br>The Board shall have the following functions:<br><br><table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="85%"><tbody><tr><td valign="top" width="25">(a)<br></td><td valign="top"><div align="justify">Formulate policies, programs, standards, procedures, manuals of operation and guidelines pertaining to effective mediation and conciliation of labor disputes;<br><br></div></td></tr><tr><td valign="top" width="25">(b)</td><td valign="top"><div align="justify">Perform preventive mediation and conciliation functions;<br><br></div></td></tr><tr><td valign="top" width="25">(c)</td><td valign="top"><div align="justify">Coordinate and maintain linkages with other sectors or institutions, and other government authorities concerned with mattes relative to the prevention and settlement of labor disputes;<br><br></div></td></tr><tr><td valign="top" width="25">(d)</td><td valign="top"><div align="justify">Formulate policies, plans, programs, standards, procedures, manuals of operation and guidelines pertaining to the promotion of cooperative and non-adversarial schemes, grievance handling, voluntary arbitration and other voluntary modes of dispute settlement;<br><br></div></td></tr><tr><td valign="top" width="25">(e)</td><td valign="top"><div align="justify">Administer the voluntary arbitration program; maintain/update a list of voluntary arbitration; compile arbitration awards and decisions;<br><br></div></td></tr><tr><td valign="top" width="25">(f)</td><td valign="top"><div align="justify">Provide counseling and preventive mediation assistance particularly in the administration of collective agreements;<br><br></div></td></tr><tr><td valign="top" width="25">(g)</td><td valign="top"><div align="justify">Monitor and exercise technical supervision over the Board programs being implemented in the regional offices; and</div></td></tr><tr><td valign="top" width="25">(h)</td><td valign="top"><div align="justify">Perform such other functions as may be provided by law or assigned by the Minister.</div></td></tr></tbody></table><br>SECTION 23. <span style="text-decoration: underline;">Transfer</span>. The National Productivity Commission is hereby transferred from the National Economic Development Authority and attached to the Ministry in accordance with Section 29 (c) hereof. The Commission shall primarily deal with productivity promotion and enhancement, education and training, coordination/monitoring, funding and the conduct of special and policy studies directly related to its activities. It shall have the Minister of Trade and Industry as Chairman and the Minister of Labor and Employment as Vice-Chairman.<br><br>SECTION 24. <span style="text-decoration: underline;">Regional Offices</span>. The Ministry is hereby authorized to establish, operate and maintain such ministry-wide Regional Offices in each of the administrative regions of the country, insofar as necessary, which shall be headed by a Regional Director who shall have supervision and control thereof. The Regional Director, whenever necessary, shall be assisted by an Assistant Regional Director. A Regional Office shall have, within its regional area, the following functions:<br><br><table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="85%"><tbody><tr><td valign="top" width="25">(a)</td><td valign="top"><div align="justify">Implement laws, policies, plans, programs, projects, rules and regulations of the Ministry;<br><br></div></td></tr><tr><td valign="top" width="25">(b)</td><td valign="top"><div align="justify">Provide economical, efficient and effective service to the people;<br><br></div></td></tr><tr><td valign="top" width="25">(c)</td><td valign="top"><div align="justify">Coordinate with regional offices of other ministries and agencies;<br><br></div></td></tr><tr><td valign="top" width="25">(d)</td> <td valign="top"><div align="justify">Coordinate with local government units; and<br><br></div></td></tr><tr><td valign="top" width="25">(e)</td><td valign="top"><div align="justify">Perform such other functions as may be provided by law or assigned by the Minister.</div></td></tr></tbody></table><br>SECTION 25. <span style="text-decoration: underline;">New Structure and Pattern</span>. Upon approval of this Executive Order, the officers and employees of the Ministry shall in a hold over capacity, continue to perform their respective duties and responsibilities and receive the corresponding salaries and benefits unless in the meantime they are separated from government service pursuant to Executive Order No. 17 (1986) or Article III of the Freedom Constitution.<br><br>The New position structure and staffing pattern of the Ministry shall be approved and prescribed by the Minster for the Ministry within one hundred twenty (120) days from the approval of this Executive Order and the authorized positions created thereunder shall be filled with regular appointments by him or by the President as the case may be. Those incumbents whose positions are not included therein or who are not appointed shall be deemed separated from the service. Those separated from the service shall receive the retirement benefits to which they may be entitled under existing laws, rules and regulations. Otherwise, they shall be paid the equivalent of one-month basic salary for every year of service, or the equivalent of one-month basic salary for every year of service, or the equivalent nearest fraction thereof favorable to them on the basis of the highest salary received, but in no case shall such payment exceed the equivalent of 12 months salary.<br><br>No court or administrative body shall issue any writ or preliminary injunctions or restraining order to enjoin the separation/replacement of any officer or employee affected under this Executive Order.<br><br>SECTION 26. <span style="text-decoration: underline;">Prohibition Against Reorganizational Change</span>. No change in the reorganization herein prescribed shall be valid except upon prior approval of the President for the purposes of promoting efficiency and effectiveness in the delivery of public services.<br><br>SECTION 27. <span style="text-decoration: underline;">Funding</span>. Funds needed to carry out the provisions of this Executive Order shall be taken from funds available in the Ministry.<br><br>SECTION 28. <span style="text-decoration: underline;">Implementing Authority of Minister</span>. The Minister shall issue such rules, regulations and other issuances as may be necessary to ensure the effective implementation of the provisions of this Executive Order.<br><br>SECTION 29. <span style="text-decoration: underline;">Transitory Provisions</span>. In the abolition/transfer of entity/functions as prescribed in the Executive Order, the following rules shall be observed:<br><br><table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="85%"><tbody><tr><td valign="top" width="25">(a)</td><td valign="top"><div align="justify">Any transfer of entities shall include the functions, appropriations, funds, records, equipment, facilities, other properties, assets, and liabilities and of the transferred entity as well as the personnel thereof as may be necessary, who shall, in a hold over capacity, continue to perform their respective duties and responsibilities and receive the corresponding salaries and benefits unless in the meantime they are separated from government service pursuant to Executive Order No. 17 (1986) or Article III of the Freedom Constitution. Those personnel from the transferred entity whose positions are not included in the new position structure and staffing pattern approved by the Minister or who are not reappointed shall be entitled to the benefits provided in the second paragraph of Section 25 hereof.<br><br></div></td></tr><tr><td valign="top" width="25">(b)</td><td valign="top"><div align="justify">Any transfer of functions which results in the abolition of the entity that has exercised such transferred functions shall include as may be necessary, to the proper discharge of the transferred functions, the appropriations, funds, records, equipment, facilities, other assets, and personnel of the entity from which such functions have been transferred. The remaining appropriations and funds shall revert to the General Fund and the remaining records, equipment, facilities and other assets shall be allocated to such appropriate units as the Minister shall determine or otherwise shall be disposed of, in accordance with the Auditing Code and other pertinent laws, rules and regulations. The liabilities, if any, of the abolished entity shall be treated likewise in accordance with the Auditing Code and other pertinent laws, rules and regulations. Incumbents of the abolished entity shall, in a hold over capacity continue to perform their respective duties and responsibilities and receive the corresponding salaries and benefits unless in the meantime they are separated from government service pursuant to Executive Order No. 17 (1986) or Article III of the Freedom Constitution. Any such personnel whose position is not included in the new position structure and staffing pattern approved by the Minister or who is not reappointed shall be entitled to the benefits provided in the second paragraph of Section 25 hereof.<br><br></div></td></tr><tr><td valign="top" width="25">(c)</td><td valign="top"><div align="justify">Any transfer of functions which does not result un the abolition of the entity that has exercised such transferred functions shall include the appropriations, funds, records, equipment, facilities, other assets as well as the personnel of the entity from which such functions have been transferred that are necessary to the proper discharge of such transferred functions. The liabilities, if any, which have been incurred in connection with the discharge of the transferred functions shall be allocated in accordance with the Auditing Code and the pertinent laws, rules and regulations. Such personnel shall, in a hold over capacity, continue to perform their respective duties and responsibilities and receive the corresponding salaries and benefits unless in the meantime they are separated from government service pursuant to Executive Order No. 17 (1986) or Article III of the Freedom Constitution. Any such personnel whose position is not included in the new position structure and staffing pattern approved by the Minster or who is not reappointed shall be entitled t the benefits provided in the second paragraph of Section 25 hereof.<br><br></div></td></tr><tr><td valign="top" width="25">(d)</td><td valign="top"><div align="justify">In case of the abolition of an entity which does not result in the transfer of its functions to another entity, the appropriations and funds of the abolished entity shall revert to the General Fund, while the records, equipment, facilities and other assets thereof shall be allocated to such appropriate units as the Minister shall determine or otherwise shall be disposed of in accordance with the Auditing Code and other pertinent laws, rules and regulations. The liabilities, if any, of the abolished entity shall be treated in accordance with the Auditing Code and other pertinent laws, whiles the personnel thereof shall be entitled to the benefits provided in the second paragraph of Section 25 hereof.</div></td></tr></tbody></table><br>SECTION 30. <span style="text-decoration: underline;">Change of Nomenclatures</span>. In the event of the adoption of a new Constitution which provides for a presidential form of government, the Ministry shall be called Department of Labor and Employment and the titles of Minister, Deputy Minister, and Assistant Minister shall be changed to Secretary, Under Secretary, and Assistant Secretary, respectively.<br><br>SECTION 31 <span style="text-decoration: underline;">Notice or Consent Requirement</span>. If any reorganizational change herein authorized is of such substance or materiality as to prejudice third persons with rights recognized by law or contract such that notice to or consent of creditors is required to be made or obtained pursuant to any agreement entered into with any of such creditors, such notice or consent requirement shall be compiled with prior to the implementation of such reorganizational change.<br><br>SECTION 32. <span style="text-decoration: underline;">Separability Clause</span>. Any portion or provisions of this Executive Order that may declared unconstitutional shall not have the effect of nullifying other portions or provisions hereof as long as such remaining portions or provisions can still subsist and be given effect in their entirety.<br><br>SECTION 33. <span style="text-decoration: underline;">Repealing Clause.</span> All laws, ordinances, rules, regulations, other issuances or parts thereof, which are inconsistent with this Executive Order, are hereby repealed or modified accordingly.<br><br>SECTION 34. <span style="text-decoration: underline;">Effectivity</span>. This Executive Order shall take effect immediately upon its approval.<br><br>APPROVED in the City of Manila, Philippines, this <span style="text-decoration: underline;">30th</span> day of <span style="text-decoration: underline;">January</span>, in the Year of Our Lord, Nineteen Hundred and Eighty-Seven.<br><br style="font-weight: bold;"><div style="text-align: right;"><span style="font-weight: bold;">(Sgd.) CORAZON C. AQUINO</span><br></div><br>By the President:<br><br><span style="font-weight: bold;">(Sgd.) JOKER P. ARROYO</span><br><span style="font-style: italic;">Executive Secretary</span><br></div>
+				  
+
+
+  
+</div>
+</div>
+</div>
+<!-- footer template -->
+<div id="appendix" class="clearfix">
+<div class="app_widget">
+<!-- sidebar_bottom_left -->
+</div>
+
+<!-- Comment out to remove Find Widget in sidebar bottom left-->
+<!--
+<div class="widget">
+<h4>Find it!</h4>
+-->
+
+<div id="credits"><center>&copy; Supreme Court E-Library 2019<br />
+This website was designed and developed, and is maintained, by the E-Library Technical Staff in collaboration with the Management Information Systems Office.</center></div>
+</div>
+
+</div>
+
+<!-- <script src="https://elibrary.judiciary.gov.ph/assets/js/jquery-3.3.1.js"></script> -->
+<!-- <script src="https://elibrary.judiciary.gov.ph/assets/js/jquery-confirm.min.js"></script> -->
+
+<!-- <script>
+var jq = jQuery.noConflict();
+    // Checks if first time to visit the site and displays a popup if it is.
+    if(sessionStorage.getItem('firstVisit')){
+        sessionStorage.setItem('firstVisit','1');
+    }else{
+        sessionStorage.setItem('firstVisit','0');
+    }
+    jq(document).ready(function(){
+        if(sessionStorage.getItem('firstVisit') === "0")
+        {
+            jq.alert({
+                icon: 'fas fa-exclamation-triangle',
+                title: 'NOTICE',
+                animation: 'scale',
+                closeAnimation: 'zoom',
+                animationBounce: 2.5,
+                animationSpeed: 500,
+                buttons:{
+                    gotIt: {
+                        text: '<b>Click Here!</b>',
+                    }
+                },
+                boxWidth: '40%',
+                useBootstrap: false,
+                content: ''+
+                '<ol>'+
+                '<li><i>(05-02-2019)</i> Registration for a new E-library account is currently unavailable. However, existing accounts may still be used and accessed. We apologize for any inconvenience.</li>'+						
+                '</ol>',
+                theme: 'custom',
+            });
+        }
+    });
+</script>-->
+
+</body>
+</html>

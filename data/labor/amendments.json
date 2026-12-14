@@ -459,6 +459,47 @@
       "sha256": "4da7a219a85cc6bd13b59e0ad60f6f751d1bb9a1aa4b05e9fdecab8b5813d6c0"
     },
     {
+      "id": "pd823",
+      "title": "Strengthening free collective bargaining and trade unionism; regulating foreign activities in the labor field: Secs. 4 to 9 and 12 become Arts. 266 to 272 of the Labor Code",
+      "kind": "PD",
+      "number": "823",
+      "approved": "1975-11-03",
+      "effective": "1975-11-03",
+      "changes": [
+        {
+          "article": "266",
+          "action": "insert"
+        },
+        {
+          "article": "267",
+          "action": "insert"
+        },
+        {
+          "article": "268",
+          "action": "insert"
+        },
+        {
+          "article": "269",
+          "action": "insert"
+        },
+        {
+          "article": "270",
+          "action": "insert"
+        },
+        {
+          "article": "271",
+          "action": "insert"
+        },
+        {
+          "article": "272",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1975/pd_823_1975.html",
+      "evidence": "Lawphil page, found by labor-edits-b: it was left out by labor-survey. Sec. 14: 'This Decree shall form part of the Labor Code of the Philippines.' The decree names no article and prints no heading. It is placed by Sec. 14 and by Lawphil's consolidated text of PD 442, which prints Secs. 4, 5, 6, 7, 8 and 12 as Arts. 266 (Requirement for arrest and detention), 267, 268, 269 (Prohibition against aliens), 270 (Regulation of foreign assistance) and 271 (Applicability to farm tenants and rural workers), and Sec. 9 as paragraph (b) of Art. 272 (Penalties). The ids and headings are the consolidated text's; the words are the decree's own. Sec. 9 is the only text of Art. 272 that a listed law prints before BP 130 (which repeals paragraph (b) of the penalties article) and BP 227 (which prints the article whole), so it is an insert of Art. 272 that holds that paragraph alone. Secs. 1 to 3, 10, 11, 13 and 15 are not Code text. The decree has no effectivity clause and no Official Gazette line is saved (the E-Library page has none, lexifina has no entry): publication date not found, so the date of the decree, November 3, 1975, is used, as for PD 865-A. PD 835 and PD 849 amend this decree and are not in the list (see labor-edits-b outcome).",
+      "sha256": "8e77a514ad0fb12a2729685dc6c0aab4885f8990d81395fe7910d367b74dae89"
+    },
+    {
       "id": "pd850",
       "title": "Amending certain articles of PD 442: Books I, II, III, IV and V (recruitment, manpower, hours of work, service charges, compensation, labor relations)",
       "kind": "PD",
@@ -1245,10 +1286,14 @@
         {
           "article": "228",
           "action": "repeal"
+        },
+        {
+          "article": "272",
+          "action": "repeal"
         }
       ],
       "source": "https://lawphil.net/statutes/bataspam/bp1981/bp_130_1981.html",
-      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' (title lists the articles). Secs. 1 to 15 amend Arts. 214, 217, 231, 232, 234, 249 and 250 (paragraphs deleted), 257, 262, 263, 264, 265, 278 (and new paragraphs), 283, 284. Sec. 16: 'Articles 220, 228, paragraph (f) of Article 251, Article 266, paragraph (b) of Article 273 of the Labor Code and all provisions of said Code and other laws ... inconsistent with the provisions of this Act, are hereby repealed.' NUMBERING: from Art. 249 on, the act's numbers are one higher than the final ones: 249 and 250 (unfair labor practices) are 248 and 249, 251(f) is 250, 257 is 256, 262 and 263 (grievance machinery, voluntary arbitration) are 260 and 261, 264 and 265 (strikes, prohibited activities) are 263 and 264, 266 'Improved offer balloting' is 265 (RA 6715 Sec. 28 calls it 'Article 265 ... repealed by Batas Pambansa Blg. 130'), 273(b) is 272, 278 is 277, 283 and 284 (termination, closure) are 282 and 283. Arts. 220 and 228 keep their numbers. Partial repeals (251(f), 273(b)) are listed as amend. The Lawphil notes confirm the numbers (BP 130 on Arts. 248, 249; the bracketed text of Arts. 220 and 228 'Repealed by Section 16, Batas Pambansa Bilang 130'). Sec. 17: 'This Act shall take effect upon its approval'. The Lawphil page says 'Approved: August 14, 1981'; the Supreme Court E-Library page (saved as sc-elibrary-bp130.html) says 'Approved, August 21, 1981' in its heading and at the end, and lexifina has 1981-08-21, so August 21, 1981 is used (published in OG No. 40, 5101, October 5, 1981). labor-edits-a: the strike articles 263 and 264 are inserts (the base holds none). The repeal of 265 (improved offer balloting) is dropped, because no listed law creates that article before; 272 (Art. 273(b)) is dropped for the same reason and BP 227 inserts Art. 273. Sec. 16's repeal of paragraph (f) of Art. 251 is an amend of 250.",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' (title lists the articles). Secs. 1 to 15 amend Arts. 214, 217, 231, 232, 234, 249 and 250 (paragraphs deleted), 257, 262, 263, 264, 265, 278 (and new paragraphs), 283, 284. Sec. 16: 'Articles 220, 228, paragraph (f) of Article 251, Article 266, paragraph (b) of Article 273 of the Labor Code and all provisions of said Code and other laws ... inconsistent with the provisions of this Act, are hereby repealed.' NUMBERING: from Art. 249 on, the act's numbers are one higher than the final ones: 249 and 250 (unfair labor practices) are 248 and 249, 251(f) is 250, 257 is 256, 262 and 263 (grievance machinery, voluntary arbitration) are 260 and 261, 264 and 265 (strikes, prohibited activities) are 263 and 264, 266 'Improved offer balloting' is 265 (RA 6715 Sec. 28 calls it 'Article 265 ... repealed by Batas Pambansa Blg. 130'), 273(b) is 272, 278 is 277, 283 and 284 (termination, closure) are 282 and 283. Arts. 220 and 228 keep their numbers. Partial repeals (251(f), 273(b)) are listed as amend. The Lawphil notes confirm the numbers (BP 130 on Arts. 248, 249; the bracketed text of Arts. 220 and 228 'Repealed by Section 16, Batas Pambansa Bilang 130'). Sec. 17: 'This Act shall take effect upon its approval'. The Lawphil page says 'Approved: August 14, 1981'; the Supreme Court E-Library page (saved as sc-elibrary-bp130.html) says 'Approved, August 21, 1981' in its heading and at the end, and lexifina has 1981-08-21, so August 21, 1981 is used (published in OG No. 40, 5101, October 5, 1981). labor-edits-a: the strike articles 263 and 264 are inserts (the base holds none). The repeal of 265 (improved offer balloting) is dropped, because no listed law creates that article before; 272 (Art. 273(b)) is dropped for the same reason and BP 227 inserts Art. 273. Sec. 16's repeal of paragraph (f) of Art. 251 is an amend of 250. labor-edits-b: Sec. 16 repeals paragraph (b) of Art. 273 (id 272), which PD 823 Sec. 9 created; the article held only that paragraph, so 272 is repealed (BP 227 restores it). The repeal of Art. 266 (improved offer balloting, id 265) is still not listed: no listed law creates 265.",
       "sha256": "4bb5d12f6359f10a80e2444e36de1dd71df5ed82cd22990a89df46fbe8966214"
     },
     {
@@ -1285,7 +1330,7 @@
         },
         {
           "article": "272",
-          "action": "insert"
+          "action": "restore"
         }
       ],
       "source": "https://lawphil.net/statutes/bataspam/bp1982/bp_227_1982.html",
@@ -1393,23 +1438,6 @@
       "sha256": "ed631332c64892b9c42b553da3b98f808541362f0cd0e0316426b71939e9f40b"
     },
     {
-      "id": "eo126",
-      "title": "Reorganizing the Ministry of Labor and Employment: Sec. 19(c) adds the ECC Executive Director to the Employees' Compensation Commission (Art. 176)",
-      "kind": "EO",
-      "number": "126",
-      "approved": "1987-01-31",
-      "effective": "1987-01-31",
-      "changes": [
-        {
-          "article": "176",
-          "action": "amend"
-        }
-      ],
-      "source": "https://lawphil.net/executive/execord/eo1987/eo_126_1987.html",
-      "evidence": "Lawphil page. Sec. 19(c): the Employees' Compensation Commission 'is hereby reorganized to include the Executive Director of the ECC as an ex-oficio member of the Commission'. The order names no article; the Lawphil PD 442 page marks Art. 176 'as amended by Section 19 [c], Executive Order No. 126', so it is an amend of 176 (labor-survey decided this). Sec. 34: 'This Executive Order shall take effect immediately upon its approval'; approved January 31, 1987 (the page heading and its last line). lexifina has 1987-03-30; no publication line is saved, so the approval date stays (see data/dates-check.json).",
-      "sha256": "f2f5fcd830ce2551c23fca397b55f11a3d651ef4a62a501b9812291b438878f4"
-    },
-    {
       "id": "eo111",
       "title": "Amending certain provisions of the Labor Code: apprenticeship, labor organizations, strikes",
       "kind": "EO",
@@ -1473,6 +1501,23 @@
       "source": "https://lawphil.net/executive/execord/eo1986/eo_111_1986.html",
       "evidence": "Lawphil page; found by the lead list and because the Lawphil PD 442 page cites it in its notes. Secs. 1 to 9: Arts. 60 and 61, Art. 128(b), Art. 211(c), Art. 234(c), Sec. 5 repeals 'the provisions of Article 258 and the second paragraphs of Article 239 and 241 ... relating to ... one-union-one industry', Art. 245, Arts. 257 and 258, Art. 264(c),(f), Art. 265(d). NUMBERING: Art. 245 'Right of employees in the public service' is 244, Arts. 257 and 258 (representation issues) are 256 and 257, Art. 264 (strikes) is 263, Art. 265 (prohibited activities) is 264; the Lawphil notes agree. The repeals of Sec. 5 are listed as amend of 239 and 241 (second paragraphs); the 'Article 258' of Sec. 5 has no matching provision in the final numbering and the two bracketed articles that the Lawphil page marks 'Repealed by Executive Order No. 111' (federation conditions) are not named by number in the order, so no repeal is listed (see outcome). Sec. 10 tells the Ministry to renumber the affected provisions. Sec. 13: takes effect fifteen days after publication in the Official Gazette. Published in 83 OG No. 7, 577 (February 16, 1987) (Supreme Court E-Library line, saved as sc-elibrary-eo111.html), so effective March 3, 1987. lexifina has no row. labor-edits-b: Sec. 5 is read by subject, as the Lawphil consolidated page marks it: the conditions for registration of federations (237-a) are repealed, and the second paragraphs of 238 (restructuring of registered organizations) and 240 (incumbent affiliates) go. The order prints them as Arts. 258, 239 and 241. The earlier list entries 239 and 241 (amend) are dropped.",
       "sha256": "18a24f399c78c66b809d03be11bea070dd2d78341566dd70094fbf89c8591caa"
+    },
+    {
+      "id": "eo126",
+      "title": "Reorganizing the Ministry of Labor and Employment: Sec. 19(c) adds the ECC Executive Director to the Employees' Compensation Commission (Art. 176)",
+      "kind": "EO",
+      "number": "126",
+      "approved": "1987-01-30",
+      "effective": "1987-03-30",
+      "changes": [
+        {
+          "article": "176",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/executive/execord/eo1987/eo_126_1987.html",
+      "evidence": "Lawphil page. Sec. 19(c): the Employees' Compensation Commission 'is hereby reorganized to include the Executive Director of the ECC as an ex-oficio member of the Commission'. The order names no article; the Lawphil PD 442 page marks Art. 176 'as amended by Section 19 [c], Executive Order No. 126', so it is an amend of 176 (labor-survey decided this). Sec. 34: 'This Executive Order shall take effect immediately upon its approval'. Following the repo rule, 'immediately' runs from publication in the Official Gazette: the E-Library line reads '83 OG No. 13, 1420 (March 30, 1987)' (saved as sc-elibrary-eo126.html), so it takes effect on 1987-03-30; lexifina agrees. The order is dated January 30, 1987 on E-Library and in lexifina; the Lawphil page heading and last line print January 31, and the approval date here follows E-Library.",
+      "sha256": "f2f5fcd830ce2551c23fca397b55f11a3d651ef4a62a501b9812291b438878f4"
     },
     {
       "id": "eo179",
@@ -1674,7 +1719,7 @@
         },
         {
           "article": "269",
-          "action": "insert"
+          "action": "amend"
         },
         {
           "article": "272",

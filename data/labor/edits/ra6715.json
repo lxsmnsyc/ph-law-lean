@@ -214,11 +214,11 @@
       "note": "Sec. 28 incorporates the article in lieu of Art. 265, which BP 130 repealed."
     },
     {
-      "op": "insert",
+      "op": "replace",
       "article": "269",
-      "after": "265",
       "heading": "Prohibition against aliens; Exceptions.",
-      "text": "All aliens, natural or juridical, as well as all foreign organizations are strictly prohibited from engaging directly or indirectly in all forms of trade union activities without prejudice to normal contacts between Philippine labor unions and recognized international labor centers: Provided, however, That aliens working in the country with valid permits issued by the Department of Labor and Employment, may exercise the right to self-organization and join or assist labor organizations of their own choosing for purposes of collective bargaining: Provided, further, That said aliens are nationals of a country which grants the same or similar rights to Filipino workers."
+      "text": "All aliens, natural or juridical, as well as all foreign organizations are strictly prohibited from engaging directly or indirectly in all forms of trade union activities without prejudice to normal contacts between Philippine labor unions and recognized international labor centers: Provided, however, That aliens working in the country with valid permits issued by the Department of Labor and Employment, may exercise the right to self-organization and join or assist labor organizations of their own choosing for purposes of collective bargaining: Provided, further, That said aliens are nationals of a country which grants the same or similar rights to Filipino workers.",
+      "note": "Sec. 29. The article exists since PD 823 (Sec. 7); this replaces its text and heading."
     },
     {
       "op": "replace",
