@@ -141,7 +141,7 @@ def art28 : Article := article "28" [
 
 def art29 : Article := article "29" [
   version (date! 1974-11-01) "pd442" "Nontransferability of License or Authority."
-    (some (text! "No license or authority shall be issued directly or indirectly by any person other than the one in whose favor it was issued at any place other than that stated in the license or authority, nor may such license or authority be transferred, conveyed or assigned to any other person or entity. Any transfer of business address, appointment or designation of any agent or representative including the establishment of additional offices anywhere shall be subject to the prior approval of the Department of Labor."))]
+    (some (text! "No license or authority shall be used directly or indirectly by any person other than the one in whose favor it was issued at any place other than that stated in the license or authority, nor may such license or authority be transferred, conveyed or assigned to any other person or entity. Any transfer of business address, appointment or designation of any agent or representative including the establishment of additional offices anywhere shall be subject to the prior approval of the Department of Labor."))]
 
 def art30 : Article := article "30" [
   version (date! 1974-11-01) "pd442" "License Fee."

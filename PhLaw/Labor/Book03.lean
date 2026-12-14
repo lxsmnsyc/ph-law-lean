@@ -121,7 +121,7 @@ def art102 : Article := article "102" [
 
 def art103 : Article := article "103" [
   version (date! 1974-11-01) "pd442" "Time of Payment."
-    (some (text! "Wages shall be paid at least once every two (2) weeks or twice a month at intervals not exceeding sixteen (16) days. If on account of force majeure or circumstances beyond the employer's control, payment of wages on or within the time herein provided cannot be made, the employer shall pay the wages immediately after such force majeure or circumstances have ceased.\nThe payment of wages of employees engaged to perform a task which cannot be completed in two (2) weeks shall be subject to the following conditions in the absence of a collective bargaining agreement or arbitration award:\n(1) That payments arc made at intervals not exceeding sixteen (16) days, in proportion to the amount of work completed; and\n(2) That final settlement is made upon completion of the work.\nNo employer shall make payment with less frequency than once a month."))]
+    (some (text! "Wages shall be paid at least once every two (2) weeks or twice a month at intervals not exceeding sixteen (16) days. If on account of force majeure or circumstances beyond the employer's control, payment of wages on or within the time herein provided cannot be made, the employer shall pay the wages immediately after such force majeure or circumstances have ceased.\nThe payment of wages of employees engaged to perform a task which cannot be completed in two (2) weeks shall be subject to the following conditions in the absence of a collective bargaining agreement or arbitration award:\n(1) That payments are made at intervals not exceeding sixteen (16) days, in proportion to the amount of work completed; and\n(2) That final settlement is made upon completion of the work.\nNo employer shall make payment with less frequency than once a month."))]
 
 def art104 : Article := article "104" [
   version (date! 1974-11-01) "pd442" "Place of Payment."
@@ -141,7 +141,7 @@ def art107 : Article := article "107" [
 
 def art108 : Article := article "108" [
   version (date! 1974-11-01) "pd442" "Posting of Bond."
-    (some (text! "An employer or indirect employer may require the contractor or subcontractor lo furnish a bond equal to the cost of labor under contract, on condition that, the bond will answer for the wages due the employees should the contractor or subcontractor, as the case may be, fail to pay the same."))]
+    (some (text! "An employer or indirect employer may require the contractor or subcontractor to furnish a bond equal to the cost of labor under contract, on condition that, the bond will answer for the wages due the employees should the contractor or subcontractor, as the case may be, fail to pay the same."))]
 
 def art109 : Article := article "109" [
   version (date! 1974-11-01) "pd442" "Solidary Liability."
@@ -169,7 +169,7 @@ def art113 : Article := article "113" [
 
 def art114 : Article := article "114" [
   version (date! 1974-11-01) "pd442" "Deposits for Loss or Damage."
-    (some (text! "No employer shall require his worker to make deposits from which deductions shall be made for the reimbursement of loss of or damage to tools, materials, or equipment supplied by the employer, except when the employer is engaged in such trades, occupations or businesses where the practice of making deductions or requiring deposits is a recognized one, or is necessary or desirable as determined by the Secretary of Labor m appropriate rules and regulations."))]
+    (some (text! "No employer shall require his worker to make deposits from which deductions shall be made for the reimbursement of loss of or damage to tools, materials, or equipment supplied by the employer, except when the employer is engaged in such trades, occupations or businesses where the practice of making deductions or requiring deposits is a recognized one, or is necessary or desirable as determined by the Secretary of Labor in appropriate rules and regulations."))]
 
 def art115 : Article := article "115" [
   version (date! 1974-11-01) "pd442" "Limitations."
@@ -299,7 +299,7 @@ def art136 : Article := article "136" [
 
 def art137 : Article := article "137" [
   version (date! 1974-11-01) "pd442" "Prohibited Acts."
-    (some (text! "(a) It shall he unlawful for any employer:\n(1) To deny any woman employee the benefits provided for in this Chapter or to discharge any woman employed by him for the purpose of preventing her from enjoying any of the benefits provided for under this Code;\n(2) To discharge such woman on account of her pregnancy, or while on leave or in confinement due to her pregnancy; or\n(3) To discharge or refuse the admission of such woman upon returning to her work for fear that she may again be pregnant."))]
+    (some (text! "(a) It shall be unlawful for any employer:\n(1) To deny any woman employee the benefits provided for in this Chapter or to discharge any woman employed by him for the purpose of preventing her from enjoying any of the benefits provided for under this Code;\n(2) To discharge such woman on account of her pregnancy, or while on leave or in confinement due to her pregnancy; or\n(3) To discharge or refuse the admission of such woman upon returning to her work for fear that she may again be pregnant."))]
 
 def art138 : Article := article "138" [
   version (date! 1974-11-01) "pd442" "Classification of Certain Women Workers."
@@ -341,7 +341,7 @@ def art143 : Article := article "143" [
 
 def art144 : Article := article "144" [
   version (date! 1974-11-01) "pd442" "Minimum Cash Wage."
-    (some (text! "The minimum wage rates prescribed under this Chapter shall be the basic cash wages which shall be paid to the househelpcr in addition to lodging, food and medical attendance.")),
+    (some (text! "The minimum wage rates prescribed under this Chapter shall be the basic cash wages which shall be paid to the househelper in addition to lodging, food and medical attendance.")),
   version (date! 2013-02-09) "ra10361" "Minimum Cash Wage."
     none]
 

@@ -126,6 +126,7 @@ import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
 import PhLaw.Findings.LaborRefs
 import PhLaw.Findings.LaborRenumber
+import PhLaw.Findings.LaborTypos
 import PhLaw.Findings.NircHistory
 import PhLaw.Findings.NircRefs
 import PhLaw.Findings.NircTax
@@ -891,6 +892,50 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Findings.LaborRenumber.art302_headings
 #print axioms PhLaw.Findings.LaborRenumber.art237_subject
 #print axioms PhLaw.Findings.LaborRenumber.art284_either_way
+#print axioms PhLaw.Findings.LaborTypos.fix1_art29
+#print axioms PhLaw.Findings.LaborTypos.fix2_art45
+#print axioms PhLaw.Findings.LaborTypos.fix3_art52
+#print axioms PhLaw.Findings.LaborTypos.fix4_art53
+#print axioms PhLaw.Findings.LaborTypos.fix5_art103
+#print axioms PhLaw.Findings.LaborTypos.fix6_art108
+#print axioms PhLaw.Findings.LaborTypos.fix7_art114
+#print axioms PhLaw.Findings.LaborTypos.fix8_art137
+#print axioms PhLaw.Findings.LaborTypos.fix9_art144
+#print axioms PhLaw.Findings.LaborTypos.fix10_art167
+#print axioms PhLaw.Findings.LaborTypos.fix11_art167a
+#print axioms PhLaw.Findings.LaborTypos.fix12_art187b
+#print axioms PhLaw.Findings.LaborTypos.fix13_art209y
+#print axioms PhLaw.Findings.LaborTypos.fix14_art227
+#print axioms PhLaw.Findings.LaborTypos.fix15_art249
+#print axioms PhLaw.Findings.LaborTypos.fix16_art273
+#print axioms PhLaw.Findings.LaborTypos.fix17_art284
+#print axioms PhLaw.Findings.LaborTypos.fix18_art288
+#print axioms PhLaw.Findings.LaborTypos.slip1_art120
+#print axioms PhLaw.Findings.LaborTypos.slip2_art120
+#print axioms PhLaw.Findings.LaborTypos.slip3_art124a
+#print axioms PhLaw.Findings.LaborTypos.slip4_art139
+#print axioms PhLaw.Findings.LaborTypos.slip5_art176
+#print axioms PhLaw.Findings.LaborTypos.slip6_art187b
+#print axioms PhLaw.Findings.LaborTypos.slip7_art192
+#print axioms PhLaw.Findings.LaborTypos.slip8_art203
+#print axioms PhLaw.Findings.LaborTypos.slip9_art208k
+#print axioms PhLaw.Findings.LaborTypos.slip10_art209q
+#print axioms PhLaw.Findings.LaborTypos.slip11_art212
+#print axioms PhLaw.Findings.LaborTypos.slip12_art296
+#print axioms PhLaw.Findings.LaborTypos.slip13_art299
+#print axioms PhLaw.Findings.LaborTypos.art212_am
+#print axioms PhLaw.Findings.LaborTypos.art218_testily
+#print axioms PhLaw.Findings.LaborTypos.art241_than
+#print axioms PhLaw.Findings.LaborTypos.art241_lie
+#print axioms PhLaw.Findings.LaborTypos.art253_exists
+#print axioms PhLaw.Findings.LaborTypos.art253_or
+#print axioms PhLaw.Findings.LaborTypos.art82_field
+#print axioms PhLaw.Findings.LaborTypos.art82_end
+#print axioms PhLaw.Findings.LaborTypos.art215_there
+#print axioms PhLaw.Findings.LaborTypos.art244_employees
+#print axioms PhLaw.Findings.LaborTypos.art214_eight
+#print axioms PhLaw.Findings.LaborTypos.art265_mgmt
+#print axioms PhLaw.Findings.LaborTypos.art277_mgmt
 #print axioms PhLaw.Findings.NircHistory.section_counts
 #print axioms PhLaw.Findings.NircHistory.sec109_most_versions
 #print axioms PhLaw.Findings.NircHistory.sec109_only_section_with_eleven

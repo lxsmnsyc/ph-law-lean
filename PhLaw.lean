@@ -126,6 +126,7 @@ import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
 import PhLaw.Findings.LaborRefs
 import PhLaw.Findings.LaborRenumber
+import PhLaw.Findings.LaborTypos
 import PhLaw.Findings.NircHistory
 import PhLaw.Findings.NircRefs
 import PhLaw.Findings.NircTax

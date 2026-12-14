@@ -1,0 +1,91 @@
+import PhLaw.Labor
+
+/-!
+# Typos in the Labor Code text
+
+The base text is the Supreme Court E-Library copy of PD 442 with PD 570-A applied. Word by
+word it was compared with Lawphil's consolidated page, Chan Robles' consolidated page, the
+legaldex copy and the University of Minnesota Human Rights Library copy. A word is corrected
+in `data/labor/corrections.json` only when two other copies print it. The text of later laws
+(`data/labor/edits/`) has no correction file, so a slip there is a finding about the printed
+text. Each statement says which copy prints which word.
+
+A `cite` proves that the quote is in the article on a date. The findings describe wording
+only. None uses case law.
+-/
+
+namespace PhLaw.Findings.LaborTypos
+open PhLaw PhLaw.labor
+
+/-! ## 1. Words corrected in the base text -/
+
+cite fix1_art29 : labor.art29 at 1974-11-01 says "be used directly"
+cite fix2_art45 : labor.art45 at 1974-11-01 says "and as ex"
+cite fix3_art52 : labor.art52 at 1974-11-01 says "one-half (1/2)"
+cite fix4_art53 : labor.art53 at 1974-11-01 says "of age at"
+cite fix5_art103 : labor.art103 at 1974-11-01 says "payments are made"
+cite fix6_art108 : labor.art108 at 1974-11-01 says "subcontractor to furnish"
+cite fix7_art114 : labor.art114 at 1974-11-01 says "Labor in appropriate"
+cite fix8_art137 : labor.art137 at 1974-11-01 says "shall be unlawful"
+cite fix9_art144 : labor.art144 at 1974-11-01 says "the househelper in"
+cite fix10_art167 : labor.art167 at 1974-11-01 says "medicine and other"
+cite fix11_art167a : labor.art167a at 1974-11-01 says "but does not"
+cite fix12_art187b : labor.art187b at 1974-11-01 says "shall be accumulated"
+cite fix13_art209y : labor.art209y at 1974-11-01 says "the twelfth of"
+cite fix14_art227 : labor.art227 at 1974-11-01 says "or if there"
+cite fix15_art249 : labor.art249 at 1974-11-01 says "or other things"
+cite fix16_art273 : labor.art273 at 1974-11-01 says "relevance of labor"
+cite fix17_art284 : labor.art284 at 1974-11-01 says "considered as one"
+cite fix18_art288 : labor.art288 at 1974-11-01 says "fine of not less"
+
+/-! ## 2. OCR slips that one copy confirms -/
+
+cite slip1_art120 : labor.art120 at 1974-11-01 says "number of employees arc receiving such wages"
+cite slip2_art120 : labor.art120 at 1974-11-01 says "in a given industry arc receiving wages"
+cite slip3_art124a : labor.art124a at 1974-11-01 says "reasonably calculated lo give"
+cite slip4_art139 : labor.art139 at 1974-11-01 says "activities which arc not hazardous"
+cite slip5_art176 : labor.art176 at 1974-11-01 says "the Genera) Manager of the GSIS"
+cite slip6_art187b : labor.art187b at 1974-11-01 says "authorized depository hanks approved"
+cite slip7_art192 : labor.art192 at 1974-11-01 says "twelve thousand pesos (PI2,000)"
+cite slip8_art203 : labor.art203 at 1974-11-01 says "weekly wage of die injured employee"
+cite slip9_art208k : labor.art208k at 1974-11-01 says "the members of the SSS and GS1S;"
+cite slip10_art209q : labor.art209q at 1974-11-01 says "where there arc no existing government"
+cite slip11_art212 : labor.art212 at 1974-11-01 says "this definition arc considered rank and file"
+cite slip12_art296 : labor.art296 at 1974-11-01 says "Department of Labor arc hereby abolished"
+cite slip13_art299 : labor.art299 at 1974-11-01 says "processed in accord-ance with"
+
+/-! ## 2b. Slips that later edit texts repeat -/
+
+cite art212_am : labor.art212 at 1974-11-01 says "in connection with am, current labor dispute"
+cite art218_testily : labor.art218 at 2019-10-01 says "and to testily in any investigation or hearing"
+cite art241_than : labor.art241 at 2019-10-01 says "shall not be paid any compensation other that the salaries and expenses"
+cite art241_lie : labor.art241 at 2019-10-01 says "The record shall lie attested to by the president"
+
+/-! ## 3. Art. 253 prints "exists" and "or" -/
+
+cite art253_exists : labor.art253 at 2019-10-01 says "When there exists a collective bargaining agreement"
+cite art253_or : labor.art253 at 2019-10-01 says "neither party shall terminate or modify such agreement"
+
+/-! ## 4. Art. 82 stray quotation marks -/
+
+cite art82_field : labor.art82 at 2019-10-01 says "Field personnel\" refers to non-agricultural employees"
+cite art82_end : labor.art82 at 2019-10-01 says "cannot be determined with reasonable certainty.\""
+
+/-! ## 5. EO 47 Art. 215: "there for two" -/
+
+cite art215_there : labor.art215 at 1986-10-13 says "three for four (4) years, and there for two (2) years"
+
+/-! ## 6. EO 111 Art. 244: "employees" -/
+
+cite art244_employees : labor.art244 at 2019-10-01 says "to bargain collectively with their respective employees"
+
+/-! ## 7. RA 9347 Art. 214: "eight divisions" -/
+
+cite art214_eight : labor.art214 at 2019-10-01 says "the seventh and eight divisions in the cities of Cebu and Cagayan de Oro"
+
+/-! ## 8. RA 6715 Arts. 265 and 277: "Department of Labor and Management" -/
+
+cite art265_mgmt : labor.art265 at 2019-10-01 says "the Department of Labor and Management shall conduct a referendum"
+cite art277_mgmt : labor.art277 at 2019-10-01 says "The Department of Labor and Management shall endeavor to enlighten"
+
+end PhLaw.Findings.LaborTypos

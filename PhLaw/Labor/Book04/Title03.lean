@@ -157,7 +157,7 @@ def art209x : Article := article "209-x" [
 
 def art209y : Article := article "209-y" [
   version (date! 1974-11-01) "pd442" "Right to holiday pay."
-    (some (text! "(a) Every worker shall be paid his regular daily wage during regular holidays, except in retail and service establishments regularly employing less than 10 workers.\n(b) The term \"holiday\" as used in this chapter, shall include: New Year's Day, Maunday Thursday, Good Friday, the ninth of April, the first of May, the twelft of June, the fourth of July, the thirtieth of November, the twenty-fifth and thirtieth of December and the day designated by law for holding a general election.\n(c) When employer may require work on holidays. - The employer may require an employee to work on any holiday but such employee shall be paid a compensation equivalent to twice his regular rate.")),
+    (some (text! "(a) Every worker shall be paid his regular daily wage during regular holidays, except in retail and service establishments regularly employing less than 10 workers.\n(b) The term \"holiday\" as used in this chapter, shall include: New Year's Day, Maunday Thursday, Good Friday, the ninth of April, the first of May, the twelfth of June, the fourth of July, the thirtieth of November, the twenty-fifth and thirtieth of December and the day designated by law for holding a general election.\n(c) When employer may require work on holidays. - The employer may require an employee to work on any holiday but such employee shall be paid a compensation equivalent to twice his regular rate.")),
   version (date! 1975-12-16) "pd850" "Right to holiday pay."
     none]
 

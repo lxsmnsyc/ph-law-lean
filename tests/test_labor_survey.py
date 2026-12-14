@@ -303,7 +303,7 @@ def test_left_out_pages_saved():
 
 # legaldex-advisory1-2015.html is the 2015 renumbering advisory, saved by labor-renumber
 BASE_COPIES = {
-    "pd442.html", "legaldex-pd442.html", "phlaws-pd442.html", "chanrobles-pd570a.html", "pd570a.html",
+    "pd442.html", "legaldex-pd442.html", "chanrobles-pd442.html", "phlaws-pd442.html", "chanrobles-pd570a.html", "pd570a.html",
     "legaldex-advisory1-2015.html",
     # RA 9492 (holidays), saved by labor-refs for the Art. 94(c) finding
     "ra9492.html",

@@ -45,7 +45,7 @@ def art283 : Article := article "283" [
 
 def art284 : Article := article "284" [
   version (date! 1974-11-01) "pd442" "Disease as Ground for Termination."
-    (some (text! "An employer may terminate the services of an employee who has been found to be suffering from any disease and whose continued employment is prohibited by law or is prejudicial to his health as well as the health of his co-employees: Provided, That he is paid separation pay equivalent at least to one (1) month salary or to one-half (1/2) month salary for every year of service, whichever is greater, a fraction of at least six (6) months being considered us-one (1) whole year."))]
+    (some (text! "An employer may terminate the services of an employee who has been found to be suffering from any disease and whose continued employment is prohibited by law or is prejudicial to his health as well as the health of his co-employees: Provided, That he is paid separation pay equivalent at least to one (1) month salary or to one-half (1/2) month salary for every year of service, whichever is greater, a fraction of at least six (6) months being considered as one (1) whole year."))]
 
 def art285 : Article := article "285" [
   version (date! 1974-11-01) "pd442" "Termination by Employee."
