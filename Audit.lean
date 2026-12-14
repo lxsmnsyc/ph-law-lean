@@ -135,6 +135,7 @@ import PhLaw.Kernel
 import PhLaw.Kernel.Article
 import PhLaw.Kernel.Cite
 import PhLaw.Kernel.Replay
+import PhLaw.Kernel.Search
 import PhLaw.Kernel.Text
 import PhLaw.Nirc
 import PhLaw.Nirc.Edits
