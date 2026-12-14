@@ -70,3 +70,4 @@ Done nodes whose folders were removed. Their full text is in git history.
 - refs-check: Prove every reference in today's text resolves (done, 324391 tokens, milestone integrity)
 - dates-check: Cross-check every effective date against lexifina's law list (done, 241588 tokens, milestone integrity)
 - og-copy: Settle open typo leads with lexifina's Gazette copy (done, 120431 tokens, milestone integrity)
+- labor-code: Labor Code (dropped, split into labor-survey, labor-base, labor-renumber, labor-edits, labor-refs, labor-typos, labor-pay, milestone labor, 2026-12-14)
