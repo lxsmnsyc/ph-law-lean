@@ -1,5 +1,5 @@
 ---
-milestones: [v1, constitution, tax, labor, civil, mercantile, special-penal, local-gov, remedial]
+milestones: [v1, constitution, tax, labor, civil, integrity, mercantile, special-penal, local-gov, remedial]
 run: parallel
 review: auto
 merge:
@@ -76,6 +76,7 @@ Adding an instrument adds a folder, a generator run and a Lean namespace. It cha
 - 1987 Constitution: https://lawphil.net/consti/cons1987.html (200). The Official Gazette copy is preferred when it can be fetched.
 - Official Gazette pages return 403 to `curl`. The browser may be needed.
 - Reference project: https://github.com/maria-rcks/chiLEAN.
+- lexifina/philippines-law (https://github.com/lexifina/philippines-law): every law as made, one file per provision, from the Supreme Court E-Library and the Official Gazette, with dates in `data/laws.csv`. Public-domain text, CC0 tools. Use it as a copy and a date source, pinned to a commit and saved with its SHA-256. It applies no amendments, so it never replaces a replay.
 
 ## Open questions
 
