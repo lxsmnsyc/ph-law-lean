@@ -1,7 +1,8 @@
 ---
 id: labor-edit-slips
 title: Correct the misprints carried in Labor Code edit files
-status: active
+status: done
+spent: 123539
 priority: could
 type: fix
 milestone: labor
