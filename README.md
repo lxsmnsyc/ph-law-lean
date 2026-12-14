@@ -23,17 +23,17 @@ This is not an official edition and gives no legal advice.
 The program found fossils, contradictions, dangling references and typos in the RPC, the NIRC and the Constitution. They are listed in [FINDINGS.md](FINDINGS.md).
 
 <!-- readme:summary -->
-159 findings in 18 files under `data/findings/`.
+167 findings in 19 files under `data/findings/`.
 
 | Category | Lean | Read | Total |
 |---|---:|---:|---:|
 | fossil | 17 | 3 | 20 |
 | contradiction | 3 | 11 | 14 |
 | model | 33 | 3 | 36 |
-| history | 15 | 1 | 16 |
+| history | 15 | 2 | 17 |
 | reference | 16 | 3 | 19 |
-| typo | 4 | 50 | 54 |
-| total | 88 | 71 | 159 |
+| typo | 5 | 56 | 61 |
+| total | 89 | 78 | 167 |
 <!-- /readme:summary -->
 
 **Lean** means a theorem proves the claim. **Read** means the claim is a human reading, and Lean checks only its quotes.

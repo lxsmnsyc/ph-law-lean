@@ -99,6 +99,7 @@ import PhLaw.Const.Refs
 import PhLaw.Const.Sunsets
 import PhLaw.Findings.CivilLegitime
 import PhLaw.Findings.CivilRefs
+import PhLaw.Findings.CivilTypos
 import PhLaw.Findings.ConstAmendment
 import PhLaw.Findings.ConstMartialLaw
 import PhLaw.Findings.ConstReadingA
@@ -278,6 +279,25 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Findings.CivilRefs.const_cit_1973
 #print axioms PhLaw.Findings.CivilRefs.art48_never_edited
 #print axioms PhLaw.Findings.CivilRefs.const_art4_sec1_no_office
+#print axioms PhLaw.Findings.CivilTypos.art534_1950
+#print axioms PhLaw.Findings.CivilTypos.art534_now
+#print axioms PhLaw.Findings.CivilTypos.art717_1950
+#print axioms PhLaw.Findings.CivilTypos.art717_now
+#print axioms PhLaw.Findings.CivilTypos.art1460_1950
+#print axioms PhLaw.Findings.CivilTypos.art1460_now
+#print axioms PhLaw.Findings.CivilTypos.art1841_1950
+#print axioms PhLaw.Findings.CivilTypos.art1841_now
+#print axioms PhLaw.Findings.CivilTypos.art1865_1950
+#print axioms PhLaw.Findings.CivilTypos.art1865_now
+#print axioms PhLaw.Findings.CivilTypos.art1146_before
+#print axioms PhLaw.Findings.CivilTypos.art1146_after
+#print axioms PhLaw.Findings.CivilTypos.art1146_now
+#print axioms PhLaw.Findings.CivilTypos.art1810_1950
+#print axioms PhLaw.Findings.CivilTypos.art1810_now
+#print axioms PhLaw.Findings.CivilTypos.art1810_no_period
+#print axioms PhLaw.Findings.CivilTypos.art2_1950
+#print axioms PhLaw.Findings.CivilTypos.art2_1950_first
+#print axioms PhLaw.Findings.CivilTypos.art2_now
 #print axioms PhLaw.Findings.ConstAmendment.sec1_three_fourths
 #print axioms PhLaw.Findings.ConstAmendment.sec3_two_thirds
 #print axioms PhLaw.Findings.ConstAmendment.jointly_art7

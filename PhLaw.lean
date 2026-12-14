@@ -99,6 +99,7 @@ import PhLaw.Const.Refs
 import PhLaw.Const.Sunsets
 import PhLaw.Findings.CivilLegitime
 import PhLaw.Findings.CivilRefs
+import PhLaw.Findings.CivilTypos
 import PhLaw.Findings.ConstAmendment
 import PhLaw.Findings.ConstMartialLaw
 import PhLaw.Findings.ConstReadingA

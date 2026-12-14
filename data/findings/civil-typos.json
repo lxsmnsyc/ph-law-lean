@@ -1,0 +1,249 @@
+{
+  "findings": [
+    {
+      "id": "civil-typo-art534-on-who",
+      "instrument": [
+        "civil"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 534 begins 'On who succeeds by hereditary title' and the sense is 'One who'. Lawphil and The Corpus Juris print 'On who'. The Supreme Court E-Library prints 'One who'. The word is confirmed by one copy only, so the text is not corrected here. The text has not changed from 1950-08-30 to 2018-08-17. The Corpus Juris also prints 'the date of the death', which the other two do not, and this is not a finding.",
+      "articles": [
+        "civil.art534"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilTypos.art534_1950",
+        "PhLaw.Findings.CivilTypos.art534_now"
+      ],
+      "file": "PhLaw/Findings/CivilTypos.lean",
+      "quotes": [
+        {
+          "article": "civil.art534",
+          "at": "1950-08-30",
+          "text": "On who succeeds by hereditary title"
+        },
+        {
+          "article": "civil.art534",
+          "at": "2018-08-17",
+          "text": "On who succeeds by hereditary title"
+        }
+      ]
+    },
+    {
+      "id": "civil-typo-art717-article-or-fraud",
+      "instrument": [
+        "civil"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 717 ends '...provided they have not been enticed by some article or fraud.' The sense is 'artifice', as in the 'some artifice or fraud' of the rule on pigeons and fish. Lawphil and the Supreme Court E-Library print 'article or fraud'. The Corpus Juris prints 'article of fraud'. No copy prints 'artifice'. The reading 'artifice' comes from the sense of the phrase, so the text is left as printed. The text has not changed from 1950-08-30 to 2018-08-17.",
+      "articles": [
+        "civil.art717"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilTypos.art717_1950",
+        "PhLaw.Findings.CivilTypos.art717_now"
+      ],
+      "file": "PhLaw/Findings/CivilTypos.lean",
+      "quotes": [
+        {
+          "article": "civil.art717",
+          "at": "1950-08-30",
+          "text": "enticed by some article or fraud"
+        },
+        {
+          "article": "civil.art717",
+          "at": "2018-08-17",
+          "text": "enticed by some article or fraud"
+        }
+      ]
+    },
+    {
+      "id": "civil-typo-art1460-physical-segregated",
+      "instrument": [
+        "civil"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 1460 says a thing is determinate when it is 'particularly designated or physical segregated from all others of the same class'. The adverb 'physically' is meant. Lawphil and The Corpus Juris print 'physical'. The Supreme Court E-Library prints 'physically'. The word is confirmed by one copy only, so the text is not corrected here. The text has not changed from 1950-08-30 to 2018-08-17. The Corpus Juris also prints 'all other', which is its own slip.",
+      "articles": [
+        "civil.art1460"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilTypos.art1460_1950",
+        "PhLaw.Findings.CivilTypos.art1460_now"
+      ],
+      "file": "PhLaw/Findings/CivilTypos.lean",
+      "quotes": [
+        {
+          "article": "civil.art1460",
+          "at": "1950-08-30",
+          "text": "particularly designated or physical segregated from all others of the same class"
+        },
+        {
+          "article": "civil.art1460",
+          "at": "2018-08-17",
+          "text": "particularly designated or physical segregated from all others of the same class"
+        }
+      ]
+    },
+    {
+      "id": "civil-typo-art1841-as-provided-article",
+      "instrument": [
+        "civil"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 1841 ends 'in any claim arising under this article, as provided article 1840, third paragraph.' A word is missing, and 'as provided by article 1840' is meant. Lawphil and The Corpus Juris print 'as provided article 1840'. The Supreme Court E-Library prints 'as provided by article 1840'. The word is confirmed by one copy only, so the text is not corrected here. The text has not changed from 1950-08-30 to 2018-08-17.",
+      "articles": [
+        "civil.art1841"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilTypos.art1841_1950",
+        "PhLaw.Findings.CivilTypos.art1841_now"
+      ],
+      "file": "PhLaw/Findings/CivilTypos.lean",
+      "quotes": [
+        {
+          "article": "civil.art1841",
+          "at": "1950-08-30",
+          "text": "as provided article 1840, third paragraph."
+        },
+        {
+          "article": "civil.art1841",
+          "at": "2018-08-17",
+          "text": "as provided article 1840, third paragraph."
+        }
+      ]
+    },
+    {
+      "id": "civil-typo-art1865-amended-certified",
+      "instrument": [
+        "civil"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 1865(3) says 'the amended certified shall thereafter be for all purposes the certificate provided for in this Chapter'. The word 'certificate' is meant, as the rest of the sentence shows. Lawphil and The Corpus Juris print 'certified'. The Supreme Court E-Library prints 'certificate'. The word is confirmed by one copy only, so the text is not corrected here. The text has not changed from 1950-08-30 to 2018-08-17.",
+      "articles": [
+        "civil.art1865"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilTypos.art1865_1950",
+        "PhLaw.Findings.CivilTypos.art1865_now"
+      ],
+      "file": "PhLaw/Findings/CivilTypos.lean",
+      "quotes": [
+        {
+          "article": "civil.art1865",
+          "at": "1950-08-30",
+          "text": "the amended certified shall thereafter be for all purposes the certificate"
+        },
+        {
+          "article": "civil.art1865",
+          "at": "2018-08-17",
+          "text": "the amended certified shall thereafter be for all purposes the certificate"
+        }
+      ]
+    },
+    {
+      "id": "civil-typo-art1146-upon-injury",
+      "instrument": [
+        "civil"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "PD 1755 amends Art. 1146 to read '(1) Upon injury to the rights of the plaintiff;', as the Lawphil page of the decree prints it. The 1950 text, and the two copies that print the amended article (The Corpus Juris and the Supreme Court E-Library), read '(1) Upon an injury to the rights of the plaintiff;'. The decree copy and the code copies differ by the word 'an'. No second copy of the decree was found, so the version that PD 1755 writes keeps 'Upon injury', and whether the decree dropped the word or the page did is open. The 1950 form of item (2) ends with a period and the amended form ends with a semicolon before the new paragraph. No copy of the code as enacted was found, so the period of the 1950 item (2) is inferred from the amended text.",
+      "articles": [
+        "civil.art1146"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilTypos.art1146_before",
+        "PhLaw.Findings.CivilTypos.art1146_after",
+        "PhLaw.Findings.CivilTypos.art1146_now"
+      ],
+      "file": "PhLaw/Findings/CivilTypos.lean",
+      "quotes": [
+        {
+          "article": "civil.art1146",
+          "at": "1980-12-23",
+          "text": "(1) Upon an injury to the rights of the plaintiff;"
+        },
+        {
+          "article": "civil.art1146",
+          "at": "1980-12-24",
+          "text": "(1) Upon injury to the rights of the plaintiff;"
+        },
+        {
+          "article": "civil.art1146",
+          "at": "2018-08-17",
+          "text": "(1) Upon injury to the rights of the plaintiff;"
+        }
+      ]
+    },
+    {
+      "id": "civil-typo-art1810-no-final-period",
+      "instrument": [
+        "civil"
+      ],
+      "category": "typo",
+      "proof": "lean",
+      "statement": "Art. 1810 lists three property rights of a partner. Item (3) ends 'His right to participate in the management' with no period, and the items before it end with a semicolon. Lawphil prints no period. The Corpus Juris and the Supreme Court E-Library both print 'management.' before the source note, so the period is printed by two other copies. The text of 1950-08-30 and 2018-08-17 keeps the item without a period. A theorem proves that 'management.' is not in the article on either date. The text is not corrected here, because `tests/test_civil_base.py` requires that the words of a correction are not left in the corrected text, which a period added at the end cannot meet.",
+      "articles": [
+        "civil.art1810"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilTypos.art1810_1950",
+        "PhLaw.Findings.CivilTypos.art1810_now",
+        "PhLaw.Findings.CivilTypos.art1810_no_period"
+      ],
+      "file": "PhLaw/Findings/CivilTypos.lean",
+      "quotes": [
+        {
+          "article": "civil.art1810",
+          "at": "1950-08-30",
+          "text": "(3) His right to participate in the management"
+        },
+        {
+          "article": "civil.art1810",
+          "at": "2018-08-17",
+          "text": "(3) His right to participate in the management"
+        }
+      ]
+    },
+    {
+      "id": "civil-effective-date-1950",
+      "instrument": [
+        "civil"
+      ],
+      "category": "history",
+      "proof": "read",
+      "statement": "Art. 2 on 1950-08-30 says 'Laws shall take effect after fifteen days following the completion of their publication in the Official Gazette, unless it is otherwise provided. This Code shall take effect one year after such publication.' The wording names no calendar date and does not say which day of the publication counts: the issue date, the date of release, or the completion of the publication. A one-year count from those days allows 1950-06-30, 1950-07-01, 1950-08-30 and 1950-08-31, which are the dates named for the Code. The repo uses 1950-08-30 as the date of its first version. The wording alone does not choose that date, and the day of publication comes from outside the repo. The text of Art. 2 on 2018-08-17 keeps the same second sentence.",
+      "articles": [
+        "civil.art2"
+      ],
+      "names": [
+        "PhLaw.Findings.CivilTypos.art2_1950",
+        "PhLaw.Findings.CivilTypos.art2_1950_first",
+        "PhLaw.Findings.CivilTypos.art2_now"
+      ],
+      "file": "PhLaw/Findings/CivilTypos.lean",
+      "quotes": [
+        {
+          "article": "civil.art2",
+          "at": "1950-08-30",
+          "text": "This Code shall take effect one year after such publication."
+        },
+        {
+          "article": "civil.art2",
+          "at": "1950-08-30",
+          "text": "Laws shall take effect after fifteen days following the completion of their publication in the Official Gazette"
+        },
+        {
+          "article": "civil.art2",
+          "at": "2018-08-17",
+          "text": "This Code shall take effect one year after such publication."
+        }
+      ]
+    }
+  ]
+}
