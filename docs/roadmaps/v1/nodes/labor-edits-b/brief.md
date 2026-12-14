@@ -1,7 +1,8 @@
 ---
 id: labor-edits-b
 title: Labor Code edits, 1986 to today, and the replayed history
-status: active
+status: done
+spent: 892866
 priority: should
 type: feature
 milestone: labor
