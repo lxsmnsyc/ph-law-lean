@@ -1,7 +1,8 @@
 ---
 id: family-base
 title: List the Family Code's amending laws and parse its 1988 text
-status: active
+status: done
+spent: 347000
 priority: should
 type: feature
 milestone: civil
