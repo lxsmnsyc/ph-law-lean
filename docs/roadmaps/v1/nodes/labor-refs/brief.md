@@ -1,7 +1,8 @@
 ---
 id: labor-refs
 title: Labor Code references, fossils and reading findings
-status: active
+status: done
+spent: 410703
 priority: should
 type: feature
 milestone: labor
