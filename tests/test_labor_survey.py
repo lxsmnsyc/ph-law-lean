@@ -151,9 +151,9 @@ def test_effective_date_has_a_source():
 
 
 def test_laws_in_force_at_the_codes_effectivity():
-    """Only PD 570-A took effect on or before the Code's own effectivity (1974-11-01); no law is dated earlier."""
+    """Only PD 570-A took effect on or before the Code's own effectivity (1974-11-01); the base holds it, so the list has no law that early."""
     early = [law["id"] for law in laws() if date.fromisoformat(law["effective"]) <= CODE_EFFECTIVE]
-    assert early == ["pd570a"]
+    assert early == []
 
 
 @pytest.mark.parametrize("law", [law for law in laws() if law["id"] not in OWN_TESTS], ids=lambda law: law["id"])

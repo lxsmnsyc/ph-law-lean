@@ -1,211 +1,6 @@
 {
   "laws": [
     {
-      "id": "pd570a",
-      "title": "Amending certain sections of PD 442 (Books I, II, III and V), renumbering the Code, effective with it",
-      "kind": "PD",
-      "number": "570A",
-      "approved": "1974-11-01",
-      "effective": "1974-11-01",
-      "changes": [
-        {
-          "article": "6",
-          "action": "amend"
-        },
-        {
-          "article": "12",
-          "action": "amend"
-        },
-        {
-          "article": "15",
-          "action": "amend"
-        },
-        {
-          "article": "17",
-          "action": "amend"
-        },
-        {
-          "article": "20",
-          "action": "amend"
-        },
-        {
-          "article": "23",
-          "action": "amend"
-        },
-        {
-          "article": "24",
-          "action": "amend"
-        },
-        {
-          "article": "25",
-          "action": "amend"
-        },
-        {
-          "article": "26",
-          "action": "amend"
-        },
-        {
-          "article": "38",
-          "action": "amend"
-        },
-        {
-          "article": "39",
-          "action": "amend"
-        },
-        {
-          "article": "53",
-          "action": "amend"
-        },
-        {
-          "article": "83",
-          "action": "amend"
-        },
-        {
-          "article": "91",
-          "action": "amend"
-        },
-        {
-          "article": "94",
-          "action": "amend"
-        },
-        {
-          "article": "99",
-          "action": "amend"
-        },
-        {
-          "article": "106",
-          "action": "amend"
-        },
-        {
-          "article": "113",
-          "action": "amend"
-        },
-        {
-          "article": "129",
-          "action": "amend"
-        },
-        {
-          "article": "141",
-          "action": "amend"
-        },
-        {
-          "article": "157",
-          "action": "amend"
-        },
-        {
-          "article": "165",
-          "action": "amend"
-        },
-        {
-          "article": "211",
-          "action": "amend"
-        },
-        {
-          "article": "212",
-          "action": "amend"
-        },
-        {
-          "article": "213",
-          "action": "amend"
-        },
-        {
-          "article": "215",
-          "action": "amend"
-        },
-        {
-          "article": "216",
-          "action": "amend"
-        },
-        {
-          "article": "217",
-          "action": "amend"
-        },
-        {
-          "article": "218",
-          "action": "amend"
-        },
-        {
-          "article": "220",
-          "action": "amend"
-        },
-        {
-          "article": "223",
-          "action": "amend"
-        },
-        {
-          "article": "226",
-          "action": "amend"
-        },
-        {
-          "article": "241",
-          "action": "amend"
-        },
-        {
-          "article": "242",
-          "action": "amend"
-        },
-        {
-          "article": "243",
-          "action": "amend"
-        },
-        {
-          "article": "245",
-          "action": "amend"
-        },
-        {
-          "article": "248",
-          "action": "amend"
-        },
-        {
-          "article": "259",
-          "action": "amend"
-        },
-        {
-          "article": "260",
-          "action": "amend"
-        },
-        {
-          "article": "277",
-          "action": "amend"
-        },
-        {
-          "article": "288",
-          "action": "amend"
-        },
-        {
-          "article": "289",
-          "action": "amend"
-        },
-        {
-          "article": "290",
-          "action": "amend"
-        },
-        {
-          "article": "291",
-          "action": "amend"
-        },
-        {
-          "article": "292",
-          "action": "amend"
-        },
-        {
-          "article": "299",
-          "action": "amend"
-        },
-        {
-          "article": "302",
-          "action": "amend"
-        },
-        {
-          "article": "19",
-          "action": "insert"
-        }
-      ],
-      "source": "https://lawphil.net/statutes/presdecs/pd1974/pd_570a_1974.html",
-      "evidence": "Lawphil page; found because the Lawphil PD 442 page cites it in its notes and by the Lawphil index search for 'Labor Code'. Sec. 1 says 'Article 6 of the Labor Code is hereby amended to read as follows', and Secs. 2 to 70 amend, insert (Sec. 5, a new Art. 20) or renumber and amend the articles listed. NUMBERING: this decree prints the numbers of PD 442 as promulgated and its own new numbers (Sec. 6 'Article 20 is hereby renumbered ... Art. 21'); PD 626 Sec. 6 then renumbered the whole Code, and PD 850 inserted one more article. The ids here are the final pre-2015 numbers, matched by the printed article heading (for example 'Art. 262. Creation of National Labor Relations Commissions' is listed as 213, 'Art. 342. Repealing clause' as 302, 'Art. 258. Right to holiday pay' as 94); the Lawphil page's article headings are the check. The new Art. 20 'Registration of immigrant workers' is listed as insert 19 and the Seamen Board article as 20 for the same reason. Pure renumbering (Secs. 9, 12, 15, 17, 29, 39, 43, 44, 46, 50, 52, 54, 55, 57, 59, 61, 67, 69) is not a change. Sec. 18 repeals the old Art. 81, which has no number left after the renumbering of Secs. 15 to 17, so it has no id here (see outcome). Sec. 64's printed text is missing from the Lawphil page; the clause names it (old Art. 329, 'Offenses', listed as 290). Sec. 71: 'This Decree shall take effect on November 1, 1974', the same day the Code took effect (Art. 2 gives six months after the promulgation of May 1, 1974).",
-      "sha256": "c5d95108783b94f6e34ee8e34615590d403436db93efedb326bb2bde283fadcf"
-    },
-    {
       "id": "pd626",
       "title": "Further amending the Labor Code: replaces Title II (Employees' Compensation) and Title III (Medicare) of Book IV, three Book VII articles, renumbers the Code",
       "kind": "PD",
@@ -231,7 +26,7 @@
         },
         {
           "article": "170",
-          "action": "amend"
+          "action": "insert"
         },
         {
           "article": "171",
@@ -239,7 +34,7 @@
         },
         {
           "article": "172",
-          "action": "amend"
+          "action": "insert"
         },
         {
           "article": "173",
@@ -263,15 +58,15 @@
         },
         {
           "article": "178",
-          "action": "amend"
+          "action": "insert"
         },
         {
           "article": "179",
-          "action": "amend"
+          "action": "insert"
         },
         {
           "article": "180",
-          "action": "amend"
+          "action": "insert"
         },
         {
           "article": "181",
@@ -343,19 +138,19 @@
         },
         {
           "article": "198",
-          "action": "amend"
+          "action": "insert"
         },
         {
           "article": "199",
-          "action": "amend"
+          "action": "insert"
         },
         {
           "article": "200",
-          "action": "amend"
+          "action": "insert"
         },
         {
           "article": "201",
-          "action": "amend"
+          "action": "insert"
         },
         {
           "article": "202",
@@ -390,6 +185,242 @@
           "action": "amend"
         },
         {
+          "article": "167-b",
+          "action": "repeal"
+        },
+        {
+          "article": "167-a",
+          "action": "repeal"
+        },
+        {
+          "article": "168-a",
+          "action": "repeal"
+        },
+        {
+          "article": "168-b",
+          "action": "repeal"
+        },
+        {
+          "article": "175-a",
+          "action": "repeal"
+        },
+        {
+          "article": "187-a",
+          "action": "repeal"
+        },
+        {
+          "article": "187-b",
+          "action": "repeal"
+        },
+        {
+          "article": "187-c",
+          "action": "repeal"
+        },
+        {
+          "article": "187-d",
+          "action": "repeal"
+        },
+        {
+          "article": "187-e",
+          "action": "repeal"
+        },
+        {
+          "article": "189-a",
+          "action": "repeal"
+        },
+        {
+          "article": "190-a",
+          "action": "repeal"
+        },
+        {
+          "article": "190-b",
+          "action": "repeal"
+        },
+        {
+          "article": "190-c",
+          "action": "repeal"
+        },
+        {
+          "article": "190-d",
+          "action": "repeal"
+        },
+        {
+          "article": "194-a",
+          "action": "repeal"
+        },
+        {
+          "article": "194-b",
+          "action": "repeal"
+        },
+        {
+          "article": "194-c",
+          "action": "repeal"
+        },
+        {
+          "article": "194-d",
+          "action": "repeal"
+        },
+        {
+          "article": "194-e",
+          "action": "repeal"
+        },
+        {
+          "article": "194-f",
+          "action": "repeal"
+        },
+        {
+          "article": "194-g",
+          "action": "repeal"
+        },
+        {
+          "article": "205-a",
+          "action": "repeal"
+        },
+        {
+          "article": "205-b",
+          "action": "repeal"
+        },
+        {
+          "article": "208-a",
+          "action": "repeal"
+        },
+        {
+          "article": "208-b",
+          "action": "repeal"
+        },
+        {
+          "article": "208-c",
+          "action": "repeal"
+        },
+        {
+          "article": "208-d",
+          "action": "repeal"
+        },
+        {
+          "article": "208-e",
+          "action": "repeal"
+        },
+        {
+          "article": "208-f",
+          "action": "repeal"
+        },
+        {
+          "article": "208-g",
+          "action": "repeal"
+        },
+        {
+          "article": "208-h",
+          "action": "repeal"
+        },
+        {
+          "article": "208-i",
+          "action": "repeal"
+        },
+        {
+          "article": "208-j",
+          "action": "repeal"
+        },
+        {
+          "article": "208-k",
+          "action": "repeal"
+        },
+        {
+          "article": "209-a",
+          "action": "repeal"
+        },
+        {
+          "article": "209-b",
+          "action": "repeal"
+        },
+        {
+          "article": "209-c",
+          "action": "repeal"
+        },
+        {
+          "article": "209-d",
+          "action": "repeal"
+        },
+        {
+          "article": "209-e",
+          "action": "repeal"
+        },
+        {
+          "article": "209-f",
+          "action": "repeal"
+        },
+        {
+          "article": "209-g",
+          "action": "repeal"
+        },
+        {
+          "article": "209-h",
+          "action": "repeal"
+        },
+        {
+          "article": "209-i",
+          "action": "repeal"
+        },
+        {
+          "article": "209-j",
+          "action": "repeal"
+        },
+        {
+          "article": "209-k",
+          "action": "repeal"
+        },
+        {
+          "article": "209-l",
+          "action": "repeal"
+        },
+        {
+          "article": "209-m",
+          "action": "repeal"
+        },
+        {
+          "article": "209-n",
+          "action": "repeal"
+        },
+        {
+          "article": "209-o",
+          "action": "repeal"
+        },
+        {
+          "article": "209-p",
+          "action": "repeal"
+        },
+        {
+          "article": "209-q",
+          "action": "repeal"
+        },
+        {
+          "article": "209-r",
+          "action": "repeal"
+        },
+        {
+          "article": "209-s",
+          "action": "repeal"
+        },
+        {
+          "article": "209-t",
+          "action": "repeal"
+        },
+        {
+          "article": "209-u",
+          "action": "repeal"
+        },
+        {
+          "article": "209-v",
+          "action": "repeal"
+        },
+        {
+          "article": "209-w",
+          "action": "repeal"
+        },
+        {
+          "article": "209-x",
+          "action": "repeal"
+        },
+        {
           "article": "291",
           "action": "amend"
         },
@@ -403,7 +434,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/presdecs/pd1974/pd_626_1974.html",
-      "evidence": "Lawphil page; found because the Lawphil PD 442 page's Title II text comes from it and by the Lawphil index search for 'Labor Code'. Sec. 1: 'Title II of Book IV ... is hereby amended to read as follows' (Arts. 164 to 206 as printed), Sec. 2: 'Title III of Book IV on Medicare ... amended' (Art. 207), Sec. 3 Art. 331, Sec. 4 Art. 336, Sec. 5 Art. 339. Sec. 6: 'The numbers of the Articles of the same Code shall be amended by renumbering them consecutively beginning with Art. 1.' NUMBERING: the printed numbers 164 to 207 are the final pre-2015 numbers 166 to 209 minus two (checked by heading: Art. 164 Policy is 166, Art. 206 Applicability is 208, Art. 207 Medical care is 209); 331, 336 and 339 are 291, 296 and 299. A whole title is replaced, so every article of the new title is listed as amend; the old title's articles have no ids to repeal. Sec. 7: 'This Decree shall take effect on January 1, 1975'; approved December 27, 1974 (Lawphil header and 'Done' line).",
+      "evidence": "Lawphil page; found because the Lawphil PD 442 page's Title II text comes from it and by the Lawphil index search for 'Labor Code'. Sec. 1: 'Title II of Book IV ... is hereby amended to read as follows' (Arts. 164 to 206 as printed), Sec. 2: 'Title III of Book IV on Medicare ... amended' (Art. 207), Sec. 3 Art. 331, Sec. 4 Art. 336, Sec. 5 Art. 339. Sec. 6: 'The numbers of the Articles of the same Code shall be amended by renumbering them consecutively beginning with Art. 1.' NUMBERING: the printed numbers 164 to 207 are the final pre-2015 numbers 166 to 209 minus two (checked by heading: Art. 164 Policy is 166, Art. 206 Applicability is 208, Art. 207 Medical care is 209); 331, 336 and 339 are 291, 296 and 299. A whole title is replaced, so every article of the new title is listed as amend; the old title's articles have no ids to repeal. Sec. 7: 'This Decree shall take effect on January 1, 1975'; approved December 27, 1974 (Lawphil header and 'Done' line). labor-edits-a: Sec. 1 and Sec. 2 replace Titles II and III as a whole, so the old articles with lower-case ids (167-a to 209-x) are repealed here; 167-b is the base id of Art. 172, repealed and re-inserted as 172.",
       "sha256": "cc99a2f12ca80774d5962bfa26cb55c02ac7e83458a1c9e8f86b629ff9f86c94"
     },
     {
@@ -445,7 +476,7 @@
         },
         {
           "article": "16",
-          "action": "amend"
+          "action": "insert"
         },
         {
           "article": "17",
@@ -460,16 +491,24 @@
           "action": "amend"
         },
         {
+          "article": "19-b",
+          "action": "repeal"
+        },
+        {
           "article": "20",
           "action": "amend"
         },
         {
           "article": "21",
-          "action": "amend"
+          "action": "insert"
+        },
+        {
+          "article": "35-a",
+          "action": "repeal"
         },
         {
           "article": "22",
-          "action": "amend"
+          "action": "insert"
         },
         {
           "article": "23",
@@ -478,6 +517,14 @@
         {
           "article": "24",
           "action": "amend"
+        },
+        {
+          "article": "19-a",
+          "action": "repeal"
+        },
+        {
+          "article": "23-a",
+          "action": "repeal"
         },
         {
           "article": "25",
@@ -513,7 +560,7 @@
         },
         {
           "article": "38",
-          "action": "amend"
+          "action": "insert"
         },
         {
           "article": "39",
@@ -565,15 +612,23 @@
         },
         {
           "article": "86",
-          "action": "amend"
+          "action": "insert"
         },
         {
           "article": "87",
           "action": "amend"
         },
         {
+          "article": "87-a",
+          "action": "repeal"
+        },
+        {
           "article": "91",
           "action": "amend"
+        },
+        {
+          "article": "91-a",
+          "action": "repeal"
         },
         {
           "article": "92",
@@ -585,11 +640,19 @@
         },
         {
           "article": "94",
-          "action": "amend"
+          "action": "insert"
+        },
+        {
+          "article": "209-y",
+          "action": "repeal"
         },
         {
           "article": "95",
-          "action": "amend"
+          "action": "insert"
+        },
+        {
+          "article": "96",
+          "action": "insert"
         },
         {
           "article": "100",
@@ -660,8 +723,12 @@
           "action": "amend"
         },
         {
+          "article": "223-a",
+          "action": "repeal"
+        },
+        {
           "article": "225",
-          "action": "amend"
+          "action": "insert"
         },
         {
           "article": "228",
@@ -684,8 +751,12 @@
           "action": "amend"
         },
         {
+          "article": "259-b",
+          "action": "repeal"
+        },
+        {
           "article": "261",
-          "action": "amend"
+          "action": "insert"
         },
         {
           "article": "275",
@@ -718,14 +789,10 @@
         {
           "article": "299",
           "action": "amend"
-        },
-        {
-          "article": "96",
-          "action": "insert"
         }
       ],
       "source": "https://lawphil.net/statutes/presdecs/pd1975/pd_850_1975.html",
-      "evidence": "Lawphil page; found because the Lawphil PD 442 page cites it in its notes (Arts. 177 and 194) and by the lead list. Sec. 1: 'Article 13 to 39 of Title I, Book One of the Labor Code, except Articles 14, 26, 29, 32, 34 and 35 thereof, are hereby amended to read as follows'; Secs. 2 to 34 amend the others by number; Sec. 14: 'A provision shall be inserted in Book Three ... Service charges' (Art. 96). NUMBERING: Book I and II numbers are the final ones. From Art. 94 on, the decree's own numbers are one lower than the final ones in Books III and IV and in Book V up to Art. 230 (Art. 99 is 100, 167 is 168, 216 is 217, 223 is 224), and ten lower from Art. 265 (Art. 265 Tripartism is 275, Arts. 268 to 271 are 278 to 281, Art. 283 is 293, Art. 289 is 299); Art. 239 and Art. 241 are unchanged; Arts. 261 and 262 (grievance machinery, voluntary arbitration) are 260 and 261. Each id was matched by the printed heading. Sec. 4 names Arts. 82, 83, 86, 87, 91, 92, 93 and 95 but also prints Art. 94 (Right to holiday pay); Art. 94 is listed. Sec. 9 prints 'Art. 119 Wage studies' under 'Article 199' (a typo) and is listed as 120. Sec. 10 says 'Article 27' and prints Art. 127 (Visitorial and enforcement powers), listed as 128. Sec. 36 is a general repeal; the Lawphil header gives December 16, 1975 but the 'Done' line says the 6th day of December (lexifina has 1975-12-16, which is kept). 'This Decree shall take effect immediately.'",
+      "evidence": "Lawphil page; found because the Lawphil PD 442 page cites it in its notes (Arts. 177 and 194) and by the lead list. Sec. 1: 'Article 13 to 39 of Title I, Book One of the Labor Code, except Articles 14, 26, 29, 32, 34 and 35 thereof, are hereby amended to read as follows'; Secs. 2 to 34 amend the others by number; Sec. 14: 'A provision shall be inserted in Book Three ... Service charges' (Art. 96). NUMBERING: Book I and II numbers are the final ones. From Art. 94 on, the decree's own numbers are one lower than the final ones in Books III and IV and in Book V up to Art. 230 (Art. 99 is 100, 167 is 168, 216 is 217, 223 is 224), and ten lower from Art. 265 (Art. 265 Tripartism is 275, Arts. 268 to 271 are 278 to 281, Art. 283 is 293, Art. 289 is 299); Art. 239 and Art. 241 are unchanged; Arts. 261 and 262 (grievance machinery, voluntary arbitration) are 260 and 261. Each id was matched by the printed heading. Sec. 4 names Arts. 82, 83, 86, 87, 91, 92, 93 and 95 but also prints Art. 94 (Right to holiday pay); Art. 94 is listed. Sec. 9 prints 'Art. 119 Wage studies' under 'Article 199' (a typo) and is listed as 120. Sec. 10 says 'Article 27' and prints Art. 127 (Visitorial and enforcement powers), listed as 128. Sec. 36 is a general repeal; the Lawphil header gives December 16, 1975 but the 'Done' line says the 6th day of December (lexifina has 1975-12-16, which is kept). 'This Decree shall take effect immediately.' labor-edits-a: new Arts. 16, 21, 22, 38, 86, 94, 95, 96, 225 and 261 are inserts; 35-a (Art. 21), 209-y (Art. 94), 19-b, 19-a, 23-a, 87-a, 91-a, 223-a and 259-b are repealed because the new article takes over their subject.",
       "sha256": "434f42bdb6b848c8df69a570b5e4de1ad77fd7e7986ba4f509f01822e8783ece"
     },
     {
@@ -845,7 +912,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/presdecs/pd1978/pd_1368_1978.html",
-      "evidence": "Lawphil page; found by the lead list and the Lawphil index search for 'Labor Code'. Sec. 1 'Paragraphs (k), (l) and (y) of Article 167 ... amended further', Sec. 2 Art. 176(b), Sec. 3 Art. 177(d), Sec. 4 Art. 179, Sec. 5 Art. 191(a), Sec. 6 Art. 192(a),(b), Sec. 7 Art. 193(b),(c), Sec. 8 Art. 194, Sec. 9 'A new article is hereby added after Art. 208 ... Art. 208-A. Repeal of laws'. Numbers are the final ones. Sec. 10: 'This Decree shall take effect on May 1st, 1978'.",
+      "evidence": "Lawphil page; found by the lead list and the Lawphil index search for 'Labor Code'. Sec. 1 'Paragraphs (k), (l) and (y) of Article 167 ... amended further', Sec. 2 Art. 176(b), Sec. 3 Art. 177(d), Sec. 4 Art. 179, Sec. 5 Art. 191(a), Sec. 6 Art. 192(a),(b), Sec. 7 Art. 193(b),(c), Sec. 8 Art. 194, Sec. 9 'A new article is hereby added after Art. 208 ... Art. 208-A. Repeal of laws'. Numbers are the final ones. Sec. 10: 'This Decree shall take effect on May 1st, 1978'. labor-edits-a: Art. 208-A is an insert.",
       "sha256": "5f4db0016956cc587274b06867c8126007690afadb30be61fb104df7b9711797"
     },
     {
@@ -897,10 +964,6 @@
           "action": "amend"
         },
         {
-          "article": "28",
-          "action": "amend"
-        },
-        {
           "article": "30",
           "action": "amend"
         },
@@ -922,7 +985,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/presdecs/pd1978/pd_1412_1978.html",
-      "evidence": "Lawphil page; found by the lead list and the Lawphil index search for 'Labor Code'. Sec. 1: 'Articles 12 (f), 13, 15, 16, 17, 18, 19(a), 23, 25, 27, 28, 30, 31, 32 and 38 of Book 1, of the Labor Code are hereby amended to read as follows'. The quoted block also prints Art. 41 ('Prohibition and Penal Sanctions') though the clause does not name it; it is listed because it is printed under the clause's 'to read as follows' (see outcome). Sec. 2 is a repeal of inconsistent laws. 'This Decree shall take effect immediately': June 9, 1978.",
+      "evidence": "Lawphil page; found by the lead list and the Lawphil index search for 'Labor Code'. Sec. 1: 'Articles 12 (f), 13, 15, 16, 17, 18, 19(a), 23, 25, 27, 28, 30, 31, 32 and 38 of Book 1, of the Labor Code are hereby amended to read as follows'. The quoted block also prints Art. 41 ('Prohibition and Penal Sanctions') though the clause does not name it; it is listed because it is printed under the clause's 'to read as follows' (see outcome). Sec. 2 is a repeal of inconsistent laws. 'This Decree shall take effect immediately': June 9, 1978. labor-edits-a: Art. 28 is named by the clause but not printed, and the consolidated Art. 28 equals PD 850's text, so it is dropped.",
       "sha256": "b23b0c94f572b0c9e6e5a13b93c863a817f4e2cac08bc835858ed6ca158c516f"
     },
     {
@@ -1001,7 +1064,11 @@
         },
         {
           "article": "247",
-          "action": "amend"
+          "action": "insert"
+        },
+        {
+          "article": "249-a",
+          "action": "repeal"
         },
         {
           "article": "248",
@@ -1017,7 +1084,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/bataspam/bp1980/bp_70_1980.html",
-      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code'. Sec. 1: 'Articles 244 and 247 of Presidential Decree Numbered Four hundred forty-two, as amended ... are hereby further amended'; Sec. 2: 'Articles 250, 248, and 249 ... are hereby renumbered to become Articles 248, 249, and 250, respectively, and also amended'; Sec. 3: 'Article 289 ... is likewise amended'. NUMBERING: the act's numbers are one higher than the final ones in this part of Book V (244 is 243, 247 is 246, 248 to 250 are 247 to 249, 289 is 288); the Lawphil page's notes confirm it ('As amended by Batas Pambansa Bilang 70' on Arts. 243, 246, 247). Sec. 4: 'shall take effect immediately upon its approval'; approved May 1, 1980 (E-Library line: OG No. 30, 5182, July 28, 1980, saved as sc-elibrary-bp70.html).",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code'. Sec. 1: 'Articles 244 and 247 of Presidential Decree Numbered Four hundred forty-two, as amended ... are hereby further amended'; Sec. 2: 'Articles 250, 248, and 249 ... are hereby renumbered to become Articles 248, 249, and 250, respectively, and also amended'; Sec. 3: 'Article 289 ... is likewise amended'. NUMBERING: the act's numbers are one higher than the final ones in this part of Book V (244 is 243, 247 is 246, 248 to 250 are 247 to 249, 289 is 288); the Lawphil page's notes confirm it ('As amended by Batas Pambansa Bilang 70' on Arts. 243, 246, 247). Sec. 4: 'shall take effect immediately upon its approval'; approved May 1, 1980 (E-Library line: OG No. 30, 5182, July 28, 1980, saved as sc-elibrary-bp70.html). labor-edits-a: 249-a is the base id of the concept article, repealed and re-inserted as 247.",
       "sha256": "4172ffad65a989272481edb4bd75e9b981d8bf248f8d3cc22c1779a8af40ecd5"
     },
     {
@@ -1153,15 +1220,11 @@
         },
         {
           "article": "263",
-          "action": "amend"
+          "action": "insert"
         },
         {
           "article": "264",
-          "action": "amend"
-        },
-        {
-          "article": "272",
-          "action": "amend"
+          "action": "insert"
         },
         {
           "article": "277",
@@ -1182,14 +1245,10 @@
         {
           "article": "228",
           "action": "repeal"
-        },
-        {
-          "article": "265",
-          "action": "repeal"
         }
       ],
       "source": "https://lawphil.net/statutes/bataspam/bp1981/bp_130_1981.html",
-      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' (title lists the articles). Secs. 1 to 15 amend Arts. 214, 217, 231, 232, 234, 249 and 250 (paragraphs deleted), 257, 262, 263, 264, 265, 278 (and new paragraphs), 283, 284. Sec. 16: 'Articles 220, 228, paragraph (f) of Article 251, Article 266, paragraph (b) of Article 273 of the Labor Code and all provisions of said Code and other laws ... inconsistent with the provisions of this Act, are hereby repealed.' NUMBERING: from Art. 249 on, the act's numbers are one higher than the final ones: 249 and 250 (unfair labor practices) are 248 and 249, 251(f) is 250, 257 is 256, 262 and 263 (grievance machinery, voluntary arbitration) are 260 and 261, 264 and 265 (strikes, prohibited activities) are 263 and 264, 266 'Improved offer balloting' is 265 (RA 6715 Sec. 28 calls it 'Article 265 ... repealed by Batas Pambansa Blg. 130'), 273(b) is 272, 278 is 277, 283 and 284 (termination, closure) are 282 and 283. Arts. 220 and 228 keep their numbers. Partial repeals (251(f), 273(b)) are listed as amend. The Lawphil notes confirm the numbers (BP 130 on Arts. 248, 249; the bracketed text of Arts. 220 and 228 'Repealed by Section 16, Batas Pambansa Bilang 130'). Sec. 17: 'This Act shall take effect upon its approval'. The Lawphil page says 'Approved: August 14, 1981'; the Supreme Court E-Library page (saved as sc-elibrary-bp130.html) says 'Approved, August 21, 1981' in its heading and at the end, and lexifina has 1981-08-21, so August 21, 1981 is used (published in OG No. 40, 5101, October 5, 1981).",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' (title lists the articles). Secs. 1 to 15 amend Arts. 214, 217, 231, 232, 234, 249 and 250 (paragraphs deleted), 257, 262, 263, 264, 265, 278 (and new paragraphs), 283, 284. Sec. 16: 'Articles 220, 228, paragraph (f) of Article 251, Article 266, paragraph (b) of Article 273 of the Labor Code and all provisions of said Code and other laws ... inconsistent with the provisions of this Act, are hereby repealed.' NUMBERING: from Art. 249 on, the act's numbers are one higher than the final ones: 249 and 250 (unfair labor practices) are 248 and 249, 251(f) is 250, 257 is 256, 262 and 263 (grievance machinery, voluntary arbitration) are 260 and 261, 264 and 265 (strikes, prohibited activities) are 263 and 264, 266 'Improved offer balloting' is 265 (RA 6715 Sec. 28 calls it 'Article 265 ... repealed by Batas Pambansa Blg. 130'), 273(b) is 272, 278 is 277, 283 and 284 (termination, closure) are 282 and 283. Arts. 220 and 228 keep their numbers. Partial repeals (251(f), 273(b)) are listed as amend. The Lawphil notes confirm the numbers (BP 130 on Arts. 248, 249; the bracketed text of Arts. 220 and 228 'Repealed by Section 16, Batas Pambansa Bilang 130'). Sec. 17: 'This Act shall take effect upon its approval'. The Lawphil page says 'Approved: August 14, 1981'; the Supreme Court E-Library page (saved as sc-elibrary-bp130.html) says 'Approved, August 21, 1981' in its heading and at the end, and lexifina has 1981-08-21, so August 21, 1981 is used (published in OG No. 40, 5101, October 5, 1981). labor-edits-a: the strike articles 263 and 264 are inserts (the base holds none). The repeal of 265 (improved offer balloting) is dropped, because no listed law creates that article before; 272 (Art. 273(b)) is dropped for the same reason and BP 227 inserts Art. 273. Sec. 16's repeal of paragraph (f) of Art. 251 is an amend of 250.",
       "sha256": "4bb5d12f6359f10a80e2444e36de1dd71df5ed82cd22990a89df46fbe8966214"
     },
     {
@@ -1226,11 +1285,11 @@
         },
         {
           "article": "272",
-          "action": "amend"
+          "action": "insert"
         }
       ],
       "source": "https://lawphil.net/statutes/bataspam/bp1982/bp_227_1982.html",
-      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' (title lists the articles). Sec. 1 adds paragraphs (o) and (p) to Art. 212, Sec. 2 Art. 217, Sec. 3 Art. 218(e), Sec. 4 Art. 255, Sec. 5 Art. 264(g), Sec. 6 Art. 265, Sec. 7 Art. 273. NUMBERING: 255 'Injunction prohibited' is 254, 264 (strikes, picketing, lockouts) is 263, 265 (prohibited activities) is 264, 273 (penalties) is 272; the Lawphil notes agree ('As amended by Batas Pambansa Bilang 227' on Art. 264). Sec. 9: 'shall take effect upon its approval': June 1, 1982 (E-Library line: OG No. 31, 4098, July 30, 1984, saved as sc-elibrary-bp227.html).",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' (title lists the articles). Sec. 1 adds paragraphs (o) and (p) to Art. 212, Sec. 2 Art. 217, Sec. 3 Art. 218(e), Sec. 4 Art. 255, Sec. 5 Art. 264(g), Sec. 6 Art. 265, Sec. 7 Art. 273. NUMBERING: 255 'Injunction prohibited' is 254, 264 (strikes, picketing, lockouts) is 263, 265 (prohibited activities) is 264, 273 (penalties) is 272; the Lawphil notes agree ('As amended by Batas Pambansa Bilang 227' on Art. 264). Sec. 9: 'shall take effect upon its approval': June 1, 1982 (E-Library line: OG No. 31, 4098, July 30, 1984, saved as sc-elibrary-bp227.html). labor-edits-a: Art. 273 (id 272) is an insert.",
       "sha256": "364e0f705fb9ea2d85844381372dc1b21ebdf5bd0d203ac0a11793dc4ad4d604"
     },
     {
