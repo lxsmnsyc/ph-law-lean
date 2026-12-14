@@ -31,3 +31,5 @@
 - PD 823 follow-up: `data/labor/edits/pd823.json` was written once by a short script from `pd823.html` (lines 13 to 18 and 22 of the walker dump; one paragraph per section, section number removed). The list entry is built in `update_amendments.py`, which also adds BP 130's `272 repeal` and sets BP 227's 272 to `restore`. RA 6715's 269 edit is a replace with its own heading.
 - `tests/test_instrument.py`: the labor skip is gone.
 - `labor-edits-a/build_edits.py` and `update_amendments.py` stay as history; the build path uses neither (the tools read only the edit files).
+
+- PD 835 and PD 849 follow-up: `build_pd823_family.py` (this folder) writes `pd835.json`, `pd849.json`, PD 823's Art. 272 text and BP 130's Art. 272 replace from the saved pages. Sec. 11 of PD 823 is placed in Art. 272 as a reading (see outcome.md).

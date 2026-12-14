@@ -77,7 +77,7 @@ PRINTED = {
     "eo111": {"238": "239", "240": "241", "244": "245", "256": "257", "257": "258", "263": "264", "264": "265"},
 }
 # Laws whose ids are checked by their own tests below.
-OWN_TESTS = {"eo126", "pd643", "pd823", "ra10151", "ra10361", "ra10741", "ra10757", "ra10789"}
+OWN_TESTS = {"eo126", "pd643", "pd823", "pd835", "pd849", "ra10151", "ra10361", "ra10741", "ra10757", "ra10789"}
 
 
 def test_top_level():
@@ -202,6 +202,20 @@ def test_pd823_is_placed_by_section_14():
         assert heading in consolidated
 
 
+def test_pd835_and_pd849_amend_pd823_sections():
+    """PD 835 and PD 849 amend Secs. 8 and 11 of PD 823 and say it forms part of the Code; they name no Code article."""
+    for law_id, date in (("pd835", "1975-11-27"), ("pd849", "1975-12-16")):
+        law = by_id()[law_id]
+        text = page_text(law_id)
+        assert "Presidential Decree No. 823 as amended by this Decree shall form part of the Labor Code of the Philippines" in text
+        assert "Section 8 of Presidential Decree No. 823" in text and "Section 11 of Presidential Decree No. 823" in text
+        assert re.search(r"This Decree shall take effect immediately", text)
+        assert (law["approved"], law["effective"]) == (date, date)
+        assert law["changes"] == [{"article": "270", "action": "amend"}, {"article": "272", "action": "amend"}]
+        assert law["id"] in by_id() and "Lawphil" in law["evidence"] and "PD 823" in law["evidence"]
+    assert "Sec. 3" in by_id()["pd849"]["evidence"] and "trade union activities" in by_id()["pd849"]["evidence"]
+
+
 def test_pd570a_clauses():
     text = page_text("pd570a")
     assert "Section 71. This Decree shall take effect on November 1, 1974" in text
@@ -227,8 +241,8 @@ def test_bp130_repeals():
     text = page_text("bp130")
     assert re.search(r"Articles 220, 228, paragraph \(f\) of Article 251, Article 266, paragraph \(b\) of Article 273 of the Labor Code.{0,200}are hereby repealed", text)
     # the repeal of Art. 266 (id 265, improved offer balloting) is not listed: no listed law creates it before.
-    # Paragraph (b) of Art. 273 is id 272, created by PD 823 Sec. 9, so it is repealed.
-    assert articles("bp130", "repeal") == {"220", "228", "272"}
+    # Paragraph (b) of Art. 273 is id 272, deportation (PD 823 Sec. 9), so 272 is an amend; its penalties paragraphs stay.
+    assert articles("bp130", "repeal") == {"220", "228"}
 
 
 def test_ra6715_inserts_after_bp130_repeal():

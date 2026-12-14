@@ -33,7 +33,7 @@ REPEALED_BY = {
     + [f"209-{c}" for c in "abcdefghijklmnopqrstuvwx"],
     "pd850": ["19-a", "19-b", "23-a", "35-a", "87-a", "91-a", "209-y", "223-a", "259-b"],
     "bp70": ["249-a"],
-    "bp130": ["220", "228"],  # and 272, which BP 227 restores; see test_pd823_creates_266_to_272
+    "bp130": ["220", "228"],
 }
 # Repeals of labor-edits-b: EO 111 Sec. 5 (federation conditions), RA 6715 (259-a), RA 6727 (124-a), RA 10151, RA 10361.
 REPEALED_BY_B = {
@@ -107,7 +107,7 @@ def edit_data(law_id):
 
 
 def test_forty_two_laws_one_edit_file_each(laws, old_laws):
-    assert [law["id"] for law in laws][0] == "pd626" and len(laws) == 43 and len(old_laws) == 20
+    assert [law["id"] for law in laws][0] == "pd626" and len(laws) == 45 and len(old_laws) == 22
     assert old_laws[-1]["id"] == "pd2018" and old_laws[-1]["effective"] == LAST_A
     assert laws[-1]["id"] == "ra11360" and laws[-1]["effective"] == LAST
     on_disk = sorted(p.stem for p in (LABOR / "edits").rglob("*.json"))
@@ -138,7 +138,7 @@ def test_edits_follow_the_contract(laws):
 def test_one_version_per_date(laws, versions):
     dates = [v["date"] for v in versions]
     assert dates == ["1974-11-01"] + sorted({law["effective"] for law in laws})
-    assert dates[-1] == LAST and len(dates) == 40
+    assert dates[-1] == LAST and len(dates) == 41
     for version in versions[1:]:
         assert (LABOR / "versions" / f"{version['date']}.json").is_file()
     assert sorted(p.stem for p in (LABOR / "versions").glob("*.json")) == dates
@@ -192,7 +192,7 @@ def test_replaced_text_is_printed_in_the_law(laws, versions):
 
 def test_repeals_are_the_listed_ones(old_laws, old_versions, laws, versions):
     for law_id, ids in {**REPEALED_BY, **REPEALED_BY_B}.items():
-        got = [e["article"] for e in edit_data(law_id)["edits"] if e["op"] == "repeal" and not (law_id == "bp130" and e["article"] == "272")]
+        got = [e["article"] for e in edit_data(law_id)["edits"] if e["op"] == "repeal"]
         assert got == ids or sorted(got) == sorted(ids), law_id
     # at the end of the first period the repeals are exactly those of REPEALED_BY
     latest = {a["id"]: a["text"] for a in old_versions[-1]["articles"]}
@@ -227,6 +227,7 @@ def test_same_day_laws_touch_different_articles(laws):
         by_day.setdefault(law["effective"], []).append(law["id"])
     same = {day: ids for day, ids in by_day.items() if len(ids) > 1}
     assert same == {
+        "1975-12-16": ["pd849", "pd850"],
         "1978-05-01": ["pd1367", "pd1368"],
         "1980-05-01": ["bp70", "pd1691", "pd1692", "pd1693"],
     }
@@ -235,7 +236,7 @@ def test_same_day_laws_touch_different_articles(laws):
         for k, a in enumerate(touched):
             for b in touched[k + 1 :]:
                 assert not (a & b)
-    # replay orders same-day laws by id: pd1367 before pd1368, bp70 before pd1691 before pd1692 before pd1693
+    # replay orders same-day laws by id: pd849 before pd850 (270 and 272 against Books I to V), pd1367 before pd1368, bp70 before pd1691 before pd1692 before pd1693
     assert [law["id"] for law in replay.law_order(laws) if law["effective"] == "1980-05-01"] == same["1980-05-01"]
 
 
@@ -259,10 +260,10 @@ def test_text_notes(old_versions):
 def test_amendments_list_after_the_fixes(laws):
     changes = {law["id"]: law["changes"] for law in laws}
     assert "28" not in [c["article"] for c in changes["pd1412"]]
-    # PD 823 creates 272, so BP 130 repeals it and BP 227 restores it; nothing lists 265 (improved offer balloting) before BP 130
+    # PD 823 creates 272; BP 130 repeals its paragraph (b) (an amend) and BP 227 prints it whole; nothing lists 265 (improved offer balloting) before BP 130
     assert "265" not in [c["article"] for c in changes["bp130"]]
-    assert {"article": "272", "action": "repeal"} in changes["bp130"]
-    assert {"article": "272", "action": "restore"} in changes["bp227"]
+    assert {"article": "272", "action": "amend"} in changes["bp130"]
+    assert {"article": "272", "action": "amend"} in changes["bp227"]
     base_ids = {a["id"] for a in load_json(LABOR / "versions" / "1974-11-01.json")["articles"]}
     state = set(base_ids)
     for law in laws:
@@ -307,19 +308,29 @@ def test_eo126_adds_the_executive_director(versions):
 
 
 def test_pd823_creates_266_to_272(versions):
-    """PD 823 Secs. 4 to 9 and 12 are Arts. 266 to 272; BP 130 repeals 272 and BP 227 restores it; RA 6715 amends 269."""
+    """PD 823 Secs. 4 to 9, 11 and 12 are Arts. 266 to 272; PD 835 and PD 849 amend Secs. 8 and 11; BP 130 repeals paragraph (b) of 272."""
     by_date = {v["date"]: {a["id"]: a for a in v["articles"]} for v in versions}
     before, after = by_date["1975-01-21"], by_date["1975-11-03"]
     for art_id in ("266", "267", "268", "269", "270", "271", "272"):
         assert art_id not in before and after[art_id]["text"], art_id
     assert after["266"]["heading"] == "Requirement for arrest and detention."
-    assert after["272"]["text"].startswith("Upon the recommendation of the Secretary of Labor and the Secretary of National Defense")
+    deport = "immediate and summary deportation by the Commission on Immigration and Deportation"
+    assert after["272"]["text"].startswith("Any person violating this Decree shall forthwith be arrested") and after["272"]["text"].endswith("President of the Philippines.")
+    assert deport in after["272"]["text"]
     order = [a["id"] for a in next(v for v in versions if v["date"] == "1975-11-03")["articles"]]
     assert order[order.index("260") + 1 : order.index("260") + 8] == ["266", "267", "268", "269", "270", "271", "272"]
-    assert by_date["1980-05-01"]["272"]["text"] and by_date["1981-08-21"]["272"]["text"] is None and by_date["1982-06-01"]["272"]["text"].startswith("(a) Any person violating")
+    # PD 835 (1975-11-27): Filipino agents; Sec. 11 penalties. PD 849 (1975-12-16): agents go, trade union activities defined, penalties again
+    assert "No Filipino individual, organization or entity may act as agent" in by_date["1975-11-27"]["270"]["text"]
+    assert "No Filipino" not in by_date["1975-12-16"]["270"]["text"] and '"Trade union activities" shall mean:' in by_date["1975-12-16"]["270"]["text"]
+    assert "General Order No. 2-A" in by_date["1975-12-16"]["272"]["text"] and deport in by_date["1975-12-16"]["272"]["text"]
+    assert "rectification of the violation" in by_date["1975-11-27"]["272"]["text"]
+    # BP 130 drops the deportation paragraph only; BP 227 prints the article whole
+    assert deport in by_date["1980-05-01"]["272"]["text"] and deport not in by_date["1981-08-21"]["272"]["text"]
+    assert by_date["1981-08-21"]["272"]["text"].startswith("Violation of any provision thereof")
+    assert by_date["1982-06-01"]["272"]["text"].startswith("(a) Any person violating") and deport not in by_date["1982-06-01"]["272"]["text"].split("(b)")[0]
     assert [e["op"] for e in edit_data("ra6715")["edits"] if e["article"] == "269"] == ["replace"]
     assert [e["op"] for e in edit_data("bp227")["edits"] if e["article"] == "272"] == ["replace"]
-    assert [e["op"] for e in edit_data("bp130")["edits"] if e["article"] == "272"] == ["repeal"]
+    assert [e["op"] for e in edit_data("bp130")["edits"] if e["article"] == "272"] == ["replace"]
 
 
 def test_new_ids_and_moves_of_labor_edits_b(versions):
