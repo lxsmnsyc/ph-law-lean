@@ -163,7 +163,7 @@ def test_changed_articles_are_printed_in_the_page(law):
     printed = PRINTED.get(law["id"], {})
     for change in law["changes"]:
         article = change["article"]
-        if re.search(r"-[a-z]+$", article):
+        if change["action"] == "repeal" and re.search(r"-[a-z]+$", article):
             continue  # a 1974 id that labor-edits-a repeals or moves; the page prints the new article's own number
         if printed.get(article, article) is None:
             continue  # the law prints the article without a number
