@@ -6,21 +6,23 @@ Philippine law as Lean 4 programs.
 |---|---|---|
 | Revised Penal Code (Act No. 3815, 1930) | `rpc` | Full history from 1930, penalty model |
 | National Internal Revenue Code of 1997 (RA 8424) | `nirc` | Full history from 1998, income tax schedules |
+| Civil Code of the Philippines (RA 386, 1950) | `civil` | Full history from 1950, legitime model |
 | 1987 Constitution | `const` | One version, cross-references, vote and martial law models, spent provisions |
 | RA 9346 (death penalty abolished) | `ra9346` | One version |
 | RA 9344, as amended by RA 10630 (juvenile justice) | `ra9344` | One version |
 | Act No. 4103 (Indeterminate Sentence Law) | `act4103` | One version, sentence model |
 
-- For the RPC and the NIRC, Lean's kernel replays every amending law from the base text to the text in force today.
+- For the RPC, the NIRC and the Civil Code, Lean's kernel replays every amending law from the base text to the text in force today.
 - The RPC penalty rules and the Indeterminate Sentence Law are Lean functions with proved properties.
 - The six graduated income tax schedules the NIRC has printed since 1998 (Sec. 24(A)(2)) are Lean functions. Each is checked against its text with a `cite` and proved continuous and monotone. Every schedule but one is proved to cover every income: the 2008 table, as RA 9504 printed it, has no row from P500,001 to P5,000,000.
+- The legitimes of the compulsory heirs under Civil Code Arts. 887 to 901 are a Lean function. It is proved never to give away more than the whole estate, and to keep the ratios the Code sets between heirs.
 - A `cite` checks that a quoted passage is in an article or section on a given date. A wrong quote fails the build.
 
 This is not an official edition and gives no legal advice.
 
 ## Findings
 
-The program found fossils, contradictions, dangling references and typos in the RPC, the NIRC and the Constitution. They are listed in [FINDINGS.md](FINDINGS.md).
+The program found fossils, contradictions, dangling references and typos in the RPC, the NIRC, the Civil Code and the Constitution. They are listed in [FINDINGS.md](FINDINGS.md).
 
 <!-- readme:summary -->
 167 findings in 19 files under `data/findings/`.
@@ -58,6 +60,15 @@ National Internal Revenue Code:
 - 21 corrections to the 1997 source text in `data/nirc/corrections.json`.
 <!-- /readme:nirc-history -->
 
+Civil Code:
+
+<!-- readme:civil-history -->
+- 7 amending laws in `data/civil/amendments.json`, from ra6268 (1969-06-18) to ra11057 (2018-08-17).
+- 8 dated versions in `data/civil/versions/`, from 1950-08-30 to 2018-08-17.
+- 2270 articles in the 2018-08-17 version. 302 of them have no text.
+- 8 corrections to the 1950 source text in `data/civil/corrections.json`.
+<!-- /readme:civil-history -->
+
 The 1987 Constitution, RA 9346, RA 9344 (as amended by RA 10630) and Act No. 4103 are in Lean as one version each.
 
 Each instrument has an id that is both its `data/<id>/` folder and its Lean namespace. `PhLaw/Kernel/` holds the code they share and names no instrument.
@@ -89,6 +100,7 @@ The report says whether every edit applies to today's text, which `Article <n>` 
 
 - No lawyer reviewed the readings.
 - Case law is not modeled.
+- The legitime model follows the Civil Code text. It does not apply the Family Code's change to illegitimate children's legitimes (Family Code Art. 176).
 - The English text is used. The 1930 code was also enacted in Spanish, and this repo does not claim the English text controls.
 - Each history is rebuilt from the amending laws and is not official. `data/rpc/compare.json` and `data/nirc/compare.json` list each difference from an unofficial consolidated edition.
 - The penalty model makes choices, such as offsetting circumstances by count where Art. 64 says "relative weight". The model findings name them.
@@ -96,7 +108,7 @@ The report says whether every edit applies to today's text, which `Article <n>` 
 
 ## Sources
 
-The 1930 RPC, the 1997 NIRC, the amending laws and the outside laws come from [Lawphil](https://lawphil.net), with one NIRC amending law from another site. Each amending law's source is in `data/<id>/amendments.json`, and each outside law's source is in `data/<id>/source.json`. The Constitution's Ordinance comes from [Wikisource](https://en.wikisource.org/wiki/Constitution_of_the_Philippines_(1987)).
+The 1930 RPC, the 1997 NIRC, the 1950 Civil Code, the amending laws and the outside laws come from [Lawphil](https://lawphil.net), with one NIRC amending law from another site. Each amending law's source is in `data/<id>/amendments.json`, and each outside law's source is in `data/<id>/source.json`. The Civil Code was checked against two more copies, from The Corpus Juris and the Supreme Court E-Library, saved in `data/civil/sources/`. The Constitution's Ordinance comes from [Wikisource](https://en.wikisource.org/wiki/Constitution_of_the_Philippines_(1987)).
 
 ## License
 
