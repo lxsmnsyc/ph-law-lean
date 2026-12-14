@@ -74,3 +74,5 @@ Done nodes whose folders were removed. Their full text is in git history.
 - labor-base: Parse the 1974 Labor Code text (done, 451449 tokens, milestone labor)
 - labor-edits-a: Labor Code edits, 1975 to 1986, and the amendment list fixes (done, 491475 tokens, milestone labor)
 - labor-survey: List every law that changed the Labor Code text (done, 410313 tokens, milestone labor)
+- labor-refs: Labor Code references, fossils and reading findings (done, 410703 tokens, milestone labor)
+- labor-typos: Labor Code typo findings (done, 367866 tokens, milestone labor)
