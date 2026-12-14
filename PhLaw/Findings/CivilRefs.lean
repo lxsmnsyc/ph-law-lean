@@ -150,9 +150,71 @@ def hasTextAt (d : Date) (n : Nat) : Bool :=
   | none => false
   | some a => (a.at d).isSome
 
+/-- Two lists agree from `c` on if they agree on the next `k` and from `c + k` on. -/
+theorem drop_eq_of_slice {α : Type} (xs ys : List α) (c k : Nat)
+    (h1 : (xs.drop c).take k = (ys.drop c).take k) (h2 : xs.drop (c + k) = ys.drop (c + k)) :
+    xs.drop c = ys.drop c := by
+  have a := List.take_append_drop k (xs.drop c)
+  have b := List.take_append_drop k (ys.drop c)
+  rw [List.drop_drop, Nat.add_comm] at a b
+  rw [Nat.add_comm c k] at h2
+  rw [← a, ← b, h1, h2]
+
+/-! The kernel keeps the intermediate terms of a theorem until it ends, and `Nat.repr` of 2270
+numbers in one theorem held 1.8 GB. The comparison is split into eight slices, one theorem each. -/
+
+private theorem ids_slice_0 :
+    ((civil.articles.map (fun a => a.id)).drop 0).take 300 =
+      (((List.range 2270).map (fun i => Nat.repr (i + 1))).drop 0).take 300 := by
+  decide +kernel
+
+private theorem ids_slice_1 :
+    ((civil.articles.map (fun a => a.id)).drop 300).take 300 =
+      (((List.range 2270).map (fun i => Nat.repr (i + 1))).drop 300).take 300 := by
+  decide +kernel
+
+private theorem ids_slice_2 :
+    ((civil.articles.map (fun a => a.id)).drop 600).take 300 =
+      (((List.range 2270).map (fun i => Nat.repr (i + 1))).drop 600).take 300 := by
+  decide +kernel
+
+private theorem ids_slice_3 :
+    ((civil.articles.map (fun a => a.id)).drop 900).take 300 =
+      (((List.range 2270).map (fun i => Nat.repr (i + 1))).drop 900).take 300 := by
+  decide +kernel
+
+private theorem ids_slice_4 :
+    ((civil.articles.map (fun a => a.id)).drop 1200).take 300 =
+      (((List.range 2270).map (fun i => Nat.repr (i + 1))).drop 1200).take 300 := by
+  decide +kernel
+
+private theorem ids_slice_5 :
+    ((civil.articles.map (fun a => a.id)).drop 1500).take 300 =
+      (((List.range 2270).map (fun i => Nat.repr (i + 1))).drop 1500).take 300 := by
+  decide +kernel
+
+private theorem ids_slice_6 :
+    ((civil.articles.map (fun a => a.id)).drop 1800).take 300 =
+      (((List.range 2270).map (fun i => Nat.repr (i + 1))).drop 1800).take 300 := by
+  decide +kernel
+
+private theorem ids_slice_7 :
+    (civil.articles.map (fun a => a.id)).drop 2100 =
+      ((List.range 2270).map (fun i => Nat.repr (i + 1))).drop 2100 := by
+  decide +kernel
+
+
 /-- The articles are numbered 1 to 2270, in order. -/
 theorem ids_match : civil.articles.map (fun a => a.id) = (List.range 2270).map (fun i => Nat.repr (i + 1)) := by
-  decide +kernel
+  have h := ids_slice_7
+  have h := drop_eq_of_slice _ _ 1800 300 ids_slice_6 h
+  have h := drop_eq_of_slice _ _ 1500 300 ids_slice_5 h
+  have h := drop_eq_of_slice _ _ 1200 300 ids_slice_4 h
+  have h := drop_eq_of_slice _ _ 900 300 ids_slice_3 h
+  have h := drop_eq_of_slice _ _ 600 300 ids_slice_2 h
+  have h := drop_eq_of_slice _ _ 300 300 ids_slice_1 h
+  have h := drop_eq_of_slice _ _ 0 300 ids_slice_0 h
+  exact h
 
 /-- The number of lists, the number of article numbers they name, and each (source,
 target) pair whose target has no text on `today`. -/
@@ -340,9 +402,60 @@ def flaggedPairs : List (String × Nat) :=
     ("1811", 291), ("2206", 291), ("2261", 302), ("2262", 320), ("2264", 89), ("2264", 287),
     ("2266", 315), ("2266", 101), ("2266", 88), ("2266", 283), ("2266", 284), ("2266", 289)]
 
+/-- `report` of two lists joined: the counts add and the flagged pairs join. -/
+private theorem report_append (xs ys : List (String × List (Nat × Bool))) :
+    report (xs ++ ys) = ((report xs).1 + (report ys).1, (report xs).2.1 + (report ys).2.1,
+      (report xs).2.2 ++ (report ys).2.2) := by
+  simp only [report, List.length_append, List.flatMap_append]
+
+private theorem rep0 : report refs0 = (((23, 33, [("305", 294), ("308", 294), ("368", 287)])) : Nat × Nat × List (String × Nat)) := by
+  decide +kernel
+
+private theorem rep1 : report refs1 = (((9, 10, [])) : Nat × Nat × List (String × Nat)) := by
+  decide +kernel
+
+private theorem rep2 : report refs2 = (((7, 9, [])) : Nat × Nat × List (String × Nat)) := by
+  decide +kernel
+
+private theorem rep3 : report refs3 = (((11, 12, [])) : Nat × Nat × List (String × Nat)) := by
+  decide +kernel
+
+private theorem rep4 : report refs4 = (((8, 8, [("887", 287)])) : Nat × Nat × List (String × Nat)) := by
+  decide +kernel
+
+private theorem rep5 : report refs5 = (((18, 44, [])) : Nat × Nat × List (String × Nat)) := by
+  decide +kernel
+
+private theorem rep6 : report refs6 = (((9, 11, [("1287", 301)])) : Nat × Nat × List (String × Nat)) := by
+  decide +kernel
+
+private theorem rep7 : report refs7 = (((10, 17, [("1489", 290), ("1490", 191)])) : Nat × Nat × List (String × Nat)) := by
+  decide +kernel
+
+private theorem rep8 : report refs8 = (((10, 25, [])) : Nat × Nat × List (String × Nat)) := by
+  decide +kernel
+
+private theorem rep9 : report refs9 = (((24, 33, [])) : Nat × Nat × List (String × Nat)) := by
+  decide +kernel
+
+private theorem rep10 : report refs10 = (((23, 51, [("1811", 291)])) : Nat × Nat × List (String × Nat)) := by
+  decide +kernel
+
+private theorem rep11 : report refs11 = (((16, 18, [])) : Nat × Nat × List (String × Nat)) := by
+  decide +kernel
+
+private theorem rep12 : report refs12 = (((21, 35, [])) : Nat × Nat × List (String × Nat)) := by
+  decide +kernel
+
+private theorem rep13 : report refs13 = (((35, 70, [("2206", 291), ("2261", 302), ("2262", 320), ("2264", 89), ("2264", 287), ("2266", 315),
+    ("2266", 101), ("2266", 88), ("2266", 283), ("2266", 284), ("2266", 289)])) : Nat × Nat × List (String × Nat)) := by
+  decide +kernel
+
 /-- The scan reads 224 lists in the 1968 articles with text, naming 376 article numbers.
 19 of those name an article with no text on 2018-08-17. -/
-theorem report_table : report allRefs = (224, 376, flaggedPairs) := by decide +kernel
+theorem report_table : report allRefs = (224, 376, flaggedPairs) := by
+  simp only [allRefs, report_append, rep0, rep1, rep2, rep3, rep4, rep5, rep6, rep7, rep8, rep9, rep10, rep11, rep12, rep13]
+  rfl
 
 /-- The same, stated over the text of the whole Code. -/
 theorem report_eq : report (civil.articles.flatMap refsTagged) = (224, 376, flaggedPairs) := by
