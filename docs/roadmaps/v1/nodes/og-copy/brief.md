@@ -1,7 +1,8 @@
 ---
 id: og-copy
 title: Settle open typo leads with lexifina's Gazette copy
-status: active
+status: done
+spent: 120431
 priority: should
 type: feature
 milestone: integrity

@@ -42,3 +42,7 @@ Paths in lexifina: Civil `ra/1950/386/`, Family `eo/1988/209/`. Not in lexifina 
 - The GitHub tree API is truncated for this repo (87,670 entries); list a folder by `paths.json` and fetch articles by number.
 - lexifina keeps the source notes `(52a)` and prints "Article N." before each text; strip both before comparing.
 - To settle Art. 103, Art. 8 or the Civil leads, a real Gazette or printed copy is needed.
+
+## Orchestrator note
+
+Art. 39: the "However" sentence lexifina prints is in our 1988-08-03 and 1989-12-18 versions. RA 8533 removes it from 1998-03-15. lexifina prints the pre-1998 text, so the difference is a version difference, not a gap in our base.
