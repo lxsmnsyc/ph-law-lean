@@ -40,8 +40,8 @@ Parse the Labor Code (PD 442) as it stood on its effective date into `data/labor
 ## Context
 
 - Layout: `contracts/instrument-layout.md`. Text format: `contracts/edit-format.md`. Follow `tools/parse_civil.py` and `tools/parse_family.py`.
-- Article ids use the original PD 442 numbering, not the 2015 renumbering.
-- Base text: PD 442 as signed, plus any law the `labor-survey` outcome lists as taking effect on or before the code's own effective date (PD 570-A is the likely one), the way the Family Code base folds in EO 227. Give the evidence in `instrument.json`'s `base` and in `outcome.md`.
+- Article ids use the pre-2015 numbering of the Lawphil consolidated PD 442 page (the numbers in force from about 1987 to 2015), the numbering `data/labor/amendments.json` uses (`contracts/amendment-list.md` v4). The code was renumbered by PD 570-A, PD 626 (1975-01-01), PD 850 and BP 70 before that; the base text is keyed by the pre-2015 ids, mapped by article heading. Read the `labor-survey` outcome for the mapping and its uncertain cases.
+- Base text: PD 442 as signed, plus PD 570-A, which the `labor-survey` outcome found is the only law effective on or before the code's own effective date (both 1974-11-01), the way the Family Code base folds in EO 227. Give the evidence in `instrument.json`'s `base` and in `outcome.md`.
 - Finding an as-enacted text is the hard part: Lawphil shows the code as amended. Look for an as-enacted copy (E-Library, Official Gazette volume 70, Chan Robles, a law library scan). If none exists, build the base from the consolidated text by undoing the survey's later amendments only where their original wording is quoted somewhere, and list every article whose 1974 wording is not known. Record the method in `outcome.md`. Do not guess text.
 - Groups: one module per Book (Preliminary Title and Books I to VII), split where a Book is large, so no module is much larger than the largest `civil` module. Keep each module near 1 GB peak RSS or less (`/usr/bin/time -l lake env lean <file> -o /dev/null`).
 - Add a README row for the Labor Code, as `tools/readme.py` does for the others.

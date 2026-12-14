@@ -1,6 +1,6 @@
 ---
 name: amendment-list
-version: 3
+version: 4
 status: draft
 audience: internal
 defined_by: amendments-survey
@@ -31,7 +31,7 @@ The complete list of laws that changed the text of Act No. 3815. Read by `edits-
 - `action` is one of `amend`, `insert`, `repeal`, `restore`.
 - `id` is lower case kind plus number: `act`, `ca`, `ra`, `pd`, `bp`, `eo`.
 - Laws are sorted by `effective`. When two laws take effect the same day, by `approved`, then by number.
-- `changes[].article` uses the article id from the `edit-format` contract.
+- `changes[].article` uses the article id from the `edit-format` contract, in the numbering of the instrument's base text (`data/<id>/instrument.json`). A law that prints other numbers, because the instrument was renumbered, is mapped to that numbering by article heading, and `evidence` says so. A renumbering with no change of words is not an entry. (v4, from labor-survey: the Labor Code uses its pre-2015 Lawphil consolidated numbering.)
 - A law that only changes how the code applies, without changing its text, is not listed here.
 - Express repeal: a repealing clause that names an article as its own item (for example "Article 197 of Act No. 3815") is a `repeal`, even when a catch-all about inconsistent laws follows.
 - Implied repeal: a clause that repeals named articles only "insofar as inconsistent" (for example PD 1602 Sec. 3 on Arts. 195 to 199) is not listed. It becomes a finding instead.

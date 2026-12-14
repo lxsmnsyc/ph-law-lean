@@ -1,7 +1,8 @@
 ---
 id: labor-survey
 title: List every law that changed the Labor Code text
-status: active
+status: done
+spent: 410313
 priority: should
 type: feature
 milestone: labor
