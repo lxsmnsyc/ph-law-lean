@@ -22,14 +22,24 @@ cite foreign_service_before : art35a at 1975-12-15 says "labor attaches or labor
 cite foreign_service_after : art21 at 1975-12-16 says "the labor attaches, the labor reporting officers duly designated"
 cite night_shift : art86 at 1975-12-16 says "night shift differential of no less than ten percent"
 
+-- PD 823, effective 1975-11-03: Secs. 4 to 9 and 12 become Arts. 266 to 272 (the decree names no article).
+cite arrest_before : art266 at 1975-11-02 is repealed
+cite arrest_pd823 : art266 at 1975-11-03 says "no union members or union organizers may be arrested or detained"
+cite aliens_pd823 : art269 at 1975-11-03 says "All aliens, natural or juridical"
+cite deportation_pd823 : art272 at 1975-11-03 says "immediate and summary deportation"
+
 -- BP 70, effective 1980-05-01: the concept of unfair labor practice moves from 249-a to 247.
 cite concept_before : art249a at 1980-04-30 says "The concept of unfair labor practice is hereby modified"
 cite concept_old_id_gone : art249a at 1980-05-01 is repealed
 cite concept_after : art247 at 1980-05-01 says "Unfair labor practices violate the constitutional right"
 
--- BP 130, effective 1981-08-21: Art. 220 repealed.
+-- BP 130, effective 1981-08-21: Art. 220 and paragraph (b) of Art. 273 (id 272) repealed.
 cite arbiters_assistance : art220 at 1981-08-20 says "assistance of other government officials"
 cite arbiters_repealed : art220 at 1981-08-21 is repealed
+cite deportation_repealed : art272 at 1981-08-21 is repealed
+
+-- BP 227, effective 1982-06-01: Art. 273 (id 272) is printed whole and takes effect again.
+cite penalties_bp227 : art272 at 1982-06-01 says "Any person violating any of the provisions of Article 265"
 
 -- PD 2018, effective 1986-01-26: illegal recruitment as economic sabotage.
 cite penalties_before : art39 at 1986-01-25 says "imprisonment of not less than two years nor more than five years"
@@ -39,9 +49,9 @@ cite penalties_sabotage : art39 at 1986-01-26 says "economic sabotage"
 cite nlrc_before_eo47 : art213 at 1986-10-12 says "composed of a chairman and two members representing the public"
 cite nlrc_eo47 : art213 at 1986-10-13 says "composed of the Minister of Labor and Employment as Chairman and nine (9) Commissioners"
 
--- EO 126, effective 1987-01-31: the ECC Executive Director joins the Employees' Compensation Commission.
-cite ecc_before_eo126 : art176 at 1987-01-30 says "composed of four ex-officio members"
-cite ecc_eo126 : art176 at 1987-01-31 says "the Executive Director of the ECC"
+-- EO 126, effective 1987-03-30 (Official Gazette publication): the ECC Executive Director joins the Employees' Compensation Commission.
+cite ecc_before_eo126 : art176 at 1987-03-29 says "composed of four ex-officio members"
+cite ecc_eo126 : art176 at 1987-03-30 says "the Executive Director of the ECC"
 
 -- EO 111, effective 1987-03-03: the federation conditions article is repealed.
 cite federations_before : art237a at 1987-03-02 says "No federation or national union shall be registered"
