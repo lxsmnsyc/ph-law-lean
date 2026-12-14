@@ -16,7 +16,7 @@ Philippine law as Lean 4 programs.
 - For the RPC, the NIRC, the Civil Code and the Family Code, Lean's kernel replays every amending law from the base text to the text in force today.
 - The RPC penalty rules and the Indeterminate Sentence Law are Lean functions with proved properties.
 - The six graduated income tax schedules the NIRC has printed since 1998 (Sec. 24(A)(2)) are Lean functions. Each is checked against its text with a `cite` and proved continuous and monotone. Every schedule but one is proved to cover every income: the 2008 table, as RA 9504 printed it, has no row from P500,001 to P5,000,000.
-- The legitimes of the compulsory heirs under Civil Code Arts. 887 to 901 are a Lean function. It is proved never to give away more than the whole estate, and to keep the ratios the Code sets between heirs.
+- The legitimes of the compulsory heirs under Civil Code Arts. 887 to 901 are a Lean function. It is proved never to give away more than the whole estate, and to keep the ratios the Code sets between heirs. A second model, `PhLaw.Family.Legitime`, applies the Family Code's Art. 176 (one-half of a legitimate child's legitime for each illegitimate child) on top of the same Civil Code articles.
 - A `cite` checks that a quoted passage is in an article or section on a given date. A wrong quote fails the build.
 
 This is not an official edition and gives no legal advice.
@@ -110,7 +110,7 @@ The report says whether every edit applies to today's text, which `Article <n>` 
 
 - No lawyer reviewed the readings.
 - Case law is not modeled.
-- The legitime model follows the Civil Code text. It does not apply the Family Code's change to illegitimate children's legitimes (Family Code Art. 176).
+- The Civil Code legitime model follows the Civil Code text and does not apply Family Code Art. 176. The Family Code model beside it does, and reads the Civil Code articles RA 9255 left unrepealed as still in force.
 - The English text is used. The 1930 code was also enacted in Spanish, and this repo does not claim the English text controls.
 - The Family Code history lists the five laws found that name its articles (RA 6809, 8533, 9255, 9858, 10572). Later adoption laws that overtake Arts. 183 to 193 without naming them are not applied. The text is the English text of EO 209 and is not official.
 - Each history is rebuilt from the amending laws and is not official. `data/rpc/compare.json` and `data/nirc/compare.json` list each difference from an unofficial consolidated edition.

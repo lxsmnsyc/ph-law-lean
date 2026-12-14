@@ -99,6 +99,7 @@ import PhLaw.Const.Refs
 import PhLaw.Const.Sunsets
 import PhLaw.Family
 import PhLaw.Family.Edits
+import PhLaw.Family.Legitime
 import PhLaw.Family.Title01
 import PhLaw.Family.Title02
 import PhLaw.Family.Title03
