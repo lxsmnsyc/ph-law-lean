@@ -1,7 +1,8 @@
 ---
 id: dates-check
 title: Cross-check every effective date against lexifina's law list
-status: active
+status: done
+spent: 241588
 priority: should
 type: feature
 milestone: integrity
