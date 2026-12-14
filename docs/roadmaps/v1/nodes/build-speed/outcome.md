@@ -21,7 +21,7 @@ Method: `/usr/bin/time -l lake env lean -DElab.async=false <file> -o /dev/null`,
 | `PhLaw/Findings/NircRefs.lean` (outlier) | 2.56 GB | about 3 GB under Lake | 63.9 s | not re-measured |
 | `PhLaw/Findings/CivilRefs.lean` (outlier) | 2.84 GB | not re-measured | 53.7 s | not re-measured |
 
-Full check on the final tree: `lake build` (427 jobs), `uv run pytest -q`, `bash tools/audit.sh`, `uv run python tools/readme.py --check`. The results are in the worker report.
+Full check on the final tree: `lake build` (427 jobs), `uv run pytest -q`, `bash tools/audit.sh`, `uv run python tools/readme.py --check`. Results: `lake build` 427 jobs ok, pytest 1813 passed, 0 failed, 7 skipped, audit ok (837 names), readme check ok.
 
 ## Where the memory went
 
