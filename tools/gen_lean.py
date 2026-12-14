@@ -208,6 +208,52 @@ def render_group(names: Names, group: dict, ids: list[str], history: dict) -> st
     return "".join(parts)
 
 
+# The kernel holds about 6 KB for each list cell an edit rebuilds (the cells
+# before its position), so a step costs about the sum of its positions. A
+# single-law step above this cost is checked in two chunks, so that the kernel
+# holds half of it at a time. See PhLaw/Kernel/Replay.lean (`patch`).
+CHUNK_COST = 35000
+
+
+def chunk_plan(data: dict, pos: dict[str, int]) -> dict[str, list[list[int]]]:
+    """Law id -> its chunks, as lists of edit indices, for each single-law step
+    whose cost is above CHUNK_COST.
+
+    A cut is valid where no article after it is also written before it, so that
+    after each chunk every article it wrote already holds its final value. A
+    chunk is cut near each equal share of the cost.
+    """
+    plan: dict[str, list[list[int]]] = {}
+    for step in data["steps"]:
+        if len(step["laws"]) != 1:
+            continue
+        law_id = step["laws"][0]
+        ps = [pos[e["article"]] for e in data["laws"][law_id]]
+        n = len(ps)
+        total = sum(p + 1 for p in ps)
+        if total <= CHUNK_COST:
+            continue
+        # Two chunks at most: a chunk that starts and ends on a `patch` state
+        # takes 10 s to check, an order of magnitude more than the others.
+        k = 2
+        prefix = [0]
+        for p in ps:
+            prefix.append(prefix[-1] + p + 1)
+        valid = [c for c in range(1, n) if not set(ps[:c]) & set(ps[c:])]
+        cuts: list[int] = []
+        for j in range(1, k):
+            target = j * total / k
+            cands = [c for c in valid if c > (cuts[-1] if cuts else 0)]
+            if cands:
+                cuts.append(min(cands, key=lambda c: abs(prefix[c] - target)))
+        cuts = sorted(set(cuts))
+        if not cuts:
+            continue
+        bounds = [0, *cuts, n]
+        plan[law_id] = [list(range(bounds[i], bounds[i + 1])) for i in range(len(bounds) - 1)]
+    return plan
+
+
 def render_edit(edit: dict, pos: dict[str, int]) -> str:
     p = pos[edit["article"]]
     if edit["op"] == "replace":
@@ -228,10 +274,26 @@ def render_edits(names: Names, data: dict, pos: dict[str, int]) -> str:
         f"namespace PhLaw.{names.inst}.law\n",
         f"open PhLaw PhLaw.{names.inst}\n\n",
     ]
+    plan = chunk_plan(data, pos)
     for step in data["steps"]:
         for law_id in step["laws"]:
             info = data["law_info"][law_id]
             edits = data["laws"][law_id]
+            chunks = plan.get(law_id)
+            if chunks:
+                # A big law is defined as the concatenation of its chunks.
+                for j, idx in enumerate(chunks, start=1):
+                    parts.append(f"/-- Edits {idx[0] + 1} to {idx[-1] + 1} of {info['kind']} No. {info['number']}. -/\n")
+                    parts.append(f"def {law_id}_{j} : List Edit := [\n")
+                    for i in idx:
+                        end = "]" if i == idx[-1] else ","
+                        parts.append(f"  -- {names.abbrev} {edits[i]['article']}, {edits[i]['op']}\n")
+                        parts.append(f"  {render_edit(edits[i], pos)}{end}\n")
+                    parts.append("\n")
+                joined = " ++ ".join(f"{law_id}_{j}" for j in range(1, len(chunks) + 1))
+                parts.append(f"/-- {info['kind']} No. {info['number']}, effective {info['effective']}. -/\n")
+                parts.append(f"def {law_id} : List Edit := {joined}\n\n")
+                continue
             parts.append(f"/-- {info['kind']} No. {info['number']}, effective {info['effective']}. -/\n")
             parts.append(f"def {law_id} : List Edit := [")
             if not edits:
@@ -283,15 +345,56 @@ def render_root(names: Names, data: dict, groups: list, pos: dict[str, int]) -> 
     width = max(2, len(str(n)))
     prev = base
     chain = "checkSteps_nil _ _"
+    plan = chunk_plan(data, pos)
     for i, step in enumerate(data["steps"], start=1):
         cur = date_lit(step["date"])
         edits = " ++ ".join(f"law.{law_id}" for law_id in step["laws"])
-        parts.append(
-            f"/-- Replaying the laws of {step['date']} from the text of the date before gives the text on {step['date']}. -/\n"
-            f"theorem step{i:0{width}d} :\n"
-            f"    replay (stateAt articles {prev}) ({edits}) = some (stateAt articles {cur}) := by\n"
-            "  decide +kernel\n\n"
-        )
+        name = f"step{i:0{width}d}"
+        law_id = step["laws"][0] if len(step["laws"]) == 1 else None
+        chunks = plan.get(law_id) if law_id else None
+        if chunks:
+            # Each chunk is its own theorem. The state between chunks is `prev`
+            # with the articles written so far taken from `cur`.
+            ps = [pos[e["article"]] for e in data["laws"][law_id]]
+            mask = 0
+            before = f"stateAt articles {prev}"
+            states = [before]
+            for j, idx in enumerate(chunks, start=1):
+                for e in idx:
+                    mask |= 1 << ps[e]
+                last = j == len(chunks)
+                after = f"stateAt articles {cur}" if last else f"patch {mask} 0 (stateAt articles {prev}) (stateAt articles {cur})"
+                states.append(after)
+                parts.append(
+                    f"/-- Chunk {j} of {len(chunks)} of the replay of the laws of {step['date']}. -/\n"
+                    f"theorem {name}_{j} :\n"
+                    f"    replay ({before}) law.{law_id}_{j} = some ({after}) := by\n"
+                    "  decide +kernel\n\n"
+                )
+                before = after
+            # The pieces are named in full so that the elaborator does no unification.
+            k = len(chunks)
+            proof = f"{name}_{k}"
+            rest = f"law.{law_id}_{k}"
+            for j in range(k - 1, 0, -1):
+                proof = (
+                    f"replay_chunks ({states[j - 1]}) ({states[j]}) ({states[k]}) law.{law_id}_{j} ({rest}) "
+                    f"{name}_{j} ({proof})"
+                )
+                rest = f"law.{law_id}_{j} ++ ({rest})"
+            parts.append(
+                f"/-- Replaying the laws of {step['date']} from the text of the date before gives the text on {step['date']}. -/\n"
+                f"theorem {name} :\n"
+                f"    replay (stateAt articles {prev}) ({edits}) = some (stateAt articles {cur}) :=\n"
+                f"  {proof}\n\n"
+            )
+        else:
+            parts.append(
+                f"/-- Replaying the laws of {step['date']} from the text of the date before gives the text on {step['date']}. -/\n"
+                f"theorem {name} :\n"
+                f"    replay (stateAt articles {prev}) ({edits}) = some (stateAt articles {cur}) := by\n"
+                "  decide +kernel\n\n"
+            )
         prev = cur
     for i in range(n, 0, -1):
         chain = f"checkSteps_cons _ _ _ _ step{i:0{width}d} ({chain})"

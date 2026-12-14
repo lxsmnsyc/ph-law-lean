@@ -59,8 +59,8 @@ def eo200 : List Edit := [
   -- Art. 2, replace
   .replace 1 (text! "Laws shall take effect after fifteen days following the completion of their publication either in the Official Gazette or in a newspaper of general circulation in the Philippines, unless it is otherwise provided. This Code shall take effect one year after such publication.")]
 
-/-- EO No. 209, effective 1988-08-03. -/
-def eo209 : List Edit := [
+/-- Edits 1 to 175 of EO No. 209. -/
+def eo209_1 : List Edit := [
   -- Art. 52, repeal
   .repeal 51,
   -- Art. 53, repeal
@@ -410,7 +410,10 @@ def eo209 : List Edit := [
   -- Art. 264, repeal
   .repeal 263,
   -- Art. 265, repeal
-  .repeal 264,
+  .repeal 264]
+
+/-- Edits 176 to 254 of EO No. 209. -/
+def eo209_2 : List Edit := [
   -- Art. 266, repeal
   .repeal 265,
   -- Art. 267, repeal
@@ -570,8 +573,11 @@ def eo209 : List Edit := [
   -- Art. 406, repeal
   .repeal 405]
 
-/-- RA No. 11057, effective 2018-08-17. -/
-def ra11057 : List Edit := [
+/-- EO No. 209, effective 1988-08-03. -/
+def eo209 : List Edit := eo209_1 ++ eo209_2
+
+/-- Edits 1 to 17 of RA No. 11057. -/
+def ra11057_1 : List Edit := [
   -- Art. 2093, repeal
   .repeal 2092,
   -- Art. 2094, repeal
@@ -605,7 +611,10 @@ def ra11057 : List Edit := [
   -- Art. 2108, repeal
   .repeal 2107,
   -- Art. 2109, repeal
-  .repeal 2108,
+  .repeal 2108]
+
+/-- Edits 18 to 33 of RA No. 11057. -/
+def ra11057_2 : List Edit := [
   -- Art. 2110, repeal
   .repeal 2109,
   -- Art. 2111, repeal
@@ -638,5 +647,8 @@ def ra11057 : List Edit := [
   .repeal 2139,
   -- Art. 2141, repeal
   .repeal 2140]
+
+/-- RA No. 11057, effective 2018-08-17. -/
+def ra11057 : List Edit := ra11057_1 ++ ra11057_2
 
 end PhLaw.civil.law

@@ -44,7 +44,8 @@ theorem apply_get (e : Edit) (s s' : State) (h : e.apply s = some s') (p : Nat) 
     s'[p]? = if p = e.pos then some e.value else s[p]? := by
   cases e with
   | replace q t =>
-    simp only [Edit.apply] at h
+    rw [Edit.apply_eq] at h
+    simp only [Edit.applySpec] at h
     split at h
     · rename_i hlt
       cases h
@@ -54,7 +55,8 @@ theorem apply_get (e : Edit) (s s' : State) (h : e.apply s = some s') (p : Nat) 
       · simp [Edit.pos, Edit.value, List.getElem?_set, hq, Ne.symm hq]
     · contradiction
   | insert q t =>
-    simp only [Edit.apply] at h
+    rw [Edit.apply_eq] at h
+    simp only [Edit.applySpec] at h
     split at h
     · rename_i hs
       cases h
@@ -68,7 +70,8 @@ theorem apply_get (e : Edit) (s s' : State) (h : e.apply s = some s') (p : Nat) 
       · simp [Edit.pos, Edit.value, List.getElem?_set, hq, Ne.symm hq]
     · contradiction
   | repeal q =>
-    simp only [Edit.apply] at h
+    rw [Edit.apply_eq] at h
+    simp only [Edit.applySpec] at h
     split at h
     · rename_i hs
       cases h
