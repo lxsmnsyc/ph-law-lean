@@ -21,22 +21,19 @@ open PhLaw PhLaw.labor
 
 cite fix1_art29 : labor.art29 at 1974-11-01 says "be used directly"
 cite fix2_art45 : labor.art45 at 1974-11-01 says "and as ex"
-cite fix3_art52 : labor.art52 at 1974-11-01 says "one-half (1/2)"
-cite fix4_art53 : labor.art53 at 1974-11-01 says "of age at"
-cite fix5_art103 : labor.art103 at 1974-11-01 says "payments are made"
-cite fix6_art108 : labor.art108 at 1974-11-01 says "subcontractor to furnish"
-cite fix7_art114 : labor.art114 at 1974-11-01 says "Labor in appropriate"
-cite fix8_art137 : labor.art137 at 1974-11-01 says "shall be unlawful"
-cite fix9_art144 : labor.art144 at 1974-11-01 says "the househelper in"
-cite fix10_art167 : labor.art167 at 1974-11-01 says "medicine and other"
-cite fix11_art167a : labor.art167a at 1974-11-01 says "but does not"
-cite fix12_art187b : labor.art187b at 1974-11-01 says "shall be accumulated"
-cite fix13_art209y : labor.art209y at 1974-11-01 says "the twelfth of"
-cite fix14_art227 : labor.art227 at 1974-11-01 says "or if there"
-cite fix15_art249 : labor.art249 at 1974-11-01 says "or other things"
-cite fix16_art273 : labor.art273 at 1974-11-01 says "relevance of labor"
-cite fix17_art284 : labor.art284 at 1974-11-01 says "considered as one"
-cite fix18_art288 : labor.art288 at 1974-11-01 says "fine of not less"
+cite fix3_art53 : labor.art53 at 1974-11-01 says "of age at"
+cite fix4_art103 : labor.art103 at 1974-11-01 says "payments are made"
+cite fix5_art108 : labor.art108 at 1974-11-01 says "subcontractor to furnish"
+cite fix6_art114 : labor.art114 at 1974-11-01 says "Labor in appropriate"
+cite fix7_art137 : labor.art137 at 1974-11-01 says "shall be unlawful"
+cite fix8_art144 : labor.art144 at 1974-11-01 says "the househelper in"
+cite fix9_art167 : labor.art167 at 1974-11-01 says "medicine and other"
+cite fix10_art209y : labor.art209y at 1974-11-01 says "the twelfth of"
+cite fix11_art227 : labor.art227 at 1974-11-01 says "or if there"
+cite fix12_art249 : labor.art249 at 1974-11-01 says "or other things"
+cite fix13_art273 : labor.art273 at 1974-11-01 says "relevance of labor"
+cite fix14_art284 : labor.art284 at 1974-11-01 says "considered as one"
+cite fix15_art288 : labor.art288 at 1974-11-01 says "fine of not less"
 
 /-! ## 2. OCR slips that one copy confirms -/
 
@@ -53,6 +50,9 @@ cite slip10_art209q : labor.art209q at 1974-11-01 says "where there arc no exist
 cite slip11_art212 : labor.art212 at 1974-11-01 says "this definition arc considered rank and file"
 cite slip12_art296 : labor.art296 at 1974-11-01 says "Department of Labor arc hereby abolished"
 cite slip13_art299 : labor.art299 at 1974-11-01 says "processed in accord-ance with"
+cite slip14_art52 : labor.art52 at 1974-11-01 says "one-half (Vi) of the value"
+cite slip15_art167a : labor.art167a at 1974-11-01 says "but docs not include a parent of a stepparent"
+cite slip16_art187b : labor.art187b at 1974-11-01 says "shall he accumulated in a fund"
 
 /-! ## 2b. Slips that later edit texts repeat -/
 

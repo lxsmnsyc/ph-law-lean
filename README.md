@@ -86,7 +86,7 @@ Labor Code:
 - 45 amending laws in `data/labor/amendments.json`, from pd626 (1975-01-01) to ra11360 (2019-10-01).
 - 41 dated versions in `data/labor/versions/`, from 1974-11-01 to 2019-10-01.
 - 393 articles in the 2019-10-01 version. 87 of them have no text.
-- 35 corrections to the 1974 source text in `data/labor/corrections.json`.
+- 32 corrections to the 1974 source text in `data/labor/corrections.json`.
 <!-- /readme:labor-history -->
 
 The 1987 Constitution, RA 9346, RA 9344 (as amended by RA 10630) and Act No. 4103 are in Lean as one version each.

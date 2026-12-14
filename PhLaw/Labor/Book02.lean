@@ -47,7 +47,7 @@ def art51 : Article := article "51" [
 
 def art52 : Article := article "52" [
   version (date! 1974-11-01) "pd442" "Incentive Scheme."
-    (some (text! "An additional deduction from taxable income of one-half (1/2) of the value of labor training expenses incurred for developing or upgrading the productivity and efficiency of unskilled labor or for management development programs shall be granted to the person or enterprise concerned provided such training program is approved by the Council and provided that such deduction shall not exceed 10% of direct labor wage.")),
+    (some (text! "An additional deduction from taxable income of one-half (Vi) of the value of labor training expenses incurred for developing or upgrading the productivity and efficiency of unskilled labor or for management development programs shall be granted to the person or enterprise concerned provided such training program is approved by the Council and provided that such deduction shall not exceed 10% of direct labor wage.")),
   version (date! 1975-12-16) "pd850" "Incentive scheme."
     (some (text! "An additional deduction from taxable income of one-half of the value of labor training expenses incurred for development programs shall be granted to the person or enterprise concerned provided that such development programs, other than apprenticeship, are approved by the Council and the deduction does not exceed ten per cent of direct labor wage.\nThere shall be a review of the said scheme two years after its implementation."))]
 
