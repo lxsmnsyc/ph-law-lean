@@ -97,6 +97,20 @@ import PhLaw.Const.Part21Art18
 import PhLaw.Const.Part22Ordinance
 import PhLaw.Const.Refs
 import PhLaw.Const.Sunsets
+import PhLaw.Family
+import PhLaw.Family.Edits
+import PhLaw.Family.Title01
+import PhLaw.Family.Title02
+import PhLaw.Family.Title03
+import PhLaw.Family.Title04
+import PhLaw.Family.Title05
+import PhLaw.Family.Title06
+import PhLaw.Family.Title07
+import PhLaw.Family.Title08
+import PhLaw.Family.Title09
+import PhLaw.Family.Title10
+import PhLaw.Family.Title11
+import PhLaw.Family.Title12
 import PhLaw.Findings.CivilLegitime
 import PhLaw.Findings.CivilRefs
 import PhLaw.Findings.CivilTypos
@@ -924,6 +938,9 @@ import PhLawTest.Mutation
 #print axioms PhLaw.civil.replay_ok
 #print axioms PhLaw.civil.history_ok
 #print axioms PhLaw.civil.listed_ok
+#print axioms PhLaw.family.replay_ok
+#print axioms PhLaw.family.history_ok
+#print axioms PhLaw.family.listed_ok
 #print axioms PhLaw.nirc.replay_ok
 #print axioms PhLaw.nirc.history_ok
 #print axioms PhLaw.nirc.listed_ok

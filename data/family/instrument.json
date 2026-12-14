@@ -1,0 +1,16 @@
+{ "id": "family", "title": "Family Code of the Philippines", "unit": "Article",
+  "base": {"law": "eo209", "effective": "1988-08-03", "source": "sources/sc-elibrary-eo209.html"},
+  "groups": [
+    {"module": "Title01", "from": "1", "to": "54", "title": "Title I: Marriage"},
+    {"module": "Title02", "from": "55", "to": "67", "title": "Title II: Legal Separation"},
+    {"module": "Title03", "from": "68", "to": "73", "title": "Title III: Rights and Obligations Between Husband and Wife"},
+    {"module": "Title04", "from": "74", "to": "148", "title": "Title IV: Property Relations Between Husband and Wife"},
+    {"module": "Title05", "from": "149", "to": "162", "title": "Title V: The Family"},
+    {"module": "Title06", "from": "163", "to": "182", "title": "Title VI: Paternity and Filiation"},
+    {"module": "Title07", "from": "183", "to": "193", "title": "Title VII: Adoption"},
+    {"module": "Title08", "from": "194", "to": "208", "title": "Title VIII: Support"},
+    {"module": "Title09", "from": "209", "to": "233", "title": "Title IX: Parental Authority"},
+    {"module": "Title10", "from": "234", "to": "237", "title": "Title X: Emancipation and Age of Majority"},
+    {"module": "Title11", "from": "238", "to": "253", "title": "Title XI: Summary Judicial Proceedings in the Family Law"},
+    {"module": "Title12", "from": "254", "to": "257", "title": "Title XII: Final Provisions"}
+  ] }

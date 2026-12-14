@@ -1,0 +1,105 @@
+{
+  "laws": [
+    {
+      "id": "ra6809",
+      "title": "Lowering the age of majority from twenty-one to eighteen years, amending Articles 234 to 237",
+      "kind": "RA",
+      "number": "6809",
+      "approved": "1989-12-13",
+      "effective": "1989-12-18",
+      "changes": [
+        {
+          "article": "234",
+          "action": "amend"
+        },
+        {
+          "article": "235",
+          "action": "repeal"
+        },
+        {
+          "article": "236",
+          "action": "amend"
+        },
+        {
+          "article": "237",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1989/ra_6809_1989.html",
+      "sha256": "7b757dd1bda2b778c98dee2e1e406458f5aff3da9db9259c1ca647a3b3ec5136",
+      "evidence": "found by the Lawphil index search for 'Executive Order No. 209'; confirmed on the Lawphil page. Sec. 1 amends Art. 234 to read as printed, Sec. 2 says 'Articles 235 and 237 of the same Code are hereby repealed', Sec. 3 amends Art. 236 to read as printed. Sec. 5: takes effect upon completion of its publication in at least two newspapers of general circulation. Published in Malaya on December 16, 1989 and in the Philippine Star on December 18, 1989 (Supreme Court E-Library publication line, saved as sc-elibrary-ra6809.html), so publication was complete on December 18, 1989; the same line gives 85 OG No. 51, 80 Supp. (December 18, 1989)."
+    },
+    {
+      "id": "ra8533",
+      "title": "Nullifying the prescriptive period for action or defense grounded on psychological incapacity, amending Article 39",
+      "kind": "RA",
+      "number": "8533",
+      "approved": "1998-02-23",
+      "effective": "1998-03-15",
+      "changes": [
+        {
+          "article": "39",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1998/ra_8533_1998.html",
+      "sha256": "02efaae45f2f31efcc08e1124a35a0683cb50834a7af168fd2db17907ad9d640",
+      "evidence": "found by the Lawphil index search for 'Family Code of the Philippines'; confirmed on the Lawphil page. Sec. 1 amends Title I, Chapter 3, Art. 39 to read as printed: it drops the second sentence that EO 227 had put in. Sec. 2: takes effect after fifteen days following its publication in the Official Gazette or in two newspapers. Published in Malaya and the Manila Times on February 28, 1998 (Supreme Court E-Library publication line, saved as sc-elibrary-ra8533.html), so fifteen days after publication is March 15, 1998. Sec. 2 says 'after fifteen (15) days following'; a reading that starts the law on the day after the fifteenth day gives March 16, 1998. The list follows the other laws in the repo and counts fifteen days from the publication date."
+    },
+    {
+      "id": "ra9255",
+      "title": "Allowing illegitimate children to use the surname of their father, amending Article 176",
+      "kind": "RA",
+      "number": "9255",
+      "approved": "2004-02-24",
+      "effective": "2004-03-19",
+      "changes": [
+        {
+          "article": "176",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2004/ra_9255_2004.html",
+      "sha256": "418f2609eb7a0ccad67e6e844ed0042407e185ade66fa058a2244628ac048660",
+      "evidence": "found by the Lawphil index search for 'Family Code of the Philippines'; confirmed on the Lawphil page. Sec. 1 says 'Article 176 of Executive Order No. 209 ... is hereby amended to read as follows'. Sec. 3: takes effect fifteen days from its publication in the Official Gazette or in two newspapers. Published in the Times and Malaya on March 4, 2004 (Supreme Court E-Library publication line, saved as sc-elibrary-ra9255.html), so effective March 19, 2004; the Official Gazette printed it on May 10, 2004 (100 OG No. 19, 2874)."
+    },
+    {
+      "id": "ra9858",
+      "title": "Legitimation of children born to parents below marrying age, amending Article 177",
+      "kind": "RA",
+      "number": "9858",
+      "approved": "2009-12-20",
+      "effective": "2010-02-16",
+      "changes": [
+        {
+          "article": "177",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2009/ra_9858_2009.html",
+      "sha256": "c1fac925244ab99e00ba5844c895ee9ecfc714c88f7f49e076529cf6b34e557e",
+      "evidence": "found by the Lawphil index search for 'Family Code of the Philippines'; confirmed on the Lawphil page. Sec. 1 says 'Article 177 ... is hereby further amended to read as follows'. The quoted block also prints Art. 178, but its words are the Code's own (the E-Library copy of EO 209 prints the same sentence, with 'voidable'), and the clause names Art. 177 only, so Art. 178 is not listed. Sec. 4: takes effect fifteen days after its complete publication in the Official Gazette or in at least two newspapers. Published in the Manila Times and Manila Standard Today on February 1, 2010 (Supreme Court E-Library publication line, saved as sc-elibrary-ra9858.html), so effective February 16, 2010; the Official Gazette printed it on March 1, 2010 (106 OG No. 9, 1161)."
+    },
+    {
+      "id": "ra10572",
+      "title": "Liability of the absolute community or conjugal partnership for an obligation of a spouse who practices a profession, amending Articles 73 and 111",
+      "kind": "RA",
+      "number": "10572",
+      "approved": "2013-05-24",
+      "effective": "2013-06-15",
+      "changes": [
+        {
+          "article": "73",
+          "action": "amend"
+        },
+        {
+          "article": "111",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2013/ra_10572_2013.html",
+      "sha256": "eca41756dcfda655a4ea807554091b83fb0940e6340536897e143f930f99b5cd",
+      "evidence": "found by the Lawphil index search for 'Family Code of the Philippines'; confirmed on the Lawphil page. Sec. 1 amends Art. 73 and Sec. 2 amends Art. 111, each 'to read as follows'. Sec. 5: takes effect fifteen days after its publication in at least two newspapers. Published in the Philippine Star on May 31, 2013, the only newspaper the Supreme Court E-Library publication line lists (saved as sc-elibrary-ra10572.html), so effective June 15, 2013; a second newspaper may have printed it later. The Official Gazette printed it on September 2, 2013 (109 OG No. 35, 5901)."
+    }
+  ]
+}
