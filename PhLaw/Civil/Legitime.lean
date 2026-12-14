@@ -292,11 +292,25 @@ private theorem upTo_spec : ∀ {n : Nat} {f : Nat → Bool}, upTo n f = true �
     · subst hk'; exact h.1
     · exact upTo_spec h.2 k (by omega)
 
-/-- `p` holds for every `Survivors` with at most `n` heads in each counted class. -/
-private def everyUpTo (n : Nat) (p : Survivors → Bool) : Bool :=
-  upTo n fun l => upTo n fun a => upTo n fun b =>
+/-- `p` holds for every `Survivors` with legitimate-children count `l` and at most `n` natural
+and other illegitimate children. One row of `everyUpTo`: a row is checked by its own theorem,
+so the kernel frees its caches between rows. -/
+private def row (n : Nat) (p : Survivors → Bool) (l : Nat) : Bool :=
+  upTo n fun a => upTo n fun b =>
     p ⟨l, true, true, a, b⟩ && p ⟨l, true, false, a, b⟩ &&
     p ⟨l, false, true, a, b⟩ && p ⟨l, false, false, a, b⟩
+
+/-- `p` holds for every `Survivors` with at most `n` heads in each counted class. -/
+private def everyUpTo (n : Nat) (p : Survivors → Bool) : Bool :=
+  upTo n (row n p)
+
+private theorem upTo_of_all {n : Nat} {f : Nat → Bool} (h : ∀ k ≤ n, f k = true) :
+    upTo n f = true := by
+  induction n with
+  | zero => simpa [upTo] using h 0 (Nat.le_refl 0)
+  | succ n ih =>
+    simp only [upTo, Bool.and_eq_true]
+    exact ⟨h (n + 1) (Nat.le_refl _), ih fun k hk => h k (by omega)⟩
 
 private theorem everyUpTo_spec {n : Nat} {p : Survivors → Bool} (h : everyUpTo n p = true)
     (s : Survivors) (hl : s.legit ≤ n) (ha : s.natural ≤ n) (hb : s.spurious ≤ n) :
@@ -309,9 +323,94 @@ private theorem everyUpTo_spec {n : Nat} {p : Survivors → Bool} (h : everyUpTo
     simp only [Bool.and_eq_true] at h3
     cases asc <;> cases sp <;> simp_all
 
-private theorem total_le_one_check :
-    everyUpTo 20 (fun s => decide (total s (legitimes s) ≤ one)) = true := by
+private theorem total_le_one_0 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 0 = true := by
   decide +kernel
+
+private theorem total_le_one_1 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 1 = true := by
+  decide +kernel
+
+private theorem total_le_one_2 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 2 = true := by
+  decide +kernel
+
+private theorem total_le_one_3 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 3 = true := by
+  decide +kernel
+
+private theorem total_le_one_4 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 4 = true := by
+  decide +kernel
+
+private theorem total_le_one_5 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 5 = true := by
+  decide +kernel
+
+private theorem total_le_one_6 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 6 = true := by
+  decide +kernel
+
+private theorem total_le_one_7 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 7 = true := by
+  decide +kernel
+
+private theorem total_le_one_8 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 8 = true := by
+  decide +kernel
+
+private theorem total_le_one_9 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 9 = true := by
+  decide +kernel
+
+private theorem total_le_one_10 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 10 = true := by
+  decide +kernel
+
+private theorem total_le_one_11 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 11 = true := by
+  decide +kernel
+
+private theorem total_le_one_12 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 12 = true := by
+  decide +kernel
+
+private theorem total_le_one_13 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 13 = true := by
+  decide +kernel
+
+private theorem total_le_one_14 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 14 = true := by
+  decide +kernel
+
+private theorem total_le_one_15 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 15 = true := by
+  decide +kernel
+
+private theorem total_le_one_16 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 16 = true := by
+  decide +kernel
+
+private theorem total_le_one_17 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 17 = true := by
+  decide +kernel
+
+private theorem total_le_one_18 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 18 = true := by
+  decide +kernel
+
+private theorem total_le_one_19 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 19 = true := by
+  decide +kernel
+
+private theorem total_le_one_20 : row 20 (fun s => decide (total s (legitimes s) ≤ one)) 20 = true := by
+  decide +kernel
+
+private theorem total_le_one_check : everyUpTo 20 (fun s => decide (total s (legitimes s) ≤ one)) = true :=
+  upTo_of_all fun l hl => by
+    have hc : l = 0 ∨ l = 1 ∨ l = 2 ∨ l = 3 ∨ l = 4 ∨ l = 5 ∨ l = 6 ∨ l = 7 ∨ l = 8 ∨ l = 9 ∨ l = 10 ∨ l = 11 ∨ l = 12 ∨ l = 13 ∨ l = 14 ∨ l = 15 ∨ l = 16 ∨ l = 17 ∨ l = 18 ∨ l = 19 ∨ l = 20 := by omega
+    rcases hc with h0 | h1 | h2 | h3 | h4 | h5 | h6 | h7 | h8 | h9 | h10 | h11 | h12 | h13 | h14 | h15 | h16 | h17 | h18 | h19 | h20
+    · subst h0; exact total_le_one_0
+    · subst h1; exact total_le_one_1
+    · subst h2; exact total_le_one_2
+    · subst h3; exact total_le_one_3
+    · subst h4; exact total_le_one_4
+    · subst h5; exact total_le_one_5
+    · subst h6; exact total_le_one_6
+    · subst h7; exact total_le_one_7
+    · subst h8; exact total_le_one_8
+    · subst h9; exact total_le_one_9
+    · subst h10; exact total_le_one_10
+    · subst h11; exact total_le_one_11
+    · subst h12; exact total_le_one_12
+    · subst h13; exact total_le_one_13
+    · subst h14; exact total_le_one_14
+    · subst h15; exact total_le_one_15
+    · subst h16; exact total_le_one_16
+    · subst h17; exact total_le_one_17
+    · subst h18; exact total_le_one_18
+    · subst h19; exact total_le_one_19
+    · subst h20; exact total_le_one_20
 
 /-- The legitimes of all heirs never exceed the whole estate, so `free` is never cut at zero.
 Bound: proved for every combination with up to 20 legitimate, 20 natural and 20 other
@@ -321,11 +420,66 @@ theorem total_le_one (s : Survivors)
     total s (legitimes s) ≤ ⟨1, 1⟩ :=
   of_decide_eq_true (everyUpTo_spec total_le_one_check s hl hn hs)
 
-private theorem cut_fills_free_check :
-    everyUpTo 10 (fun s => !(legitimes s).reduced ||
-      decide (total s { legitimes s with eachLegit := zero, ascendants := zero } ≈ ⟨1, 2⟩)) =
-      true := by
+private theorem cut_fills_free_0 : row 10 (fun s => !(legitimes s).reduced ||
+      decide (total s { legitimes s with eachLegit := zero, ascendants := zero } ≈ ⟨1, 2⟩)) 0 = true := by
   decide +kernel
+
+private theorem cut_fills_free_1 : row 10 (fun s => !(legitimes s).reduced ||
+      decide (total s { legitimes s with eachLegit := zero, ascendants := zero } ≈ ⟨1, 2⟩)) 1 = true := by
+  decide +kernel
+
+private theorem cut_fills_free_2 : row 10 (fun s => !(legitimes s).reduced ||
+      decide (total s { legitimes s with eachLegit := zero, ascendants := zero } ≈ ⟨1, 2⟩)) 2 = true := by
+  decide +kernel
+
+private theorem cut_fills_free_3 : row 10 (fun s => !(legitimes s).reduced ||
+      decide (total s { legitimes s with eachLegit := zero, ascendants := zero } ≈ ⟨1, 2⟩)) 3 = true := by
+  decide +kernel
+
+private theorem cut_fills_free_4 : row 10 (fun s => !(legitimes s).reduced ||
+      decide (total s { legitimes s with eachLegit := zero, ascendants := zero } ≈ ⟨1, 2⟩)) 4 = true := by
+  decide +kernel
+
+private theorem cut_fills_free_5 : row 10 (fun s => !(legitimes s).reduced ||
+      decide (total s { legitimes s with eachLegit := zero, ascendants := zero } ≈ ⟨1, 2⟩)) 5 = true := by
+  decide +kernel
+
+private theorem cut_fills_free_6 : row 10 (fun s => !(legitimes s).reduced ||
+      decide (total s { legitimes s with eachLegit := zero, ascendants := zero } ≈ ⟨1, 2⟩)) 6 = true := by
+  decide +kernel
+
+private theorem cut_fills_free_7 : row 10 (fun s => !(legitimes s).reduced ||
+      decide (total s { legitimes s with eachLegit := zero, ascendants := zero } ≈ ⟨1, 2⟩)) 7 = true := by
+  decide +kernel
+
+private theorem cut_fills_free_8 : row 10 (fun s => !(legitimes s).reduced ||
+      decide (total s { legitimes s with eachLegit := zero, ascendants := zero } ≈ ⟨1, 2⟩)) 8 = true := by
+  decide +kernel
+
+private theorem cut_fills_free_9 : row 10 (fun s => !(legitimes s).reduced ||
+      decide (total s { legitimes s with eachLegit := zero, ascendants := zero } ≈ ⟨1, 2⟩)) 9 = true := by
+  decide +kernel
+
+private theorem cut_fills_free_10 : row 10 (fun s => !(legitimes s).reduced ||
+      decide (total s { legitimes s with eachLegit := zero, ascendants := zero } ≈ ⟨1, 2⟩)) 10 = true := by
+  decide +kernel
+
+private theorem cut_fills_free_check : everyUpTo 10 (fun s => !(legitimes s).reduced ||
+      decide (total s { legitimes s with eachLegit := zero, ascendants := zero } ≈ ⟨1, 2⟩)) = true :=
+  upTo_of_all fun l hl => by
+    have hc : l = 0 ∨ l = 1 ∨ l = 2 ∨ l = 3 ∨ l = 4 ∨ l = 5 ∨ l = 6 ∨ l = 7 ∨ l = 8 ∨ l = 9 ∨ l = 10 := by omega
+    rcases hc with h0 | h1 | h2 | h3 | h4 | h5 | h6 | h7 | h8 | h9 | h10
+    · subst h0; exact cut_fills_free_0
+    · subst h1; exact cut_fills_free_1
+    · subst h2; exact cut_fills_free_2
+    · subst h3; exact cut_fills_free_3
+    · subst h4; exact cut_fills_free_4
+    · subst h5; exact cut_fills_free_5
+    · subst h6; exact cut_fills_free_6
+    · subst h7; exact cut_fills_free_7
+    · subst h8; exact cut_fills_free_8
+    · subst h9; exact cut_fills_free_9
+    · subst h10; exact cut_fills_free_10
 
 /-- When Art. 895 par. 3 cuts, the illegitimate children's total is exactly what is free after
 the spouse: spouse + illegitimate children = 1/2 (the free half of Art. 888 par. 2).
