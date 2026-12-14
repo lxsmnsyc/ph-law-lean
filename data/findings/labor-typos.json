@@ -128,7 +128,7 @@
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "Sixteen more OCR slips of the E-Library copy of 1974 are kept as printed because only one other copy has the article's old text. The legaldex copy prints the right word ('are' for 'arc' in Arts. 120 (twice), 139, 209-q, 212 and 296; 'to' for 'lo' in Art. 124-a; 'General' in Art. 176; 'banks' in Art. 187-b; 'P12,000' in Art. 192; 'the' for 'die' in Art. 203; 'GSIS' in Art. 208-k; 'does' for 'docs' in Art. 167-a; 'be' for 'he' in Art. 187-b). Art. 52 prints 'one-half (Vi)': Lawphil's page prints '(1/2)' in Art. 52 only as PD 850 replaced it (the sentence continues 'for development programs'), and Chan Robles' Art. 52 prints 'one half' with no numeral, so no second copy confirms the 1974 sentence. In Arts. 167-a and 187-b the consolidated pages carry other provisions: the sentences with 'but does not' and 'shall be accumulated in a fund' there are not the 1974 sentences. Lawphil's and Chan Robles' pages of the Code, and the University of Minnesota Human Rights Library copy, hold no text for these old articles (PD 626, RA 6715 and later laws replaced them), so no second copy confirms the words. Art. 299 prints 'accord-ance' with a line-break hyphen and no other copy has the sentence. Arts. 124-a and 212 keep the slip in later versions (to 1989-06-01 and 1987-08-03).",
+      "statement": "Sixteen more OCR slips of the E-Library copy of 1974 are kept as printed because only one other copy has the article's old text. The legaldex copy prints the right word ('are' for 'arc' in Arts. 120 (twice), 139, 209-q, 212 and 296; 'to' for 'lo' in Art. 124-a; 'General' in Art. 176; 'banks' in Art. 187-b; 'P12,000' in Art. 192; 'the' for 'die' in Art. 203; 'GSIS' in Art. 208-k; 'does' for 'docs' in Art. 167-a; 'be' for 'he' in Art. 187-b). Art. 52 prints 'one-half (Vi)': Lawphil's page prints '(1/2)' in Art. 52 only as PD 850 replaced it (the sentence continues 'for development programs'), and Chan Robles' Art. 52 prints 'one half' with no numeral, so no second copy confirms the 1974 sentence. In Arts. 167-a and 187-b the consolidated pages carry other provisions: the sentences with 'but does not' and 'shall be accumulated in a fund' there are not the 1974 sentences. Lawphil's and Chan Robles' pages of the Code hold no text for these old articles (PD 626, RA 6715 and later laws replaced them), so no second copy confirms the words. Art. 299 prints 'accord-ance' with a line-break hyphen and no other copy has the sentence. Arts. 124-a and 212 keep the slip in later versions (to 1989-06-01 and 1987-08-03).",
       "articles": [
         "labor.art120",
         "labor.art124a",
@@ -297,7 +297,7 @@
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "Art. 253 begins 'When there exists a collective bargaining agreement' and says that neither party 'shall terminate or modify such agreement'. Lawphil's consolidated page, the legaldex copy, Chan Robles' page and the University of Minnesota copy print 'When there is a collective bargaining agreement'. Lawphil's page and the Minnesota copy also print 'terminate nor modify'; Chan Robles' page prints 'terminate or modify'. The sense of the sentence is 'nor'. The data keeps the words of the E-Library text. The text has not changed since 1974-11-01.",
+      "statement": "Art. 253 begins 'When there exists a collective bargaining agreement' and says that neither party 'shall terminate or modify such agreement'. Lawphil's consolidated page, the legaldex copy and Chan Robles' page print 'When there is a collective bargaining agreement'. Lawphil's page also prints 'terminate nor modify'; Chan Robles' page and the legaldex copy print 'terminate or modify'. The sense of the sentence is 'nor'. The data keeps the words of the E-Library text. The text has not changed since 1974-11-01.",
       "articles": [
         "labor.art253"
       ],
@@ -326,7 +326,7 @@
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "The second paragraph of Art. 82 prints 'Field personnel\" refers to' with no opening quotation mark, and the article ends with a closing quotation mark after 'reasonable certainty.'. The page of PD 850 (Lawphil, pd850.html) prints the paragraph as '\"Field personnel\" refers to ... certainty.\"'. The first mark opens the defined term; the last mark closes the quoted block of the decree. The edit text has dropped the first mark, as if it were the mark that opens the block, and kept the last. The consolidated pages of Lawphil, Chan Robles and the Minnesota copy print '\"Field personnel\" shall refer to' and end the sentence with a plain full stop. The edit file is not owned by this node, so the data is not changed.",
+      "statement": "The second paragraph of Art. 82 prints 'Field personnel\" refers to' with no opening quotation mark, and the article ends with a closing quotation mark after 'reasonable certainty.'. The page of PD 850 (Lawphil, pd850.html) prints the paragraph as '\"Field personnel\" refers to ... certainty.\"'. The first mark opens the defined term; the last mark closes the quoted block of the decree. The edit text has dropped the first mark, as if it were the mark that opens the block, and kept the last. Lawphil's consolidated page prints '\"Field personnel\" shall refer to' and Chan Robles' page '\"Field personnel\" refer to'; both end the sentence with a plain full stop. The edit file is not owned by this node, so the data is not changed.",
       "articles": [
         "labor.art82"
       ],
@@ -424,7 +424,7 @@
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "Arts. 265 and 277 name 'the Department of Labor and Management'. The Department is the Department of Labor and Employment, as the next sentence of Art. 265 and the rest of Art. 277 say. Lawphil's page of RA 6715 prints 'Management'. The E-Library page of RA 6715, Lawphil's consolidated page of the Code, Chan Robles' page and the Minnesota copy print 'Employment'. The data follows the Lawphil page of the Act. Left as printed.",
+      "statement": "Arts. 265 and 277 name 'the Department of Labor and Management'. The Department is the Department of Labor and Employment, as the next sentence of Art. 265 and the rest of Art. 277 say. Lawphil's page of RA 6715 prints 'Management'. The E-Library page of RA 6715, Lawphil's consolidated page of the Code and Chan Robles' page print 'Employment'. The data follows the Lawphil page of the Act. Left as printed.",
       "articles": [
         "labor.art265",
         "labor.art277"

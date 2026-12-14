@@ -20,7 +20,7 @@ Art. 29 issued to used; 45 us to as; 53 aye to age; 103 arc to are; 108 lo to to
 - EO 47 Art. 215: finding `labor-typo-eo47-art215-there-for-two`. The data follows Lawphil's EO 47 page; E-Library prints "three". One copy only, so not changed.
 - EO 111 Art. 244: finding `labor-typo-eo111-art244-employees`. Three copies print "employers" but the text is in `data/labor/edits/eo111.json`, which this node may not edit.
 - RA 9347: finding `labor-typo-ra9347-art214-eight` (data has Lawphil's "eight"; E-Library prints "eighth"). The other Lawphil slips ("Chairmans", "extent", "7", "preperably") are in text that RA 10741 later replaced.
-- "Department of Labor and Management" (Arts. 265, 277): finding `labor-typo-ra6715-labor-and-management`; E-Library, Lawphil consolidated, Chan Robles and Minnesota print "Employment".
+- "Department of Labor and Management" (Arts. 265, 277): finding `labor-typo-ra6715-labor-and-management`; E-Library, Lawphil consolidated and Chan Robles print "Employment".
 - Art. 167 word differences from Lawphil (for example (y) "preceding"/"following"): not examined one by one; Art. 167 text of 1980 onward is PD 1641 and EO 179 and has no second copy saved. Left undone.
 - Rejected: "Maunday" (a spelling), "Muntinglupa", plurals and modern words in legaldex, Lawphil and Chan Robles (copy editing), "Any such sum"/"item", "on"/"or retained basis", "not"/"nor more than two hundred" and "Non-fee"/"No fee-charging" in PD 570-A (Lawphil and Chan Robles agree with each other against E-Library as whole words; they may be the Act's words), RA 9347 "Chairmans" and similar (replaced text).
 
@@ -47,3 +47,9 @@ Words are better settled by an edit file change that is not in this node: `eo111
 See the end of this file.
 
 After review (3 corrections removed): `lake build` (521 jobs) passes. `uv run pytest -q`: 2116 passed, 0 failed, 7 skipped. `bash tools/audit.sh`: 1305 names use only Classical.choice, Quot.sound, propext. `uv run python tools/readme.py --check` passes.
+
+## Orchestrator notes after review (2026-12-15)
+
+- The reviewer removed three corrections (Arts. 52, 167-a, 187-b) that only one copy of the 1974 sentence confirms; they are in `labor-typo-base-slips-one-copy`. 15 new corrections remain, 32 in all.
+- Finding statements no longer name the University of Minnesota copy, which is not saved under `data/labor/sources/`. Each finding rests on saved copies only. Art. 82: Chan Robles prints '"Field personnel" refer to', not "shall refer to".
+- Edit-file misprints left for a follow-up (they sit in other nodes' edit files): EO 111 Art. 244 "employees" (three copies print "employers"), PD 850 Art. 82 quotation marks, and the Arts. 212, 218 and 241 slips repeated in PD 643, PD 850, BP 227 and RA 6715.

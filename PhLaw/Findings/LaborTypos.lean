@@ -5,7 +5,7 @@ import PhLaw.Labor
 
 The base text is the Supreme Court E-Library copy of PD 442 with PD 570-A applied. Word by
 word it was compared with Lawphil's consolidated page, Chan Robles' consolidated page, the
-legaldex copy and the University of Minnesota Human Rights Library copy. A word is corrected
+legaldex copy (a University of Minnesota copy was read but not saved, so no finding rests on it). A word is corrected
 in `data/labor/corrections.json` only when two other copies print it. The text of later laws
 (`data/labor/edits/`) has no correction file, so a slip there is a finding about the printed
 text. Each statement says which copy prints which word.
