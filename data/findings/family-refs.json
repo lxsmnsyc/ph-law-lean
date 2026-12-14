@@ -402,7 +402,7 @@
       ],
       "category": "contradiction",
       "proof": "read",
-      "statement": "Arts. 103 (absolute community) and 130 (conjugal partnership of gains) say the same thing in the same words about liquidation after the death of a spouse, except for the period. Art. 103: 'within one year from the death of the deceased spouse' and 'If upon the lapse of the said period, no liquidation is made'. Art. 130: 'within six months from the death of the deceased spouse' and 'If upon the lapse of the six-month period no liquidation is made'. Both state that a disposition or encumbrance after that is void and that a subsequent marriage without compliance gives complete separation of property. No law has edited either Article. The Lawphil page of EO 209 prints 'six months' in Art. 103; the E-Library page prints 'one year' and is the base. One copy against one, with Art. 130's six months as a pattern, is not enough to correct Art. 103, so the base text stays as printed and the difference between the two Articles is the finding.",
+      "statement": "Arts. 103 (absolute community) and 130 (conjugal partnership of gains) say the same thing in the same words about liquidation after the death of a spouse, except for the period. Art. 103: 'within one year from the death of the deceased spouse' and 'If upon the lapse of the said period, no liquidation is made'. Art. 130: 'within six months from the death of the deceased spouse' and 'If upon the lapse of the six-month period no liquidation is made'. Both state that a disposition or encumbrance after that is void and that a subsequent marriage without compliance gives complete separation of property. No law has edited either Article. The Lawphil page of EO 209 prints 'six months' in Art. 103; the E-Library page prints 'one year' and is the base. One copy against one, with Art. 130's six months as a pattern, is not enough to correct Art. 103, so the base text stays as printed and the difference between the two Articles is the finding. The difference rests on the printed text of one copy: the E-Library page of EO 209. It has not been checked against an Official Gazette copy, and a Gazette copy that reads 'six months' in Art. 103 would remove the difference.",
       "articles": [
         "family.art103",
         "family.art130"
@@ -520,7 +520,8 @@
         "family.art174",
         "family.art219",
         "family.art86",
-        "family.art83"
+        "family.art83",
+        "civil.art2180"
       ],
       "names": [
         "PhLaw.Findings.FamilyRefs.fc41",
@@ -529,6 +530,7 @@
         "PhLaw.Findings.FamilyRefs.fc219",
         "PhLaw.Findings.FamilyRefs.fc86",
         "PhLaw.Findings.FamilyRefs.fc83",
+        "PhLaw.Findings.FamilyRefs.cc2180",
         "PhLaw.Findings.FamilyRefs.civil_targets_have_text"
       ],
       "file": "PhLaw/Findings/FamilyRefs.lean",
@@ -562,6 +564,11 @@
           "article": "family.art83",
           "at": "2013-06-15",
           "text": "Title III of Book III of the Civil Code"
+        },
+        {
+          "article": "civil.art2180",
+          "at": "2018-08-17",
+          "text": "The father and, in case of his death or incapacity, the mother, are responsible for the damages caused by the minor children who live in their company."
         }
       ]
     }

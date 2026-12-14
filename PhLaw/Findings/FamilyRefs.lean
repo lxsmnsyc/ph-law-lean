@@ -17,7 +17,8 @@ versions of an article, or what the Civil Code model in `PhLaw.Civil.Legitime` c
 
 Laws outside this repo (RA 8552, RA 9262, RA 11642, PD 603) cannot be quoted by a `cite`.
 A finding names the law and its section in the statement, taken from the saved page in
-`data/family/sources/`, and quotes only the Family Code or Civil Code side.
+`data/family/sources/`. Words of those laws in a statement are checked by hand against the
+saved page, not by a `cite`; the `quotes` list holds only the Family Code and Civil Code side.
 
 The findings describe wording only. None uses case law or says how a court would read a
 provision.
