@@ -17,6 +17,15 @@ owns:
 shared:
   - data/*/amendments.json
   - data/*/instrument.json
+  - data/*/versions/**
+  - data/*/edits/**
+  - PhLaw/**
+  - PhLawTest/**
+  - data/findings/**
+  - tests/**
+  - PhLaw.lean
+  - Audit.lean
+  - README.md
 depends_on:
   - on: family-refs
     kind: hard
@@ -43,7 +52,8 @@ Compare every `effective` date in `data/*/amendments.json`, and every base date 
   - `theirs-wrong`: with evidence.
   - `reading`: the clause allows both dates. Say which reading each side used.
   - `missing`: not in the CSV.
-- A date fix changes the version file names and the generated Lean. Rerun `tools/replay.py <id>`, `tools/gen_lean.py <id>`, `tools/gen_root.py` and `tools/readme.py`. List each fix in `outcome.md`.
+- A date fix changes the version file names and the generated Lean. Rerun `tools/replay.py <id>`, `tools/gen_lean.py <id>`, `tools/gen_numbering.py`, `tools/gen_root.py`, `bash tools/audit.sh` (it regenerates `Audit.lean`) and `tools/readme.py`. A finding, test or `cite` that names the old date must move to the new one with the same text; grep for the old date. List each fix and every file it touched in `outcome.md`.
+- The shared paths above are wide only so a date fix can be carried through. Edit them only for that.
 
 ## Acceptance
 
