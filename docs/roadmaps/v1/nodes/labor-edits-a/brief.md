@@ -1,7 +1,8 @@
 ---
 id: labor-edits-a
 title: Labor Code edits, 1975 to 1986, and the amendment list fixes
-status: active
+status: done
+spent: 491475
 priority: should
 type: feature
 milestone: labor
