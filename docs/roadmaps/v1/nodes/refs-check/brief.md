@@ -23,6 +23,7 @@ shared:
   - Audit.lean
   - README.md
   - FINDINGS.md
+  - tools/audit_axioms.py
 depends_on:
   - on: numbering-proofs
     kind: hard
@@ -42,7 +43,8 @@ Read every reference in today's text of every instrument, and prove in Lean that
 - Kernel: a `Ref` type with source unit, target instrument and target unit. A decidable `Ref.ok` on today's text. Generated per-instrument lists, proved by `decide +kernel`. References that fail are listed apart, each with the finding that covers it, and a theorem proves each one fails.
 - Resolution across instruments: Civil Code mentions in the Family Code and the RPC, and Constitution mentions. Mentions of a law that is not an instrument here (for example "Republic Act No. 7610") are counted and listed, not proved.
 - Mentions in words ("article seventy-one") and relative ones ("the preceding article") are out of scope. Count them in `outcome.md`.
-- Measure the build time it adds. If it passes about 3 minutes, split the generated modules.
+- Measure the build cost it adds as CPU and peak RSS per module (`/usr/bin/time -l lake env lean <file> -o /dev/null`). Keep each module near 1 GB or less. The build-speed and heavy-modules outcomes (archived; `git log --all -- docs/roadmaps/v1/nodes/heavy-modules/outcome.md`) explain how: `List.rec`/`Nat.rec` helpers proved equal to the plain definition, string ids parsed once, and big lists proved in slices.
+- Add the new theorems to the axiom audit in `tools/audit_axioms.py`, as `numbering_theorems` does for `PhLaw/Numbering`.
 
 ## Acceptance
 
