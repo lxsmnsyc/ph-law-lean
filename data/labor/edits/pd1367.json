@@ -1,0 +1,23 @@
+{
+  "law": "pd1367",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "217",
+      "text": "(a) The Labor Arbiters shall have exclusive jurisdiction to hear and decide the following cases involving all workers, whether agricultural or non-agricultural:\n1. Unfair labor practice cases;\n2. Unresolved issues in collective bargaining, including those which involve wages, hours of work, and other terms and conditions of employment; and\n3. All other cases arising from employer-employee relations duly indorsed by the Regional Directors in accordance with the provisions of this Code; Provided, that the Regional Directors shall not indorse and Labor Arbiters shall not entertain claims for moral or other forms of damages.\n(b) The Commission shall have exclusive appellate jurisdiction over all cases decided by labor Arbiters, compulsory arbitrators, and voluntary arbitrators in appropriate cases provided in Article 262 of this Code.",
+      "note": "Sec. 1 replaces paragraph (a)."
+    },
+    {
+      "op": "replace",
+      "article": "223",
+      "text": "Decisions, awards, or orders of the labor arbiters or compulsory arbitrators are final and executory unless appealed to the Commission by any or both of the parties within ten (10) days from receipt of such awards, orders, or decisions. Such appeal may be entertained only on any of the following grounds:\n(a) If there is prima-facie evidence of abuse or discretion on the part of the labor arbiter or compulsory arbitrator;\n(b) If the decision, order, or award was secured through fraud or coercion, including graft and corruption;\n(c) If made purely on questions of law; and\n(d) If serious errors in the findings of facts are raised which would cause grave or irreparable damage or injury to the appellant.\nTo discourage frivolous or dilatory appeals, the Commission or the Labor Arbiter shall impose reasonable penalty, including fines or censures, upon the erring parties.\nIn all cases, the appellant shall furnish a copy of the memorandum of appeal to the other party who shall file an answer not later than ten (10) days from receipt thereof.\nThe Commission shall decide all cases within twenty (20) working days from receipt of the answer of the appellee.\nThe decision of the Commission is appealable to the Secretary of Labor on any of the following grounds:\n(a) If there is a prima-facie evidence of abuse of discretion;\n(b) If made purely on questions of law; and\n(c) If there is a showing that the national security or social and economic stability is threatened.\nThe decision of the Commission shall be immediately executory, even pending appeal, unless stayed by an order of the Secretary of Labor for special reasons. The decision of the Secretary of Labor shall be immediately executory: Provided, that the President of the Philippines may assume jurisdictions over any cases which he considers national interests cases.\nThe Philippine Constabulary and other law-enforcement agencies may be deputized by the Secretary of Labor in the enforcement of orders, decisions or awards.",
+      "note": "Sec. 2 replaces the last two paragraphs."
+    },
+    {
+      "op": "replace",
+      "article": "243",
+      "text": "All persons employed in commercial, industrial and agricultural undertakings including religious, charitable, medical or educational institutions operating for profit, shall have the right to self-organization and to form, join or assist labor organizations of their own choosing for purposes of collective bargaining. Ambulant, intermittent and itinerant workers, self-employed people, rural workers and those without any definite employers may form labor organizations for the purpose of enhancing and defending their interest and for their mutual aid and protection.\nAll religious, charitable, medical or educational institutions not operating for profit are exempt from the coverage of this Book. However, this exemption shall not apply to religious, charitable, medical or educational institutions which on the date of effectivity of this Code, have existing collective bargaining agreements or duly recognized labor organizations of their employees. Moreover, nothing therein shall preclude any employer from voluntarily recognizing any labor organization of its employees for the purpose of collective bargaining.",
+      "note": "Sec. 3 prints Art. 244."
+    }
+  ]
+}
