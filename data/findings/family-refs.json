@@ -1,0 +1,569 @@
+{
+  "findings": [
+    {
+      "id": "family-art249-repealed-ref",
+      "instrument": [
+        "family"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Art. 249 of the Family Code says 'Petitions filed under Articles 223, 225 and 235 of this Code involving parental authority shall be verified.' No law edited Art. 249 (one version). Art. 235 has two versions: the 1988 text on emancipation by recorded agreement for an orphan minor, and RA 6809 (effective 1989-12-18), whose Sec. 2 repealed Arts. 235 and 237. So on 2013-06-15 Art. 249 names an article that has no text. Arts. 223 and 225, the other two it names, have text. RA 6809 also repealed Art. 237, whose 1988 text named 'Articles 234 and 235'. A search of the text of 2013-06-15 for 'Article' or 'Art.' followed by a number found no other Family Code article that names a repealed Family Code article by number.",
+      "articles": [
+        "family.art249",
+        "family.art235"
+      ],
+      "names": [
+        "PhLaw.Findings.FamilyRefs.art249_names",
+        "PhLaw.Findings.FamilyRefs.art235_before",
+        "PhLaw.Findings.FamilyRefs.art235_after",
+        "PhLaw.Findings.FamilyRefs.art223_now",
+        "PhLaw.Findings.FamilyRefs.art225_now",
+        "PhLaw.Findings.FamilyRefs.art249_names_repealed"
+      ],
+      "file": "PhLaw/Findings/FamilyRefs.lean",
+      "quotes": [
+        {
+          "article": "family.art249",
+          "at": "2013-06-15",
+          "text": "Petitions filed under Articles 223, 225 and 235 of this Code"
+        },
+        {
+          "article": "family.art235",
+          "at": "1989-12-17",
+          "text": "emancipation by recorded agreement"
+        }
+      ]
+    },
+    {
+      "id": "family-art254-civil-titles",
+      "instrument": [
+        "family",
+        "civil"
+      ],
+      "category": "history",
+      "proof": "lean",
+      "statement": "Art. 254 repeals 'Titles III, IV, V, VI, VIII, IX, XI, and XV of Book 1 of Republic Act No. 386' (the Civil Code), twelve articles of PD 603 (Arts. 17, 18, 19, 27 to 31 and 39 to 42) and every inconsistent law. By the Title groups of data/civil/instrument.json, those eight Titles are Civil Code Arts. 52 to 215, 255 to 304, 311 to 355 and 397 to 406, 269 articles. A theorem over Arts. 1 to 413 of the Civil Code shows that exactly these 269 have no text on 2018-08-17, that each had text on 1950-08-30, and that EO 209 wrote the last version of 254 of them (1988-08-03) and PD 603 the last version of Arts. 334 to 348 (1975-06-10, fifteen articles of Title XI that PD 603 had already repealed). Every other Book I article (144) has text on 2018-08-17. So the Civil Code in this repo matches Art. 254's list with no gap and no extra article. PD 603 is not in this repo, so the twelve PD 603 articles are not checked.",
+      "articles": [
+        "family.art254"
+      ],
+      "names": [
+        "PhLaw.Findings.FamilyRefs.art254_titles",
+        "PhLaw.Findings.FamilyRefs.art254_pd603",
+        "PhLaw.Findings.FamilyRefs.art254_inconsistent",
+        "PhLaw.Findings.FamilyRefs.art254_titles_match_civil"
+      ],
+      "file": "PhLaw/Findings/FamilyRefs.lean",
+      "quotes": [
+        {
+          "article": "family.art254",
+          "at": "2013-06-15",
+          "text": "Titles III, IV, V, VI, VIII, IX, XI, and XV of Book 1 of Republic Act No. 386"
+        },
+        {
+          "article": "family.art254",
+          "at": "2013-06-15",
+          "text": "Articles 17, 18, 19, 27, 28, 29, 30, 31, 39, 40, 41, and 42 of Presidential Decree No. 603"
+        }
+      ]
+    },
+    {
+      "id": "family-civil-title7-not-named",
+      "instrument": [
+        "family",
+        "civil"
+      ],
+      "category": "history",
+      "proof": "read",
+      "statement": "Art. 254 does not name Title VII of Book I of the Civil Code (The Family, Arts. 216 to 254, on the family home and the family council), nor Titles X, XII, XIII and XIV. Civil Code Arts. 216 to 254 have text on 2018-08-17 (see family-art254-civil-titles), while Family Code Arts. 152 to 162 set up the family home afresh, and Art. 162 says its Chapter also governs existing family residences. Both sets are in the repo. The Family Code repeals the Civil Code only through Art. 254's general clause on inconsistent provisions, so whether Civil Code Arts. 224 to 251 stand beside Arts. 152 to 162 is left to that clause; this finding reports only that both texts exist and that Art. 254 does not list Title VII.",
+      "articles": [
+        "family.art152",
+        "family.art162",
+        "civil.art224",
+        "civil.art240",
+        "civil.art252"
+      ],
+      "names": [
+        "PhLaw.Findings.FamilyRefs.fc_family_home",
+        "PhLaw.Findings.FamilyRefs.fc_family_home_old",
+        "PhLaw.Findings.FamilyRefs.cc_family_home",
+        "PhLaw.Findings.FamilyRefs.cc_family_home_extra",
+        "PhLaw.Findings.FamilyRefs.cc_family_council"
+      ],
+      "file": "PhLaw/Findings/FamilyRefs.lean",
+      "quotes": [
+        {
+          "article": "family.art152",
+          "at": "2013-06-15",
+          "text": "The family home, constituted jointly by the husband and the wife or by an unmarried head of a family, is the dwelling house where they and their family reside"
+        },
+        {
+          "article": "family.art162",
+          "at": "2013-06-15",
+          "text": "shall also govern existing family residences insofar as said provisions are applicable"
+        },
+        {
+          "article": "civil.art224",
+          "at": "2018-08-17",
+          "text": "The family home may be established judicially or extrajudicially."
+        },
+        {
+          "article": "civil.art240",
+          "at": "2018-08-17",
+          "text": "The family home may be extrajudicially constituted by recording in the Registry of Property"
+        },
+        {
+          "article": "civil.art252",
+          "at": "2018-08-17",
+          "text": "appoint a family council"
+        }
+      ]
+    },
+    {
+      "id": "family-art176-vs-civil-895",
+      "instrument": [
+        "family",
+        "civil"
+      ],
+      "category": "contradiction",
+      "proof": "lean",
+      "statement": "Family Code Art. 176 says 'The legitime of each illegitimate child shall consist of one-half of the legitime of a legitimate child.' Civil Code Art. 895, never edited and with text on 2018-08-17, gives each acknowledged natural child and each natural child by legal fiction one-half of a legitimate child's legitime, and every other illegitimate child four-fifths of that, which is two-fifths of a legitimate child's. Art. 176 draws no such line. Civil Code Art. 887 (5) names the 'other illegitimate children referred to in article 287'; Art. 287 was repealed by EO 209 (1988-08-03) and has no text. The Civil Code model in this repo follows Art. 895 and not Art. 176: with two legitimate children it gives an illegitimate child who is not a natural child 1/10 of the estate, where one-half of a legitimate child's 1/4 would be 1/8 (a theorem). The Family Code text at 1988 added 'Except for this modification, all other provisions in the Civil Code governing successional rights shall remain in force.' RA 9255 (2004-03-19) rewrote Art. 176 and the sentence is gone; the legitime sentence stays. Art. 254 does not name Book III of the Civil Code. This finding states the two texts and the model's arithmetic; it does not say which text controls.",
+      "articles": [
+        "family.art176",
+        "civil.art895",
+        "civil.art287",
+        "civil.art887"
+      ],
+      "names": [
+        "PhLaw.Findings.FamilyRefs.fc176_now",
+        "PhLaw.Findings.FamilyRefs.cc895_par1",
+        "PhLaw.Findings.FamilyRefs.cc895_par2",
+        "PhLaw.Findings.FamilyRefs.cc287_1988",
+        "PhLaw.Findings.FamilyRefs.cc287_repealed",
+        "PhLaw.Findings.FamilyRefs.cc887_5",
+        "PhLaw.Findings.FamilyRefs.civil_model_spurious_not_half",
+        "PhLaw.Findings.FamilyRefs.art895_never_edited_art176_edited"
+      ],
+      "file": "PhLaw/Findings/FamilyRefs.lean",
+      "quotes": [
+        {
+          "article": "family.art176",
+          "at": "2013-06-15",
+          "text": "The legitime of each illegitimate child shall consist of one-half of the legitime of a legitimate child."
+        },
+        {
+          "article": "civil.art895",
+          "at": "2018-08-17",
+          "text": "shall consist of one-half of the legitime of each of the legitimate children or descendants."
+        },
+        {
+          "article": "civil.art895",
+          "at": "2018-08-17",
+          "text": "shall be equal in every case to four-fifths of the legitime of an acknowledged natural child."
+        },
+        {
+          "article": "civil.art287",
+          "at": "1988-08-02",
+          "text": "Illegitimate children other than natural in accordance with article 269"
+        },
+        {
+          "article": "civil.art887",
+          "at": "2018-08-17",
+          "text": "(5) Other illegitimate children referred to in article 287."
+        }
+      ]
+    },
+    {
+      "id": "family-art176-civil-sentence-dropped",
+      "instrument": [
+        "family"
+      ],
+      "category": "history",
+      "proof": "read",
+      "statement": "The 1988 text of Art. 176 ends 'Except for this modification, all other provisions in the Civil Code governing successional rights shall remain in force.' RA 9255 (effective 2004-03-19) replaced the Article with a text that keeps the legitime sentence, adds the father's surname on express recognition, and has no such sentence. On 2004-03-18 the sentence is there; on 2004-03-19 it is not, and 'may use the surname of their father' is. The wording of the amended Article therefore no longer says that the other Civil Code succession rules remain in force.",
+      "articles": [
+        "family.art176"
+      ],
+      "names": [
+        "PhLaw.Findings.FamilyRefs.fc176_2003",
+        "PhLaw.Findings.FamilyRefs.fc176_2004"
+      ],
+      "file": "PhLaw/Findings/FamilyRefs.lean",
+      "quotes": [
+        {
+          "article": "family.art176",
+          "at": "2004-03-18",
+          "text": "Except for this modification, all other provisions in the Civil Code governing successional rights shall remain in force."
+        },
+        {
+          "article": "family.art176",
+          "at": "2004-03-19",
+          "text": "may use the surname of their father"
+        }
+      ]
+    },
+    {
+      "id": "family-art176-vs-civil-368",
+      "instrument": [
+        "family",
+        "civil"
+      ],
+      "category": "contradiction",
+      "proof": "read",
+      "statement": "Civil Code Art. 368 says 'Illegitimate children referred to in article 287 shall bear the surname of the mother', and Art. 366 has a natural child recognized by one parent use that parent's surname. Both have text on 2018-08-17, and Art. 254 does not name Title XIII (Use of Surnames). Family Code Art. 176 says illegitimate children 'shall use the surname ... of their mother' and, since RA 9255, may use the father's surname if he has expressly recognized them in the record of birth or in a public or private handwritten instrument. Art. 368 points at Art. 287, which EO 209 repealed. The two texts give the same child the mother's surname in one and a choice of the father's in the other; this finding states the wording only.",
+      "articles": [
+        "civil.art366",
+        "civil.art368",
+        "family.art176"
+      ],
+      "names": [
+        "PhLaw.Findings.FamilyRefs.cc366",
+        "PhLaw.Findings.FamilyRefs.cc368",
+        "PhLaw.Findings.FamilyRefs.fc176_mother",
+        "PhLaw.Findings.FamilyRefs.fc176_father"
+      ],
+      "file": "PhLaw/Findings/FamilyRefs.lean",
+      "quotes": [
+        {
+          "article": "civil.art366",
+          "at": "2018-08-17",
+          "text": "If recognized by only one of the parents, a natural child shall employ the surname of the recognizing parent."
+        },
+        {
+          "article": "civil.art368",
+          "at": "2018-08-17",
+          "text": "Illegitimate children referred to in article 287 shall bear the surname of the mother."
+        },
+        {
+          "article": "family.art176",
+          "at": "2013-06-15",
+          "text": "Illegitimate children shall use the surname and shall be under the parental authority of their mother"
+        },
+        {
+          "article": "family.art176",
+          "at": "2013-06-15",
+          "text": "illegitimate children may use the surname of their father if their filiation has been expressly recognized by the father"
+        }
+      ]
+    },
+    {
+      "id": "family-majority-twenty-one-survivors",
+      "instrument": [
+        "family"
+      ],
+      "category": "contradiction",
+      "proof": "read",
+      "statement": "RA 6809 (effective 1989-12-18) lowered the age of majority: Art. 234 now says 'majority commences at the age of eighteen years', and RA 6809 Sec. 3 re-enacted Art. 236 keeping 'parental consent until the age of twenty-one' and 'below twenty-one years of age' for the liability of parents. RA 6809 changed no other article. The text of 2013-06-15 still says twenty-one in Arts. 11 (guardian's name on the application when the party is under twenty-one), 14 (consent for parties between eighteen and twenty-one), 15 (advice for parties between twenty-one and twenty-five), 45 (1) and 47 (1) (annulment for lack of parental consent below twenty-one and the five years after twenty-one), 216 (substitute parental authority by a brother, sister or custodian over twenty-one) and 236 (2) and (3). Art. 5 says eighteen. RA 6809 Sec. 4 protects only instruments that favor minors. So the Family Code prints eighteen as the age of majority and twenty-one in the articles above.",
+      "articles": [
+        "family.art234",
+        "family.art5",
+        "family.art11",
+        "family.art14",
+        "family.art15",
+        "family.art45",
+        "family.art47",
+        "family.art216",
+        "family.art236",
+        "civil.art2180"
+      ],
+      "names": [
+        "PhLaw.Findings.FamilyRefs.fc234",
+        "PhLaw.Findings.FamilyRefs.fc5",
+        "PhLaw.Findings.FamilyRefs.fc11",
+        "PhLaw.Findings.FamilyRefs.fc14",
+        "PhLaw.Findings.FamilyRefs.fc15",
+        "PhLaw.Findings.FamilyRefs.fc45",
+        "PhLaw.Findings.FamilyRefs.fc47",
+        "PhLaw.Findings.FamilyRefs.fc216",
+        "PhLaw.Findings.FamilyRefs.fc236_consent",
+        "PhLaw.Findings.FamilyRefs.fc236_wards",
+        "PhLaw.Findings.FamilyRefs.cc2180"
+      ],
+      "file": "PhLaw/Findings/FamilyRefs.lean",
+      "quotes": [
+        {
+          "article": "family.art234",
+          "at": "2013-06-15",
+          "text": "majority commences at the age of eighteen years"
+        },
+        {
+          "article": "family.art5",
+          "at": "2013-06-15",
+          "text": "Any male or female of the age of eighteen years or upwards"
+        },
+        {
+          "article": "family.art11",
+          "at": "2013-06-15",
+          "text": "is under the age of twenty-one years"
+        },
+        {
+          "article": "family.art14",
+          "at": "2013-06-15",
+          "text": "are between the ages of eighteen and twenty-one"
+        },
+        {
+          "article": "family.art15",
+          "at": "2013-06-15",
+          "text": "between the age of twenty-one and twenty-five"
+        },
+        {
+          "article": "family.art45",
+          "at": "2013-06-15",
+          "text": "eighteen years of age or over but below twenty-one"
+        },
+        {
+          "article": "family.art47",
+          "at": "2013-06-15",
+          "text": "within five years after attaining the age of twenty-one"
+        },
+        {
+          "article": "family.art216",
+          "at": "2013-06-15",
+          "text": "(2) The oldest brother or sister, over twenty-one years of age"
+        },
+        {
+          "article": "family.art236",
+          "at": "2013-06-15",
+          "text": "Contracting marriage shall require parental consent until the age of twenty-one."
+        },
+        {
+          "article": "family.art236",
+          "at": "2013-06-15",
+          "text": "below twenty-one years of age mentioned in the second and third paragraphs of Article 2180 of the Civil Code."
+        },
+        {
+          "article": "civil.art2180",
+          "at": "2018-08-17",
+          "text": "The father and, in case of his death or incapacity, the mother, are responsible for the damages caused by the minor children who live in their company."
+        }
+      ]
+    },
+    {
+      "id": "family-art26-spouse-singular",
+      "instrument": [
+        "family"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 26, second paragraph, was added by EO 227 and ends 'the Filipino spouse shall have capacity to remarry under Philippine law.' Three saved pages print it: the Supreme Court E-Library page of EO 227 (Gazette text, 83 OG No. 30) and the E-Library page of EO 209 print 'the Filipino spouse', and the Lawphil page of EO 227 prints 'the Filipino spouses'. The base text keeps 'spouse'. Two of the three copies print it, the Gazette-based copy is the one the base uses throughout, the sentence's other words are singular ('the alien spouse', 'him or her'), and the same Lawphil page also drops words from Art. 39 and prints 'All marriage solemnized' in Art. 26. So 'spouses' is read as Lawphil's misprint and no correction is made in data/family/corrections.json. The same copies differ on the list in the first paragraph: EO 227 prints '36, 37 and 38', and the E-Library EO 209 page prints '3637 and 38'; the base text has '36, 37 and 38'.",
+      "articles": [
+        "family.art26"
+      ],
+      "names": [
+        "PhLaw.Findings.FamilyRefs.fc26_now",
+        "PhLaw.Findings.FamilyRefs.fc26_base"
+      ],
+      "file": "PhLaw/Findings/FamilyRefs.lean",
+      "quotes": [
+        {
+          "article": "family.art26",
+          "at": "2013-06-15",
+          "text": "the Filipino spouse shall have capacity to remarry under Philippine law"
+        },
+        {
+          "article": "family.art26",
+          "at": "1988-08-03",
+          "text": "36, 37 and 38."
+        }
+      ]
+    },
+    {
+      "id": "family-art73-printed-conjunction",
+      "instrument": [
+        "family"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 73 (2): in 1988, item (1) reads 'The objection is proper; and'. The Lawphil page of EO 209 prints ', and', and so does the reprint in RA 10572. RA 10572 (effective 2013-06-15) replaced the whole Article, and the text now in force is the law's own, with 'proper, and'. The same replacement changes 'occurred' to 'accrued' in item (2) and 'separate property' to 'community property' for an obligation from a benefit that accrued before the objection. The change from ';' to ',' is a change in punctuation only, so no correction is needed for the 1988 text: the E-Library copy of EO 209 prints ';' and the base keeps it.",
+      "articles": [
+        "family.art73"
+      ],
+      "names": [
+        "PhLaw.Findings.FamilyRefs.fc73_1988",
+        "PhLaw.Findings.FamilyRefs.fc73_now"
+      ],
+      "file": "PhLaw/Findings/FamilyRefs.lean",
+      "quotes": [
+        {
+          "article": "family.art73",
+          "at": "2013-06-14",
+          "text": "(1) The objection is proper; and"
+        },
+        {
+          "article": "family.art73",
+          "at": "2013-06-15",
+          "text": "(1) The objection is proper, and"
+        }
+      ]
+    },
+    {
+      "id": "family-art103-vs-art130",
+      "instrument": [
+        "family"
+      ],
+      "category": "contradiction",
+      "proof": "read",
+      "statement": "Arts. 103 (absolute community) and 130 (conjugal partnership of gains) say the same thing in the same words about liquidation after the death of a spouse, except for the period. Art. 103: 'within one year from the death of the deceased spouse' and 'If upon the lapse of the said period, no liquidation is made'. Art. 130: 'within six months from the death of the deceased spouse' and 'If upon the lapse of the six-month period no liquidation is made'. Both state that a disposition or encumbrance after that is void and that a subsequent marriage without compliance gives complete separation of property. No law has edited either Article. The Lawphil page of EO 209 prints 'six months' in Art. 103; the E-Library page prints 'one year' and is the base. One copy against one, with Art. 130's six months as a pattern, is not enough to correct Art. 103, so the base text stays as printed and the difference between the two Articles is the finding.",
+      "articles": [
+        "family.art103",
+        "family.art130"
+      ],
+      "names": [
+        "PhLaw.Findings.FamilyRefs.fc103",
+        "PhLaw.Findings.FamilyRefs.fc130",
+        "PhLaw.Findings.FamilyRefs.fc103_void",
+        "PhLaw.Findings.FamilyRefs.fc130_void"
+      ],
+      "file": "PhLaw/Findings/FamilyRefs.lean",
+      "quotes": [
+        {
+          "article": "family.art103",
+          "at": "2013-06-15",
+          "text": "either judicially or extra-judicially within one year from the death of the deceased spouse"
+        },
+        {
+          "article": "family.art130",
+          "at": "2013-06-15",
+          "text": "either judicially or extra-judicially within six months from the death of the deceased spouse"
+        },
+        {
+          "article": "family.art103",
+          "at": "2013-06-15",
+          "text": "If upon the lapse of the said period, no liquidation is made"
+        },
+        {
+          "article": "family.art130",
+          "at": "2013-06-15",
+          "text": "If upon the lapse of the six-month period no liquidation is made"
+        }
+      ]
+    },
+    {
+      "id": "family-adoption-vs-ra8552",
+      "instrument": [
+        "family"
+      ],
+      "category": "contradiction",
+      "proof": "read",
+      "statement": "Arts. 183 to 193 (Title VII, Adoption) have the one 1988 version: no law edited them. RA 8552 (domestic adoption, 1998), Sec. 19, lets the adoptee petition for rescission on grounds committed by the adopters and ends 'Adoption, being in the best interest of the child, shall not be subject to rescission by the adopter(s)'; Art. 192 says 'The adopters may petition the court for the judicial rescission of the adoption' and Art. 191 lets 'any person authorized by the court or proper government instrumental' petition for a minor. RA 8552 Sec. 18 gives the adopter and adoptee reciprocal rights of succession 'without distinction from legitimate filiation', while Art. 190 sets the adopters' shares one-half or one-third beside parents, spouse and illegitimate children. RA 8552 Sec. 26 repeals only laws 'contrary to, or inconsistent with' it and names no Family Code article. RA 11642 (2022), Sec. 62, repeals RA 8552 and RA 9523 by name, amends RA 8043, RA 11222 and RA 10165 'accordingly', and repeals inconsistent laws; it names no Family Code article either, and its Sec. 47 has the same rule on rescission by the adopter. So Arts. 183 to 193 print in full while two later laws deal with the same matters; the Family Code text is not marked as repealed.",
+      "articles": [
+        "family.art183",
+        "family.art190",
+        "family.art191",
+        "family.art192"
+      ],
+      "names": [
+        "PhLaw.Findings.FamilyRefs.fc183",
+        "PhLaw.Findings.FamilyRefs.fc190",
+        "PhLaw.Findings.FamilyRefs.fc191",
+        "PhLaw.Findings.FamilyRefs.fc192",
+        "PhLaw.Findings.FamilyRefs.adoption_articles_never_edited"
+      ],
+      "file": "PhLaw/Findings/FamilyRefs.lean",
+      "quotes": [
+        {
+          "article": "family.art183",
+          "at": "2013-06-15",
+          "text": "Only minors may be adopted"
+        },
+        {
+          "article": "family.art190",
+          "at": "2013-06-15",
+          "text": "Legal or intestate succession to the estate of the adopted shall be governed by the following rules"
+        },
+        {
+          "article": "family.art191",
+          "at": "2013-06-15",
+          "text": "the adoption may be judicially rescinded upon petition of any person authorized by the court"
+        },
+        {
+          "article": "family.art192",
+          "at": "2013-06-15",
+          "text": "The adopters may petition the court for the judicial rescission of the adoption"
+        }
+      ]
+    },
+    {
+      "id": "family-art58-ra9262-sec19",
+      "instrument": [
+        "family"
+      ],
+      "category": "history",
+      "proof": "read",
+      "statement": "Art. 58 says 'An action for legal separation shall in no case be tried before six months shall have elapsed since the filing of the petition.' RA 9262 (2004), Sec. 19, says that in legal separation cases where violence under that Act is alleged, 'Article 58 of the Family Code shall not apply'. The text of Art. 58 is unchanged since 1988. The exception exists only in RA 9262, and the Family Code text carries no note of it. Other mentions in RA 9262 of a Family Code article: Sec. 3 cites Art. 73 in a definition; Sec. 35 refers to 'the Family Code' for remedies and support without an article.",
+      "articles": [
+        "family.art58"
+      ],
+      "names": [
+        "PhLaw.Findings.FamilyRefs.fc58"
+      ],
+      "file": "PhLaw/Findings/FamilyRefs.lean",
+      "quotes": [
+        {
+          "article": "family.art58",
+          "at": "2013-06-15",
+          "text": "An action for legal separation shall in no case be tried before six months shall have elapsed since the filing of the petition."
+        }
+      ]
+    },
+    {
+      "id": "family-civil-references-stand",
+      "instrument": [
+        "family",
+        "civil"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "The Family Code names Civil Code provisions in several articles: Art. 41 (the provisions of Article 391), Arts. 219 and 236 (Article 2180, second and third paragraphs, and 'the Civil Code on quasi-delicts'), Art. 174 ('the Civil Code on Surnames') and Arts. 83 and 86 ('Title III of Book III' and 'the Civil Code on donations in general'). A theorem shows that Civil Code Arts. 391 and 2180, Arts. 364 to 380 (Title XIII, Use of Surnames), 725 to 773 (Title III of Book III, Donation) and 2176 to 2194 (quasi-delicts) all have text on 2018-08-17. Art. 391 mentions danger of death and Art. 2180 holds the parent and guardian paragraphs as the Family Code describes them. So these references do not point at repealed articles. These are the only Civil Code articles the Family Code names by number (a search for 'Article' or 'Art.' and a number near 'Civil Code' found Arts. 391 and 2180 only).",
+      "articles": [
+        "family.art41",
+        "civil.art391",
+        "family.art174",
+        "family.art219",
+        "family.art86",
+        "family.art83"
+      ],
+      "names": [
+        "PhLaw.Findings.FamilyRefs.fc41",
+        "PhLaw.Findings.FamilyRefs.cc391",
+        "PhLaw.Findings.FamilyRefs.fc174",
+        "PhLaw.Findings.FamilyRefs.fc219",
+        "PhLaw.Findings.FamilyRefs.fc86",
+        "PhLaw.Findings.FamilyRefs.fc83",
+        "PhLaw.Findings.FamilyRefs.civil_targets_have_text"
+      ],
+      "file": "PhLaw/Findings/FamilyRefs.lean",
+      "quotes": [
+        {
+          "article": "family.art41",
+          "at": "2013-06-15",
+          "text": "the provisions of Article 391 of the Civil Code"
+        },
+        {
+          "article": "civil.art391",
+          "at": "2018-08-17",
+          "text": "danger of death"
+        },
+        {
+          "article": "family.art174",
+          "at": "2013-06-15",
+          "text": "in conformity with the provisions of the Civil Code on Surnames"
+        },
+        {
+          "article": "family.art219",
+          "at": "2013-06-15",
+          "text": "the provisions of the Civil Code on quasi-delicts"
+        },
+        {
+          "article": "family.art86",
+          "at": "2013-06-15",
+          "text": "the Civil Code on donations in general"
+        },
+        {
+          "article": "family.art83",
+          "at": "2013-06-15",
+          "text": "Title III of Book III of the Civil Code"
+        }
+      ]
+    }
+  ]
+}
