@@ -1,7 +1,8 @@
 ---
 id: heavy-modules
 title: Cut the peak memory of the four modules build-speed left heavy
-status: active
+status: done
+spent: 263167
 priority: should
 type: refactor
 milestone: integrity
