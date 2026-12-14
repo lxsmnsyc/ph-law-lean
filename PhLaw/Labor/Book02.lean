@@ -85,13 +85,17 @@ def art59 : Article := article "59" [
 
 def art60 : Article := article "60" [
   version (date! 1974-11-01) "pd442" "Who May Employ Apprentices."
-    (some (text! "Employers may enter into apprenticeship agreements or otherwise employ apprentices only in apprenticeable trades and occupations approved by the Secretary of Labor."))]
+    (some (text! "Employers may enter into apprenticeship agreements or otherwise employ apprentices only in apprenticeable trades and occupations approved by the Secretary of Labor.")),
+  version (date! 1987-03-03) "eo111" "Employment of apprentices."
+    (some (text! "Only employers in the highly technical industries may employ apprentices and only in apprenticeable occupations approved by the Minister of Labor and Employment."))]
 
 def art61 : Article := article "61" [
   version (date! 1974-11-01) "pd442" "Contents of Apprenticeship Agreements."
     (some (text! "Apprenticeship agreements including wage rates of apprentices shall conform with applicable rules and regulations issued by the Secretary of Labor.\nApprenticeship agreements providing for wage rates below the legal minimum wage may be entered into only in accordance with apprenticeship programs duly approved by the Department of Labor. The Department shall develop standard model programs of apprenticeship.")),
   version (date! 1975-12-16) "pd850" "Contents of apprenticeship agreements."
-    (some (text! "Apprenticeship agreements, including wage rates of apprentices, shall conform to applicable rules and regulations issued by the Secretary of Labor. Apprenticeship agreements providing for wage rates below the legal minimum wage, which in no case shall start below seventy-five percent of the applicable minimum wage, may be entered into only in accordance with the apprenticeship programs duly recognized by the Bureau of Apprenticeship. The Bureau of Apprenticeship shall develop standard model programs of apprenticeship."))]
+    (some (text! "Apprenticeship agreements, including wage rates of apprentices, shall conform to applicable rules and regulations issued by the Secretary of Labor. Apprenticeship agreements providing for wage rates below the legal minimum wage, which in no case shall start below seventy-five percent of the applicable minimum wage, may be entered into only in accordance with the apprenticeship programs duly recognized by the Bureau of Apprenticeship. The Bureau of Apprenticeship shall develop standard model programs of apprenticeship.")),
+  version (date! 1987-03-03) "eo111" "Contents of apprenticeship agreements."
+    (some (text! "Apprenticeship agreements, including wage rates of apprentices, shall conform to the rules issued by the Minister of Labor and Employment. The period of apprenticeship shall not exceed six months. Apprenticeship agreements providing for wage rates below the legal minimum wage, which in no case shall start below 75 per cent of the applicable minimum wage, may entered into only in accordance with apprenticeship programs duly approved by the Minister of Labor and Employment. The Ministry shall develop standard model programs of apprenticeship."))]
 
 def art62 : Article := article "62" [
   version (date! 1974-11-01) "pd442" "Signing of Apprenticeship Agreement."
