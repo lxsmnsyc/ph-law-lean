@@ -116,9 +116,10 @@
       "note": "Sec. 16."
     },
     {
-      "op": "repeal",
+      "op": "replace",
       "article": "272",
-      "note": "Sec. 16 repeals paragraph (b) of Art. 273 (id 272). PD 823 Sec. 9 creates id 272 with that paragraph alone, so the article goes; BP 227 restores it."
+      "text": "Violation of any provision thereof shall be punished by a fine of P1,000 to P10,000 and/or imprisonment of 1 year to 5 years.\nAny person violating any provision of Presidential Decree No. 823 shall be dealt with under General Order No. 2-A and General Order No. 49.",
+      "note": "Sec. 16 repeals paragraph (b) of Art. 273 (id 272, deportation, PD 823 Sec. 9); the penalties paragraphs stay as PD 849 left them."
     }
   ],
   "corrections": [

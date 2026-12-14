@@ -496,8 +496,50 @@
         }
       ],
       "source": "https://lawphil.net/statutes/presdecs/pd1975/pd_823_1975.html",
-      "evidence": "Lawphil page, found by labor-edits-b: it was left out by labor-survey. Sec. 14: 'This Decree shall form part of the Labor Code of the Philippines.' The decree names no article and prints no heading. It is placed by Sec. 14 and by Lawphil's consolidated text of PD 442, which prints Secs. 4, 5, 6, 7, 8 and 12 as Arts. 266 (Requirement for arrest and detention), 267, 268, 269 (Prohibition against aliens), 270 (Regulation of foreign assistance) and 271 (Applicability to farm tenants and rural workers), and Sec. 9 as paragraph (b) of Art. 272 (Penalties). The ids and headings are the consolidated text's; the words are the decree's own. Sec. 9 is the only text of Art. 272 that a listed law prints before BP 130 (which repeals paragraph (b) of the penalties article) and BP 227 (which prints the article whole), so it is an insert of Art. 272 that holds that paragraph alone. Secs. 1 to 3, 10, 11, 13 and 15 are not Code text. The decree has no effectivity clause and no Official Gazette line is saved (the E-Library page has none, lexifina has no entry): publication date not found, so the date of the decree, November 3, 1975, is used, as for PD 865-A. PD 835 and PD 849 amend this decree and are not in the list (see labor-edits-b outcome).",
+      "evidence": "Lawphil page, found by labor-edits-b: it was left out by labor-survey. Sec. 14: 'This Decree shall form part of the Labor Code of the Philippines.' The decree names no article and prints no heading. It is placed by Sec. 14 and by Lawphil's consolidated text of PD 442, which prints Secs. 4, 5, 6, 7, 8 and 12 as Arts. 266 (Requirement for arrest and detention), 267, 268, 269 (Prohibition against aliens), 270 (Regulation of foreign assistance) and 271 (Applicability to farm tenants and rural workers), and Sec. 9 as paragraph (b) of Art. 272 (Penalties). The ids and headings are the consolidated text's; the words are the decree's own. Art. 272 (Penalties) holds the decree's penalties, Sec. 11, and then Sec. 9 (deportation), which is its paragraph (b) in the consolidated text; Sec. 11 is placed there as the decree's penalty provision (labor-edits-b reading: the consolidated text prints the article whole only from BP 227). PD 835 and PD 849 amend Secs. 8 and 11 and are listed. Secs. 1 to 3, 10, 11, 13 and 15 are not Code text. The decree has no effectivity clause and no Official Gazette line is saved (the E-Library page has none, lexifina has no entry): publication date not found, so the date of the decree, November 3, 1975, is used, as for PD 865-A.",
       "sha256": "8e77a514ad0fb12a2729685dc6c0aab4885f8990d81395fe7910d367b74dae89"
+    },
+    {
+      "id": "pd835",
+      "title": "Amending PD 823: foreign assistance to labor organizations (Art. 270) and penalties (Art. 272)",
+      "kind": "PD",
+      "number": "835",
+      "approved": "1975-11-27",
+      "effective": "1975-11-27",
+      "changes": [
+        {
+          "article": "270",
+          "action": "amend"
+        },
+        {
+          "article": "272",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1975/pd_835_1975.html",
+      "evidence": "Lawphil page, found by labor-edits-b from PD 823 (E-Library: sc-elibrary-pd835.html). It amends sections of PD 823, which is part of the Labor Code (PD 823 Sec. 14; this decree says so too). It names no Code article: the sections are placed by Lawphil's consolidated text of PD 442, which prints PD 823 Sec. 8 as Art. 270 and Sec. 11, with Sec. 9, in Art. 272. Secs. 1 and 10 of PD 823 are not placed by the consolidated text and are not edited. Sec. 6: 'This Decree shall take effect immediately'; no Official Gazette line is on the E-Library page, so publication date not found: the date of the decree is used (lexifina agrees). Ids are the pre-2015 numbers; the words are the decree's own. Sec. 2 replaces Sec. 8 (Art. 270; adds that no Filipino may act as agent of foreign aid). Sec. 3 replaces Sec. 11 (Art. 272, the penalties). Sec. 1 amends PD 823 Sec. 1, which is not placed.",
+      "sha256": "0d0d9a24fb5283cade42ee3c151d1e3ef1b24d2a86dbf19a6f38189e3552dd74"
+    },
+    {
+      "id": "pd849",
+      "title": "Amending PD 823: foreign assistance, trade union activities and penalties (Arts. 270 and 272)",
+      "kind": "PD",
+      "number": "849",
+      "approved": "1975-12-16",
+      "effective": "1975-12-16",
+      "changes": [
+        {
+          "article": "270",
+          "action": "amend"
+        },
+        {
+          "article": "272",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1975/pd_849_1975.html",
+      "evidence": "Lawphil page, found by labor-edits-b from PD 823 (E-Library: sc-elibrary-pd849.html). It amends sections of PD 823, which is part of the Labor Code (PD 823 Sec. 14; this decree says so too). It names no Code article: the sections are placed by Lawphil's consolidated text of PD 442, which prints PD 823 Sec. 8 as Art. 270 and Sec. 11, with Sec. 9, in Art. 272. Secs. 1 and 10 of PD 823 are not placed by the consolidated text and are not edited. Sec. 8: 'This Decree shall take effect immediately'; no Official Gazette line is on the E-Library page, so publication date not found: the date of the decree is used (lexifina agrees). Ids are the pre-2015 numbers; the words are the decree's own. Sec. 2 replaces Sec. 8 again (Art. 270; the Filipino-agent paragraph of PD 835 goes) and Sec. 3 defines trade union activities (also Art. 270, after its first paragraph, as the consolidated text has it). Sec. 5 replaces Sec. 11 (Art. 272). Secs. 1 and 4 amend PD 823 Secs. 1 and 10, which are not placed. PD 849 and PD 850 share 1975-12-16 and touch different articles (270 and 272 against Books I to V), so the replay order (date, then id) does not matter.",
+      "sha256": "e1dfe7d5409d8a1fa8a6c5c5d93e71dd4af0b5eda5bdf13129dec4e21921de65"
     },
     {
       "id": "pd850",
@@ -1289,11 +1331,11 @@
         },
         {
           "article": "272",
-          "action": "repeal"
+          "action": "amend"
         }
       ],
       "source": "https://lawphil.net/statutes/bataspam/bp1981/bp_130_1981.html",
-      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' (title lists the articles). Secs. 1 to 15 amend Arts. 214, 217, 231, 232, 234, 249 and 250 (paragraphs deleted), 257, 262, 263, 264, 265, 278 (and new paragraphs), 283, 284. Sec. 16: 'Articles 220, 228, paragraph (f) of Article 251, Article 266, paragraph (b) of Article 273 of the Labor Code and all provisions of said Code and other laws ... inconsistent with the provisions of this Act, are hereby repealed.' NUMBERING: from Art. 249 on, the act's numbers are one higher than the final ones: 249 and 250 (unfair labor practices) are 248 and 249, 251(f) is 250, 257 is 256, 262 and 263 (grievance machinery, voluntary arbitration) are 260 and 261, 264 and 265 (strikes, prohibited activities) are 263 and 264, 266 'Improved offer balloting' is 265 (RA 6715 Sec. 28 calls it 'Article 265 ... repealed by Batas Pambansa Blg. 130'), 273(b) is 272, 278 is 277, 283 and 284 (termination, closure) are 282 and 283. Arts. 220 and 228 keep their numbers. Partial repeals (251(f), 273(b)) are listed as amend. The Lawphil notes confirm the numbers (BP 130 on Arts. 248, 249; the bracketed text of Arts. 220 and 228 'Repealed by Section 16, Batas Pambansa Bilang 130'). Sec. 17: 'This Act shall take effect upon its approval'. The Lawphil page says 'Approved: August 14, 1981'; the Supreme Court E-Library page (saved as sc-elibrary-bp130.html) says 'Approved, August 21, 1981' in its heading and at the end, and lexifina has 1981-08-21, so August 21, 1981 is used (published in OG No. 40, 5101, October 5, 1981). labor-edits-a: the strike articles 263 and 264 are inserts (the base holds none). The repeal of 265 (improved offer balloting) is dropped, because no listed law creates that article before; 272 (Art. 273(b)) is dropped for the same reason and BP 227 inserts Art. 273. Sec. 16's repeal of paragraph (f) of Art. 251 is an amend of 250. labor-edits-b: Sec. 16 repeals paragraph (b) of Art. 273 (id 272), which PD 823 Sec. 9 created; the article held only that paragraph, so 272 is repealed (BP 227 restores it). The repeal of Art. 266 (improved offer balloting, id 265) is still not listed: no listed law creates 265.",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' (title lists the articles). Secs. 1 to 15 amend Arts. 214, 217, 231, 232, 234, 249 and 250 (paragraphs deleted), 257, 262, 263, 264, 265, 278 (and new paragraphs), 283, 284. Sec. 16: 'Articles 220, 228, paragraph (f) of Article 251, Article 266, paragraph (b) of Article 273 of the Labor Code and all provisions of said Code and other laws ... inconsistent with the provisions of this Act, are hereby repealed.' NUMBERING: from Art. 249 on, the act's numbers are one higher than the final ones: 249 and 250 (unfair labor practices) are 248 and 249, 251(f) is 250, 257 is 256, 262 and 263 (grievance machinery, voluntary arbitration) are 260 and 261, 264 and 265 (strikes, prohibited activities) are 263 and 264, 266 'Improved offer balloting' is 265 (RA 6715 Sec. 28 calls it 'Article 265 ... repealed by Batas Pambansa Blg. 130'), 273(b) is 272, 278 is 277, 283 and 284 (termination, closure) are 282 and 283. Arts. 220 and 228 keep their numbers. Partial repeals (251(f), 273(b)) are listed as amend. The Lawphil notes confirm the numbers (BP 130 on Arts. 248, 249; the bracketed text of Arts. 220 and 228 'Repealed by Section 16, Batas Pambansa Bilang 130'). Sec. 17: 'This Act shall take effect upon its approval'. The Lawphil page says 'Approved: August 14, 1981'; the Supreme Court E-Library page (saved as sc-elibrary-bp130.html) says 'Approved, August 21, 1981' in its heading and at the end, and lexifina has 1981-08-21, so August 21, 1981 is used (published in OG No. 40, 5101, October 5, 1981). labor-edits-a: the strike articles 263 and 264 are inserts (the base holds none). The repeal of 265 (improved offer balloting) is dropped, because no listed law creates that article before; 272 (Art. 273(b)) is dropped for the same reason and BP 227 inserts Art. 273. Sec. 16's repeal of paragraph (f) of Art. 251 is an amend of 250. labor-edits-b: Sec. 16 repeals paragraph (b) of Art. 273 (id 272), the deportation paragraph (PD 823 Sec. 9); the penalties paragraphs (PD 823 Sec. 11 as PD 849 amended it) stay, so 272 is an amend. The repeal of Art. 266 (improved offer balloting, id 265) is still not listed: no listed law creates 265.",
       "sha256": "4bb5d12f6359f10a80e2444e36de1dd71df5ed82cd22990a89df46fbe8966214"
     },
     {
@@ -1330,7 +1372,7 @@
         },
         {
           "article": "272",
-          "action": "restore"
+          "action": "amend"
         }
       ],
       "source": "https://lawphil.net/statutes/bataspam/bp1982/bp_227_1982.html",
