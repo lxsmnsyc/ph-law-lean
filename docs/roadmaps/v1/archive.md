@@ -66,3 +66,5 @@ Done nodes whose folders were removed. Their full text is in git history.
 - family-legitime: Legitimes under the Family Code (done, 96754 tokens, milestone civil)
 - heavy-modules: Cut the peak memory of the four modules build-speed left heavy (done, 263167 tokens, milestone integrity)
 - family-refs: Family Code references, conflicts and reading findings (done, 230000 tokens, milestone civil)
+- numbering-proofs: Prove every instrument's numbering has no gap and no duplicate (done, 143199 tokens, milestone integrity)
+- refs-check: Prove every reference in today's text resolves (done, 324391 tokens, milestone integrity)
