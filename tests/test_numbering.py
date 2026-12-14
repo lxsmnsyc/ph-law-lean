@@ -35,7 +35,7 @@ def test_generator_is_deterministic():
 
 
 def test_every_instrument_has_a_module():
-    assert set(ALL) == {"rpc", "nirc", "civil", "family", "const", "ra9346", "ra9344", "act4103"}
+    assert set(ALL) == {"rpc", "nirc", "civil", "family", "const", "ra9346", "ra9344", "act4103", "labor"}
     root = (ROOT / "PhLaw" / "Numbering.lean").read_text(encoding="utf-8")
     for inst in ALL:
         assert module(inst).exists()
@@ -63,13 +63,57 @@ def test_one_theorem_per_series(inst):
     assert sum(len(i) for _, _, i in gn.series(inst)) == len(ids)
 
 
-@pytest.mark.parametrize("inst", list(gn.VERSIONED))
+@pytest.mark.parametrize("inst", [i for i in gn.VERSIONED if i not in gn.REPEATS])
 def test_data_follows_the_rule_on_every_version(inst):
     first = gn.VERSIONED[inst][1]
     for date, ids in gn.versions(inst):
         defects = [p for p in gn.check_ids(first, ids) if (inst, date, p.split(":")[0]) not in gn.DEFECTS]
         assert not defects, (date, defects)
         assert len(set(ids)) == len(ids)
+
+
+def lean_breaks(text: str) -> dict[str, list[str]]:
+    """The keys each `breaks` theorem of the labor module lists, by date (empty for a `check` theorem)."""
+    out = {}
+    for m in re.finditer(r"^theorem v(\d{8}) : (breaks|check) .*?(?:= (\[.*\]) := by|= true :=)", text, re.M):
+        out[m.group(1)] = re.findall(r"\[(\d+)\]", m.group(3) or "")
+    return out
+
+
+def test_labor_holes_are_the_ones_lean_proves():
+    """Each early version of the Labor Code lists exactly the ids that do not follow the one before; later ones list none."""
+    text = module("labor").read_text(encoding="utf-8")
+    proved = lean_breaks(text)
+    versions = gn.versions("labor")
+    assert sorted(proved) == [d.replace("-", "") for d, _ in versions]
+    for date, ids in versions:
+        bad = gn.holes("1", ids, tuple(gn.REPEATS["labor"]))
+        assert proved[date.replace("-", "")] == [str(gn.parse_id(b)[0]) for b in bad], date
+        gn.explain_holes("labor", date, ids, bad)
+        if date >= "1989-06-30":
+            assert not bad, date
+    # The first version has a hole at 17 and the last has none; the only version break after 1989-03-21 is none.
+    assert gn.holes("1", versions[0][1], ("208-A",))[:2] == ["17", "23"]
+
+
+def test_labor_lower_case_ids_have_no_text_today():
+    """The 72 lower-case ids are all repealed on the latest version, and only 208-a repeats a key."""
+    latest = load_json(sorted((DATA / "labor" / "versions").glob("*.json"))[-1])["articles"]
+    lower = [a for a in latest if a["id"][-1].islower()]
+    assert len(lower) == 72
+    assert all(not a.get("text") for a in lower)
+    ids = [a["id"] for a in latest]
+    keys = [tuple(gn.parse_id(i)) for i in ids]
+    repeated = {i for k, i in zip(keys, ids) if keys.count(k) > 1}
+    assert repeated == {"208-A", "208-a"}
+    assert gn.REPEATS["labor"] == ["208-A"]
+
+
+def test_labor_holes_stop_after_ra6727():
+    """RA 6727 inserts id 122 on 1989-06-30: the last hole closes there."""
+    by_date = dict(gn.versions("labor"))
+    assert "122" not in by_date["1989-06-01"] and "122" in by_date["1989-06-30"]
+    assert gn.holes("1", by_date["1989-06-01"], ("208-A",)) == ["123"]
 
 
 @pytest.mark.parametrize("inst", list(gn.VERSIONED))
@@ -87,6 +131,14 @@ def test_data_follows_the_rule_per_series(inst):
     for name, start, ids in gn.series(inst):
         jumps = tuple(gn.JUMPS.get(inst, {}).get(name, []))
         assert gn.check_ids(start, ids, jumps) == [], name
+
+
+def test_lean_rejects_a_dropped_labor_key(tmp_path):
+    """Dropping the key of one Labor Code article from `keys` fails the link and every version that reads it."""
+    text = module("labor").read_text(encoding="utf-8")
+    _, keys = key_block(text, "keys")
+    failed = lean_failures(with_keys(text, "keys", keys[:200] + keys[201:]), tmp_path)
+    assert any(n.startswith("keys_ok") for n in failed) and "v20191001" in failed and "v19741101" in failed
 
 
 def test_python_rule_rejects_mutants():

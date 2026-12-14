@@ -48,7 +48,7 @@ def test_generator_is_deterministic():
 
 
 def test_every_instrument_has_a_module_and_an_import():
-    assert set(gr.INSTRUMENTS) == {"rpc", "nirc", "civil", "family", "const", "ra9346", "ra9344", "act4103"}
+    assert set(gr.INSTRUMENTS) == {"rpc", "nirc", "civil", "family", "const", "ra9346", "ra9344", "act4103", "labor"}
     root = (ROOT / "PhLaw" / "Refs.lean").read_text(encoding="utf-8")
     for inst in gr.INSTRUMENTS:
         assert module(inst).exists()
@@ -263,6 +263,73 @@ def test_new_findings_are_in_refs_check_json():
                 assert f"theorem {short} :" in refs, name
         for q in f["quotes"]:
             assert q["text"] in lean
+
+
+# ---------------------------------------------------------------- the Labor Code (node `labor-refs`)
+
+# A reference of the Labor Code that resolves but names the wrong subject or paragraph, with the finding that says so.
+LABOR_WRONG = {
+    ("295", "16"): "labor-refs-art295-names-art16",
+    ("246", "246"): "labor-refs-art246-names-itself",
+    ("237", "284"): "labor-refs-art237-names-art284-source",
+    ("41", "289"): "labor-refs-art41-names-289-290",
+    ("41", "290"): "labor-refs-art41-names-289-290",
+    ("248", "242"): "labor-refs-art248-names-art242-o",
+    ("287", "302"): "labor-renumber-art302-retirement",
+    ("287-A", "302"): "labor-renumber-art302-retirement",
+}
+
+
+def test_labor_reader_counts():
+    data = reader("labor")
+    refs = data["refs"]
+    assert (len(refs), data["mentions"], len(data["other_law"])) == (31, 32, 4)
+    assert all(r["ok"] and r["target_inst"] == "labor" for r in refs)
+    assert data["out_of_scope"] == {"relative": 33, "words": 0, "division": 1, "unread": 0}
+    assert data["units"] == 393 and data["units_with_text"] == 306
+
+
+def test_labor_references_that_name_the_wrong_subject_are_linked_to_findings():
+    ids = all_finding_ids()
+    pairs = {(r["source"], r["target"]) for r in reader("labor")["refs"]}
+    for pair, finding in LABOR_WRONG.items():
+        assert pair in pairs, pair
+        assert finding in ids, finding
+
+
+def test_no_other_instrument_names_an_article_of_the_labor_code():
+    for inst in gr.INSTRUMENTS:
+        if inst != "labor":
+            assert [r for r in reader(inst)["refs"] if r["target_inst"] == "labor"] == [], inst
+            assert not [o for o in reader(inst)["other_law"] if "abor" in o["law"] or "442" in o["law"]], inst
+
+
+def test_reader_resolves_the_labor_code_by_name():
+    assert read("nirc", "under Article 281 of the Labor Code") == [("ref", "labor", "281")]
+    assert read("civil", "Article 5 of Presidential Decree No. 442") == [("ref", "labor", "5")]
+    assert read("labor", "Articles 253, 253-A and 256 of this Code") == [("ref", "labor", n) for n in ("253", "253-A", "256")]
+    # A Section of a law is not a unit of the Code.
+    assert read("labor", "Section 40 of Presidential Decree No. 1177") == [("other", "Presidential Decree No. 1177", "")]
+
+
+def test_labor_findings_quote_the_text_and_name_their_cites():
+    data = load_json(DATA / "findings" / "labor-refs.json")["findings"]
+    assert len(data) == 16 and len({f["id"] for f in data}) == 16
+    lean = (ROOT / "PhLaw" / "Findings" / "LaborRefs.lean").read_text(encoding="utf-8")
+    versions = {p.stem: {a["id"]: a for a in load_json(p)["articles"]} for p in (DATA / "labor" / "versions").glob("*.json")}
+    for f in data:
+        assert f["file"] == "PhLaw/Findings/LaborRefs.lean" and f["instrument"] == ["labor"]
+        for name in f["names"]:
+            if name.startswith("PhLaw.Findings.LaborRefs."):
+                short = name.rsplit(".", 1)[1]
+                assert re.search(rf"^(?:cite|theorem) {short}\b", lean, re.M), name
+        for q in f["quotes"]:
+            art = q["article"].removeprefix("labor.art")
+            art = re.sub(r"([0-9])([A-Za-z])$", lambda m: f"{m.group(1)}-{m.group(2)}", art)
+            text = versions[q["at"]][art]["text"]
+            assert q["text"] in text, (f["id"], q)
+    for pair, finding in LABOR_WRONG.items():
+        assert finding in {f["id"] for f in data} or finding.startswith("labor-renumber-")
 
 
 def test_every_mention_is_counted_once():

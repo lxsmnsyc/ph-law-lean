@@ -3,6 +3,7 @@ import PhLaw.Refs.Act4103
 import PhLaw.Refs.Civil
 import PhLaw.Refs.Const
 import PhLaw.Refs.Family
+import PhLaw.Refs.Labor
 import PhLaw.Refs.Nirc
 import PhLaw.Refs.Ra9344
 import PhLaw.Refs.Ra9346

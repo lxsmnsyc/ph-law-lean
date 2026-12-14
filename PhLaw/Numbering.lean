@@ -3,6 +3,7 @@ import PhLaw.Numbering.Act4103
 import PhLaw.Numbering.Civil
 import PhLaw.Numbering.Const
 import PhLaw.Numbering.Family
+import PhLaw.Numbering.Labor
 import PhLaw.Numbering.Nirc
 import PhLaw.Numbering.Ra9344
 import PhLaw.Numbering.Ra9346

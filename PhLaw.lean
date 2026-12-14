@@ -124,6 +124,7 @@ import PhLaw.Findings.FamilyRefs
 import PhLaw.Findings.FamilyTypos
 import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
+import PhLaw.Findings.LaborRefs
 import PhLaw.Findings.LaborRenumber
 import PhLaw.Findings.NircHistory
 import PhLaw.Findings.NircRefs
@@ -188,6 +189,7 @@ import PhLaw.Numbering.Act4103
 import PhLaw.Numbering.Civil
 import PhLaw.Numbering.Const
 import PhLaw.Numbering.Family
+import PhLaw.Numbering.Labor
 import PhLaw.Numbering.Nirc
 import PhLaw.Numbering.Ra9344
 import PhLaw.Numbering.Ra9346
@@ -203,6 +205,7 @@ import PhLaw.Refs.Civil
 import PhLaw.Refs.Const
 import PhLaw.Refs.Cross
 import PhLaw.Refs.Family
+import PhLaw.Refs.Labor
 import PhLaw.Refs.Nirc
 import PhLaw.Refs.Ra9344
 import PhLaw.Refs.Ra9346

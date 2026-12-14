@@ -1,0 +1,347 @@
+{
+  "instrument": "labor",
+  "date": "2019-10-01",
+  "units": 393,
+  "units_with_text": 306,
+  "mentions": 32,
+  "refs": [
+    {
+      "source": "15",
+      "target_inst": "labor",
+      "target": "223",
+      "mentions": 1,
+      "quotes": [
+        "Article 223"
+      ],
+      "ok": true
+    },
+    {
+      "source": "20",
+      "target_inst": "labor",
+      "target": "223",
+      "mentions": 1,
+      "quotes": [
+        "Article 223"
+      ],
+      "ok": true
+    },
+    {
+      "source": "38",
+      "target_inst": "labor",
+      "target": "34",
+      "mentions": 1,
+      "quotes": [
+        "Article 34"
+      ],
+      "ok": true
+    },
+    {
+      "source": "38",
+      "target_inst": "labor",
+      "target": "39",
+      "mentions": 2,
+      "quotes": [
+        "Article 39"
+      ],
+      "ok": true
+    },
+    {
+      "source": "41",
+      "target_inst": "labor",
+      "target": "289",
+      "mentions": 1,
+      "quotes": [
+        "Article 289 and 290"
+      ],
+      "ok": true
+    },
+    {
+      "source": "41",
+      "target_inst": "labor",
+      "target": "290",
+      "mentions": 1,
+      "quotes": [
+        "Article 289 and 290"
+      ],
+      "ok": true
+    },
+    {
+      "source": "128",
+      "target_inst": "labor",
+      "target": "129",
+      "mentions": 1,
+      "quotes": [
+        "Articles 129 and 217"
+      ],
+      "ok": true
+    },
+    {
+      "source": "128",
+      "target_inst": "labor",
+      "target": "217",
+      "mentions": 1,
+      "quotes": [
+        "Articles 129 and 217"
+      ],
+      "ok": true
+    },
+    {
+      "source": "129",
+      "target_inst": "labor",
+      "target": "223",
+      "mentions": 1,
+      "quotes": [
+        "Article 223"
+      ],
+      "ok": true
+    },
+    {
+      "source": "135",
+      "target_inst": "labor",
+      "target": "288",
+      "mentions": 1,
+      "quotes": [
+        "Articles 288 and 289"
+      ],
+      "ok": true
+    },
+    {
+      "source": "135",
+      "target_inst": "labor",
+      "target": "289",
+      "mentions": 1,
+      "quotes": [
+        "Articles 288 and 289"
+      ],
+      "ok": true
+    },
+    {
+      "source": "177",
+      "target_inst": "labor",
+      "target": "190",
+      "mentions": 1,
+      "quotes": [
+        "Art. 190"
+      ],
+      "ok": true
+    },
+    {
+      "source": "194",
+      "target_inst": "labor",
+      "target": "167",
+      "mentions": 1,
+      "quotes": [
+        "Article 167"
+      ],
+      "ok": true
+    },
+    {
+      "source": "217",
+      "target_inst": "labor",
+      "target": "264",
+      "mentions": 1,
+      "quotes": [
+        "Article 264"
+      ],
+      "ok": true
+    },
+    {
+      "source": "232",
+      "target_inst": "labor",
+      "target": "253",
+      "mentions": 1,
+      "quotes": [
+        "Articles 253, 253-A and 256"
+      ],
+      "ok": true
+    },
+    {
+      "source": "232",
+      "target_inst": "labor",
+      "target": "253-A",
+      "mentions": 1,
+      "quotes": [
+        "Articles 253, 253-A and 256"
+      ],
+      "ok": true
+    },
+    {
+      "source": "232",
+      "target_inst": "labor",
+      "target": "256",
+      "mentions": 1,
+      "quotes": [
+        "Articles 253, 253-A and 256"
+      ],
+      "ok": true
+    },
+    {
+      "source": "237",
+      "target_inst": "labor",
+      "target": "284",
+      "mentions": 1,
+      "quotes": [
+        "Article 284"
+      ],
+      "ok": true
+    },
+    {
+      "source": "238",
+      "target_inst": "labor",
+      "target": "239",
+      "mentions": 1,
+      "quotes": [
+        "Article 239"
+      ],
+      "ok": true
+    },
+    {
+      "source": "246",
+      "target_inst": "labor",
+      "target": "246",
+      "mentions": 1,
+      "quotes": [
+        "Article 246"
+      ],
+      "ok": true
+    },
+    {
+      "source": "247",
+      "target_inst": "labor",
+      "target": "263",
+      "mentions": 1,
+      "quotes": [
+        "Articles 263 and 264"
+      ],
+      "ok": true
+    },
+    {
+      "source": "247",
+      "target_inst": "labor",
+      "target": "264",
+      "mentions": 1,
+      "quotes": [
+        "Articles 263 and 264"
+      ],
+      "ok": true
+    },
+    {
+      "source": "248",
+      "target_inst": "labor",
+      "target": "242",
+      "mentions": 1,
+      "quotes": [
+        "Article 242"
+      ],
+      "ok": true
+    },
+    {
+      "source": "254",
+      "target_inst": "labor",
+      "target": "218",
+      "mentions": 1,
+      "quotes": [
+        "Articles 218 and 264"
+      ],
+      "ok": true
+    },
+    {
+      "source": "254",
+      "target_inst": "labor",
+      "target": "264",
+      "mentions": 1,
+      "quotes": [
+        "Articles 218 and 264"
+      ],
+      "ok": true
+    },
+    {
+      "source": "272",
+      "target_inst": "labor",
+      "target": "264",
+      "mentions": 1,
+      "quotes": [
+        "Article 264"
+      ],
+      "ok": true
+    },
+    {
+      "source": "277",
+      "target_inst": "labor",
+      "target": "283",
+      "mentions": 1,
+      "quotes": [
+        "Article 283"
+      ],
+      "ok": true
+    },
+    {
+      "source": "287",
+      "target_inst": "labor",
+      "target": "302",
+      "mentions": 1,
+      "quotes": [
+        "Article 302"
+      ],
+      "ok": true
+    },
+    {
+      "source": "287-A",
+      "target_inst": "labor",
+      "target": "302",
+      "mentions": 1,
+      "quotes": [
+        "Article 302"
+      ],
+      "ok": true
+    },
+    {
+      "source": "295",
+      "target_inst": "labor",
+      "target": "16",
+      "mentions": 1,
+      "quotes": [
+        "Articles 16 and 20"
+      ],
+      "ok": true
+    },
+    {
+      "source": "295",
+      "target_inst": "labor",
+      "target": "20",
+      "mentions": 1,
+      "quotes": [
+        "Articles 16 and 20"
+      ],
+      "ok": true
+    }
+  ],
+  "other_law": [
+    {
+      "source": "15",
+      "quote": "Section 40",
+      "law": "Presidential Decree No. 1177"
+    },
+    {
+      "source": "173",
+      "quote": "Section 699",
+      "law": "Revised Administrative Code"
+    },
+    {
+      "source": "287",
+      "quote": "Section 12-B",
+      "law": "Republic Act No. 1161"
+    },
+    {
+      "source": "300",
+      "quote": "Sections 5 and 6",
+      "law": "Republic Act"
+    }
+  ],
+  "out_of_scope": {
+    "relative": 33,
+    "words": 0,
+    "division": 1,
+    "unread": 0
+  }
+}

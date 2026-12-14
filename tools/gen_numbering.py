@@ -39,6 +39,7 @@ VERSIONED = {
     "civil": ("PhLaw.Civil", "1"),
     "family": ("PhLaw.Family", "1"),
     "act4103": ("PhLaw.Act4103", "1"),
+    "labor": ("PhLaw.Labor", "1"),
 }
 
 # Instruments with one text, in provision order: id -> (Lean module, name prefix).
@@ -60,6 +61,11 @@ EXCEPTIONS = {
     "civil": [],
     "family": [],
     "act4103": [],
+    "labor": [
+        ("lower-case ids", "72 ids (19-a, 124-a, 208-a to 208-k, 209-a to 209-y and so on) carry a lower-case suffix: the base text of 1974 holds an article under the number of the one before it, and the Code's later laws repeal every one; none has text on 2019-10-01"),
+        ("208-a", "the lower-case 208-a (Notice as Claim, repealed) and the upper-case 208-A (Repeal of Laws, PD 1368) read as the same key 208 plus A, so from 1978-05-01 two ids share one key; the rule is checked with the one repeat allowed"),
+        ("gaps before 1989-06-30", "the Code's own text had no article for some numbers (for example 16, 22, 38, 86, 94, 122) until a later law inserted it, so the run has a hole on the dates before; each hole is listed per version"),
+    ],
     "const": [
         ("preamble", "the preamble has no number: a series of its own"),
         ("ordinance", "the Ordinance appended to the Constitution has its own sections 1 to 4: a series of its own"),
@@ -73,6 +79,10 @@ EXCEPTIONS = {
 # Ids that may be the letter A of the next integer, with no unsuffixed unit
 # before them: instrument -> series -> ids.
 JUMPS = {"const": {"articles": ["art9A.sec1"]}}
+
+# Keys that may occur twice in a row, per instrument: the lower-case id that reads as the
+# upper-case id before it (labor 208-A and 208-a).
+REPEATS = {"labor": ["208-A"]}
 
 # Data defects: (instrument, version date or "", id) allowed to fail the rule.
 DEFECTS: list[tuple[str, str, str]] = []
@@ -128,6 +138,29 @@ def check_ids(start: str, ids: list[str], jumps: tuple[str, ...] = ()) -> list[s
             problems.append(f"{unit}: does not follow the id before it")
         prev = cur
     return problems
+
+
+def holes(start: str, ids: list[str], repeats: tuple[str, ...] = ()) -> list[str]:
+    """The ids that do not follow the id before them, as `check` in Lean reads them.
+
+    A key may repeat once where its id is in `repeats` (a lower-case id that reads as the
+    upper-case id before it). The first id must be `start`. Unlike `check_ids`, the list is
+    what the Lean theorem `breaks` returns, so the generator can state it exactly.
+    """
+    rep = [parse_id(r) for r in repeats]
+    out = []
+    prev = None
+    for unit in ids:
+        cur = parse_id(unit)
+        if prev is None:
+            if unit != start:
+                out.append(unit)
+        elif cur == prev and cur in rep:
+            continue
+        elif not follows(prev, cur):
+            out.append(unit)
+        prev = cur
+    return out
 
 
 def versions(inst: str) -> list[tuple[str, list[str]]]:
@@ -235,7 +268,127 @@ def defect_note(inst: str, date: str, ids: list[str]) -> None:
             raise ValueError(f"{inst} {date}: {problem}")
 
 
+LABOR_RULE = [
+    "/-- A key may repeat when it is listed in `ex`: the lower-case id that reads as the upper-case id before it. -/",
+    "def dedupe (ex : List Key) : Option Key → List Key → List Key",
+    "  | _, [] => []",
+    "  | prev, k :: ks => if prev == some k && ex.contains k then dedupe ex prev ks else k :: dedupe ex (some k) ks",
+    "",
+    "/-- The keys after the first that do not follow the key before them. -/",
+    "def breaksTail : Key → List Key → List Key",
+    "  | _, [] => []",
+    "  | p, c :: cs => (if follows false p c then [] else [c]) ++ breaksTail c cs",
+    "",
+    "/-- The keys where the numbering breaks: the first key if it is not `start`, then each key that does not follow. -/",
+    "def breaks (start : Key) : List Key → List Key",
+    "  | [] => [start]",
+    "  | c :: cs => (if c == start then [] else [c]) ++ breaksTail c cs",
+    "",
+    "theorem checkTail_of_breaksTail : ∀ (cs : List Key) (p : Key), breaksTail p cs = [] → checkTail [] p cs = true := by",
+    "  intro cs",
+    "  induction cs with",
+    "  | nil => intro p _; rfl",
+    "  | cons c cs ih =>",
+    "    intro p h",
+    "    simp only [breaksTail] at h",
+    "    have h1 : follows false p c = true := by",
+    "      by_cases hf : follows false p c = true",
+    "      · exact hf",
+    "      · simp [hf] at h",
+    "    have h2 : breaksTail c cs = [] := by simpa [h1] using h",
+    "    simp [checkTail, h1, ih c h2]",
+    "",
+    "/-- No key breaks the rule: `check` holds, with no jump. -/",
+    "theorem check_of_breaks (start : Key) (ks : List Key) (h : breaks start ks = []) : check start [] ks = true := by",
+    "  cases ks with",
+    "  | nil => simp [breaks] at h",
+    "  | cons c cs =>",
+    "    simp only [breaks] at h",
+    "    have h1 : c == start := by",
+    "      by_cases hc : (c == start) = true",
+    "      · exact hc",
+    "      · simp [hc] at h",
+    "    have h2 : breaksTail c cs = [] := by simpa [h1] using h",
+    "    simp [check, h1, checkTail_of_breaksTail cs c h2]",
+    "",
+]
+
+
+def explain_holes(inst: str, date: str, ids: list[str], bad: list[str]) -> None:
+    """Each break is a hole: an id of the full list, between it and the id before, is absent on `date`."""
+    latest = versions(inst)[-1][1]
+    here = set(ids)
+    for unit in bad:
+        at = ids.index(unit)
+        before = ids[at - 1] if at else None
+        lo = latest.index(before) if before else -1
+        between = latest[lo + 1:latest.index(unit)]
+        if not between or any(b in here for b in between):
+            raise ValueError(f"{inst} {date}: {unit} breaks the rule and no absent id explains it")
+
+
+def render_labor(inst: str) -> str:
+    """Labor: the rule with one allowed repeat, and the holes of the early dates listed."""
+    module, first = VERSIONED[inst]
+    all_versions = versions(inst)
+    latest = all_versions[-1][1]
+    repeats = tuple(REPEATS[inst])
+    ex = "[" + ", ".join(key_lean(parse_id(r)) for r in repeats) + "]"
+    start = key_lean(parse_id(first))
+    lines = [
+        HEADER.rstrip("\n"),
+        f"import {module}",
+        "import PhLaw.Kernel.Numbering",
+        "",
+        "/-",
+        f"The ids of {inst} run without a gap or a duplicate on every dated version, with two kinds of exception.",
+        "A lower-case id (`208-a`) reads as the upper-case id before it (`208-A`), so one repeat of that key is",
+        "allowed (`dedupe`). Before 1989-06-30 the Code had no article for some numbers: each such version proves",
+        "the exact list of keys that break the rule (`breaks`), and every later version proves `check`.",
+        f"`keys` are the keys of the ids of `PhLaw.{inst}.articles`, proved by `keys_ok`.",
+        "-/",
+        f"namespace PhLaw.numbering.{inst}",
+        "",
+        "open PhLaw",
+        "",
+        *exceptions_block(inst),
+        "",
+        *LABOR_RULE,
+        "set_option maxRecDepth 100000 in",
+        "/-- One key per article of the latest version, in order. -/",
+        "def keys : List Key := [",
+        *keys_lean([parse_id(i) for i in latest]),
+        "]",
+        "",
+        "-- The keys are the keys of the ids of the articles.",
+    ]
+    lines += link_block("Article", f"PhLaw.{inst}.articles", "Article.id", "keys", "keys_ok", len(latest))
+    for date, ids in all_versions:
+        bad = holes(first, ids, repeats)
+        explain_holes(inst, date, ids, bad)
+        reads = f"dedupe {ex} none (keysAt (date! {date}) PhLaw.{inst}.articles keys)"
+        name = f"v{date.replace('-', '')}"
+        if not bad:
+            lines += [
+                f"/-- On {date}, {len(ids)} units run from {ids[0]} to {ids[-1]} in order. -/",
+                f"theorem {name} : check {start} [] ({reads}) = true :=",
+                f"  check_of_breaks _ _ (by decide +kernel)",
+                "",
+            ]
+        else:
+            lines += [
+                f"/-- On {date}, {len(ids)} units from {ids[0]} to {ids[-1]}; the Code has no article for the number before each of {len(bad)} ids: {', '.join(bad)}. -/",
+                f"theorem {name} : breaks {start} ({reads}) = [{', '.join(key_lean(parse_id(b)) for b in bad)}] := by",
+                "  decide +kernel",
+                "",
+            ]
+    lines.append(f"end PhLaw.numbering.{inst}")
+    return "\n".join(lines) + "\n"
+
+
 def render_versioned(inst: str) -> str:
+    if inst in REPEATS:
+        return render_labor(inst)
     module, first = VERSIONED[inst]
     all_versions = versions(inst)
     latest = all_versions[-1][1]

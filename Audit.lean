@@ -124,6 +124,7 @@ import PhLaw.Findings.FamilyRefs
 import PhLaw.Findings.FamilyTypos
 import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
+import PhLaw.Findings.LaborRefs
 import PhLaw.Findings.LaborRenumber
 import PhLaw.Findings.NircHistory
 import PhLaw.Findings.NircRefs
@@ -188,6 +189,7 @@ import PhLaw.Numbering.Act4103
 import PhLaw.Numbering.Civil
 import PhLaw.Numbering.Const
 import PhLaw.Numbering.Family
+import PhLaw.Numbering.Labor
 import PhLaw.Numbering.Nirc
 import PhLaw.Numbering.Ra9344
 import PhLaw.Numbering.Ra9346
@@ -203,6 +205,7 @@ import PhLaw.Refs.Civil
 import PhLaw.Refs.Const
 import PhLaw.Refs.Cross
 import PhLaw.Refs.Family
+import PhLaw.Refs.Labor
 import PhLaw.Refs.Nirc
 import PhLaw.Refs.Ra9344
 import PhLaw.Refs.Ra9346
@@ -754,6 +757,116 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Isl.sec2_pardon
 #print axioms PhLaw.Isl.sec2_final
 #print axioms PhLaw.Isl.sec1_prison_sentence
+#print axioms PhLaw.refs.labor.live_ok
+#print axioms PhLaw.refs.labor.resolved_ok
+#print axioms PhLaw.refs.labor.resolved_real
+#print axioms PhLaw.refs.labor.count
+#print axioms PhLaw.Findings.LaborRefs.refs_resolve
+#print axioms PhLaw.numbering.labor.checkTail_of_breaksTail
+#print axioms PhLaw.numbering.labor.check_of_breaks
+#print axioms PhLaw.numbering.labor.keys_ok_s0
+#print axioms PhLaw.numbering.labor.keys_ok_s1
+#print axioms PhLaw.numbering.labor.keys_ok_s2
+#print axioms PhLaw.numbering.labor.keys_ok_s3
+#print axioms PhLaw.numbering.labor.keys_ok
+#print axioms PhLaw.numbering.labor.v19741101
+#print axioms PhLaw.numbering.labor.v19750101
+#print axioms PhLaw.numbering.labor.v19750121
+#print axioms PhLaw.numbering.labor.v19751103
+#print axioms PhLaw.numbering.labor.v19751127
+#print axioms PhLaw.numbering.labor.v19751216
+#print axioms PhLaw.numbering.labor.v19751231
+#print axioms PhLaw.numbering.labor.v19760209
+#print axioms PhLaw.numbering.labor.v19780501
+#print axioms PhLaw.numbering.labor.v19780609
+#print axioms PhLaw.numbering.labor.v19790606
+#print axioms PhLaw.numbering.labor.v19800101
+#print axioms PhLaw.numbering.labor.v19800501
+#print axioms PhLaw.numbering.labor.v19810821
+#print axioms PhLaw.numbering.labor.v19820601
+#print axioms PhLaw.numbering.labor.v19840501
+#print axioms PhLaw.numbering.labor.v19840601
+#print axioms PhLaw.numbering.labor.v19860126
+#print axioms PhLaw.numbering.labor.v19861013
+#print axioms PhLaw.numbering.labor.v19870303
+#print axioms PhLaw.numbering.labor.v19870330
+#print axioms PhLaw.numbering.labor.v19870608
+#print axioms PhLaw.numbering.labor.v19870803
+#print axioms PhLaw.numbering.labor.v19890321
+#print axioms PhLaw.numbering.labor.v19890601
+#print axioms PhLaw.numbering.labor.v19890630
+#print axioms PhLaw.numbering.labor.v19921229
+#print axioms PhLaw.numbering.labor.v19940125
+#print axioms PhLaw.numbering.labor.v19940714
+#print axioms PhLaw.numbering.labor.v19940809
+#print axioms PhLaw.numbering.labor.v19980322
+#print axioms PhLaw.numbering.labor.v20061010
+#print axioms PhLaw.numbering.labor.v20070614
+#print axioms PhLaw.numbering.labor.v20110816
+#print axioms PhLaw.numbering.labor.v20130209
+#print axioms PhLaw.numbering.labor.v20130406
+#print axioms PhLaw.numbering.labor.v20130411
+#print axioms PhLaw.numbering.labor.v20160129
+#print axioms PhLaw.numbering.labor.v20160427
+#print axioms PhLaw.numbering.labor.v20160524
+#print axioms PhLaw.numbering.labor.v20191001
+#print axioms PhLaw.Findings.LaborRefs.art295_names
+#print axioms PhLaw.Findings.LaborRefs.art16_private
+#print axioms PhLaw.Findings.LaborRefs.art17_board
+#print axioms PhLaw.Findings.LaborRefs.art20_board
+#print axioms PhLaw.Findings.LaborRefs.art295_wrong_number
+#print axioms PhLaw.Findings.LaborRefs.art246_itself
+#print axioms PhLaw.Findings.LaborRefs.art264_prohibited
+#print axioms PhLaw.Findings.LaborRefs.art246_is_bp70
+#print axioms PhLaw.Findings.LaborRefs.art237_names
+#print axioms PhLaw.Findings.LaborRefs.art237a_before
+#print axioms PhLaw.Findings.LaborRefs.art237a_after
+#print axioms PhLaw.Findings.LaborRefs.art237_names_repealed
+#print axioms PhLaw.Findings.LaborRefs.art238_before
+#print axioms PhLaw.Findings.LaborRefs.art240_before
+#print axioms PhLaw.Findings.LaborRefs.art257_after
+#print axioms PhLaw.Findings.LaborRefs.art256_after
+#print axioms PhLaw.Findings.LaborRefs.eo111_sec5
+#print axioms PhLaw.Findings.LaborRefs.art213_1986
+#print axioms PhLaw.Findings.LaborRefs.art213_two_divisions
+#print axioms PhLaw.Findings.LaborRefs.art213_now
+#print axioms PhLaw.Findings.LaborRefs.art213_unchanged_by_pd1391
+#print axioms PhLaw.Findings.LaborRefs.art265_balloting
+#print axioms PhLaw.Findings.LaborRefs.art266_arrest
+#print axioms PhLaw.Findings.LaborRefs.art265_after_bp130
+#print axioms PhLaw.Findings.LaborRefs.lower_case_ids_repealed
+#print axioms PhLaw.Findings.LaborRefs.min15
+#print axioms PhLaw.Findings.LaborRefs.min38
+#print axioms PhLaw.Findings.LaborRefs.min61
+#print axioms PhLaw.Findings.LaborRefs.min263
+#print axioms PhLaw.Findings.LaborRefs.min264
+#print axioms PhLaw.Findings.LaborRefs.min277
+#print axioms PhLaw.Findings.LaborRefs.min283
+#print axioms PhLaw.Findings.LaborRefs.min35
+#print axioms PhLaw.Findings.LaborRefs.min60
+#print axioms PhLaw.Findings.LaborRefs.min272
+#print axioms PhLaw.Findings.LaborRefs.min177
+#print axioms PhLaw.Findings.LaborRefs.dept128
+#print axioms PhLaw.Findings.LaborRefs.dept129
+#print axioms PhLaw.Findings.LaborRefs.bes15
+#print axioms PhLaw.Findings.LaborRefs.oedb17
+#print axioms PhLaw.Findings.LaborRefs.nsb20
+#print axioms PhLaw.Findings.LaborRefs.bodies295
+#print axioms PhLaw.Findings.LaborRefs.bodies_last_version_before_eo797
+#print axioms PhLaw.Findings.LaborRefs.art94_list
+#print axioms PhLaw.Findings.LaborRefs.art94_one_version
+#print axioms PhLaw.Findings.LaborRefs.art167_dd
+#print axioms PhLaw.Findings.LaborRefs.art167_dd_second
+#print axioms PhLaw.Findings.LaborRefs.art167_dd_from_pd1641
+#print axioms PhLaw.Findings.LaborRefs.art247_twice
+#print axioms PhLaw.Findings.LaborRefs.art247_doubled_from_bp70
+#print axioms PhLaw.Findings.LaborRefs.art41_names
+#print axioms PhLaw.Findings.LaborRefs.art135_names
+#print axioms PhLaw.Findings.LaborRefs.art41_numbers
+#print axioms PhLaw.Findings.LaborRefs.art248_now
+#print axioms PhLaw.Findings.LaborRefs.art248_base
+#print axioms PhLaw.Findings.LaborRefs.art241_o
+#print axioms PhLaw.Findings.LaborRefs.art248_wrong_article
 #print axioms PhLaw.renumbering.labor.old_keys_ok
 #print axioms PhLaw.renumbering.labor.new_keys_ok
 #print axioms PhLaw.renumbering.labor.article_keys_ok
@@ -1355,6 +1468,7 @@ import PhLawTest.Mutation
 #print axioms PhLaw.refs.family.resolved_real
 #print axioms PhLaw.refs.family.fail_249_235
 #print axioms PhLaw.refs.family.count
+#print axioms PhLaw.refs.labor.resolved0_ok
 #print axioms PhLaw.refs.nirc.live_ok
 #print axioms PhLaw.refs.nirc.resolved0_ok
 #print axioms PhLaw.refs.nirc.resolved1_ok

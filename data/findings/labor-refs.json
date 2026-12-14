@@ -1,0 +1,660 @@
+{
+  "findings": [
+    {
+      "id": "labor-refs-all-resolve",
+      "instrument": [
+        "labor"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Today's text of the Labor Code (2019-10-01) names an article 32 times with 'Article N' or 'Art. N' (tools/gen_refs.py, data/refs/labor.json). Joined by source and target these are 31 references from 22 articles to 24 articles, and the kernel proves that every one names an article with text on 2019-10-01: the live keys of the text are tied to the real ids by the numbering proofs. No reference fails, so no failing-reference finding is needed. A reference can resolve and still name the wrong subject: those are the findings labor-refs-art295-names-art16, labor-refs-art246-names-itself, labor-refs-art237-names-art284-source, labor-refs-art248-names-art242-o and labor-refs-art41-names-289-290, and labor-renumber-art302-retirement and labor-renumber-art237-ref284 of the renumbering node. Counted, not proved: 4 mentions of other laws (Section 40 of PD 1177 in Art. 15, Section 699 of the Revised Administrative Code in Art. 173, Section 12-B of RA 1161 in Art. 287, 'Sections 5 and 6 of Republic Act' in Art. 300), 33 relative phrases such as 'the preceding Article', and 1 division. No other instrument of this repo cites an article of the Labor Code: Secs. 22 and 34 of the NIRC name the Code without a number, so the references from other instruments to it are none, and the pre-2015 ids would be the targets if they existed. The reader does not check a paragraph letter (see labor-refs-art248-names-art242-o) or the subject.",
+      "articles": [
+        "labor.art15",
+        "labor.art20",
+        "labor.art38",
+        "labor.art41",
+        "labor.art128",
+        "labor.art129",
+        "labor.art135",
+        "labor.art177",
+        "labor.art194",
+        "labor.art217",
+        "labor.art232",
+        "labor.art237",
+        "labor.art238",
+        "labor.art246",
+        "labor.art247",
+        "labor.art248",
+        "labor.art254",
+        "labor.art272",
+        "labor.art277",
+        "labor.art287",
+        "labor.art287A",
+        "labor.art295"
+      ],
+      "names": [
+        "PhLaw.refs.labor.live_ok",
+        "PhLaw.refs.labor.resolved_ok",
+        "PhLaw.refs.labor.resolved_real",
+        "PhLaw.refs.labor.count",
+        "PhLaw.Findings.LaborRefs.refs_resolve"
+      ],
+      "file": "PhLaw/Findings/LaborRefs.lean",
+      "quotes": []
+    },
+    {
+      "id": "labor-refs-numbering",
+      "instrument": [
+        "labor"
+      ],
+      "category": "history",
+      "proof": "lean",
+      "statement": "The ids of the Labor Code run in order from Art. 1 on each of its 41 dated versions, with two kinds of exception that the generated module lists. First, 72 ids carry a lower-case suffix (19-a, 124-a, 208-a to 208-k, 209-a to 209-y and so on): the base text of 1974 holds an article under the number of the one before it, and every one is repealed by 2019-10-01. The lower-case 208-a (Notice as Claim, repealed by PD 626 on 1975-01-01) reads as the same key as the upper-case 208-A (Repeal of Laws, inserted by PD 1368 on 1978-05-01), so one repeat of that key is allowed; the two are never live together. Second, before 1989-06-30 the Code has no article for some numbers (16, 22, 38, 86, 94, 122 and others) until a later law inserts it: each of the 25 versions from 1974-11-01 to 1989-06-01 proves the exact list of ids that do not follow the one before them (13 ids on 1974-11-01, 3 on 1975-12-16, 1 on 1989-06-01: id 123, because RA 6727 inserts 122 on 1989-06-30). The 16 versions from 1989-06-30 to 2019-10-01 have no break: the kernel proves the rule (the next number, or the same number with the next letter) for all 393 ids of the latest version, each version read from the articles that exist on its date. The check does not prove that the Code's own ids equal its printed numbers: the ids of 1974 are labels (see labor-base), and the numbers that EO 111 prints (1987) are one higher than the ids from Art. 244 on.",
+      "articles": [
+        "labor.art16",
+        "labor.art122",
+        "labor.art123",
+        "labor.art208A",
+        "labor.art208a"
+      ],
+      "names": [
+        "PhLaw.numbering.labor.checkTail_of_breaksTail",
+        "PhLaw.numbering.labor.check_of_breaks",
+        "PhLaw.numbering.labor.keys_ok_s0",
+        "PhLaw.numbering.labor.keys_ok_s1",
+        "PhLaw.numbering.labor.keys_ok_s2",
+        "PhLaw.numbering.labor.keys_ok_s3",
+        "PhLaw.numbering.labor.keys_ok",
+        "PhLaw.numbering.labor.v19741101",
+        "PhLaw.numbering.labor.v19750101",
+        "PhLaw.numbering.labor.v19750121",
+        "PhLaw.numbering.labor.v19751103",
+        "PhLaw.numbering.labor.v19751127",
+        "PhLaw.numbering.labor.v19751216",
+        "PhLaw.numbering.labor.v19751231",
+        "PhLaw.numbering.labor.v19760209",
+        "PhLaw.numbering.labor.v19780501",
+        "PhLaw.numbering.labor.v19780609",
+        "PhLaw.numbering.labor.v19790606",
+        "PhLaw.numbering.labor.v19800101",
+        "PhLaw.numbering.labor.v19800501",
+        "PhLaw.numbering.labor.v19810821",
+        "PhLaw.numbering.labor.v19820601",
+        "PhLaw.numbering.labor.v19840501",
+        "PhLaw.numbering.labor.v19840601",
+        "PhLaw.numbering.labor.v19860126",
+        "PhLaw.numbering.labor.v19861013",
+        "PhLaw.numbering.labor.v19870303",
+        "PhLaw.numbering.labor.v19870330",
+        "PhLaw.numbering.labor.v19870608",
+        "PhLaw.numbering.labor.v19870803",
+        "PhLaw.numbering.labor.v19890321",
+        "PhLaw.numbering.labor.v19890601",
+        "PhLaw.numbering.labor.v19890630",
+        "PhLaw.numbering.labor.v19921229",
+        "PhLaw.numbering.labor.v19940125",
+        "PhLaw.numbering.labor.v19940714",
+        "PhLaw.numbering.labor.v19940809",
+        "PhLaw.numbering.labor.v19980322",
+        "PhLaw.numbering.labor.v20061010",
+        "PhLaw.numbering.labor.v20070614",
+        "PhLaw.numbering.labor.v20110816",
+        "PhLaw.numbering.labor.v20130209",
+        "PhLaw.numbering.labor.v20130406",
+        "PhLaw.numbering.labor.v20130411",
+        "PhLaw.numbering.labor.v20160129",
+        "PhLaw.numbering.labor.v20160427",
+        "PhLaw.numbering.labor.v20160524",
+        "PhLaw.numbering.labor.v20191001",
+        "PhLaw.numbering.labor.keys_ok",
+        "PhLaw.numbering.labor.check_of_breaks"
+      ],
+      "file": "PhLaw/Findings/LaborRefs.lean",
+      "quotes": []
+    },
+    {
+      "id": "labor-refs-art295-names-art16",
+      "instrument": [
+        "labor"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Art. 295 (Funding of the Overseas Employment Development Board and the National Seamen Board) says that the two bodies are 'referred to in Articles 16 and 20, respectively'. Art. 20 is the National Seamen Board. Art. 16 is Private Recruitment (it first has text on 1975-12-16, PD 850); its text mentions the OEDB only as an exception to the ban on recruitment. The article that creates the Board is Art. 17. The promulgated Code of 1974 (sc-elibrary-pd442.html) has Art. 16 as the Board's creation and Art. 17 as its composition, and prints 'Articles 16 and 20' in the funding article, so the number was right in 1974. Art. 295 has one version (the base text), so no law changed its words. Lawphil's consolidated page (pd442.html) prints 'Articles 17 and 20'.",
+      "articles": [
+        "labor.art295",
+        "labor.art16",
+        "labor.art17",
+        "labor.art20"
+      ],
+      "names": [
+        "PhLaw.Findings.LaborRefs.art295_names",
+        "PhLaw.Findings.LaborRefs.art16_private",
+        "PhLaw.Findings.LaborRefs.art17_board",
+        "PhLaw.Findings.LaborRefs.art20_board",
+        "PhLaw.Findings.LaborRefs.art295_wrong_number"
+      ],
+      "file": "PhLaw/Findings/LaborRefs.lean",
+      "quotes": [
+        {
+          "article": "labor.art295",
+          "at": "2019-10-01",
+          "text": "The Overseas Employment Development Board and the National Seamen Board referred to in Articles 16 and 20, respectively, of this Code"
+        },
+        {
+          "article": "labor.art16",
+          "at": "2019-10-01",
+          "text": "no person or entity, other than the public employment offices and the OEDB for overseas employment, shall engage in the recruitment and placement of workers"
+        },
+        {
+          "article": "labor.art17",
+          "at": "2019-10-01",
+          "text": "An Overseas Employment Development Board is hereby created"
+        },
+        {
+          "article": "labor.art20",
+          "at": "2019-10-01",
+          "text": "A National Seamen Board is hereby created"
+        }
+      ]
+    },
+    {
+      "id": "labor-refs-art246-names-itself",
+      "instrument": [
+        "labor"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Art. 246 (Non-abridgment of right to self-organization) ends 'subject to the provisions of Article 246 of this Code', so it names itself. Its text is BP 70's (1980-05-01), its only edit. Lawphil's page of BP 70 (bp70.html), which the edit follows, prints 'Article 246'; the E-Library copy of BP 70 (sc-elibrary-bp70.html) and Lawphil's consolidated Code (pd442.html) print 'Article 264', which is Prohibited activities. The data keeps the number of the page it follows.",
+      "articles": [
+        "labor.art246",
+        "labor.art264"
+      ],
+      "names": [
+        "PhLaw.Findings.LaborRefs.art246_itself",
+        "PhLaw.Findings.LaborRefs.art264_prohibited",
+        "PhLaw.Findings.LaborRefs.art246_is_bp70"
+      ],
+      "file": "PhLaw/Findings/LaborRefs.lean",
+      "quotes": [
+        {
+          "article": "labor.art246",
+          "at": "2019-10-01",
+          "text": "subject to the provisions of Article 246 of this Code"
+        },
+        {
+          "article": "labor.art264",
+          "at": "2019-10-01",
+          "text": "No labor organization or employer shall declare a strike or lockout"
+        }
+      ]
+    },
+    {
+      "id": "labor-refs-art237-names-art284-source",
+      "instrument": [
+        "labor"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Art. 237 (Additional requirements for federations or national unions) begins 'Subject to Article 284'. Art. 237 has one version, the base text of 1974. In the promulgated Code (sc-elibrary-pd442.html) Art. 283 is that article and Art. 284 is 'Conditions for Registration of Federations or National Unions'. In this repo's ids that article is 237-a: it has text from 1974-11-01 to 1987-03-02 and EO 111 repealed it on 1987-03-03 (Sec. 5, one-union-one-industry policy). So the number in Art. 237 is the 1974 number of an article that EO 111 repealed; Lawphil's consolidated page prints 'Article 238' and the 2015 advisory's footnote 184 (legaldex-advisory1-2015.html) says the opening phrase was rendered inoperative by EO 111. This gives the source of the dead number in labor-renumber-art237-ref284: Art. 284 of the ids and 269 of the advisory are neither the article it meant.",
+      "articles": [
+        "labor.art237",
+        "labor.art237a"
+      ],
+      "names": [
+        "PhLaw.Findings.LaborRefs.art237_names",
+        "PhLaw.Findings.LaborRefs.art237a_before",
+        "PhLaw.Findings.LaborRefs.art237a_after",
+        "PhLaw.Findings.LaborRefs.art237_names_repealed"
+      ],
+      "file": "PhLaw/Findings/LaborRefs.lean",
+      "quotes": [
+        {
+          "article": "labor.art237",
+          "at": "2019-10-01",
+          "text": "Subject to Article 284, if the applicant for registration is a federation or a national union"
+        },
+        {
+          "article": "labor.art237a",
+          "at": "1986-10-13",
+          "text": "No federation or national union shall be registered to engage in any organizational activity in more than one industry in any area or region"
+        }
+      ]
+    },
+    {
+      "id": "labor-refs-eo111-sec5-numbers",
+      "instrument": [
+        "labor"
+      ],
+      "category": "history",
+      "proof": "lean",
+      "statement": "EO 111 (effective 1987-03-03) Sec. 5 repeals 'the provisions of Article 258 and the second paragraphs of Article 239 and 241 of the Labor Code ... relating to the restructuring of the labor movement along one-union-one industry policy'. Its Sec. 7 amends 'Articles 257 and 258' to read 'Representation issues in organized establishments' and 'Petitions in unorganized establishments', so Sec. 5 and Sec. 7 name Art. 258 for two different subjects. The data reads Sec. 5 by subject (labor-edits-b): it repeals id 237-a (Conditions for Registration of Federations or National Unions), and the second paragraphs of ids 238 (Cancellation of Registration; the paragraph that ordered the Bureau to restructure all registered organizations) and 240 (Equity of the Incumbent; the paragraph on disaffiliation); Sec. 7's two articles are ids 256 and 257, which stay live. The kernel proves that on 1987-03-03 237-a has no text, the paragraphs of 238 and 240 are gone and 256 and 257 carry EO 111's text. The order's numbers (258, 239, 241) match no article of that subject by the ids, and the data's reading is ours, not the order's words.",
+      "articles": [
+        "labor.art237a",
+        "labor.art238",
+        "labor.art240",
+        "labor.art256",
+        "labor.art257"
+      ],
+      "names": [
+        "PhLaw.Findings.LaborRefs.art238_before",
+        "PhLaw.Findings.LaborRefs.art240_before",
+        "PhLaw.Findings.LaborRefs.art257_after",
+        "PhLaw.Findings.LaborRefs.art256_after",
+        "PhLaw.Findings.LaborRefs.eo111_sec5"
+      ],
+      "file": "PhLaw/Findings/LaborRefs.lean",
+      "quotes": [
+        {
+          "article": "labor.art238",
+          "at": "1986-10-13",
+          "text": "The Bureau upon approval of this Code shall immediately institute cancellation proceedings"
+        },
+        {
+          "article": "labor.art240",
+          "at": "1986-10-13",
+          "text": "Incumbent affiliates of existing federations or national unions may disaffiliate only"
+        },
+        {
+          "article": "labor.art257",
+          "at": "1987-03-03",
+          "text": "In any establishments where there is no certified bargaining agent"
+        },
+        {
+          "article": "labor.art256",
+          "at": "1987-03-03",
+          "text": "In organized establishments, when a petition questioning the majority status"
+        }
+      ]
+    },
+    {
+      "id": "labor-refs-pd1391-not-applied",
+      "instrument": [
+        "labor"
+      ],
+      "category": "history",
+      "proof": "lean",
+      "statement": "PD 1391 (1978-05-29) 'increases' the National Labor Relations Commission 'from the present seven (7) to ten (10)', adds a third division and makes the Secretary of Labor Chairman, in numbered paragraphs that name no article. The data does not apply it (labor-survey, labor-edits-b): Art. 213 has the same text on 1978-05-29 as on 1986-10-12, the day before EO 47: a chairman and two members each for the public, the workers and the employers (seven), sitting in two divisions. The decree has no effectivity clause; its date is used. Today's Art. 213 was rewritten by each of EO 47, EO 252, RA 6715, RA 7700, RA 9347 and RA 10741 and reads 'a Chairman and twenty-three (23) members', so no word of PD 1391 is in the text of 2019-10-01; only the versions of 213 from 1978-05-29 to 1986-10-12 (and the other Book V articles the decree touches by implication, ids 214, 215, 223 and 232) may differ from the Code as it then was. The edit is left out because the decree prints no new text.",
+      "articles": [
+        "labor.art213"
+      ],
+      "names": [
+        "PhLaw.Findings.LaborRefs.art213_1986",
+        "PhLaw.Findings.LaborRefs.art213_two_divisions",
+        "PhLaw.Findings.LaborRefs.art213_now",
+        "PhLaw.Findings.LaborRefs.art213_unchanged_by_pd1391"
+      ],
+      "file": "PhLaw/Findings/LaborRefs.lean",
+      "quotes": [
+        {
+          "article": "labor.art213",
+          "at": "1986-01-26",
+          "text": "composed of a chairman and two members representing the public, two members representing the workers, and two members representing the employers"
+        },
+        {
+          "article": "labor.art213",
+          "at": "1986-01-26",
+          "text": "The National Labor Relations Commission shall sit in two divisions"
+        },
+        {
+          "article": "labor.art213",
+          "at": "2019-10-01",
+          "text": "composed of a Chairman and twenty-three (23) members"
+        }
+      ]
+    },
+    {
+      "id": "labor-refs-bp130-art266-repeal",
+      "instrument": [
+        "labor"
+      ],
+      "category": "history",
+      "proof": "lean",
+      "statement": "BP 130 (1981-08-21) Sec. 16 repeals 'Articles 220, 228, paragraph (f) of Article 251, Article 266, paragraph (b) of Article 273'. In the numbers that BP 130 prints, Arts. 264 and 265 are strikes and prohibited activities (ids 263 and 264), so by the same shift its Art. 266 would be the id 265. Id 265 has no text before 1989-03-21, when RA 6715 inserts 'Improved offer balloting'; the id 266 of the data (Requirement for arrest and detention, PD 823) is not touched by BP 130. So the data has nothing for BP 130 to repeal at that number and the repeal is not an edit (labor-edits-a). No saved law creates an article of the printed number 266 before BP 130, so either an article is missing from the amendment list or the number is a slip. This is not decided: Lawphil's consolidated page puts 'Improved offer balloting' as Art. 265 and notes it as incorporated by RA 6715 Sec. 28.",
+      "articles": [
+        "labor.art263",
+        "labor.art264",
+        "labor.art265",
+        "labor.art266"
+      ],
+      "names": [
+        "PhLaw.Findings.LaborRefs.art265_balloting",
+        "PhLaw.Findings.LaborRefs.art266_arrest",
+        "PhLaw.Findings.LaborRefs.art265_after_bp130"
+      ],
+      "file": "PhLaw/Findings/LaborRefs.lean",
+      "quotes": [
+        {
+          "article": "labor.art265",
+          "at": "2019-10-01",
+          "text": "In an effort to settle a strike, the Department of Labor and Management shall conduct a referendum by secret balloting on the improved offer of the employer"
+        },
+        {
+          "article": "labor.art266",
+          "at": "2019-10-01",
+          "text": "no union members or union organizers may be arrested or detained for union activities"
+        }
+      ]
+    },
+    {
+      "id": "labor-refs-lower-case-ids-repealed",
+      "instrument": [
+        "labor"
+      ],
+      "category": "history",
+      "proof": "lean",
+      "statement": "72 ids of the Labor Code carry a lower-case suffix (19-a, 19-b, 23-a, 87-a, 124-a, 167-a, 208-a to 208-k, 209-a to 209-y, 237-a, 249-a, 259-a, 259-b and so on). They come from the base text of 1974, where an article without a number of its own is held under the number before it. None has text on 2019-10-01 (the kernel proves it for every id with a lower-case last character), so no live id is a legacy label. 124-a (Effectivity of the Wage Order) is repealed by RA 6727 (1989-06-30; the new Art. 123 carries a Wage Order's effectivity), 237-a by EO 111 and 259-a by RA 6715 (1989-03-21; the new Art. 260 takes over its subject). 208-a was repealed by PD 626 on 1975-01-01, before PD 1368 inserts the upper-case 208-A on 1978-05-01, so the two ids that read as the same key are never live together.",
+      "articles": [
+        "labor.art124a",
+        "labor.art208a",
+        "labor.art208A",
+        "labor.art237a",
+        "labor.art259a"
+      ],
+      "names": [
+        "PhLaw.Findings.LaborRefs.lower_case_ids_repealed"
+      ],
+      "file": "PhLaw/Findings/LaborRefs.lean",
+      "quotes": []
+    },
+    {
+      "id": "labor-refs-ministry-still-in-text",
+      "instrument": [
+        "labor"
+      ],
+      "category": "fossil",
+      "proof": "read",
+      "statement": "The text of 2019-10-01 names the office 'Department of Labor and Employment' and its head 'Secretary' in many articles (for example Arts. 128 and 129), yet eight articles of the text of 2019-10-01 still say 'Ministry' (Arts. 15, 38, 61, 177, 263, 264, 277 and 283) and nine say 'Minister' (Arts. 15, 35, 38, 60, 61, 263, 264, 272 and 277). Art. 177 names the 'Ministry of the Budget and Management'. These are the old names of offices (the Ministry became the Department), kept as the amending laws printed them; no law saved here changes them. Found by a search of the text of 2019-10-01 for the words; each quote is checked by a cite, the lists are the search's.",
+      "articles": [
+        "labor.art15",
+        "labor.art35",
+        "labor.art38",
+        "labor.art60",
+        "labor.art61",
+        "labor.art177",
+        "labor.art263",
+        "labor.art264",
+        "labor.art272",
+        "labor.art277",
+        "labor.art283"
+      ],
+      "names": [
+        "PhLaw.Findings.LaborRefs.min15",
+        "PhLaw.Findings.LaborRefs.min38",
+        "PhLaw.Findings.LaborRefs.min61",
+        "PhLaw.Findings.LaborRefs.min263",
+        "PhLaw.Findings.LaborRefs.min264",
+        "PhLaw.Findings.LaborRefs.min277",
+        "PhLaw.Findings.LaborRefs.min283",
+        "PhLaw.Findings.LaborRefs.min35",
+        "PhLaw.Findings.LaborRefs.min60",
+        "PhLaw.Findings.LaborRefs.min272",
+        "PhLaw.Findings.LaborRefs.min177",
+        "PhLaw.Findings.LaborRefs.dept128",
+        "PhLaw.Findings.LaborRefs.dept129"
+      ],
+      "file": "PhLaw/Findings/LaborRefs.lean",
+      "quotes": [
+        {
+          "article": "labor.art15",
+          "at": "2019-10-01",
+          "text": "The regional offices of the Ministry of Labor shall have the original and exclusive jurisdiction"
+        },
+        {
+          "article": "labor.art38",
+          "at": "2019-10-01",
+          "text": "The Ministry of Labor and Employment or any law enforcement officer"
+        },
+        {
+          "article": "labor.art61",
+          "at": "2019-10-01",
+          "text": "approved by the Minister of Labor and Employment. The Ministry shall develop"
+        },
+        {
+          "article": "labor.art263",
+          "at": "2019-10-01",
+          "text": "a notice of lockout with the Ministry at least 30 days"
+        },
+        {
+          "article": "labor.art264",
+          "at": "2019-10-01",
+          "text": "obtained and reported to the Ministry"
+        },
+        {
+          "article": "labor.art277",
+          "at": "2019-10-01",
+          "text": "Labor Relations System of the Ministry"
+        },
+        {
+          "article": "labor.art283",
+          "at": "2019-10-01",
+          "text": "the workers and the Ministry of Labor and Employment at least one (1) month"
+        },
+        {
+          "article": "labor.art35",
+          "at": "2019-10-01",
+          "text": "The Minister of Labor shall have the power to suspend or cancel"
+        },
+        {
+          "article": "labor.art60",
+          "at": "2019-10-01",
+          "text": "approved by the Minister of Labor and Employment"
+        },
+        {
+          "article": "labor.art272",
+          "at": "2019-10-01",
+          "text": "Upon the recommendation of the Minister of Labor and Employment"
+        },
+        {
+          "article": "labor.art177",
+          "at": "2019-10-01",
+          "text": "duly approved by the Ministry of the Budget and Management"
+        },
+        {
+          "article": "labor.art128",
+          "at": "2019-10-01",
+          "text": "the Secretary of Labor and Employment or his duly authorized representative"
+        },
+        {
+          "article": "labor.art129",
+          "at": "2019-10-01",
+          "text": "Regional Director of the Department of Labor and Employment"
+        }
+      ]
+    },
+    {
+      "id": "labor-refs-abolished-bodies-in-force",
+      "instrument": [
+        "labor"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Arts. 15, 17 and 20 still create or describe the Bureau of Employment Services, the Overseas Employment Development Board and the National Seamen Board, and Art. 295 still funds the last two. EO 797 (1982-05-01), Sec. 10, abolishes 'Bureau of Employment Services', 'National Seamen Board' and 'Overseas Employment Development Board' and transfers their functions, and its Sec. 4 creates the Philippine Overseas Employment Administration, which 'shall assume the functions of the Overseas Employment Development Board, the National Seamen Board, and the overseas employment functions of the Bureau of Employment Services'. EO 247 (1987) reorganizes that Administration. No law saved here edits Arts. 15, 17, 20 or 295 for those bodies: the last version of each of Arts. 15, 17 and 20 is PD 1691 (1980-05-01), two years before EO 797, and Art. 295 is the base text. The text names the bodies in Arts. 15, 17, 20, 21, 23, 35, 39, 51 and 295 (a search of the text). EO 797 and EO 247 name no article of the Labor Code, so the Code's text and the order disagree by implication only. Not edited.",
+      "articles": [
+        "labor.art15",
+        "labor.art17",
+        "labor.art20",
+        "labor.art295"
+      ],
+      "names": [
+        "PhLaw.Findings.LaborRefs.bes15",
+        "PhLaw.Findings.LaborRefs.oedb17",
+        "PhLaw.Findings.LaborRefs.nsb20",
+        "PhLaw.Findings.LaborRefs.bodies295",
+        "PhLaw.Findings.LaborRefs.bodies_last_version_before_eo797"
+      ],
+      "file": "PhLaw/Findings/LaborRefs.lean",
+      "quotes": [
+        {
+          "article": "labor.art15",
+          "at": "2019-10-01",
+          "text": "The Bureau of Employment Services shall be primarily responsible for developing and monitoring a comprehensive employment program"
+        },
+        {
+          "article": "labor.art17",
+          "at": "2019-10-01",
+          "text": "An Overseas Employment Development Board is hereby created"
+        },
+        {
+          "article": "labor.art20",
+          "at": "2019-10-01",
+          "text": "A National Seamen Board is hereby created"
+        },
+        {
+          "article": "labor.art295",
+          "at": "2019-10-01",
+          "text": "shall initially be funded out of the unprogrammed fund of the Department of Labor and the National Manpower and Youth Council"
+        }
+      ]
+    },
+    {
+      "id": "labor-refs-art94-holiday-list",
+      "instrument": [
+        "labor"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Art. 94(c) (Right to holiday pay) says 'holiday' includes New Year's Day, Maundy Thursday, Good Friday, 'the ninth of April, the first of May the twelfth of June, the fourth of July, the thirtieth of November, the twenty-fifth and the thirtieth of December, and the day designated by law for holding a general election'. Art. 94 has one version (PD 850, 1975-12-16), so the list is the Code's own and was never edited. RA 9492 (2007-07-25, data/labor/sources/ra9492.html), which amends Sec. 26, Chapter 7, Book I of EO 292 (Administrative Code of 1987), lists the regular holidays as New Year's Day, Maundy Thursday, Good Friday, Eidul Fitr, Araw ng Kagitingan, Labor Day, Independence Day, National Heroes Day, Bonifacio Day, Christmas Day and Rizal Day, with some on 'Monday nearest' their date. The fourth of July and the election day are not in that list and Eidul Fitr is not in the Code's. RA 9492 is not Code text and names no article of the Code; which list Art. 94 now reads is not claimed. The conflict of Art. 94 with Art. 93 is left to labor-pay.",
+      "articles": [
+        "labor.art94"
+      ],
+      "names": [
+        "PhLaw.Findings.LaborRefs.art94_list",
+        "PhLaw.Findings.LaborRefs.art94_one_version"
+      ],
+      "file": "PhLaw/Findings/LaborRefs.lean",
+      "quotes": [
+        {
+          "article": "labor.art94",
+          "at": "2019-10-01",
+          "text": "the ninth of April, the first of May the twelfth of June, the fourth of July, the thirtieth of November, the twenty-fifth and the thirtieth of December, and the day designated by law for holding a general election"
+        }
+      ]
+    },
+    {
+      "id": "labor-refs-art167dd-overlap",
+      "instrument": [
+        "labor"
+      ],
+      "category": "typo",
+      "proof": "lean",
+      "statement": "Art. 167(dd) ('Credit years of service') has two classes of members: 'For a member covered prior to January 1979, nineteen hundred seventy-five minus the calendar years of coverage ...' and 'For a member covered in or after January 1975, the number of calendar years in which six or more contributions have been paid ...'. A member covered in 1975 to 1978 is in both. The words are PD 1641's (1980-01-01): the version of 1979-06-06 has no such paragraph. The page of PD 1641 (pd1641.html) prints 'January 1979'; Lawphil's consolidated page (pd442.html) prints 'prior to January, 1975' and 'on or after January, 1975'. No second copy of the decree itself was found, so the data keeps the decree page's year. Art. 167 has other word differences from Lawphil's page (for example 'immediately preceding' against 'following' the semester in (y)); they are left to labor-typos.",
+      "articles": [
+        "labor.art167"
+      ],
+      "names": [
+        "PhLaw.Findings.LaborRefs.art167_dd",
+        "PhLaw.Findings.LaborRefs.art167_dd_second",
+        "PhLaw.Findings.LaborRefs.art167_dd_from_pd1641"
+      ],
+      "file": "PhLaw/Findings/LaborRefs.lean",
+      "quotes": [
+        {
+          "article": "labor.art167",
+          "at": "2019-10-01",
+          "text": "For a member covered prior to January 1979, nineteen hundred seventy-five minus the calendar years of coverage"
+        },
+        {
+          "article": "labor.art167",
+          "at": "2019-10-01",
+          "text": "For a member covered in or after January 1975, the number of calendar years"
+        }
+      ]
+    },
+    {
+      "id": "labor-refs-art247-doubled-clause",
+      "instrument": [
+        "labor"
+      ],
+      "category": "typo",
+      "proof": "lean",
+      "statement": "Art. 247 (Concept of unfair labor practice) has a doubled clause in its last paragraph: 'During the pendency of such administrative proceeding referred to in the preceding paragraph. During the pendency of such administrative proceeding, the running of the period of prescription ...'. The doubled words are in BP 70's version of 1980-05-01 (the first of Art. 247) and RA 6715's version, its second, keeps the paragraph. Lawphil's page of BP 70 (bp70.html) prints the clause twice; the E-Library copy (sc-elibrary-bp70.html) and Lawphil's consolidated page (pd442.html) print it once. The data follows Lawphil's page of BP 70, so the clause is kept twice as printed there.",
+      "articles": [
+        "labor.art247"
+      ],
+      "names": [
+        "PhLaw.Findings.LaborRefs.art247_twice",
+        "PhLaw.Findings.LaborRefs.art247_doubled_from_bp70"
+      ],
+      "file": "PhLaw/Findings/LaborRefs.lean",
+      "quotes": [
+        {
+          "article": "labor.art247",
+          "at": "2019-10-01",
+          "text": "During the pendency of such administrative proceeding referred to in the preceding paragraph. During the pendency of such administrative proceeding, the running"
+        }
+      ]
+    },
+    {
+      "id": "labor-refs-art41-names-289-290",
+      "instrument": [
+        "labor"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Art. 41 (Prohibition and penal sanctions for non-resident aliens) says that an alien in violation 'shall be punished in accordance with the provision of Article 289 and 290 of the Labor Code'. In the text of 2019-10-01 Art. 288 is Penalties, Art. 289 is Who are liable when committed by other than natural person and Art. 290 is Offenses (prescription). Art. 135 names Arts. 288 and 289 for a penalty. The sentence is PD 1412's (1978-06-09), the last version of Art. 41, and Lawphil's consolidated page prints the same numbers. The pair that fits 'punished in accordance with' is Arts. 288 and 289, one lower. EO 111 (1987) prints numbers one higher than the ids from Art. 244 on, which would make Penalties and Who are liable the printed 289 and 290; the saved pages do not show the numbering of 1978, so the cause is not shown. Both articles named have text, so the reference resolves.",
+      "articles": [
+        "labor.art41",
+        "labor.art288",
+        "labor.art289",
+        "labor.art290",
+        "labor.art135"
+      ],
+      "names": [
+        "PhLaw.Findings.LaborRefs.art41_names",
+        "PhLaw.Findings.LaborRefs.art135_names",
+        "PhLaw.Findings.LaborRefs.art41_numbers"
+      ],
+      "file": "PhLaw/Findings/LaborRefs.lean",
+      "quotes": [
+        {
+          "article": "labor.art41",
+          "at": "2019-10-01",
+          "text": "shall be punished in accordance with the provision of Article 289 and 290 of the Labor Code"
+        },
+        {
+          "article": "labor.art135",
+          "at": "2019-10-01",
+          "text": "shall be penalized as provided in Articles 288 and 289 of this Code"
+        }
+      ]
+    },
+    {
+      "id": "labor-refs-art248-names-art242-o",
+      "instrument": [
+        "labor"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Art. 248 (Unfair labor practices of employers) says 'the individual authorization required under Article 242, paragraph (o) of this Code'. Art. 242 (Rights of legitimate labor organizations, as written by RA 6715) ends at paragraph (f) and has no paragraph (o). The individual written authorization for check-off is paragraph (o) of Art. 241 (Rights and conditions of membership in a labor organization). The base text of 1974 says 'Article 291, paragraph (o)'; BP 70 (1980-05-01) changed the number to 242; BP 130 (1981-08-21) is the last version of Art. 248. RA 6715 then wrote Art. 241 and Art. 242 under their present numbers and did not touch Art. 248. Lawphil's consolidated page prints 'Article 242, paragraph (o)' too. The reference resolves (Art. 242 has text) but not at the paragraph.",
+      "articles": [
+        "labor.art248",
+        "labor.art241",
+        "labor.art242"
+      ],
+      "names": [
+        "PhLaw.Findings.LaborRefs.art248_now",
+        "PhLaw.Findings.LaborRefs.art248_base",
+        "PhLaw.Findings.LaborRefs.art241_o",
+        "PhLaw.Findings.LaborRefs.art248_wrong_article"
+      ],
+      "file": "PhLaw/Findings/LaborRefs.lean",
+      "quotes": [
+        {
+          "article": "labor.art248",
+          "at": "2019-10-01",
+          "text": "the individual authorization required under Article 242, paragraph (o) of this Code"
+        },
+        {
+          "article": "labor.art248",
+          "at": "1974-11-01",
+          "text": "individual authorization required under Article 291, paragraph (o) of this Code"
+        },
+        {
+          "article": "labor.art241",
+          "at": "2019-10-01",
+          "text": "(o) Other than for mandatory activities under the Code, no special assessment, attorney's fees, negotiation fees or any other extraordinary fees may be checked off from any amount due an employee without an individual written authorization"
+        }
+      ]
+    }
+  ]
+}
