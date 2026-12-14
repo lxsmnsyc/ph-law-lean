@@ -23,60 +23,171 @@ open PhLaw
 /-- Every article, in the order of the latest version. -/
 def articles : List Article := [
   art1, art2, art3, art4, art5, art6, art7, art8, art9, art10,
-  art11, art12, art13, art14, art15, art17, art18, art19, art19a, art19b,
-  art20, art23, art23a, art24, art25, art26, art27, art28, art29, art30,
-  art31, art32, art33, art34, art35, art35a, art36, art37, art39, art40,
-  art41, art42, art43, art44, art45, art46, art47, art48, art49, art50,
-  art51, art52, art53, art54, art55, art56, art57, art58, art59, art60,
-  art61, art62, art63, art64, art65, art66, art67, art68, art69, art70,
-  art71, art72, art73, art74, art75, art76, art77, art78, art79, art80,
-  art81, art82, art83, art84, art85, art87, art87a, art88, art89, art90,
-  art91, art91a, art92, art93, art97, art98, art99, art100, art101, art102,
-  art103, art104, art105, art106, art107, art108, art109, art110, art111, art112,
-  art113, art114, art115, art116, art117, art118, art119, art120, art121, art123,
-  art124, art124a, art125, art126, art127, art128, art129, art130, art131, art132,
-  art133, art134, art135, art136, art137, art138, art139, art140, art141, art142,
-  art143, art144, art145, art146, art147, art148, art149, art150, art151, art152,
-  art153, art154, art155, art156, art157, art158, art159, art160, art161, art162,
-  art163, art164, art165, art166, art167, art167a, art167b, art168, art168a, art168b,
-  art169, art171, art173, art174, art175, art175a, art176, art177, art181, art182,
-  art183, art184, art185, art186, art187, art187a, art187b, art187c, art187d, art187e,
-  art188, art189, art189a, art190, art190a, art190b, art190c, art190d, art191, art192,
-  art193, art194, art194a, art194b, art194c, art194d, art194e, art194f, art194g, art195,
-  art196, art197, art202, art203, art204, art205, art205a, art205b, art206, art207,
-  art208, art208a, art208b, art208c, art208d, art208e, art208f, art208g, art208h, art208i,
-  art208j, art208k, art209, art209a, art209b, art209c, art209d, art209e, art209f, art209g,
-  art209h, art209i, art209j, art209k, art209l, art209m, art209n, art209o, art209p, art209q,
-  art209r, art209s, art209t, art209u, art209v, art209w, art209x, art209y, art210, art211,
-  art212, art213, art214, art215, art216, art217, art218, art219, art220, art221,
-  art222, art223, art223a, art224, art226, art227, art228, art229, art230, art231,
-  art232, art233, art234, art235, art236, art237, art237a, art238, art239, art240,
-  art241, art242, art243, art244, art245, art246, art248, art249, art249a, art250,
+  art11, art12, art13, art14, art15, art16, art17, art18, art19, art19a,
+  art19b, art20, art21, art22, art23, art23a, art24, art25, art26, art27,
+  art28, art29, art30, art31, art32, art33, art34, art35, art35a, art36,
+  art37, art38, art39, art40, art41, art42, art43, art44, art45, art46,
+  art47, art48, art49, art50, art51, art52, art53, art54, art55, art56,
+  art57, art58, art59, art60, art61, art62, art63, art64, art65, art66,
+  art67, art68, art69, art70, art71, art72, art73, art74, art75, art76,
+  art77, art78, art79, art80, art81, art82, art83, art84, art85, art86,
+  art87, art87a, art88, art89, art90, art91, art91a, art92, art93, art94,
+  art95, art96, art97, art98, art99, art100, art101, art102, art103, art104,
+  art105, art106, art107, art108, art109, art110, art111, art112, art113, art114,
+  art115, art116, art117, art118, art119, art120, art121, art123, art124, art124a,
+  art125, art126, art127, art128, art129, art130, art131, art132, art133, art134,
+  art135, art136, art137, art138, art139, art140, art141, art142, art143, art144,
+  art145, art146, art147, art148, art149, art150, art151, art152, art153, art154,
+  art155, art156, art157, art158, art159, art160, art161, art162, art163, art164,
+  art165, art166, art167, art167a, art167b, art168, art168a, art168b, art169, art170,
+  art171, art172, art173, art174, art175, art175a, art176, art177, art178, art179,
+  art180, art181, art182, art183, art184, art185, art186, art187, art187a, art187b,
+  art187c, art187d, art187e, art188, art189, art189a, art190, art190a, art190b, art190c,
+  art190d, art191, art192, art193, art194, art194a, art194b, art194c, art194d, art194e,
+  art194f, art194g, art195, art196, art197, art198, art199, art200, art201, art202,
+  art203, art204, art205, art205a, art205b, art206, art207, art208, art208A, art208a,
+  art208b, art208c, art208d, art208e, art208f, art208g, art208h, art208i, art208j, art208k,
+  art209, art209a, art209b, art209c, art209d, art209e, art209f, art209g, art209h, art209i,
+  art209j, art209k, art209l, art209m, art209n, art209o, art209p, art209q, art209r, art209s,
+  art209t, art209u, art209v, art209w, art209x, art209y, art210, art211, art212, art213,
+  art214, art215, art216, art217, art218, art219, art220, art221, art222, art223,
+  art223a, art224, art225, art226, art227, art228, art229, art230, art231, art232,
+  art233, art234, art235, art236, art237, art237a, art238, art239, art240, art241,
+  art242, art243, art244, art245, art246, art247, art248, art249, art249a, art250,
   art251, art252, art253, art254, art255, art256, art257, art258, art259, art259a,
-  art259b, art260, art273, art274, art275, art276, art277, art278, art279, art280,
-  art281, art282, art283, art284, art285, art286, art287, art288, art289, art290,
-  art291, art292, art293, art294, art295, art296, art297, art298, art299, art300,
-  art301, art302]
+  art259b, art260, art261, art263, art264, art272, art273, art274, art275, art276,
+  art277, art278, art279, art280, art281, art282, art283, art284, art285, art286,
+  art287, art288, art289, art290, art291, art292, art293, art294, art295, art296,
+  art297, art298, art299, art300, art301, art302]
 
 /-- The amending laws grouped by the date they took effect. -/
-def steps : List Step := []
+def steps : List Step := [
+  ⟨(date! 1975-01-01), law.pd626⟩,
+  ⟨(date! 1975-01-21), law.pd643⟩,
+  ⟨(date! 1975-12-16), law.pd850⟩,
+  ⟨(date! 1975-12-31), law.pd865a⟩,
+  ⟨(date! 1976-02-09), law.pd891⟩,
+  ⟨(date! 1978-05-01), law.pd1367 ++ law.pd1368⟩,
+  ⟨(date! 1978-06-09), law.pd1412⟩,
+  ⟨(date! 1979-06-06), law.bp32⟩,
+  ⟨(date! 1980-01-01), law.pd1641⟩,
+  ⟨(date! 1980-05-01), law.bp70 ++ law.pd1691 ++ law.pd1692 ++ law.pd1693⟩,
+  ⟨(date! 1981-08-21), law.bp130⟩,
+  ⟨(date! 1982-06-01), law.bp227⟩,
+  ⟨(date! 1984-05-01), law.pd1920⟩,
+  ⟨(date! 1984-06-01), law.pd1921⟩,
+  ⟨(date! 1986-01-26), law.pd2018⟩]
 
 /-- Every edit of every law, in the order they apply. -/
 def edits : List Edit := steps.flatMap (·.edits)
 
+/-- Replaying the laws of 1975-01-01 from the text of the date before gives the text on 1975-01-01. -/
+theorem step01 :
+    replay (stateAt articles (date! 1974-11-01)) (law.pd626) = some (stateAt articles (date! 1975-01-01)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1975-01-21 from the text of the date before gives the text on 1975-01-21. -/
+theorem step02 :
+    replay (stateAt articles (date! 1975-01-01)) (law.pd643) = some (stateAt articles (date! 1975-01-21)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1975-12-16 from the text of the date before gives the text on 1975-12-16. -/
+theorem step03 :
+    replay (stateAt articles (date! 1975-01-21)) (law.pd850) = some (stateAt articles (date! 1975-12-16)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1975-12-31 from the text of the date before gives the text on 1975-12-31. -/
+theorem step04 :
+    replay (stateAt articles (date! 1975-12-16)) (law.pd865a) = some (stateAt articles (date! 1975-12-31)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1976-02-09 from the text of the date before gives the text on 1976-02-09. -/
+theorem step05 :
+    replay (stateAt articles (date! 1975-12-31)) (law.pd891) = some (stateAt articles (date! 1976-02-09)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1978-05-01 from the text of the date before gives the text on 1978-05-01. -/
+theorem step06 :
+    replay (stateAt articles (date! 1976-02-09)) (law.pd1367 ++ law.pd1368) = some (stateAt articles (date! 1978-05-01)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1978-06-09 from the text of the date before gives the text on 1978-06-09. -/
+theorem step07 :
+    replay (stateAt articles (date! 1978-05-01)) (law.pd1412) = some (stateAt articles (date! 1978-06-09)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1979-06-06 from the text of the date before gives the text on 1979-06-06. -/
+theorem step08 :
+    replay (stateAt articles (date! 1978-06-09)) (law.bp32) = some (stateAt articles (date! 1979-06-06)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1980-01-01 from the text of the date before gives the text on 1980-01-01. -/
+theorem step09 :
+    replay (stateAt articles (date! 1979-06-06)) (law.pd1641) = some (stateAt articles (date! 1980-01-01)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1980-05-01 from the text of the date before gives the text on 1980-05-01. -/
+theorem step10 :
+    replay (stateAt articles (date! 1980-01-01)) (law.bp70 ++ law.pd1691 ++ law.pd1692 ++ law.pd1693) = some (stateAt articles (date! 1980-05-01)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1981-08-21 from the text of the date before gives the text on 1981-08-21. -/
+theorem step11 :
+    replay (stateAt articles (date! 1980-05-01)) (law.bp130) = some (stateAt articles (date! 1981-08-21)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1982-06-01 from the text of the date before gives the text on 1982-06-01. -/
+theorem step12 :
+    replay (stateAt articles (date! 1981-08-21)) (law.bp227) = some (stateAt articles (date! 1982-06-01)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1984-05-01 from the text of the date before gives the text on 1984-05-01. -/
+theorem step13 :
+    replay (stateAt articles (date! 1982-06-01)) (law.pd1920) = some (stateAt articles (date! 1984-05-01)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1984-06-01 from the text of the date before gives the text on 1984-06-01. -/
+theorem step14 :
+    replay (stateAt articles (date! 1984-05-01)) (law.pd1921) = some (stateAt articles (date! 1984-06-01)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1986-01-26 from the text of the date before gives the text on 1986-01-26. -/
+theorem step15 :
+    replay (stateAt articles (date! 1984-06-01)) (law.pd2018) = some (stateAt articles (date! 1986-01-26)) := by
+  decide +kernel
+
 /-- After each date's laws, the replayed text equals the articles' text on
 that date, for every date. -/
 theorem history_ok : checkSteps articles (stateAt articles (date! 1974-11-01)) steps = true :=
-  checkSteps_nil _ _
+  checkSteps_cons _ _ _ _ step01 (checkSteps_cons _ _ _ _ step02 (checkSteps_cons _ _ _ _ step03 (checkSteps_cons _ _ _ _ step04 (checkSteps_cons _ _ _ _ step05 (checkSteps_cons _ _ _ _ step06 (checkSteps_cons _ _ _ _ step07 (checkSteps_cons _ _ _ _ step08 (checkSteps_cons _ _ _ _ step09 (checkSteps_cons _ _ _ _ step10 (checkSteps_cons _ _ _ _ step11 (checkSteps_cons _ _ _ _ step12 (checkSteps_cons _ _ _ _ step13 (checkSteps_cons _ _ _ _ step14 (checkSteps_cons _ _ _ _ step15 (checkSteps_nil _ _)))))))))))))))
 
 /-- Replaying every edit from the base text of 1974-11-01 gives the text in force on the
-latest date, 1974-11-01. -/
+latest date, 1986-01-26. -/
 theorem replay_ok :
-    replay (stateAt articles (date! 1974-11-01)) edits = some (stateAt articles (date! 1974-11-01)) :=
+    replay (stateAt articles (date! 1974-11-01)) edits = some (stateAt articles (date! 1986-01-26)) :=
   replay_of_checkSteps articles steps _ history_ok
 
 /-- Each law with the positions of the articles `amendments.json` lists for it. -/
-def listed : List (List Edit × List Nat) := []
+def listed : List (List Edit × List Nat) := [
+  (law.pd626, [171, 172, 175, 178, 179, 180, 181, 182, 183, 184, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 203, 204, 206, 211, 212, 213, 214, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 235, 236, 237, 250, 174, 173, 176, 177, 185, 198, 199, 200, 201, 202, 205, 207, 208, 209, 210, 215, 216, 217, 218, 219, 220, 221, 233, 234, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 354, 359, 362]),
+  (law.pd643, [278, 289]),
+  (law.pd850, [12, 14, 15, 16, 17, 18, 20, 21, 22, 38, 23, 24, 26, 19, 25, 27, 29, 30, 32, 33, 35, 39, 40, 41, 42, 48, 53, 55, 56, 57, 64, 65, 71, 73, 85, 86, 89, 90, 91, 95, 96, 97, 98, 99, 275, 100, 101, 105, 116, 123, 125, 133, 143, 144, 145, 172, 175, 183, 187, 211, 212, 214, 283, 291, 290, 292, 295, 298, 307, 309, 331, 330, 332, 338, 340, 341, 342, 343, 344, 356, 362]),
+  (law.pd865a, [359]),
+  (law.pd891, [172, 211, 212, 214]),
+  (law.pd1367, [283, 289, 311]),
+  (law.pd1368, [172, 186, 187, 189, 211, 212, 213, 214, 238]),
+  (law.pd1412, [11, 12, 14, 15, 16, 17, 18, 24, 27, 29, 32, 33, 34, 41, 44]),
+  (law.bp32, [8, 9]),
+  (law.pd1641, [172, 187, 211, 212, 214, 238]),
+  (law.bp70, [311, 314, 315, 318, 316, 317, 351]),
+  (law.pd1691, [14, 16, 21, 37, 133, 283, 288, 331]),
+  (law.pd1692, [214]),
+  (law.pd1693, [41]),
+  (law.bp130, [280, 283, 298, 299, 301, 316, 317, 319, 325, 331, 332, 333, 334, 340, 345, 346, 286, 295]),
+  (law.bp227, [278, 283, 284, 323, 333, 334, 335]),
+  (law.pd1920, [41]),
+  (law.pd1921, [172, 182, 187, 214, 228]),
+  (law.pd2018, [41, 42])]
 
 /-- Every article a law lists in `amendments.json` is touched by an edit of
 that law. -/

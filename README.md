@@ -83,9 +83,9 @@ Family Code:
 Labor Code:
 
 <!-- readme:labor-history -->
-- 42 amending laws in `data/labor/amendments.json`, from pd570a (1974-11-01) to ra11360 (2019-10-01).
-- 1 dated versions in `data/labor/versions/`, from 1974-11-01 to 1974-11-01.
-- 342 articles in the 1974-11-01 version. 0 of them have no text.
+- 41 amending laws in `data/labor/amendments.json`, from pd626 (1975-01-01) to ra11360 (2019-10-01).
+- 16 dated versions in `data/labor/versions/`, from 1974-11-01 to 1986-01-26.
+- 366 articles in the 1986-01-26 version. 71 of them have no text.
 - 17 corrections to the 1974 source text in `data/labor/corrections.json`.
 <!-- /readme:labor-history -->
 
