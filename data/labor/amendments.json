@@ -2183,7 +2183,7 @@
       "kind": "RA",
       "number": "10741",
       "approved": "2016-01-12",
-      "effective": "2016-03-08",
+      "effective": "2016-01-29",
       "changes": [
         {
           "article": "213",
@@ -2195,7 +2195,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2016/ra_10741_2016.html",
-      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' and the lead list. Sec. 1 'Article 220 of Presidential Decree No. 442 ... is hereby further amended', Sec. 2 'Article 222'. Sec. 3: 'Articles 213 and 215 under Title II (National Labor Relations Commission), Chapter I of Book Five ... are renumbered as Articles 220 and 222, respectively, in accordance with Department Advisory Order No. 01, Series of 2015', so the ids are the pre-2015 213 and 215. Sec. 6: fifteen days after publication in the Official Gazette or a newspaper of national circulation. Published in 112 OG No. 8, 875 (February 22, 2016) (Supreme Court E-Library line, saved as sc-elibrary-ra10741.html), so effective March 8, 2016. labor-edits-b: the page prints the 2015 numbers 220 and 222; by heading they are 213 and 215 (Sec. 3 says so).",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' and the lead list. Sec. 1 'Article 220 of Presidential Decree No. 442 ... is hereby further amended', Sec. 2 'Article 222'. Sec. 3: 'Articles 213 and 215 under Title II (National Labor Relations Commission), Chapter I of Book Five ... are renumbered as Articles 220 and 222, respectively, in accordance with Department Advisory Order No. 01, Series of 2015', so the ids are the pre-2015 213 and 215. Sec. 6: fifteen days after publication in the Official Gazette or a newspaper of national circulation. The E-Library line (saved as sc-elibrary-ra10741.html) lists the Manila Bulletin of January 14, 2016 and 112 OG No. 8, 875 (February 22, 2016). The clause allows the Official Gazette or a newspaper, so the newspaper of January 14 met it first: effective January 29, 2016. labor-edits-b: the page prints the 2015 numbers 220 and 222; by heading they are 213 and 215 (Sec. 3 says so).",
       "sha256": "d3404e963ad3213ad236dd746380ccf4f48cc97ea068c874d4dfa2ad154bab26"
     },
     {
@@ -2221,7 +2221,7 @@
       "kind": "RA",
       "number": "10789",
       "approved": "2016-05-03",
-      "effective": "2016-06-28",
+      "effective": "2016-05-24",
       "changes": [
         {
           "article": "287-A",
@@ -2229,7 +2229,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2016/ra_10789_2016.html",
-      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' and the lead list. Sec. 3: 'The Labor Code of the Philippines is hereby further amended by adding a new Article 302-A'. 302 is the 2015 number of Art. 287 (Retirement; see RA 10757), so the new article follows 287 and is listed as 287-A. Sec. 6: fifteen days after complete publication in the Official Gazette or in a newspaper of general circulation. Published in 112 OG No. 24, 3683 (June 13, 2016) (Supreme Court E-Library line, saved as sc-elibrary-ra10789.html), so effective June 28, 2016. labor-edits-b: the page prints the 2015 number 302-A; it follows Retirement (287), so the id is 287-A.",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' and the lead list. Sec. 3: 'The Labor Code of the Philippines is hereby further amended by adding a new Article 302-A'. 302 is the 2015 number of Art. 287 (Retirement; see RA 10757), so the new article follows 287 and is listed as 287-A. Sec. 6: fifteen days after complete publication in the Official Gazette or in a newspaper of general circulation. The E-Library line (saved as sc-elibrary-ra10789.html) lists the Manila Bulletin of May 9, 2016 and 112 OG No. 24, 3683 (June 13, 2016). The clause allows the Official Gazette or a newspaper, so the newspaper of May 9 met it first: effective May 24, 2016. labor-edits-b: the page prints the 2015 number 302-A; it follows Retirement (287), so the id is 287-A.",
       "sha256": "e1d4d9fcf8e1042c8005b4a4e04ccbe51c2e7242390b9fec9975dd0799f4c9ca"
     },
     {

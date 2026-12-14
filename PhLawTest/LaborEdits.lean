@@ -87,8 +87,8 @@ cite househelpers_repealed : art142 at 2013-02-09 is repealed
 cite conciliation_before : art228 at 2013-04-05 is repealed
 cite conciliation_after : art228 at 2013-04-06 says "mandatory conciliation-mediation"
 
--- RA 10789, effective 2016-06-28: Art. 287-A (printed 302-A) for racehorse jockeys.
-cite jockeys : art287A at 2016-06-28 says "fifty-five (55) years"
+-- RA 10789, effective 2016-05-24: Art. 287-A (printed 302-A) for racehorse jockeys.
+cite jockeys : art287A at 2016-05-24 says "fifty-five (55) years"
 
 -- RA 11360, effective 2019-10-01: service charges are distributed in full.
 cite service_charges : art96 at 2019-10-01 says "distributed completely and equally among the covered workers"

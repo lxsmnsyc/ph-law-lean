@@ -138,3 +138,10 @@ The final ids are the pre-2015 numbers. DOLE's 2015 numbering (Department Adviso
 ## Files edited outside the brief's owned paths
 
 None. Shared paths touched: `data/labor/amendments.json`, `data/labor/versions/**`, `data/dates-check.json`, `tests/test_labor_edits.py`, `tests/test_labor_survey.py`, `tests/test_instrument.py`, `PhLawTest/LaborEdits.lean`, `PhLaw.lean`, `Audit.lean`, `PhLaw/Labor.lean`, `PhLaw/Labor/**`, `README.md`.
+
+## Orchestrator notes after review (2026-12-15)
+
+- RA 10741 and RA 10789 now take effect fifteen days after the Manila Bulletin issues the E-Library lines list (2016-01-14 and 2016-05-09), so 2016-01-29 and 2016-05-24. Both clauses allow the Official Gazette or a newspaper, and the repo counts from the first publication that meets the clause (as for RA 7641, RA 9481, RA 10361, RA 10396 and RA 10757). `data/dates-check.json` records lexifina's Gazette-based dates as `theirs-wrong`.
+- EO 126, Art. 176: besides adding the Executive Director, the edit changes "four" to "five" ex-officio members, following Lawphil; the order's own words do not say "five". `tests/test_labor_edits.py` checks it. The "Effective 1987-01-31" line in `log.md` is history; the list now uses 1987-03-30.
+- The Lawphil comparison is not complete. The 78 articles of item 8 were not read one by one, so the closing claim that no difference is a missed amendment is not proved. The reviewer found more unlisted differences: about 25 word differences in Art. 167 beyond (w) (for example "1979" against "1975" in (dd)), from PD 1641 and EO 179; and RA 6715 Arts. 110, 247 and 262-B, which match the Act's page. These are leads for `labor-refs` and `labor-typos`.
+- The PD 823 evidence lists Sec. 11 among the sections that are not Code text, but Sec. 11 is placed in Art. 272; the edit and this outcome are right.
