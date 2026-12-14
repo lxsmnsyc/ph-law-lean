@@ -1,7 +1,7 @@
 ---
 id: numbering-proofs
 title: Prove every instrument's numbering has no gap and no duplicate
-status: todo
+status: active
 priority: should
 type: feature
 milestone: integrity
