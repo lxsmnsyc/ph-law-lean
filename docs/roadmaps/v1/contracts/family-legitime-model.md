@@ -4,6 +4,7 @@ version: 1
 status: draft
 audience: public
 defined_by: family-legitime
+approved: 2026-12-14  # the user approved on 2026-12-14
 ---
 
 # Contract: family-legitime-model
