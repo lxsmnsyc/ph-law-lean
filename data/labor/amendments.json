@@ -729,6 +729,23 @@
       "sha256": "434f42bdb6b848c8df69a570b5e4de1ad77fd7e7986ba4f509f01822e8783ece"
     },
     {
+      "id": "pd865a",
+      "title": "Extending the Workmen's Compensation Bureau, Commission and Units to March 31, 1976: amending Art. 296",
+      "kind": "PD",
+      "number": "865A",
+      "approved": "1975-12-31",
+      "effective": "1975-12-31",
+      "changes": [
+        {
+          "article": "296",
+          "action": "amend"
+        }
+      ],
+      "source": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/26/17009",
+      "evidence": "Supreme Court E-Library page (the Lawphil index has no page for this decree); found by lexifina's row pd-865a, whose title reads 'Amending Article 286 of the Labor Code', and by a review of the leads (PD 865, without the letter, amends the Forestry Code). Sec. 1: 'The first paragraph of Article 286 of the Labor Code as amended is hereby to read as follows' (printed 'ART. 826', a typo): the workmen's compensation offices continue until March 31, 1976. NUMBERING: Art. 286 in PD 850's numbering (ten lower than the final ones from Art. 265) is PD 626's Art. 336 and the final Art. 296 (Termination of the workmen's compensation program); the Lawphil PD 442 page prints this text under Art. 296. Sec. 3: 'This Decree shall take effect immediately'. No publication date was found on the E-Library page, so the approval date is used: December 31, 1975 (lexifina agrees).",
+      "sha256": "fff52bb22b4d0ff8016368415acd7ca68edccfafba5ea53e75f4e5f7afaf225a"
+    },
+    {
       "id": "pd891",
       "title": "Further amending Title II, Book IV (Employees' Compensation): definitions, disability and death benefits",
       "kind": "PD",

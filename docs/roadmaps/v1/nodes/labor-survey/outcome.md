@@ -1,10 +1,10 @@
 # Outcome: labor-survey
 
-`data/labor/amendments.json` lists 41 laws that changed the text of the Labor Code (PD 442) and 381 changes: 340 amend, 24 insert, 17 repeal, on 212 article ids. The laws are 18 RAs, 15 PDs, 4 BPs and 4 EOs, sorted by effective date (1974-11-01 to 2019-10-01). Every law's Lawphil or E-Library page is saved under `data/labor/sources/` with its SHA-256 in `SHA256SUMS`; `survey.py labor verify` passes (with a throwaway `instrument.json`, see Gotchas). The 26 `sc-elibrary-*.html` pages carry the publication lines used for the dates. PD 442 itself is not saved here.
+`data/labor/amendments.json` lists 42 laws that changed the text of the Labor Code (PD 442) and 382 changes: 341 amend, 24 insert, 17 repeal, on 212 article ids. The laws are 18 RAs, 16 PDs, 4 BPs and 4 EOs, sorted by effective date (1974-11-01 to 2019-10-01). Every law's Lawphil or E-Library page is saved under `data/labor/sources/` with its SHA-256 in `SHA256SUMS`; `survey.py labor verify` passes (with a throwaway `instrument.json`, see Gotchas). The 26 `sc-elibrary-*.html` pages carry the publication lines used for the dates. PD 442 itself is not saved here.
 
 ## The list
 
-By effective date: PD 570-A, PD 626, PD 643, PD 850, PD 891, PD 1367, PD 1368, PD 1412, BP 32, PD 1641, BP 70, PD 1691, PD 1692, PD 1693, BP 130, BP 227, PD 1920, PD 1921, PD 2018, EO 47, EO 111, EO 179, EO 252, RA 6715, RA 6725, RA 6727, RA 7641, RA 7655, RA 7730, RA 7700, RA 8558, RA 9347, RA 9481, RA 10151, RA 10361, RA 10396, RA 10395, RA 10741, RA 10757, RA 10789, RA 11360.
+By effective date: PD 570-A, PD 626, PD 643, PD 850, PD 865-A, PD 891, PD 1367, PD 1368, PD 1412, BP 32, PD 1641, BP 70, PD 1691, PD 1692, PD 1693, BP 130, BP 227, PD 1920, PD 1921, PD 2018, EO 47, EO 111, EO 179, EO 252, RA 6715, RA 6725, RA 6727, RA 7641, RA 7655, RA 7730, RA 7700, RA 8558, RA 9347, RA 9481, RA 10151, RA 10361, RA 10396, RA 10395, RA 10741, RA 10757, RA 10789, RA 11360.
 
 Largest entries: PD 850 (72 changes), PD 570-A (48), PD 626 (47), RA 6715 (40), BP 130 (20). Repeals: BP 130 (Arts. 220, 228, 265), RA 10151 (130, 131), RA 10361 (the 12 articles of Chapter III, Arts. 141 to 152). Inserts: PD 570-A (19), PD 850 (96), PD 1368 (208-A), RA 6715 (253-A, 262, 262-A, 262-B, 265), RA 9481 (six -A articles), RA 10151 (155-A to 155-H), RA 10396 (228), RA 10789 (287-A).
 
@@ -41,7 +41,7 @@ Saved pages for the left-out laws are in `data/labor/sources/` (the test `test_l
 
 - PD 608 (1974-12-18): suspends the effect of Titles II and III of Book IV until 1975-01-01. Changes how the code applies, not its words.
 - PD 823 (1975-11-03): bans strikes, lockouts and foreign help to unions. Sec. 14: "shall form part of the Labor Code", but it amends no article and prints none. Its rules (printed on the same page) are not text of the Code.
-- PD 865: amends Sec. 32 of PD 705 (Forestry Code). The lead was wrong.
+- PD 865: amends Sec. 32 of PD 705 (Forestry Code). The lead was wrong. Its neighbour PD 865-A (1975-12-31) is an entry: it amends Art. 286 in PD 850's numbering, listed as 296.
 - PD 1391 (1978-05-29): changes Book V (NLRC from seven to ten members, appeals to the Secretary eliminated, the 60-day freedom period) in numbered paragraphs that name no article and print no text. Implied; the articles are 213 to 215, 223 and 232 (final numbers). Open question.
 - EO 126 (1987-01-31): Sec. 19(c) reorganizes the ECC to add the ECC Executive Director as ex-officio member. Names no article. The Lawphil PD 442 page notes it on Art. 176. Implied; open question.
 - EO 247 (1987), EO 797 (1982): reorganize the POEA and the Ministry (EO 797 Sec. 10 abolishes the Bureau of Employment Services, the Seamen Board and the OEDB). They name no article. Arts. 15, 17 and 20 to 24 are affected by implication.
