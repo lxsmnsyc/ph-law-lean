@@ -1,7 +1,7 @@
 ---
 id: labor-typos
 title: Labor Code typo findings
-status: todo
+status: active
 priority: could
 type: feature
 milestone: labor
