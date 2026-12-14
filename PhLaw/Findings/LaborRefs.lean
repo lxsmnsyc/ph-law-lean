@@ -119,7 +119,7 @@ theorem art213_unchanged_by_pd1391 :
 
 /-! ## 7. BP 130 repeals an Art. 266 that this text does not hold -/
 
-cite art265_balloting : art265 at 2019-10-01 says "In an effort to settle a strike, the Department of Labor and Management shall conduct a referendum by secret balloting on the improved offer of the employer"
+cite art265_balloting : art265 at 2019-10-01 says "In an effort to settle a strike, the Department of Labor and Employment shall conduct a referendum by secret balloting on the improved offer of the employer"
 cite art266_arrest : art266 at 2019-10-01 says "no union members or union organizers may be arrested or detained for union activities"
 
 /-- Id 265 first has text on 1989-03-21 (RA 6715) and none before. BP 130 (1981-08-21) inserts 263 and

@@ -7,8 +7,8 @@ The base text is the Supreme Court E-Library copy of PD 442 with PD 570-A applie
 word it was compared with Lawphil's consolidated page, Chan Robles' consolidated page, the
 legaldex copy (a University of Minnesota copy was read but not saved, so no finding rests on it). A word is corrected
 in `data/labor/corrections.json` only when two other copies print it. The text of later laws
-(`data/labor/edits/`) has no correction file, so a slip there is a finding about the printed
-text. Each statement says which copy prints which word.
+(`data/labor/edits/`) carries its own correction list, for the words of the law's page that it
+changes. Each statement says which copy prints which word.
 
 A `cite` proves that the quote is in the article on a date. The findings describe wording
 only. None uses case law.
@@ -34,6 +34,10 @@ cite fix12_art249 : labor.art249 at 1974-11-01 says "or other things"
 cite fix13_art273 : labor.art273 at 1974-11-01 says "relevance of labor"
 cite fix14_art284 : labor.art284 at 1974-11-01 says "considered as one"
 cite fix15_art288 : labor.art288 at 1974-11-01 says "fine of not less"
+cite fix16_art212 : labor.art212 at 1974-11-01 says "in connection with any current labor dispute"
+cite fix17_art218 : labor.art218 at 2019-10-01 says "and to testify in any investigation or hearing"
+cite fix18_art241 : labor.art241 at 2019-10-01 says "any compensation other than the salaries and expenses"
+cite fix19_art241 : labor.art241 at 2019-10-01 says "The record shall be attested to by the president"
 
 /-! ## 2. OCR slips that one copy confirms -/
 
@@ -54,38 +58,34 @@ cite slip14_art52 : labor.art52 at 1974-11-01 says "one-half (Vi) of the value"
 cite slip15_art167a : labor.art167a at 1974-11-01 says "but docs not include a parent of a stepparent"
 cite slip16_art187b : labor.art187b at 1974-11-01 says "shall he accumulated in a fund"
 
-/-! ## 2b. Slips that later edit texts repeat -/
+/-! ## 2b. Art. 218 "die Secretary" -/
 
-cite art212_am : labor.art212 at 1974-11-01 says "in connection with am, current labor dispute"
-cite art218_testily : labor.art218 at 2019-10-01 says "and to testily in any investigation or hearing"
-cite art241_than : labor.art241 at 2019-10-01 says "shall not be paid any compensation other that the salaries and expenses"
-cite art241_lie : labor.art241 at 2019-10-01 says "The record shall lie attested to by the president"
+cite art218_die : labor.art218 at 1974-11-01 says "subject to the approval of die Secretary of Labor"
 
 /-! ## 3. Art. 253 prints "exists" and "or" -/
 
 cite art253_exists : labor.art253 at 2019-10-01 says "When there exists a collective bargaining agreement"
 cite art253_or : labor.art253 at 2019-10-01 says "neither party shall terminate or modify such agreement"
 
-/-! ## 4. Art. 82 stray quotation marks -/
+/-! ## 4. Art. 82 quotation marks, corrected in the PD 850 edit -/
 
-cite art82_field : labor.art82 at 2019-10-01 says "Field personnel\" refers to non-agricultural employees"
-cite art82_end : labor.art82 at 2019-10-01 says "cannot be determined with reasonable certainty.\""
+cite fix20_art82 : labor.art82 at 2019-10-01 says "\"Field personnel\" refers to non-agricultural employees"
 
 /-! ## 5. EO 47 Art. 215: "there for two" -/
 
 cite art215_there : labor.art215 at 1986-10-13 says "three for four (4) years, and there for two (2) years"
 
-/-! ## 6. EO 111 Art. 244: "employees" -/
+/-! ## 6. EO 111 Art. 244: "employers", corrected in the EO 111 edit -/
 
-cite art244_employees : labor.art244 at 2019-10-01 says "to bargain collectively with their respective employees"
+cite fix21_art244 : labor.art244 at 2019-10-01 says "to bargain collectively with their respective employers"
 
 /-! ## 7. RA 9347 Art. 214: "eight divisions" -/
 
 cite art214_eight : labor.art214 at 2019-10-01 says "the seventh and eight divisions in the cities of Cebu and Cagayan de Oro"
 
-/-! ## 8. RA 6715 Arts. 265 and 277: "Department of Labor and Management" -/
+/-! ## 8. RA 6715 Arts. 265 and 277: "Department of Labor and Employment", corrected in the RA 6715 edit -/
 
-cite art265_mgmt : labor.art265 at 2019-10-01 says "the Department of Labor and Management shall conduct a referendum"
-cite art277_mgmt : labor.art277 at 2019-10-01 says "The Department of Labor and Management shall endeavor to enlighten"
+cite fix22_art265 : labor.art265 at 2019-10-01 says "the Department of Labor and Employment shall conduct a referendum"
+cite fix23_art277 : labor.art277 at 2019-10-01 says "The Department of Labor and Employment shall endeavor to enlighten"
 
 end PhLaw.Findings.LaborTypos

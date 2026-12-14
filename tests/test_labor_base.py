@@ -146,7 +146,7 @@ def test_renumbering_is_by_old_number(articles, promulgated):
 
 def test_corrections_apply_once_and_are_confirmed_by_two_copies(articles):
     data = load_json(LABOR / "corrections.json")
-    assert data["source"] == "sc-elibrary-pd442" and len(data["corrections"]) == 32
+    assert data["source"] == "sc-elibrary-pd442" and len(data["corrections"]) == 36
     raw, _ = parse_labor.build(raw_corrections=True)
     raw_by_id, fixed_by_id = {a["id"]: a for a in raw}, {a["id"]: a for a in articles}
     for fix in data["corrections"]:

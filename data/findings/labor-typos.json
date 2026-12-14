@@ -7,7 +7,7 @@
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "The Supreme Court E-Library copy of the Code (PD 442 and PD 570-A) that the base text is read from has OCR slips. 17 were corrected before this node. 15 more are corrected now in data/labor/corrections.json. Each corrected word is printed by two other copies: Lawphil's consolidated page, Chan Robles' consolidated page, the legaldex copy, and for text of PD 570-A the Lawphil and Chan Robles pages of PD 570-A. The slips are 'arc' (Art. 103), 'us' (Arts. 45 and 284), 'aye' (Art. 53), 'lo' (Art. 108), 'he' (Art. 137), 'mid' (Art. 167), 'it' (Art. 227), 'oilier' (Art. 249), 'or' (Arts. 273 and 288), 'm' (Art. 114), 'househelpcr' (Art. 144), 'issued' for 'used' (Art. 29) and 'twelft' (Art. 209-y). The quotes are the corrected words on 1974-11-01. Art. 167 (the Supplies definition) was replaced by PD 626 and later laws. The legaldex copy prints the 1974 sentence, and Lawphil's and Chan Robles' pages print the same words 'medicine and other medical, dental' in the amended sentence. Arts. 45 and 53 were amended by PD 850 in the same way: the legaldex copy prints the 1974 words, and the two consolidated pages print the amended text with the corrected words. A change of the text is a change of the data, so the findings below cite the words that are still as printed.",
+      "statement": "The Supreme Court E-Library copy of the Code (PD 442 and PD 570-A) that the base text is read from has OCR slips. 17 were corrected before this node. 15 more are corrected in data/labor/corrections.json, and 4 after them (labor-edit-slips). Each corrected word is printed by two other copies: Lawphil's consolidated page, Chan Robles' consolidated page, the legaldex copy, and for text of PD 570-A the Lawphil and Chan Robles pages of PD 570-A. The slips are 'arc' (Art. 103), 'us' (Arts. 45 and 284), 'aye' (Art. 53), 'lo' (Art. 108), 'he' (Art. 137), 'mid' (Art. 167), 'it' (Art. 227), 'oilier' (Art. 249), 'or' (Arts. 273 and 288), 'm' (Art. 114), 'househelpcr' (Art. 144), 'issued' for 'used' (Art. 29) and 'twelft' (Art. 209-y). The quotes are the corrected words on 1974-11-01. Art. 167 (the Supplies definition) was replaced by PD 626 and later laws. The legaldex copy prints the 1974 sentence, and Lawphil's and Chan Robles' pages print the same words 'medicine and other medical, dental' in the amended sentence. Arts. 45 and 53 were amended by PD 850 in the same way: the legaldex copy prints the 1974 words, and the two consolidated pages print the amended text with the corrected words. A change of the text is a change of the data, so the findings below cite the words that are still as printed. The 4 later ones are 'am,' for 'any' (Art. 212(d)), 'testily' for 'testify' (Art. 218(b)), 'that' for 'than' and 'lie' for 'be' (Art. 241(k) and (n)). Lawphil's consolidated page and Chan Robles' page, which the two corrections name, print each right word in the same sentence, and so does the legaldex copy; the sentences are the same in the Code as consolidated. Each slip was also carried by the edit texts of later laws, which are corrected to match and record the fix in their own correction lists: PD 643 and BP 227 (Art. 212), BP 227 and RA 6715 (Art. 218), PD 850 and RA 6715 (Art. 241). The quotes for Arts. 218 and 241 are the corrected words on 2019-10-01.",
       "articles": [
         "labor.art29",
         "labor.art45",
@@ -23,7 +23,10 @@
         "labor.art249",
         "labor.art273",
         "labor.art284",
-        "labor.art288"
+        "labor.art288",
+        "labor.art212",
+        "labor.art218",
+        "labor.art241"
       ],
       "names": [
         "PhLaw.Findings.LaborTypos.fix1_art29",
@@ -40,7 +43,11 @@
         "PhLaw.Findings.LaborTypos.fix12_art249",
         "PhLaw.Findings.LaborTypos.fix13_art273",
         "PhLaw.Findings.LaborTypos.fix14_art284",
-        "PhLaw.Findings.LaborTypos.fix15_art288"
+        "PhLaw.Findings.LaborTypos.fix15_art288",
+        "PhLaw.Findings.LaborTypos.fix16_art212",
+        "PhLaw.Findings.LaborTypos.fix17_art218",
+        "PhLaw.Findings.LaborTypos.fix18_art241",
+        "PhLaw.Findings.LaborTypos.fix19_art241"
       ],
       "file": "PhLaw/Findings/LaborTypos.lean",
       "quotes": [
@@ -118,6 +125,26 @@
           "article": "labor.art288",
           "at": "1974-11-01",
           "text": "fine of not less"
+        },
+        {
+          "article": "labor.art212",
+          "at": "1974-11-01",
+          "text": "in connection with any current labor dispute"
+        },
+        {
+          "article": "labor.art218",
+          "at": "2019-10-01",
+          "text": "and to testify in any investigation or hearing"
+        },
+        {
+          "article": "labor.art241",
+          "at": "2019-10-01",
+          "text": "any compensation other than the salaries and expenses"
+        },
+        {
+          "article": "labor.art241",
+          "at": "2019-10-01",
+          "text": "The record shall be attested to by the president"
         }
       ]
     },
@@ -248,45 +275,25 @@
       ]
     },
     {
-      "id": "labor-typo-base-slips-in-edits",
+      "id": "labor-typo-art218-die-secretary",
       "instrument": [
         "labor"
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "Four more OCR slips of the E-Library copy of 1974 are not corrected: Art. 212(d) 'with am, current labor dispute' (for 'any'), Art. 218 'to testily in' (for 'testify'), Art. 241 'other that the' (for 'than') and 'shall lie attested' (for 'be'). In each case Lawphil's consolidated page, Chan Robles' page and the legaldex copy print the right word. Each is also a slip of the base that the edit text of a later law repeats: PD 643 (Art. 212), PD 850, BP 227 and RA 6715 (Arts. 218 and 241). `tests/test_labor_edits.py` checks that every paragraph of an edit text is printed in its law or kept from the text before, so the base cannot be corrected without a change of those edit files, which this node does not own. Arts. 218 and 241 keep the slips on 2019-10-01; Art. 212 keeps 'am' in the versions to 1987-08-03. Art. 218 also has 'of die Secretary' for 'of the Secretary'.",
+      "statement": "Art. 218(a) prints 'subject to the approval of die Secretary of Labor' (for 'the') in the text of 1974 and in every version to 1987-08-03, as the E-Library copy of the Code prints it and BP 227's edit text repeats it. Only the legaldex copy prints 'the Secretary' there. Lawphil's and Chan Robles' consolidated pages hold the later text of the paragraph, which has no such clause, so no second copy confirms the word. It is kept as printed. The other OCR slips of Art. 218 ('testily') are corrected.",
       "articles": [
-        "labor.art212",
-        "labor.art218",
-        "labor.art241"
+        "labor.art218"
       ],
       "names": [
-        "PhLaw.Findings.LaborTypos.art212_am",
-        "PhLaw.Findings.LaborTypos.art218_testily",
-        "PhLaw.Findings.LaborTypos.art241_than",
-        "PhLaw.Findings.LaborTypos.art241_lie"
+        "PhLaw.Findings.LaborTypos.art218_die"
       ],
       "file": "PhLaw/Findings/LaborTypos.lean",
       "quotes": [
         {
-          "article": "labor.art212",
-          "at": "1974-11-01",
-          "text": "in connection with am, current labor dispute"
-        },
-        {
           "article": "labor.art218",
-          "at": "2019-10-01",
-          "text": "and to testily in any investigation or hearing"
-        },
-        {
-          "article": "labor.art241",
-          "at": "2019-10-01",
-          "text": "shall not be paid any compensation other that the salaries and expenses"
-        },
-        {
-          "article": "labor.art241",
-          "at": "2019-10-01",
-          "text": "The record shall lie attested to by the president"
+          "at": "1974-11-01",
+          "text": "subject to the approval of die Secretary of Labor"
         }
       ]
     },
@@ -320,31 +327,46 @@
       ]
     },
     {
-      "id": "labor-typo-art82-quotation-marks",
+      "id": "labor-typo-edit-slips-corrected",
       "instrument": [
         "labor"
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "The second paragraph of Art. 82 prints 'Field personnel\" refers to' with no opening quotation mark, and the article ends with a closing quotation mark after 'reasonable certainty.'. The page of PD 850 (Lawphil, pd850.html) prints the paragraph as '\"Field personnel\" refers to ... certainty.\"'. The first mark opens the defined term; the last mark closes the quoted block of the decree. The edit text has dropped the first mark, as if it were the mark that opens the block, and kept the last. Lawphil's consolidated page prints '\"Field personnel\" shall refer to' and Chan Robles' page '\"Field personnel\" refer to'; both end the sentence with a plain full stop. The edit file is not owned by this node, so the data is not changed.",
+      "statement": "Four slips in edit files are corrected, each in that edit file's own correction list. (1) Art. 82, PD 850: the edit text printed 'Field personnel\" refers to' with no opening quotation mark and ended with the closing mark of the decree's quoted block. The saved page of PD 850 (Lawphil, pd850.html) prints '\"Field personnel\" refers to ... certainty.\"', and the final mark closes the block that opens with 'Art. 82'. The text now opens the quotation and drops the block's mark, like the other edit texts, so the quotation marks are balanced; no word changed. Lawphil's consolidated page and Chan Robles' page print '\"Field personnel\"' as well. (2) Art. 244, EO 111: the edit printed 'to bargain collectively with their respective employees', from Lawphil's page of EO 111. The E-Library page of EO 111, Lawphil's consolidated page and Chan Robles' page print 'employers', and so does the legaldex 2015 copy. (3) and (4) Arts. 265 and 277, RA 6715: the edits printed 'the Department of Labor and Management' from Lawphil's page of RA 6715. The E-Library page of RA 6715, Lawphil's consolidated page, Chan Robles' page and the legaldex 2015 copy print 'the Department of Labor and Employment' in both sentences, as the next sentence of Art. 265 and the rest of Art. 277 do. The texts of these three articles have the corrected words from the versions that first hold them (1987-03-03 for Art. 244, 1989-03-21 for Arts. 265 and 277), through 2019-10-01.",
       "articles": [
-        "labor.art82"
+        "labor.art82",
+        "labor.art244",
+        "labor.art265",
+        "labor.art277"
       ],
       "names": [
-        "PhLaw.Findings.LaborTypos.art82_field",
-        "PhLaw.Findings.LaborTypos.art82_end"
+        "PhLaw.Findings.LaborTypos.fix20_art82",
+        "PhLaw.Findings.LaborTypos.fix21_art244",
+        "PhLaw.Findings.LaborTypos.fix22_art265",
+        "PhLaw.Findings.LaborTypos.fix23_art277"
       ],
       "file": "PhLaw/Findings/LaborTypos.lean",
       "quotes": [
         {
           "article": "labor.art82",
           "at": "2019-10-01",
-          "text": "Field personnel\" refers to non-agricultural employees"
+          "text": "\"Field personnel\" refers to non-agricultural employees"
         },
         {
-          "article": "labor.art82",
+          "article": "labor.art244",
           "at": "2019-10-01",
-          "text": "cannot be determined with reasonable certainty.\""
+          "text": "to bargain collectively with their respective employers"
+        },
+        {
+          "article": "labor.art265",
+          "at": "2019-10-01",
+          "text": "the Department of Labor and Employment shall conduct a referendum"
+        },
+        {
+          "article": "labor.art277",
+          "at": "2019-10-01",
+          "text": "The Department of Labor and Employment shall endeavor to enlighten"
         }
       ]
     },
@@ -355,7 +377,7 @@
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "EO 47 (Art. 215 from 1986-10-13 to 1987-06-08) says of the first Commissioners: 'three for four (4) years, and there for two (2) years'. Lawphil's page of EO 47 prints 'there for two'. The Supreme Court E-Library page of EO 47 prints 'three for two'. The data follows the Lawphil page, which has the misprint. Only one copy prints 'three', so it is left as printed.",
+      "statement": "EO 47 (Art. 215 from 1986-10-13 to 1987-06-08) says of the first Commissioners: 'three for four (4) years, and there for two (2) years'. Lawphil's page of EO 47 prints 'there for two'. The Supreme Court E-Library page of EO 47 prints 'three for two'. The data follows the Lawphil page, which has the misprint. Only one saved copy of this sentence prints 'three': Lawphil's and the E-Library pages of EO 252 print 'three for two (2) years' of the Commissioners appointed under that order, which is another law's sentence, not a copy of this one. So it is left as printed.",
       "articles": [
         "labor.art215"
       ],
@@ -372,36 +394,13 @@
       ]
     },
     {
-      "id": "labor-typo-eo111-art244-employees",
-      "instrument": [
-        "labor"
-      ],
-      "category": "typo",
-      "proof": "read",
-      "statement": "Art. 244, as EO 111 prints it, says that employees of government corporations have the right 'to bargain collectively with their respective employees'. The sense is 'employers'. Lawphil's page of EO 111 prints 'employees'. The E-Library page of EO 111, Lawphil's consolidated page of the Code and Chan Robles' page print 'employers'. Three copies print 'employers', but the text sits in the EO 111 edit file, so it is a finding and the data is not changed. The text has not changed since 1987-03-03.",
-      "articles": [
-        "labor.art244"
-      ],
-      "names": [
-        "PhLaw.Findings.LaborTypos.art244_employees"
-      ],
-      "file": "PhLaw/Findings/LaborTypos.lean",
-      "quotes": [
-        {
-          "article": "labor.art244",
-          "at": "2019-10-01",
-          "text": "to bargain collectively with their respective employees"
-        }
-      ]
-    },
-    {
       "id": "labor-typo-ra9347-art214-eight",
       "instrument": [
         "labor"
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "Art. 214 says 'the seventh and eight divisions in the cities of Cebu and Cagayan de Oro'. The word is 'eighth'. Lawphil's page of RA 9347 prints 'eight' here and in other places of the Act; the E-Library page of RA 9347 prints 'eighth' in each. The same Lawphil page has other slips ('Chairmans', 'extent' for 'extend', '7' for '70', 'preperably', 'Commissions'). The data follows the Lawphil page in Art. 214. Left as printed.",
+      "statement": "Art. 214 says 'the seventh and eight divisions in the cities of Cebu and Cagayan de Oro'. The word is 'eighth'. Lawphil's page of RA 9347 prints 'eight' here and in other places of the Act; the E-Library page of RA 9347 prints 'eighth' in each. The same Lawphil page has other slips ('Chairmans', 'extent' for 'extend', '7' for '70', 'preperably', 'Commissions'). The data follows the Lawphil page in Art. 214. Left as printed. Only the E-Library page of RA 9347 prints 'eighth' in that sentence. The legaldex 2015 copy of the Code prints 'seventh and eight divisions in the cities of Cebu and Cagayan de Oro', as Lawphil does; Lawphil's and Chan Robles' consolidated pages hold the old text ('fourth and fifth divisions'). One copy is not enough, so it stays as printed.",
       "articles": [
         "labor.art214"
       ],
@@ -414,36 +413,6 @@
           "article": "labor.art214",
           "at": "2019-10-01",
           "text": "the seventh and eight divisions in the cities of Cebu and Cagayan de Oro"
-        }
-      ]
-    },
-    {
-      "id": "labor-typo-ra6715-labor-and-management",
-      "instrument": [
-        "labor"
-      ],
-      "category": "typo",
-      "proof": "read",
-      "statement": "Arts. 265 and 277 name 'the Department of Labor and Management'. The Department is the Department of Labor and Employment, as the next sentence of Art. 265 and the rest of Art. 277 say. Lawphil's page of RA 6715 prints 'Management'. The E-Library page of RA 6715, Lawphil's consolidated page of the Code and Chan Robles' page print 'Employment'. The data follows the Lawphil page of the Act. Left as printed.",
-      "articles": [
-        "labor.art265",
-        "labor.art277"
-      ],
-      "names": [
-        "PhLaw.Findings.LaborTypos.art265_mgmt",
-        "PhLaw.Findings.LaborTypos.art277_mgmt"
-      ],
-      "file": "PhLaw/Findings/LaborTypos.lean",
-      "quotes": [
-        {
-          "article": "labor.art265",
-          "at": "2019-10-01",
-          "text": "the Department of Labor and Management shall conduct a referendum"
-        },
-        {
-          "article": "labor.art277",
-          "at": "2019-10-01",
-          "text": "The Department of Labor and Management shall endeavor to enlighten"
         }
       ]
     }
