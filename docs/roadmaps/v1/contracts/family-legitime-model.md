@@ -1,10 +1,10 @@
 ---
 name: family-legitime-model
-version: 1
-status: draft
+version: 2
+status: frozen
 audience: public
 defined_by: family-legitime
-approved: 2026-12-14  # the user approved on 2026-12-14
+approved: 2026-12-14  # the user approved v1 and the v2 change request on 2026-12-14
 ---
 
 # Contract: family-legitime-model
@@ -64,9 +64,10 @@ end PhLaw.Family.Legitime
 - `cite` on Art. 176's last sentence as in force on 2013-06-15, and on each Civil Code article the Civil model already cites.
 - Proved properties:
   - `agrees_with_civil`: for all survivors, `legitimes s` matches the Civil model on `toCivil s`, field by field. For all counts, by unfolding.
-  - `illegit_half_legit`: with at least one legitimate child and no cut, each illegitimate child gets exactly one-half of a legitimate child's legitime. For all counts.
-  - `total_le_one`, `free_eq`, `spouse_first`: carried over from the Civil model through `agrees_with_civil`. No new bounded scan.
-  - `spurious_gains`: for every combination where the Civil model gives a spurious child something and makes no cut, Art. 176 gives that child exactly 5/4 of it. The two-children example above is the smallest case.
+  - `illegit_half_legit`: with at least one legitimate child, at least one illegitimate child and no cut, each illegitimate child gets exactly one-half of a legitimate child's legitime. For all counts.
+  - `total_le_one`, `free_eq`: carried over from the Civil model through `agrees_with_civil`, up to its bound of 20 per class. `spouse_first` and `total_eq_civil`: for all counts.
+  - `spurious_gains`: with at least one legitimate child, when the Civil model gives a spurious child something and neither model makes a cut, Art. 176 gives that child exactly 5/4 of it. The two-children example above is the smallest case. Checked by `decide +kernel` up to 10 legitimate and 10 illegitimate children, because the Civil model's helpers are private.
+  - `spurious_same_without_legit`: with no legitimate child and no cut, Art. 176 gives an illegitimate child the same share the Civil model gives a spurious child, since both split the class total per head. Same bound.
 - Prior art: the `succession-model` in this repo.
 
 Left out:

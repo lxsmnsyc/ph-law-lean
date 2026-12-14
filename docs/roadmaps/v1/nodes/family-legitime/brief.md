@@ -1,7 +1,8 @@
 ---
 id: family-legitime
 title: Legitimes under the Family Code
-status: active
+status: done
+spent: 96754
 priority: could
 type: feature
 milestone: civil
