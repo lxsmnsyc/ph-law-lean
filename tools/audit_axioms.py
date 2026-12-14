@@ -64,7 +64,7 @@ def read_names() -> list[str]:
     for name in bill_theorems():
         if name not in seen:
             names.append(name)
-    for name in numbering_theorems() + refs_theorems():
+    for name in numbering_theorems() + refs_theorems() + renumbering_theorems():
         if name not in seen:
             names.append(name)
     return names
@@ -79,6 +79,17 @@ def refs_theorems() -> list[str]:
         space = re.search(r"^namespace (\S+)", text, re.M)
         if space:
             names += [f"{space.group(1)}.{m}" for m in re.findall(r"^theorem ([\w.']+)\b", text, re.M)]
+    return names
+
+
+def renumbering_theorems() -> list[str]:
+    """Every theorem in PhLaw/Renumbering/*.lean (written by tools/gen_labor_renumbering.py)."""
+    names = []
+    for path in sorted((ROOT / "PhLaw" / "Renumbering").glob("*.lean")):
+        text = path.read_text(encoding="utf-8")
+        space = re.search(r"^namespace (\S+)", text, re.M)
+        if space:
+            names += [f"{space.group(1)}.{m}" for m in re.findall(r"^theorem ([\w']+)\b", text, re.M)]
     return names
 
 

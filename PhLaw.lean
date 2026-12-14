@@ -124,6 +124,7 @@ import PhLaw.Findings.FamilyRefs
 import PhLaw.Findings.FamilyTypos
 import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
+import PhLaw.Findings.LaborRenumber
 import PhLaw.Findings.NircHistory
 import PhLaw.Findings.NircRefs
 import PhLaw.Findings.NircTax
@@ -206,6 +207,7 @@ import PhLaw.Refs.Nirc
 import PhLaw.Refs.Ra9344
 import PhLaw.Refs.Ra9346
 import PhLaw.Refs.Rpc
+import PhLaw.Renumbering.Labor
 import PhLaw.Rpc
 import PhLaw.Rpc.Book1.Title00
 import PhLaw.Rpc.Book1.Title01

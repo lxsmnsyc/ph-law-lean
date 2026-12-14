@@ -301,7 +301,11 @@ def test_left_out_pages_saved():
         assert law_id not in by_id(), f"{law_id} is left out in outcome.md"
 
 
-BASE_COPIES = {"pd442.html", "legaldex-pd442.html", "phlaws-pd442.html", "chanrobles-pd570a.html", "pd570a.html"}
+# legaldex-advisory1-2015.html is the 2015 renumbering advisory, saved by labor-renumber
+BASE_COPIES = {
+    "pd442.html", "legaldex-pd442.html", "phlaws-pd442.html", "chanrobles-pd570a.html", "pd570a.html",
+    "legaldex-advisory1-2015.html",
+}
 
 
 def test_sums_file_matches_pages():

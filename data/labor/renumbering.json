@@ -1,0 +1,1605 @@
+{
+  "source": {
+    "law": "DOLE Department Advisory No. 001-15 (Renumbering of the Labor Code of the Philippines, as Amended)",
+    "date": "2015-07-21",
+    "copy": "data/labor/sources/legaldex-advisory1-2015.html",
+    "sha256": "603432b6b481a667b4c10e1dfc5329d9e80ee3654d6e575184e427f14a66d2f3",
+    "by": {
+      "advisory": "the advisory's matrix: new number, old number, heading",
+      "ra10151": "new Arts. 154 to 161 (night workers): the advisory has no old number; RA 10151 inserts the chapter after old Art. 155, so ids 155-A to 155-H",
+      "ra10789": "RA 10789 (2016) adds Art. 302-A after Retirement (id 287-A); the advisory is older"
+    }
+  },
+  "pairs": [
+    {
+      "old": "1",
+      "new": "1",
+      "by": "advisory"
+    },
+    {
+      "old": "2",
+      "new": "2",
+      "by": "advisory"
+    },
+    {
+      "old": "3",
+      "new": "3",
+      "by": "advisory"
+    },
+    {
+      "old": "4",
+      "new": "4",
+      "by": "advisory"
+    },
+    {
+      "old": "5",
+      "new": "5",
+      "by": "advisory"
+    },
+    {
+      "old": "6",
+      "new": "6",
+      "by": "advisory"
+    },
+    {
+      "old": "7",
+      "new": "7",
+      "by": "advisory"
+    },
+    {
+      "old": "8",
+      "new": "8",
+      "by": "advisory"
+    },
+    {
+      "old": "9",
+      "new": "9",
+      "by": "advisory"
+    },
+    {
+      "old": "10",
+      "new": "10",
+      "by": "advisory"
+    },
+    {
+      "old": "11",
+      "new": "11",
+      "by": "advisory"
+    },
+    {
+      "old": "12",
+      "new": "12",
+      "by": "advisory"
+    },
+    {
+      "old": "13",
+      "new": "13",
+      "by": "advisory"
+    },
+    {
+      "old": "14",
+      "new": "14",
+      "by": "advisory"
+    },
+    {
+      "old": "15",
+      "new": "15",
+      "by": "advisory"
+    },
+    {
+      "old": "16",
+      "new": "16",
+      "by": "advisory"
+    },
+    {
+      "old": "17",
+      "new": "17",
+      "by": "advisory"
+    },
+    {
+      "old": "18",
+      "new": "18",
+      "by": "advisory"
+    },
+    {
+      "old": "19",
+      "new": "19",
+      "by": "advisory"
+    },
+    {
+      "old": "20",
+      "new": "20",
+      "by": "advisory"
+    },
+    {
+      "old": "21",
+      "new": "21",
+      "by": "advisory"
+    },
+    {
+      "old": "22",
+      "new": "22",
+      "by": "advisory"
+    },
+    {
+      "old": "23",
+      "new": "23",
+      "by": "advisory"
+    },
+    {
+      "old": "24",
+      "new": "24",
+      "by": "advisory"
+    },
+    {
+      "old": "25",
+      "new": "25",
+      "by": "advisory"
+    },
+    {
+      "old": "26",
+      "new": "26",
+      "by": "advisory"
+    },
+    {
+      "old": "27",
+      "new": "27",
+      "by": "advisory"
+    },
+    {
+      "old": "28",
+      "new": "28",
+      "by": "advisory"
+    },
+    {
+      "old": "29",
+      "new": "29",
+      "by": "advisory"
+    },
+    {
+      "old": "30",
+      "new": "30",
+      "by": "advisory"
+    },
+    {
+      "old": "31",
+      "new": "31",
+      "by": "advisory"
+    },
+    {
+      "old": "32",
+      "new": "32",
+      "by": "advisory"
+    },
+    {
+      "old": "33",
+      "new": "33",
+      "by": "advisory"
+    },
+    {
+      "old": "34",
+      "new": "34",
+      "by": "advisory"
+    },
+    {
+      "old": "35",
+      "new": "35",
+      "by": "advisory"
+    },
+    {
+      "old": "36",
+      "new": "36",
+      "by": "advisory"
+    },
+    {
+      "old": "37",
+      "new": "37",
+      "by": "advisory"
+    },
+    {
+      "old": "38",
+      "new": "38",
+      "by": "advisory"
+    },
+    {
+      "old": "39",
+      "new": "39",
+      "by": "advisory"
+    },
+    {
+      "old": "40",
+      "new": "40",
+      "by": "advisory"
+    },
+    {
+      "old": "41",
+      "new": "41",
+      "by": "advisory"
+    },
+    {
+      "old": "42",
+      "new": "42",
+      "by": "advisory"
+    },
+    {
+      "old": "43",
+      "new": "43",
+      "by": "advisory"
+    },
+    {
+      "old": "44",
+      "new": "44",
+      "by": "advisory"
+    },
+    {
+      "old": "45",
+      "new": "45",
+      "by": "advisory"
+    },
+    {
+      "old": "46",
+      "new": "46",
+      "by": "advisory"
+    },
+    {
+      "old": "47",
+      "new": "47",
+      "by": "advisory"
+    },
+    {
+      "old": "48",
+      "new": "48",
+      "by": "advisory"
+    },
+    {
+      "old": "49",
+      "new": "49",
+      "by": "advisory"
+    },
+    {
+      "old": "50",
+      "new": "50",
+      "by": "advisory"
+    },
+    {
+      "old": "51",
+      "new": "51",
+      "by": "advisory"
+    },
+    {
+      "old": "52",
+      "new": "52",
+      "by": "advisory"
+    },
+    {
+      "old": "53",
+      "new": "53",
+      "by": "advisory"
+    },
+    {
+      "old": "54",
+      "new": "54",
+      "by": "advisory"
+    },
+    {
+      "old": "55",
+      "new": "55",
+      "by": "advisory"
+    },
+    {
+      "old": "56",
+      "new": "56",
+      "by": "advisory"
+    },
+    {
+      "old": "57",
+      "new": "57",
+      "by": "advisory"
+    },
+    {
+      "old": "58",
+      "new": "58",
+      "by": "advisory"
+    },
+    {
+      "old": "59",
+      "new": "59",
+      "by": "advisory"
+    },
+    {
+      "old": "60",
+      "new": "60",
+      "by": "advisory"
+    },
+    {
+      "old": "61",
+      "new": "61",
+      "by": "advisory"
+    },
+    {
+      "old": "62",
+      "new": "62",
+      "by": "advisory"
+    },
+    {
+      "old": "63",
+      "new": "63",
+      "by": "advisory"
+    },
+    {
+      "old": "64",
+      "new": "64",
+      "by": "advisory"
+    },
+    {
+      "old": "65",
+      "new": "65",
+      "by": "advisory"
+    },
+    {
+      "old": "66",
+      "new": "66",
+      "by": "advisory"
+    },
+    {
+      "old": "67",
+      "new": "67",
+      "by": "advisory"
+    },
+    {
+      "old": "68",
+      "new": "68",
+      "by": "advisory"
+    },
+    {
+      "old": "69",
+      "new": "69",
+      "by": "advisory"
+    },
+    {
+      "old": "70",
+      "new": "70",
+      "by": "advisory"
+    },
+    {
+      "old": "71",
+      "new": "71",
+      "by": "advisory"
+    },
+    {
+      "old": "72",
+      "new": "72",
+      "by": "advisory"
+    },
+    {
+      "old": "73",
+      "new": "73",
+      "by": "advisory"
+    },
+    {
+      "old": "74",
+      "new": "74",
+      "by": "advisory"
+    },
+    {
+      "old": "75",
+      "new": "75",
+      "by": "advisory"
+    },
+    {
+      "old": "76",
+      "new": "76",
+      "by": "advisory"
+    },
+    {
+      "old": "77",
+      "new": "77",
+      "by": "advisory"
+    },
+    {
+      "old": "78",
+      "new": "78",
+      "by": "advisory"
+    },
+    {
+      "old": "79",
+      "new": "79",
+      "by": "advisory"
+    },
+    {
+      "old": "80",
+      "new": "80",
+      "by": "advisory"
+    },
+    {
+      "old": "81",
+      "new": "81",
+      "by": "advisory"
+    },
+    {
+      "old": "82",
+      "new": "82",
+      "by": "advisory"
+    },
+    {
+      "old": "83",
+      "new": "83",
+      "by": "advisory"
+    },
+    {
+      "old": "84",
+      "new": "84",
+      "by": "advisory"
+    },
+    {
+      "old": "85",
+      "new": "85",
+      "by": "advisory"
+    },
+    {
+      "old": "86",
+      "new": "86",
+      "by": "advisory"
+    },
+    {
+      "old": "87",
+      "new": "87",
+      "by": "advisory"
+    },
+    {
+      "old": "88",
+      "new": "88",
+      "by": "advisory"
+    },
+    {
+      "old": "89",
+      "new": "89",
+      "by": "advisory"
+    },
+    {
+      "old": "90",
+      "new": "90",
+      "by": "advisory"
+    },
+    {
+      "old": "91",
+      "new": "91",
+      "by": "advisory"
+    },
+    {
+      "old": "92",
+      "new": "92",
+      "by": "advisory"
+    },
+    {
+      "old": "93",
+      "new": "93",
+      "by": "advisory"
+    },
+    {
+      "old": "94",
+      "new": "94",
+      "by": "advisory"
+    },
+    {
+      "old": "95",
+      "new": "95",
+      "by": "advisory"
+    },
+    {
+      "old": "96",
+      "new": "96",
+      "by": "advisory"
+    },
+    {
+      "old": "97",
+      "new": "97",
+      "by": "advisory"
+    },
+    {
+      "old": "98",
+      "new": "98",
+      "by": "advisory"
+    },
+    {
+      "old": "99",
+      "new": "99",
+      "by": "advisory"
+    },
+    {
+      "old": "100",
+      "new": "100",
+      "by": "advisory"
+    },
+    {
+      "old": "101",
+      "new": "101",
+      "by": "advisory"
+    },
+    {
+      "old": "102",
+      "new": "102",
+      "by": "advisory"
+    },
+    {
+      "old": "103",
+      "new": "103",
+      "by": "advisory"
+    },
+    {
+      "old": "104",
+      "new": "104",
+      "by": "advisory"
+    },
+    {
+      "old": "105",
+      "new": "105",
+      "by": "advisory"
+    },
+    {
+      "old": "106",
+      "new": "106",
+      "by": "advisory"
+    },
+    {
+      "old": "107",
+      "new": "107",
+      "by": "advisory"
+    },
+    {
+      "old": "108",
+      "new": "108",
+      "by": "advisory"
+    },
+    {
+      "old": "109",
+      "new": "109",
+      "by": "advisory"
+    },
+    {
+      "old": "110",
+      "new": "110",
+      "by": "advisory"
+    },
+    {
+      "old": "111",
+      "new": "111",
+      "by": "advisory"
+    },
+    {
+      "old": "112",
+      "new": "112",
+      "by": "advisory"
+    },
+    {
+      "old": "113",
+      "new": "113",
+      "by": "advisory"
+    },
+    {
+      "old": "114",
+      "new": "114",
+      "by": "advisory"
+    },
+    {
+      "old": "115",
+      "new": "115",
+      "by": "advisory"
+    },
+    {
+      "old": "116",
+      "new": "116",
+      "by": "advisory"
+    },
+    {
+      "old": "117",
+      "new": "117",
+      "by": "advisory"
+    },
+    {
+      "old": "118",
+      "new": "118",
+      "by": "advisory"
+    },
+    {
+      "old": "119",
+      "new": "119",
+      "by": "advisory"
+    },
+    {
+      "old": "120",
+      "new": "120",
+      "by": "advisory"
+    },
+    {
+      "old": "121",
+      "new": "121",
+      "by": "advisory"
+    },
+    {
+      "old": "122",
+      "new": "122",
+      "by": "advisory"
+    },
+    {
+      "old": "123",
+      "new": "123",
+      "by": "advisory"
+    },
+    {
+      "old": "124",
+      "new": "124",
+      "by": "advisory"
+    },
+    {
+      "old": "125",
+      "new": "125",
+      "by": "advisory"
+    },
+    {
+      "old": "126",
+      "new": "126",
+      "by": "advisory"
+    },
+    {
+      "old": "127",
+      "new": "127",
+      "by": "advisory"
+    },
+    {
+      "old": "128",
+      "new": "128",
+      "by": "advisory"
+    },
+    {
+      "old": "129",
+      "new": "129",
+      "by": "advisory"
+    },
+    {
+      "old": "132",
+      "new": "130",
+      "by": "advisory"
+    },
+    {
+      "old": "133",
+      "new": "131",
+      "by": "advisory"
+    },
+    {
+      "old": "134",
+      "new": "132",
+      "by": "advisory"
+    },
+    {
+      "old": "135",
+      "new": "133",
+      "by": "advisory"
+    },
+    {
+      "old": "136",
+      "new": "134",
+      "by": "advisory"
+    },
+    {
+      "old": "137",
+      "new": "135",
+      "by": "advisory"
+    },
+    {
+      "old": "138",
+      "new": "136",
+      "by": "advisory"
+    },
+    {
+      "old": "139",
+      "new": "137",
+      "by": "advisory"
+    },
+    {
+      "old": "140",
+      "new": "138",
+      "by": "advisory"
+    },
+    {
+      "old": "141",
+      "new": "139",
+      "by": "advisory"
+    },
+    {
+      "old": "142",
+      "new": "140",
+      "by": "advisory"
+    },
+    {
+      "old": "143",
+      "new": "141",
+      "by": "advisory"
+    },
+    {
+      "old": "144",
+      "new": "142",
+      "by": "advisory"
+    },
+    {
+      "old": "145",
+      "new": "143",
+      "by": "advisory"
+    },
+    {
+      "old": "146",
+      "new": "144",
+      "by": "advisory"
+    },
+    {
+      "old": "147",
+      "new": "145",
+      "by": "advisory"
+    },
+    {
+      "old": "148",
+      "new": "146",
+      "by": "advisory"
+    },
+    {
+      "old": "149",
+      "new": "147",
+      "by": "advisory"
+    },
+    {
+      "old": "150",
+      "new": "148",
+      "by": "advisory"
+    },
+    {
+      "old": "151",
+      "new": "149",
+      "by": "advisory"
+    },
+    {
+      "old": "152",
+      "new": "150",
+      "by": "advisory"
+    },
+    {
+      "old": "153",
+      "new": "151",
+      "by": "advisory"
+    },
+    {
+      "old": "154",
+      "new": "152",
+      "by": "advisory"
+    },
+    {
+      "old": "155",
+      "new": "153",
+      "by": "advisory"
+    },
+    {
+      "old": "155-A",
+      "new": "154",
+      "by": "ra10151"
+    },
+    {
+      "old": "155-B",
+      "new": "155",
+      "by": "ra10151"
+    },
+    {
+      "old": "155-C",
+      "new": "156",
+      "by": "ra10151"
+    },
+    {
+      "old": "155-D",
+      "new": "157",
+      "by": "ra10151"
+    },
+    {
+      "old": "155-E",
+      "new": "158",
+      "by": "ra10151"
+    },
+    {
+      "old": "155-F",
+      "new": "159",
+      "by": "ra10151"
+    },
+    {
+      "old": "155-G",
+      "new": "160",
+      "by": "ra10151"
+    },
+    {
+      "old": "155-H",
+      "new": "161",
+      "by": "ra10151"
+    },
+    {
+      "old": "156",
+      "new": "162",
+      "by": "advisory"
+    },
+    {
+      "old": "157",
+      "new": "163",
+      "by": "advisory"
+    },
+    {
+      "old": "158",
+      "new": "164",
+      "by": "advisory"
+    },
+    {
+      "old": "159",
+      "new": "165",
+      "by": "advisory"
+    },
+    {
+      "old": "160",
+      "new": "166",
+      "by": "advisory"
+    },
+    {
+      "old": "161",
+      "new": "167",
+      "by": "advisory"
+    },
+    {
+      "old": "162",
+      "new": "168",
+      "by": "advisory"
+    },
+    {
+      "old": "163",
+      "new": "169",
+      "by": "advisory"
+    },
+    {
+      "old": "164",
+      "new": "170",
+      "by": "advisory"
+    },
+    {
+      "old": "165",
+      "new": "171",
+      "by": "advisory"
+    },
+    {
+      "old": "166",
+      "new": "172",
+      "by": "advisory"
+    },
+    {
+      "old": "167",
+      "new": "173",
+      "by": "advisory"
+    },
+    {
+      "old": "168",
+      "new": "174",
+      "by": "advisory"
+    },
+    {
+      "old": "169",
+      "new": "175",
+      "by": "advisory"
+    },
+    {
+      "old": "170",
+      "new": "176",
+      "by": "advisory"
+    },
+    {
+      "old": "171",
+      "new": "177",
+      "by": "advisory"
+    },
+    {
+      "old": "172",
+      "new": "178",
+      "by": "advisory"
+    },
+    {
+      "old": "173",
+      "new": "179",
+      "by": "advisory"
+    },
+    {
+      "old": "174",
+      "new": "180",
+      "by": "advisory"
+    },
+    {
+      "old": "175",
+      "new": "181",
+      "by": "advisory"
+    },
+    {
+      "old": "176",
+      "new": "182",
+      "by": "advisory"
+    },
+    {
+      "old": "177",
+      "new": "183",
+      "by": "advisory"
+    },
+    {
+      "old": "178",
+      "new": "184",
+      "by": "advisory"
+    },
+    {
+      "old": "179",
+      "new": "185",
+      "by": "advisory"
+    },
+    {
+      "old": "180",
+      "new": "186",
+      "by": "advisory"
+    },
+    {
+      "old": "181",
+      "new": "187",
+      "by": "advisory"
+    },
+    {
+      "old": "182",
+      "new": "188",
+      "by": "advisory"
+    },
+    {
+      "old": "183",
+      "new": "189",
+      "by": "advisory"
+    },
+    {
+      "old": "184",
+      "new": "190",
+      "by": "advisory"
+    },
+    {
+      "old": "185",
+      "new": "191",
+      "by": "advisory"
+    },
+    {
+      "old": "186",
+      "new": "192",
+      "by": "advisory"
+    },
+    {
+      "old": "187",
+      "new": "193",
+      "by": "advisory"
+    },
+    {
+      "old": "188",
+      "new": "194",
+      "by": "advisory"
+    },
+    {
+      "old": "189",
+      "new": "195",
+      "by": "advisory"
+    },
+    {
+      "old": "190",
+      "new": "196",
+      "by": "advisory"
+    },
+    {
+      "old": "191",
+      "new": "197",
+      "by": "advisory"
+    },
+    {
+      "old": "192",
+      "new": "198",
+      "by": "advisory"
+    },
+    {
+      "old": "193",
+      "new": "199",
+      "by": "advisory"
+    },
+    {
+      "old": "194",
+      "new": "200",
+      "by": "advisory"
+    },
+    {
+      "old": "195",
+      "new": "201",
+      "by": "advisory"
+    },
+    {
+      "old": "196",
+      "new": "202",
+      "by": "advisory"
+    },
+    {
+      "old": "197",
+      "new": "203",
+      "by": "advisory"
+    },
+    {
+      "old": "198",
+      "new": "204",
+      "by": "advisory"
+    },
+    {
+      "old": "199",
+      "new": "205",
+      "by": "advisory"
+    },
+    {
+      "old": "200",
+      "new": "206",
+      "by": "advisory"
+    },
+    {
+      "old": "201",
+      "new": "207",
+      "by": "advisory"
+    },
+    {
+      "old": "202",
+      "new": "208",
+      "by": "advisory"
+    },
+    {
+      "old": "203",
+      "new": "209",
+      "by": "advisory"
+    },
+    {
+      "old": "204",
+      "new": "210",
+      "by": "advisory"
+    },
+    {
+      "old": "205",
+      "new": "211",
+      "by": "advisory"
+    },
+    {
+      "old": "206",
+      "new": "212",
+      "by": "advisory"
+    },
+    {
+      "old": "207",
+      "new": "213",
+      "by": "advisory"
+    },
+    {
+      "old": "208",
+      "new": "214",
+      "by": "advisory"
+    },
+    {
+      "old": "208-A",
+      "new": "215",
+      "by": "advisory"
+    },
+    {
+      "old": "209",
+      "new": "216",
+      "by": "advisory"
+    },
+    {
+      "old": "210",
+      "new": "217",
+      "by": "advisory"
+    },
+    {
+      "old": "211",
+      "new": "218",
+      "by": "advisory"
+    },
+    {
+      "old": "212",
+      "new": "219",
+      "by": "advisory"
+    },
+    {
+      "old": "213",
+      "new": "220",
+      "by": "advisory"
+    },
+    {
+      "old": "214",
+      "new": "221",
+      "by": "advisory"
+    },
+    {
+      "old": "215",
+      "new": "222",
+      "by": "advisory"
+    },
+    {
+      "old": "216",
+      "new": "223",
+      "by": "advisory"
+    },
+    {
+      "old": "217",
+      "new": "224",
+      "by": "advisory"
+    },
+    {
+      "old": "218",
+      "new": "225",
+      "by": "advisory"
+    },
+    {
+      "old": "219",
+      "new": "226",
+      "by": "advisory"
+    },
+    {
+      "old": "221",
+      "new": "227",
+      "by": "advisory"
+    },
+    {
+      "old": "222",
+      "new": "228",
+      "by": "advisory"
+    },
+    {
+      "old": "223",
+      "new": "229",
+      "by": "advisory"
+    },
+    {
+      "old": "224",
+      "new": "230",
+      "by": "advisory"
+    },
+    {
+      "old": "225",
+      "new": "231",
+      "by": "advisory"
+    },
+    {
+      "old": "226",
+      "new": "232",
+      "by": "advisory"
+    },
+    {
+      "old": "227",
+      "new": "233",
+      "by": "advisory"
+    },
+    {
+      "old": "228",
+      "new": "234",
+      "by": "advisory"
+    },
+    {
+      "old": "229",
+      "new": "235",
+      "by": "advisory"
+    },
+    {
+      "old": "230",
+      "new": "236",
+      "by": "advisory"
+    },
+    {
+      "old": "231",
+      "new": "237",
+      "by": "advisory"
+    },
+    {
+      "old": "232",
+      "new": "238",
+      "by": "advisory"
+    },
+    {
+      "old": "233",
+      "new": "239",
+      "by": "advisory"
+    },
+    {
+      "old": "234",
+      "new": "240",
+      "by": "advisory"
+    },
+    {
+      "old": "234-A",
+      "new": "241",
+      "by": "advisory"
+    },
+    {
+      "old": "235",
+      "new": "242",
+      "by": "advisory"
+    },
+    {
+      "old": "236",
+      "new": "243",
+      "by": "advisory"
+    },
+    {
+      "old": "237",
+      "new": "244",
+      "by": "advisory"
+    },
+    {
+      "old": "238",
+      "new": "245",
+      "by": "advisory"
+    },
+    {
+      "old": "238-A",
+      "new": "246",
+      "by": "advisory"
+    },
+    {
+      "old": "239",
+      "new": "247",
+      "by": "advisory"
+    },
+    {
+      "old": "239-A",
+      "new": "248",
+      "by": "advisory"
+    },
+    {
+      "old": "240",
+      "new": "249",
+      "by": "advisory"
+    },
+    {
+      "old": "241",
+      "new": "250",
+      "by": "advisory"
+    },
+    {
+      "old": "242",
+      "new": "251",
+      "by": "advisory"
+    },
+    {
+      "old": "242-A",
+      "new": "252",
+      "by": "advisory"
+    },
+    {
+      "old": "243",
+      "new": "253",
+      "by": "advisory"
+    },
+    {
+      "old": "244",
+      "new": "254",
+      "by": "advisory"
+    },
+    {
+      "old": "245",
+      "new": "255",
+      "by": "advisory"
+    },
+    {
+      "old": "245-A",
+      "new": "256",
+      "by": "advisory"
+    },
+    {
+      "old": "246",
+      "new": "257",
+      "by": "advisory"
+    },
+    {
+      "old": "247",
+      "new": "258",
+      "by": "advisory"
+    },
+    {
+      "old": "248",
+      "new": "259",
+      "by": "advisory"
+    },
+    {
+      "old": "249",
+      "new": "260",
+      "by": "advisory"
+    },
+    {
+      "old": "250",
+      "new": "261",
+      "by": "advisory"
+    },
+    {
+      "old": "251",
+      "new": "262",
+      "by": "advisory"
+    },
+    {
+      "old": "252",
+      "new": "263",
+      "by": "advisory"
+    },
+    {
+      "old": "253",
+      "new": "264",
+      "by": "advisory"
+    },
+    {
+      "old": "253-A",
+      "new": "265",
+      "by": "advisory"
+    },
+    {
+      "old": "254",
+      "new": "266",
+      "by": "advisory"
+    },
+    {
+      "old": "255",
+      "new": "267",
+      "by": "advisory"
+    },
+    {
+      "old": "256",
+      "new": "268",
+      "by": "advisory"
+    },
+    {
+      "old": "257",
+      "new": "269",
+      "by": "advisory"
+    },
+    {
+      "old": "258",
+      "new": "270",
+      "by": "advisory"
+    },
+    {
+      "old": "258-A",
+      "new": "271",
+      "by": "advisory"
+    },
+    {
+      "old": "259",
+      "new": "272",
+      "by": "advisory"
+    },
+    {
+      "old": "260",
+      "new": "273",
+      "by": "advisory"
+    },
+    {
+      "old": "261",
+      "new": "274",
+      "by": "advisory"
+    },
+    {
+      "old": "262",
+      "new": "275",
+      "by": "advisory"
+    },
+    {
+      "old": "262-A",
+      "new": "276",
+      "by": "advisory"
+    },
+    {
+      "old": "262-B",
+      "new": "277",
+      "by": "advisory"
+    },
+    {
+      "old": "263",
+      "new": "278",
+      "by": "advisory"
+    },
+    {
+      "old": "264",
+      "new": "279",
+      "by": "advisory"
+    },
+    {
+      "old": "265",
+      "new": "280",
+      "by": "advisory"
+    },
+    {
+      "old": "266",
+      "new": "281",
+      "by": "advisory"
+    },
+    {
+      "old": "267",
+      "new": "282",
+      "by": "advisory"
+    },
+    {
+      "old": "268",
+      "new": "283",
+      "by": "advisory"
+    },
+    {
+      "old": "269",
+      "new": "284",
+      "by": "advisory"
+    },
+    {
+      "old": "270",
+      "new": "285",
+      "by": "advisory"
+    },
+    {
+      "old": "271",
+      "new": "286",
+      "by": "advisory"
+    },
+    {
+      "old": "272",
+      "new": "287",
+      "by": "advisory"
+    },
+    {
+      "old": "273",
+      "new": "288",
+      "by": "advisory"
+    },
+    {
+      "old": "274",
+      "new": "289",
+      "by": "advisory"
+    },
+    {
+      "old": "275",
+      "new": "290",
+      "by": "advisory"
+    },
+    {
+      "old": "276",
+      "new": "291",
+      "by": "advisory"
+    },
+    {
+      "old": "277",
+      "new": "292",
+      "by": "advisory"
+    },
+    {
+      "old": "278",
+      "new": "293",
+      "by": "advisory"
+    },
+    {
+      "old": "279",
+      "new": "294",
+      "by": "advisory"
+    },
+    {
+      "old": "280",
+      "new": "295",
+      "by": "advisory"
+    },
+    {
+      "old": "281",
+      "new": "296",
+      "by": "advisory"
+    },
+    {
+      "old": "282",
+      "new": "297",
+      "by": "advisory"
+    },
+    {
+      "old": "283",
+      "new": "298",
+      "by": "advisory"
+    },
+    {
+      "old": "284",
+      "new": "299",
+      "by": "advisory"
+    },
+    {
+      "old": "285",
+      "new": "300",
+      "by": "advisory"
+    },
+    {
+      "old": "286",
+      "new": "301",
+      "by": "advisory"
+    },
+    {
+      "old": "287",
+      "new": "302",
+      "by": "advisory"
+    },
+    {
+      "old": "287-A",
+      "new": "302-A",
+      "by": "ra10789"
+    },
+    {
+      "old": "288",
+      "new": "303",
+      "by": "advisory"
+    },
+    {
+      "old": "289",
+      "new": "304",
+      "by": "advisory"
+    },
+    {
+      "old": "290",
+      "new": "305",
+      "by": "advisory"
+    },
+    {
+      "old": "291",
+      "new": "306",
+      "by": "advisory"
+    },
+    {
+      "old": "292",
+      "new": "307",
+      "by": "advisory"
+    },
+    {
+      "old": "293",
+      "new": "308",
+      "by": "advisory"
+    },
+    {
+      "old": "294",
+      "new": "309",
+      "by": "advisory"
+    },
+    {
+      "old": "295",
+      "new": "310",
+      "by": "advisory"
+    },
+    {
+      "old": "296",
+      "new": "311",
+      "by": "advisory"
+    },
+    {
+      "old": "297",
+      "new": "312",
+      "by": "advisory"
+    },
+    {
+      "old": "298",
+      "new": "313",
+      "by": "advisory"
+    },
+    {
+      "old": "299",
+      "new": "314",
+      "by": "advisory"
+    },
+    {
+      "old": "300",
+      "new": "315",
+      "by": "advisory"
+    },
+    {
+      "old": "301",
+      "new": "316",
+      "by": "advisory"
+    },
+    {
+      "old": "302",
+      "new": "317",
+      "by": "advisory"
+    }
+  ]
+}

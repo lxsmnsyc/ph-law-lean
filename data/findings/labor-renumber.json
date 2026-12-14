@@ -1,0 +1,100 @@
+{
+  "findings": [
+    {
+      "id": "labor-renumber-map",
+      "instrument": [
+        "labor"
+      ],
+      "category": "history",
+      "proof": "lean",
+      "statement": "DOLE Department Advisory No. 001-15 (2015) renumbers the Labor Code. As read from the saved advisory (data/labor/renumbering.json), the map has 318 pairs from the ids of this repo (the numbers before 2015) to the advisory's numbers 1 to 317 and 302-A. It is one-to-one on both sides. The old ids are the 306 articles with text on 2019-10-01 and the 12 household articles (141 to 152) that RA 10361 repealed and the advisory still lists. RA 10151 repeals Arts. 130 and 131, so old 132 on is two lower, and its night workers chapter (new 154 to 161, ids 155-A to 155-H) shifts the rest back up by eight; RA 10741 (old 213 and 215 are 220 and 222) and RA 10757 (old 287 is 302) print the new numbers and agree with the map. The kernel proves the map from lists generated from the JSON; the parser of the advisory is not part of the proof.",
+      "articles": [
+        "labor.art130",
+        "labor.art213",
+        "labor.art287"
+      ],
+      "names": [
+        "PhLaw.renumbering.labor.old_keys_ok",
+        "PhLaw.renumbering.labor.new_keys_ok",
+        "PhLaw.renumbering.labor.article_keys_ok",
+        "PhLaw.renumbering.labor.live_ok",
+        "PhLaw.renumbering.labor.old_increasing",
+        "PhLaw.renumbering.labor.new_increasing",
+        "PhLaw.renumbering.labor.one_to_one",
+        "PhLaw.renumbering.labor.new_run",
+        "PhLaw.renumbering.labor.new_suffixed",
+        "PhLaw.renumbering.labor.live_covered",
+        "PhLaw.renumbering.labor.live_mem",
+        "PhLaw.renumbering.labor.repealed_exact",
+        "PhLaw.renumbering.labor.repealed_have_articles",
+        "PhLaw.renumbering.labor.repealed_not_live",
+        "PhLaw.renumbering.labor.pair_count",
+        "PhLaw.renumbering.labor.retirement",
+        "PhLaw.renumbering.labor.nlrc",
+        "PhLaw.renumbering.labor.book3_shift"
+      ],
+      "file": "PhLaw/Renumbering/Labor.lean",
+      "quotes": []
+    },
+    {
+      "id": "labor-renumber-art302-retirement",
+      "instrument": [
+        "labor"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Arts. 287 (Violation of this provision ... under Article 302 of this Code) and 287-A (benefits provided for under Article 302 of this Code), as written by RA 10757 and RA 10789, print the 2015 number of Retirement. In the ids of this repo 302 is the Repealing clause. In the advisory's numbering 302 is Retirement (id 287) and the penal provisions are Art. 303 (id 288), so the sentence in Art. 287 names the article that holds it and not the penalties. A reader who takes the numbers of this repo reads 'Article 302' as the Repealing clause. The kernel proves the map (302 is old 287, old 302 is 317, old 288 is 303) and the headings of the four ids.",
+      "articles": [
+        "labor.art287",
+        "labor.art287A",
+        "labor.art302",
+        "labor.art288"
+      ],
+      "names": [
+        "PhLaw.Findings.LaborRenumber.art287_penal",
+        "PhLaw.Findings.LaborRenumber.art287a_benefits",
+        "PhLaw.Findings.LaborRenumber.art302_is_retirement",
+        "PhLaw.Findings.LaborRenumber.art302_headings"
+      ],
+      "file": "PhLaw/Findings/LaborRenumber.lean",
+      "quotes": [
+        {
+          "article": "labor.art287",
+          "at": "2019-10-01",
+          "text": "subject to the penal provisions provided under Article 302 of this Code"
+        },
+        {
+          "article": "labor.art287A",
+          "at": "2019-10-01",
+          "text": "all retirement benefits provided for under Article 302 of this Code"
+        }
+      ]
+    },
+    {
+      "id": "labor-renumber-art237-ref284",
+      "instrument": [
+        "labor"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "Art. 237 opens 'Subject to Article 284, if the applicant for registration is a federation or a national union'. In the ids of this repo 284 is Disease as Ground for Termination, which the advisory numbers 299. In the advisory's numbering 284 is the prohibition against aliens (id 269). Under neither numbering is the target about registration of federations. The text predates 2015 and was not changed by the renumbering, so the dead number is not caused by it; the renumbering only gives the number a second wrong meaning.",
+      "articles": [
+        "labor.art237",
+        "labor.art284",
+        "labor.art269"
+      ],
+      "names": [
+        "PhLaw.Findings.LaborRenumber.art237_subject",
+        "PhLaw.Findings.LaborRenumber.art284_either_way"
+      ],
+      "file": "PhLaw/Findings/LaborRenumber.lean",
+      "quotes": [
+        {
+          "article": "labor.art237",
+          "at": "2019-10-01",
+          "text": "Subject to Article 284, if the applicant for registration is a federation or a national union"
+        }
+      ]
+    }
+  ]
+}

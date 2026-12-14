@@ -124,6 +124,7 @@ import PhLaw.Findings.FamilyRefs
 import PhLaw.Findings.FamilyTypos
 import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
+import PhLaw.Findings.LaborRenumber
 import PhLaw.Findings.NircHistory
 import PhLaw.Findings.NircRefs
 import PhLaw.Findings.NircTax
@@ -206,6 +207,7 @@ import PhLaw.Refs.Nirc
 import PhLaw.Refs.Ra9344
 import PhLaw.Refs.Ra9346
 import PhLaw.Refs.Rpc
+import PhLaw.Renumbering.Labor
 import PhLaw.Rpc
 import PhLaw.Rpc.Book1.Title00
 import PhLaw.Rpc.Book1.Title01
@@ -752,6 +754,30 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Isl.sec2_pardon
 #print axioms PhLaw.Isl.sec2_final
 #print axioms PhLaw.Isl.sec1_prison_sentence
+#print axioms PhLaw.renumbering.labor.old_keys_ok
+#print axioms PhLaw.renumbering.labor.new_keys_ok
+#print axioms PhLaw.renumbering.labor.article_keys_ok
+#print axioms PhLaw.renumbering.labor.live_ok
+#print axioms PhLaw.renumbering.labor.old_increasing
+#print axioms PhLaw.renumbering.labor.new_increasing
+#print axioms PhLaw.renumbering.labor.one_to_one
+#print axioms PhLaw.renumbering.labor.new_run
+#print axioms PhLaw.renumbering.labor.new_suffixed
+#print axioms PhLaw.renumbering.labor.live_covered
+#print axioms PhLaw.renumbering.labor.live_mem
+#print axioms PhLaw.renumbering.labor.repealed_exact
+#print axioms PhLaw.renumbering.labor.repealed_have_articles
+#print axioms PhLaw.renumbering.labor.repealed_not_live
+#print axioms PhLaw.renumbering.labor.pair_count
+#print axioms PhLaw.renumbering.labor.retirement
+#print axioms PhLaw.renumbering.labor.nlrc
+#print axioms PhLaw.renumbering.labor.book3_shift
+#print axioms PhLaw.Findings.LaborRenumber.art287_penal
+#print axioms PhLaw.Findings.LaborRenumber.art287a_benefits
+#print axioms PhLaw.Findings.LaborRenumber.art302_is_retirement
+#print axioms PhLaw.Findings.LaborRenumber.art302_headings
+#print axioms PhLaw.Findings.LaborRenumber.art237_subject
+#print axioms PhLaw.Findings.LaborRenumber.art284_either_way
 #print axioms PhLaw.Findings.NircHistory.section_counts
 #print axioms PhLaw.Findings.NircHistory.sec109_most_versions
 #print axioms PhLaw.Findings.NircHistory.sec109_only_section_with_eleven
@@ -1357,3 +1383,7 @@ import PhLawTest.Mutation
 #print axioms PhLaw.refs.okAll_cons
 #print axioms PhLaw.refs.okAll_of_merge
 #print axioms PhLaw.refs.okAll_of_okMerge
+#print axioms PhLaw.renumbering.labor.codes_ok
+#print axioms PhLaw.renumbering.labor.incr_gt
+#print axioms PhLaw.renumbering.labor.incr_nodup
+#print axioms PhLaw.renumbering.labor.subseq_sublist
