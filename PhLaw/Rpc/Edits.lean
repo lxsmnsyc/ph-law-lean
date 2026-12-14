@@ -440,11 +440,6 @@ def eo62 : List Edit := [
   -- Art. 235, replace
   .replace 240 (text! "The penalty of prision correccional in its medium period to prision mayor in its minimum period, in addition to his liability for the physical injuries or damage caused, shall be imposed upon any public officer or employee who shall overdo himself in the correction or handling of a prisoner or detention prisoner under his charge, by the imposition of punishments not authorized by the regulations, or by inflicting such punishments in a cruel and humiliating manner.\nIf the purpose of the maltreatment is to extort a confession, or to obtain some information from the prisoner, the offender shall be punished by prision mayor in its minimum period, temporary absolute disqualification and a fine not exceeding six thousand (P6,000.00) pesos, in addition to his liability for the physical injuries or damage caused.")]
 
-/-- EO No. 191, effective 1987-06-10. -/
-def eo191 : List Edit := [
-  -- Art. 125, replace
-  .replace 126 (text! "The penalties provided in the next preceding article shall be imposed upon the public officer or employee who shall detain any person for some legal ground and shall fail to deliver such person to the proper judicial authorities within the period of: six hours, for crimes or offenses punishable by light penalties, or their equivalent; nine hours, for crimes or offenses punishable by correctional penalties, or their equivalent; and eighteen hours, for crimes or offenses punishable by afflictive or capital penalties, or their equivalent.\nIn every case, the person detained shall be informed of the cause of his detention and shall be allowed, upon his request, to communicate and confer at any time with his attorney or counsel.")]
-
 /-- EO No. 187, effective 1987-06-15. -/
 def eo187 : List Edit := [
   -- Art. 142-A, repeal
@@ -480,6 +475,11 @@ def eo187 : List Edit := [
   -- Art. 179, replace
   .replace 183 (text! "The penalty of arresto mayor shall be imposed upon any person who shall publicly and improperly make use of insignia, uniforms or dress pertaining to an office not held by such person or to a class of persons of Which he is not a member.")]
 
+/-- EO No. 191, effective 1987-06-29. -/
+def eo191 : List Edit := [
+  -- Art. 125, replace
+  .replace 126 (text! "The penalties provided in the next preceding article shall be imposed upon the public officer or employee who shall detain any person for some legal ground and shall fail to deliver such person to the proper judicial authorities within the period of: six hours, for crimes or offenses punishable by light penalties, or their equivalent; nine hours, for crimes or offenses punishable by correctional penalties, or their equivalent; and eighteen hours, for crimes or offenses punishable by afflictive or capital penalties, or their equivalent.\nIn every case, the person detained shall be informed of the cause of his detention and shall be allowed, upon his request, to communicate and confer at any time with his attorney or counsel.")]
+
 /-- EO No. 214, effective 1987-07-28. -/
 def eo214 : List Edit := [
   -- Art. 29, replace
@@ -490,7 +490,7 @@ def eo272 : List Edit := [
   -- Art. 125, replace
   .replace 126 (text! "The penalties provided in the next preceding article shall be imposed upon the public officer or employee who shall detain any person for some legal ground and shall fail to deliver such person to the proper judicial authorities within the period of twelve (12) hours, for crimes or offenses punishable by light penalties, or their equivalent; eighteen (18) hours, for crimes or offenses punishable by correctional penalties, or their equivalent, and thirty-six (36) hours, for crimes or offenses punishable by afflictive or capital penalties, or their equivalent.\nIn every case, the person detained shall be informed of the cause of his detention and shall be allowed, upon his request, to communicate and confer at any time with his attorney or counsel.")]
 
-/-- RA No. 6968, effective 1990-10-26. -/
+/-- RA No. 6968, effective 1990-10-28. -/
 def ra6968 : List Edit := [
   -- Art. 134, replace
   .replace 135 (text! "The crime of rebellion or insurrection is committed by rising and taking arms against the Government for the purpose of removing from the allegiance to said Government or its laws, the territory of the Republic of the Philippines or any part thereof, of any body of land, naval or other armed forces, or depriving the Chief Executive or the Legislature, wholly or partially, of any of their powers or prerogatives."),
@@ -801,7 +801,7 @@ def ra11362 : List Edit := [
   -- Art. 88-a, insert
   .insert 89 (text! "The court in the discretion may, in lieu of service in jail, require that the penalties of arresto menor and arresto mayor may be served by the defendant by rendering community service in the place where the crime was committed, under such terms as the court shall determine, taking into consideration the gravity of offense and the circumstances of the case, which shall be under the supervision of a probation officer: Provided, That the court will prepare an order imposing the community service, specifying the number of hours to be worked and the period within which to complete the service. The order is then referred to the assigned probation officer who shall have responsibility of the defendant.\nThe defendant shall likewise be required to undergo rehabilitative counseling under the social welfare and development office of the city or municipality concerned with the assistance of the Department of Social Welfare and Development (DSWD). In requiring community service, the court shall consider the welfare of the society and the reasonable probability that the person sentenced shall not violate the law while rendering a public service.\nCommunity service shall consist of any actual physical activity which inculcates civic consciousness, and is intended towards the improvement of a public work or promotion of a public service.\nIf the defendant violates the terms of the community service, the court shall order his/her re-arrest and the defendant shall serve the full term of the penalty, as the case may be, in jail, or in the house of the defendant as provided under Article 88. However, if the defendant has fully complied with the terms of the community service, the court shall order the release of the defendant unless detained for some other offenses.\nThe privilege of rendering community service in lieu of service in jail shall be availed of only once.")]
 
-/-- RA No. 11594, effective 2021-10-29. -/
+/-- RA No. 11594, effective 2021-11-30. -/
 def ra11594 : List Edit := [
   -- Art. 183, replace
   .replace 187 (text! "The penalty of prision mayor in its minimum period shall be imposed upon any person who, knowingly making untruthful statements and not being included in the provisions of the next preceding articles, shall testify under oath, or make an affidavit, upon any material matter before a competent person authorized to administer an oath in cases in which the law so requires. Any person who, in case of a solemn affirmation made in lieu of an oath, shall commit any of the falsehoods mentioned in this and the three preceding articles of this section, shall suffer the respective penalties provided therein: Provided, That is the person responsible for the commission of this felony is a public officer or employee, the penalty shall be imposed in its maximum period: Provided, finally, That the offender shall also suffer a fine not to exceed One million pesos (P1,000,000.00) and perpetual absolute disqualification from holding any appointive or elective position in the government or in any agency, entity, or instrumentality thereof."),

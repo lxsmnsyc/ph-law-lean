@@ -61,24 +61,24 @@ theorem art81_unchanged_since_ra8177 :
 
 cite art125_pd1404_1986 : rpc.art125 at 1986-11-09 says "and to be visited by his immediate relatives"
 cite art125_pd1404_after_eo59 : rpc.art125 at 1986-11-24 says "and to be visited by his immediate relatives"
-cite art125_pd1404_eve : rpc.art125 at 1987-06-09 says "and to be visited by his immediate relatives"
+cite art125_pd1404_eve : rpc.art125 at 1987-06-28 says "and to be visited by his immediate relatives"
 
 cite art125_ra1083_text : rpc.art125 at 1978-06-08 says "The penalties provided in the next preceding article shall be imposed upon the public officer"
 cite art125_pd1404_first_day : rpc.art125 at 1978-06-09 says "and to be visited by his immediate relatives"
 
-/-- Art. 125 has the same text on 1986-11-09 and on 1987-06-09. -/
+/-- Art. 125 has the same text on 1986-11-09 and on 1987-06-28. -/
 theorem art125_same_across_eo59 :
-    rpc.art125.at (date! 1986-11-09) = rpc.art125.at (date! 1987-06-09) := by
+    rpc.art125.at (date! 1986-11-09) = rpc.art125.at (date! 1987-06-28) := by
   decide +kernel
 
-/-- The 1987-06-10 text lacks the PD 1404 clause and equals the 1978-06-08 text. -/
+/-- The 1987-06-29 text lacks the PD 1404 clause and equals the 1978-06-08 text. -/
 theorem art125_eo191_removes_pd1404 :
-    rpc.art125 ⊨[1987-06-09] "and to be visited by his immediate relatives" ∧
-    ¬ rpc.art125 ⊨[1987-06-10] "and to be visited by his immediate relatives" := by
+    rpc.art125 ⊨[1987-06-28] "and to be visited by his immediate relatives" ∧
+    ¬ rpc.art125 ⊨[1987-06-29] "and to be visited by his immediate relatives" := by
   decide +kernel
 
 theorem art125_eo191_restores_ra1083 :
-    rpc.art125.at (date! 1987-06-10) = rpc.art125.at (date! 1978-06-08) := by
+    rpc.art125.at (date! 1987-06-29) = rpc.art125.at (date! 1978-06-08) := by
   decide +kernel
 
 /-! ## Art. 202: vagrancy before and after RA 10158 -/

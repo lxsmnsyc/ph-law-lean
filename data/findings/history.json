@@ -132,7 +132,7 @@
       ],
       "category": "history",
       "proof": "lean",
-      "statement": "Art. 125 has the PD 1404 clause 'and to be visited by his immediate relatives' on 1978-06-09, 1986-11-09, 1986-11-24 and 1987-06-09, and on 1987-06-10 (EO 191) its text equals the 1978-06-08 text again. EO 59 (1986-11-10) is not modeled: the amendment list records no text change (repeal without express revival), so the text is the same on 1986-11-09 and 1987-06-09.",
+      "statement": "Art. 125 has the PD 1404 clause 'and to be visited by his immediate relatives' on 1978-06-09, 1986-11-09, 1986-11-24 and 1987-06-28, and on 1987-06-29 (EO 191) its text equals the 1978-06-08 text again. EO 59 (1986-11-10) is not modeled: the amendment list records no text change (repeal without express revival), so the text is the same on 1986-11-09 and 1987-06-28.",
       "articles": [
         "rpc.art125"
       ],
@@ -170,7 +170,7 @@
         },
         {
           "article": "rpc.art125",
-          "at": "1987-06-09",
+          "at": "1987-06-28",
           "text": "and to be visited by his immediate relatives"
         }
       ]

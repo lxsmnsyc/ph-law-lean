@@ -394,14 +394,14 @@ theorem v19861124 :
     check [0] [] (keysAt (date! 1986-11-24) PhLaw.rpc.articles keys) = true := by
   decide +kernel
 
-/-- On 1987-06-10, 372 units run from 0 to 367 in order. -/
-theorem v19870610 :
-    check [0] [] (keysAt (date! 1987-06-10) PhLaw.rpc.articles keys) = true := by
-  decide +kernel
-
 /-- On 1987-06-15, 372 units run from 0 to 367 in order. -/
 theorem v19870615 :
     check [0] [] (keysAt (date! 1987-06-15) PhLaw.rpc.articles keys) = true := by
+  decide +kernel
+
+/-- On 1987-06-29, 372 units run from 0 to 367 in order. -/
+theorem v19870629 :
+    check [0] [] (keysAt (date! 1987-06-29) PhLaw.rpc.articles keys) = true := by
   decide +kernel
 
 /-- On 1987-07-28, 372 units run from 0 to 367 in order. -/
@@ -414,9 +414,9 @@ theorem v19870902 :
     check [0] [] (keysAt (date! 1987-09-02) PhLaw.rpc.articles keys) = true := by
   decide +kernel
 
-/-- On 1990-10-26, 373 units run from 0 to 367 in order. -/
-theorem v19901026 :
-    check [0] [] (keysAt (date! 1990-10-26) PhLaw.rpc.articles keys) = true := by
+/-- On 1990-10-28, 373 units run from 0 to 367 in order. -/
+theorem v19901028 :
+    check [0] [] (keysAt (date! 1990-10-28) PhLaw.rpc.articles keys) = true := by
   decide +kernel
 
 /-- On 1993-12-31, 374 units run from 0 to 367 in order. -/
@@ -479,9 +479,9 @@ theorem v20191001 :
     check [0] [] (keysAt (date! 2019-10-01) PhLaw.rpc.articles keys) = true := by
   decide +kernel
 
-/-- On 2021-10-29, 379 units run from 0 to 367 in order. -/
-theorem v20211029 :
-    check [0] [] (keysAt (date! 2021-10-29) PhLaw.rpc.articles keys) = true := by
+/-- On 2021-11-30, 379 units run from 0 to 367 in order. -/
+theorem v20211130 :
+    check [0] [] (keysAt (date! 2021-11-30) PhLaw.rpc.articles keys) = true := by
   decide +kernel
 
 /-- On 2022-03-23, 379 units run from 0 to 367 in order. -/

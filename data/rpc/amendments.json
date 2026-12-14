@@ -1303,23 +1303,6 @@
       "evidence": "found by Lawphil title search; confirmed on the Lawphil page; takes effect immediately; published in 82 OG No. 47, 5520 (November 24, 1986) per Supreme Court E-Library publication line (saved as elib-eo62.html); `effective` is the OG issue date"
     },
     {
-      "id": "eo191",
-      "title": "Modifying Executive Order No. 59",
-      "kind": "EO",
-      "number": "191",
-      "approved": "1987-06-10",
-      "effective": "1987-06-10",
-      "changes": [
-        {
-          "article": "125",
-          "action": "restore"
-        }
-      ],
-      "source": "https://lawphil.net/executive/execord/eo1987/eo_191_1987.html",
-      "sha256": "85c5b4d598d64453181c9e245775d6810c10125b7b00aed445877f3f19c88250",
-      "evidence": "found by cited by EO 214 as amending EO 59; confirmed on the Lawphil page; takes effect immediately; publication date not found; `effective` is the signing date; Sec. 1 adds to EO 59: \"Article 125 of the Revised Penal Code is hereby expressly revived, without the amendments under Presidential Decree No. 1404\"; the revived text is the RA 1083 text"
-    },
-    {
       "id": "eo187",
       "title": "Repealing Presidential Decrees Nos. 38, 942, 970, 1735, 1834, 1974, and 1996 and Articles 142-A and 142-B of the Revised Penal Code and Restoring Articles 135, 136, 137, 138, 140, 141, 143, 144, 146, 147, 177, 178, and 179 to Full Force and Effect as They Existed Before Said Amendatory Decrees",
       "kind": "EO",
@@ -1397,6 +1380,23 @@
       "evidence": "found by Lawphil title search; confirmed on the Lawphil page; takes effect immediately; published in 83 OG No. 24, 2812 (June 15, 1987) per Supreme Court E-Library publication line (saved as elib-eo187.html); `effective` is the OG issue date; Sec. 2: \"Articles 135, 136, 137, 138, 140, 141, 142, 143, 144, 146, 177, 178, and 179 of the Revised Penal Code are hereby restored to full force and effect as they existed before the said amendatory decrees\"; the title reads \"Restoring Articles 135, 136, 137, 138, 140, 141, 143, 144, 146, 147, 177, 178, and 179\"; the title restores Art. 147 and not 142, Sec. 2 restores Art. 142 and not 147; both are listed because the law's own words restore each"
     },
     {
+      "id": "eo191",
+      "title": "Modifying Executive Order No. 59",
+      "kind": "EO",
+      "number": "191",
+      "approved": "1987-06-10",
+      "effective": "1987-06-29",
+      "changes": [
+        {
+          "article": "125",
+          "action": "restore"
+        }
+      ],
+      "source": "https://lawphil.net/executive/execord/eo1987/eo_191_1987.html",
+      "sha256": "85c5b4d598d64453181c9e245775d6810c10125b7b00aed445877f3f19c88250",
+      "evidence": "found by cited by EO 214 as amending EO 59; confirmed on the Lawphil page; takes effect immediately; published in 83 OG No. 26, 3019 (June 29, 1987) per Supreme Court E-Library publication line, and `effective` is that issue date, as for EO 187, EO 200, EO 214 and EO 272 (signed 1987-06-10); Sec. 1 adds to EO 59: \"Article 125 of the Revised Penal Code is hereby expressly revived, without the amendments under Presidential Decree No. 1404\"; the revived text is the RA 1083 text"
+    },
+    {
       "id": "eo214",
       "title": "Further Amending Article 29 of the Revised Penal Code, as Amended",
       "kind": "EO",
@@ -1436,7 +1436,7 @@
       "kind": "RA",
       "number": "6968",
       "approved": "1990-10-24",
-      "effective": "1990-10-26",
+      "effective": "1990-10-28",
       "changes": [
         {
           "article": "134",
@@ -1457,7 +1457,7 @@
       ],
       "source": "https://lawphil.net/statutes/repacts/ra1990/ra_6968_1990.html",
       "sha256": "838003a8651b6d2f3c46d18a3e4e1f39cd4de4f6c55e862fdff1da0a5b9ec228",
-      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; takes effect on approval and publication; takes effect on approval and publication in two newspapers; published in Malaya and Philippine Times Journal on October 26, 1990 per Legaldex (https://legaldex.com/laws/coup-detat-law), a secondary source; OG 86 No. 52, 9864 (December 24, 1990) per the Senate record; Sec. 1 also renames the heading of Book Two, Title Three, Chapter One"
+      "evidence": "found by Lawphil title search and ChanRobles \"as amended\" note; confirmed on the Lawphil page; takes effect on approval and publication; takes effect on approval and publication in two newspapers; published in the Journal on 1990-10-26 and Malaya on 1990-10-28 (E-Library publication line: \"Malaya 10/28/90 ; Journal 10/26/90\"), so the two-newspaper clause was met on 1990-10-28 (Legaldex, a secondary source, says both on October 26, which the E-Library line does not support); OG 86 No. 52, 9864 (December 24, 1990) per the Senate record; Sec. 1 also renames the heading of Book Two, Title Three, Chapter One"
     },
     {
       "id": "ra7659",
@@ -2149,7 +2149,7 @@
       "kind": "RA",
       "number": "11594",
       "approved": "2021-10-29",
-      "effective": "2021-10-29",
+      "effective": "2021-11-30",
       "changes": [
         {
           "article": "183",
@@ -2162,7 +2162,7 @@
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2021/ra_11594_2021.html",
       "sha256": "17883c7b60df0801cb479b13da660b49cf27c41c6f58d00c400958dd6929f252",
-      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effectivity clause runs from publication; publication date not found; `effective` is the approval date"
+      "evidence": "found by Lawphil title search; confirmed on the Lawphil page; effectivity clause runs from publication; published in the Official Gazette on 2021-11-15 (E-Library publication line: 117 OG No. 46, 10888), so effective 2021-11-30"
     },
     {
       "id": "ra11648",

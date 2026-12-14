@@ -69,7 +69,7 @@ def s2000 : Schedule :=
 in which RA 9504 and RA 10963 first apply, not years that Sec. 24 states. Its last row prints "Over P5000,000", and `over` keeps
 that figure: incomes from P500,001 to P5,000,000 are in no row. -/
 def s2008 : Schedule :=
-  ⟨"s2008", date! 2008-06-17, (2008, some 2017),
+  ⟨"s2008", date! 2008-07-06, (2008, some 2017),
     rows1997 ++ [⟨5000000, none, 125000, 32, 500000⟩]⟩
 
 /-- TRAIN, Sec. 24(A)(2)(a): taxable years 2018 to 2022. -/
@@ -116,11 +116,11 @@ cite s1998_table : nirc.sec24 at 1998-01-01 says "Not over P10,000 | 5%\nOver P1
 
 cite s1999_s2000_proviso : nirc.sec24 at 1998-01-01 says "Provided, That effective January 1, 1999, the top marginal rate shall be thirty-three percent (33%) and effective January 1, 2000, the said rate shall be thirty-two percent (32%)."
 
-cite s2008_table : nirc.sec24 at 2008-06-17 says "Not over P10,000 | 5%\nOver P10,000 but not over P30,000 | P500+10% of the excess over P10,000\nOver P30,000 but not over P70,000 | P2,500+15% of the excess over P30,000\nOver P70,000 but not over P140,000 | P8,500+20% of the excess over P70,000\nOver P140,000 but not over P250,000 | P22,500+25% of the excess over P140,000\nOver P250,000 but not over P500,000 | P50,000+30% of the excess over P250,000\nOver P5000,000 | P125,000+32% of the excess over P500,000"
+cite s2008_table : nirc.sec24 at 2008-07-06 says "Not over P10,000 | 5%\nOver P10,000 but not over P30,000 | P500+10% of the excess over P10,000\nOver P30,000 but not over P70,000 | P2,500+15% of the excess over P30,000\nOver P70,000 but not over P140,000 | P8,500+20% of the excess over P70,000\nOver P140,000 but not over P250,000 | P22,500+25% of the excess over P140,000\nOver P250,000 but not over P500,000 | P50,000+30% of the excess over P250,000\nOver P5000,000 | P125,000+32% of the excess over P500,000"
 
-cite s2008_table_last : nirc.sec24 at 2016-06-10 says "Not over P10,000 | 5%\nOver P10,000 but not over P30,000 | P500+10% of the excess over P10,000\nOver P30,000 but not over P70,000 | P2,500+15% of the excess over P30,000\nOver P70,000 but not over P140,000 | P8,500+20% of the excess over P70,000\nOver P140,000 but not over P250,000 | P22,500+25% of the excess over P140,000\nOver P250,000 but not over P500,000 | P50,000+30% of the excess over P250,000\nOver P5000,000 | P125,000+32% of the excess over P500,000"
+cite s2008_table_last : nirc.sec24 at 2016-06-14 says "Not over P10,000 | 5%\nOver P10,000 but not over P30,000 | P500+10% of the excess over P10,000\nOver P30,000 but not over P70,000 | P2,500+15% of the excess over P30,000\nOver P70,000 but not over P140,000 | P8,500+20% of the excess over P70,000\nOver P140,000 but not over P250,000 | P22,500+25% of the excess over P140,000\nOver P250,000 but not over P500,000 | P50,000+30% of the excess over P250,000\nOver P5000,000 | P125,000+32% of the excess over P500,000"
 
-cite s1998_table_last : nirc.sec24 at 2006-11-21 says "Not over P10,000 | 5%\nOver P10,000 but not over P30,000 | P500+10% of the excess over P10,000\nOver P30,000 but not over P70,000 | P2,500+15% of the excess over P30,000\nOver P70,000 but not over P140,000 | P8,500+20% of the excess over P70,000\nOver P140,000 but not over P250,000 | P22,500+25% of the excess over P140,000\nOver P250,000 but not over P500,000 | P50,000+30% of the excess over P250,000\nOver P500,000 | P125,000+34% of the excess over P500,000 in 1998."
+cite s1998_table_last : nirc.sec24 at 2006-12-13 says "Not over P10,000 | 5%\nOver P10,000 but not over P30,000 | P500+10% of the excess over P10,000\nOver P30,000 but not over P70,000 | P2,500+15% of the excess over P30,000\nOver P70,000 but not over P140,000 | P8,500+20% of the excess over P70,000\nOver P140,000 but not over P250,000 | P22,500+25% of the excess over P140,000\nOver P250,000 but not over P500,000 | P50,000+30% of the excess over P250,000\nOver P500,000 | P125,000+34% of the excess over P500,000 in 1998."
 
 cite s2018_table : nirc.sec24 at 2018-01-01 says "(a) Tax Schedule Effective January 1, 2018 until December 31, 2022:\nNot over ₱250,000 | 0%\nOver ₱250,000 but not over ₱400,000 | 20% of the excess over ₱250,000\nOver ₱400,000 but not over ₱800,000 | ₱30,000 + 25% of the excess over ₱400,000\nOver ₱800,000 but not over ₱2,000,000 | ₱130,000 + 30% of the excess over ₱800,000\nOver ₱2,000,000 but not over ₱8,000,000 | ₱490,000 + 32% of the excess over ₱2,000,000\nOver ₱8,000,000 | ₱2,410,000 + 35% of the excess over ₱8,000,000"
 

@@ -259,7 +259,7 @@ def test_edits_apply_in_order():
     base = load(DATA / "versions/1998-01-01.json")
     laws = [law for law in amendments().values() if law["id"] in LAWS]
     versions = replay.replay_laws(base, laws, lambda law_id: edit_file(law_id))
-    assert versions[-1]["date"] == "2016-06-10"
+    assert versions[-1]["date"] == "2016-06-14"
     last = {a["id"]: a for a in versions[-1]["articles"]}
     assert all(a["text"] for a in last.values()), "nothing is repealed in this era"
     assert [a["id"] for a in versions[-1]["articles"]].count("289-A") == 1

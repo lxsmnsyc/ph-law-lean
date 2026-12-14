@@ -115,14 +115,14 @@ theorem v20040101 :
     check [32] [] (keysAt (date! 2004-01-01) PhLaw.nirc.articles keys) = true := by
   decide +kernel
 
-/-- On 2004-02-17, 292 units run from 1 to 292 in order. -/
-theorem v20040217 :
-    check [32] [] (keysAt (date! 2004-02-17) PhLaw.nirc.articles keys) = true := by
+/-- On 2004-03-20, 292 units run from 1 to 292 in order. -/
+theorem v20040320 :
+    check [32] [] (keysAt (date! 2004-03-20) PhLaw.nirc.articles keys) = true := by
   decide +kernel
 
-/-- On 2004-04-28, 292 units run from 1 to 292 in order. -/
-theorem v20040428 :
-    check [32] [] (keysAt (date! 2004-04-28) PhLaw.nirc.articles keys) = true := by
+/-- On 2004-05-21, 292 units run from 1 to 292 in order. -/
+theorem v20040521 :
+    check [32] [] (keysAt (date! 2004-05-21) PhLaw.nirc.articles keys) = true := by
   decide +kernel
 
 /-- On 2005-01-01, 292 units run from 1 to 292 in order. -/
@@ -135,24 +135,19 @@ theorem v20050701 :
     check [32] [] (keysAt (date! 2005-07-01) PhLaw.nirc.articles keys) = true := by
   decide +kernel
 
-/-- On 2006-11-21, 292 units run from 1 to 292 in order. -/
-theorem v20061121 :
-    check [32] [] (keysAt (date! 2006-11-21) PhLaw.nirc.articles keys) = true := by
+/-- On 2006-12-13, 292 units run from 1 to 292 in order. -/
+theorem v20061213 :
+    check [32] [] (keysAt (date! 2006-12-13) PhLaw.nirc.articles keys) = true := by
   decide +kernel
 
-/-- On 2008-06-17, 292 units run from 1 to 292 in order. -/
-theorem v20080617 :
-    check [32] [] (keysAt (date! 2008-06-17) PhLaw.nirc.articles keys) = true := by
+/-- On 2008-07-06, 292 units run from 1 to 292 in order. -/
+theorem v20080706 :
+    check [32] [] (keysAt (date! 2008-07-06) PhLaw.nirc.articles keys) = true := by
   decide +kernel
 
 /-- On 2009-03-20, 292 units run from 1 to 292 in order. -/
 theorem v20090320 :
     check [32] [] (keysAt (date! 2009-03-20) PhLaw.nirc.articles keys) = true := by
-  decide +kernel
-
-/-- On 2010-02-23, 292 units run from 1 to 292 in order. -/
-theorem v20100223 :
-    check [32] [] (keysAt (date! 2010-02-23) PhLaw.nirc.articles keys) = true := by
   decide +kernel
 
 /-- On 2010-03-08, 292 units run from 1 to 292 in order. -/
@@ -165,24 +160,29 @@ theorem v20100311 :
     check [32] [] (keysAt (date! 2010-03-11) PhLaw.nirc.articles keys) = true := by
   decide +kernel
 
-/-- On 2012-12-19, 293 units run from 1 to 292 in order. -/
-theorem v20121219 :
-    check [32] [] (keysAt (date! 2012-12-19) PhLaw.nirc.articles keys) = true := by
+/-- On 2010-04-01, 293 units run from 1 to 292 in order. -/
+theorem v20100401 :
+    check [32] [] (keysAt (date! 2010-04-01) PhLaw.nirc.articles keys) = true := by
   decide +kernel
 
-/-- On 2013-03-07, 293 units run from 1 to 292 in order. -/
-theorem v20130307 :
-    check [32] [] (keysAt (date! 2013-03-07) PhLaw.nirc.articles keys) = true := by
+/-- On 2012-12-21, 293 units run from 1 to 292 in order. -/
+theorem v20121221 :
+    check [32] [] (keysAt (date! 2012-12-21) PhLaw.nirc.articles keys) = true := by
   decide +kernel
 
-/-- On 2015-02-12, 293 units run from 1 to 292 in order. -/
-theorem v20150212 :
-    check [32] [] (keysAt (date! 2015-02-12) PhLaw.nirc.articles keys) = true := by
+/-- On 2013-05-28, 293 units run from 1 to 292 in order. -/
+theorem v20130528 :
+    check [32] [] (keysAt (date! 2013-05-28) PhLaw.nirc.articles keys) = true := by
   decide +kernel
 
-/-- On 2016-06-10, 293 units run from 1 to 292 in order. -/
-theorem v20160610 :
-    check [32] [] (keysAt (date! 2016-06-10) PhLaw.nirc.articles keys) = true := by
+/-- On 2015-03-01, 293 units run from 1 to 292 in order. -/
+theorem v20150301 :
+    check [32] [] (keysAt (date! 2015-03-01) PhLaw.nirc.articles keys) = true := by
+  decide +kernel
+
+/-- On 2016-06-14, 293 units run from 1 to 292 in order. -/
+theorem v20160614 :
+    check [32] [] (keysAt (date! 2016-06-14) PhLaw.nirc.articles keys) = true := by
   decide +kernel
 
 /-- On 2018-01-01, 301 units run from 1 to 292 in order. -/
@@ -190,14 +190,14 @@ theorem v20180101 :
     check [32] [] (keysAt (date! 2018-01-01) PhLaw.nirc.articles keys) = true := by
   decide +kernel
 
-/-- On 2019-02-14, 301 units run from 1 to 292 in order. -/
-theorem v20190214 :
-    check [32] [] (keysAt (date! 2019-02-14) PhLaw.nirc.articles keys) = true := by
+/-- On 2019-04-16, 301 units run from 1 to 292 in order. -/
+theorem v20190416 :
+    check [32] [] (keysAt (date! 2019-04-16) PhLaw.nirc.articles keys) = true := by
   decide +kernel
 
-/-- On 2019-03-29, 301 units run from 1 to 292 in order. -/
-theorem v20190329 :
-    check [32] [] (keysAt (date! 2019-03-29) PhLaw.nirc.articles keys) = true := by
+/-- On 2019-07-02, 301 units run from 1 to 292 in order. -/
+theorem v20190702 :
+    check [32] [] (keysAt (date! 2019-07-02) PhLaw.nirc.articles keys) = true := by
   decide +kernel
 
 /-- On 2020-01-01, 305 units run from 1 to 292 in order. -/
@@ -245,14 +245,14 @@ theorem v20241224 :
     check [32] [] (keysAt (date! 2024-12-24) PhLaw.nirc.articles keys) = true := by
   decide +kernel
 
-/-- On 2025-05-29, 334 units run from 1 to 313 in order. -/
-theorem v20250529 :
-    check [32] [] (keysAt (date! 2025-05-29) PhLaw.nirc.articles keys) = true := by
+/-- On 2025-06-19, 334 units run from 1 to 313 in order. -/
+theorem v20250619 :
+    check [32] [] (keysAt (date! 2025-06-19) PhLaw.nirc.articles keys) = true := by
   decide +kernel
 
-/-- On 2025-08-29, 334 units run from 1 to 313 in order. -/
-theorem v20250829 :
-    check [32] [] (keysAt (date! 2025-08-29) PhLaw.nirc.articles keys) = true := by
+/-- On 2025-09-17, 334 units run from 1 to 313 in order. -/
+theorem v20250917 :
+    check [32] [] (keysAt (date! 2025-09-17) PhLaw.nirc.articles keys) = true := by
   decide +kernel
 
 /-- On 2025-09-20, 339 units run from 1 to 313 in order. -/

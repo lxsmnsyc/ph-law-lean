@@ -138,13 +138,13 @@ def art182 : Article := article "182" [
 def art183 : Article := article "183" [
   version (date! 1932-01-01) "act3815" "False testimony in other cases and perjury in solemn affirmation."
     (some (text! "The penalty of arresto mayor in its maximum period to prision correccional in its minimum period shall be imposed upon any person who, knowingly making untruthful statements and not being included in the provisions of the next preceding articles, shall testify under oath, or make an affidavit, upon any material matter before a competent person authorized to administer an oath in cases in which the law so requires.\nAny person who, in case of a solemn affirmation made in lieu of an oath, shall commit any of the falsehoods mentioned in this and the three preceding articles of this section, shall suffer the respective penalties provided therein.")),
-  version (date! 2021-10-29) "ra11594" "False testimony in other cases and perjury in solemn affirmation."
+  version (date! 2021-11-30) "ra11594" "False testimony in other cases and perjury in solemn affirmation."
     (some (text! "The penalty of prision mayor in its minimum period shall be imposed upon any person who, knowingly making untruthful statements and not being included in the provisions of the next preceding articles, shall testify under oath, or make an affidavit, upon any material matter before a competent person authorized to administer an oath in cases in which the law so requires. Any person who, in case of a solemn affirmation made in lieu of an oath, shall commit any of the falsehoods mentioned in this and the three preceding articles of this section, shall suffer the respective penalties provided therein: Provided, That is the person responsible for the commission of this felony is a public officer or employee, the penalty shall be imposed in its maximum period: Provided, finally, That the offender shall also suffer a fine not to exceed One million pesos (P1,000,000.00) and perpetual absolute disqualification from holding any appointive or elective position in the government or in any agency, entity, or instrumentality thereof."))]
 
 def art184 : Article := article "184" [
   version (date! 1932-01-01) "act3815" "Offering false testimony in evidence."
     (some (text! "Any person who shall knowingly offer in evidence a false witness or testimony in any judicial or official proceeding, shall be punished as guilty of false testimony and shall suffer the respective penalties provided in this section.")),
-  version (date! 2021-10-29) "ra11594" "Offering false testimony in evidence."
+  version (date! 2021-11-30) "ra11594" "Offering false testimony in evidence."
     (some (text! "Any person who shall willfully and knowingly offer in evidence a false witness or testimony in any judicial or official proceeding, shall be punished as guilty of false testimony and shall suffer the respective penalties provided in this section."))]
 
 def art185 : Article := article "185" [

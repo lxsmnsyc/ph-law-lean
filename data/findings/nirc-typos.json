@@ -7,7 +7,7 @@
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "RA 9504 prints the last row of the Sec. 24(A) rate table as 'Over P5000,000 | P125,000+32% of the excess over P500,000'. The figure has a comma in the wrong place (it reads 5,000,000 where the formula beside it reads 500,000). Only web copies were checked: Lawphil and the E-Library page both print it so. No scan of RA 9504 was found. In other laws, Lawphil and the E-Library page printed the same slips that the scans print correctly, so this may be a slip of the web copies and not of the law. The text is in force from 2008-06-17 to 2017-12-31, and RA 10963 replaced the table.",
+      "statement": "RA 9504 prints the last row of the Sec. 24(A) rate table as 'Over P5000,000 | P125,000+32% of the excess over P500,000'. The figure has a comma in the wrong place (it reads 5,000,000 where the formula beside it reads 500,000). Only web copies were checked: Lawphil and the E-Library page both print it so. No scan of RA 9504 was found. In other laws, Lawphil and the E-Library page printed the same slips that the scans print correctly, so this may be a slip of the web copies and not of the law. The text is in force from 2008-07-06 to 2017-12-31, and RA 10963 replaced the table.",
       "articles": [
         "nirc.sec24"
       ],
@@ -19,12 +19,12 @@
       "quotes": [
         {
           "article": "nirc.sec24",
-          "at": "2008-06-17",
+          "at": "2008-07-06",
           "text": "Over P5000,000 | P125,000+32% of the excess over P500,000"
         },
         {
           "article": "nirc.sec24",
-          "at": "2016-06-10",
+          "at": "2016-06-14",
           "text": "Over P5000,000 | P125,000+32% of the excess over P500,000"
         }
       ]
@@ -50,7 +50,7 @@
       "quotes": [
         {
           "article": "nirc.sec24",
-          "at": "2016-06-10",
+          "at": "2016-06-14",
           "text": "That the holiday pay, overtime pay, night shift differential pay and hazard pay received by such minimum wage earners shall likewise be exempt from income tax"
         },
         {
@@ -72,7 +72,7 @@
       ],
       "category": "typo",
       "proof": "read",
-      "statement": "RA 12214 adds to Sec. 34 a paragraph labelled '(M) An additional deduction of fifty percent (50%) of the employer's actual contributions', while Sec. 34 already holds '(M) Premium Payments on Health and/or Hospitalization Insurance of an Individual Taxpayer'. The Lawphil PDF scan (its text layer), Lawphil and the E-Library page all print the new paragraph as (M). From 2025-05-29 the section has two paragraphs labelled (M). The law may have meant (N). RA 11976 repealed Sec. 34(K) and renumbered only 'the succeeding paragraph', so the old (M) keeps its label. The statement reads the printed labels only.",
+      "statement": "RA 12214 adds to Sec. 34 a paragraph labelled '(M) An additional deduction of fifty percent (50%) of the employer's actual contributions', while Sec. 34 already holds '(M) Premium Payments on Health and/or Hospitalization Insurance of an Individual Taxpayer'. The Lawphil PDF scan (its text layer), Lawphil and the E-Library page all print the new paragraph as (M). From 2025-06-19 the section has two paragraphs labelled (M). The law may have meant (N). RA 11976 repealed Sec. 34(K) and renumbered only 'the succeeding paragraph', so the old (M) keeps its label. The statement reads the printed labels only.",
       "articles": [
         "nirc.sec34"
       ],

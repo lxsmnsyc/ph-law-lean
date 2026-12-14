@@ -52,7 +52,7 @@
       "kind": "RA",
       "number": "9243",
       "approved": "2004-02-17",
-      "effective": "2004-02-17",
+      "effective": "2004-03-20",
       "changes": [
         {
           "article": "174",
@@ -96,7 +96,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2004/ra_9243_2004.html",
-      "evidence": "Lawphil page; Sec. 1 deletes Sec. 174; the next sections renumber old Secs. 175, 176, 177 to 179 and 180 as 174, 175, 176 to 178 and 179 (amending some of them), another inserts a new Sec. 180, and the last amend Secs. 183, 186 and 199. Renumbering rule for the edits node: each id lists the final number whose text changes, and the moved text is a rewrite of that id (old 174 gone, old 175 now under 174, and so on to old 180 under 179, new text under 180). Id 180 existed in RA 8424, so it is amend. Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "evidence": "Lawphil page; Sec. 1 deletes Sec. 174; the next sections renumber old Secs. 175, 176, 177 to 179 and 180 as 174, 175, 176 to 178 and 179 (amending some of them), another inserts a new Sec. 180, and the last amend Secs. 183, 186 and 199. Renumbering rule for the edits node: each id lists the final number whose text changes, and the moved text is a rewrite of that id (old 174 gone, old 175 now under 174, and so on to old 180 under 179, new text under 180). Id 180 existed in RA 8424, so it is amend. Effectivity: 15 days after publication. Published in Today and Times on 2004-03-05 (E-Library publication line: \"Today & Times 3/5/04\"; two newspapers, as the clause allows), so effective 2004-03-20.",
       "sha256": "a2f1484356cf6e72968b2d2bef363991dc0f88f3ec780b17f75e38b0a8689844"
     },
     {
@@ -105,7 +105,7 @@
       "kind": "RA",
       "number": "9294",
       "approved": "2004-04-28",
-      "effective": "2004-04-28",
+      "effective": "2004-05-21",
       "changes": [
         {
           "article": "27",
@@ -117,7 +117,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2004/ra_9294_2004.html",
-      "evidence": "Lawphil page; Sec. 1 amends Sec. 27(D)(3), Sec. 2 amends Sec. 28(A)(4) and (A)(7)(b). Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "evidence": "Lawphil page; Sec. 1 amends Sec. 27(D)(3), Sec. 2 amends Sec. 28(A)(4) and (A)(7)(b). Effectivity: 15 days after publication. Published in Tribune and Malaya on 2004-05-06 (E-Library publication line: \"Tribune 5/6/04 ; Malaya 5/6/04\"; two newspapers, as the clause allows), so effective 2004-05-21.",
       "sha256": "aa5e2255aacd11822debd1ab64b76e9f2dada1e9bab075b3240083ea3d5d6240"
     },
     {
@@ -264,7 +264,7 @@
       "kind": "RA",
       "number": "9361",
       "approved": "2006-11-21",
-      "effective": "2006-11-21",
+      "effective": "2006-12-13",
       "changes": [
         {
           "article": "110",
@@ -272,7 +272,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2006/ra_9361_2006.html",
-      "evidence": "Lawphil page; Sec. 1 amends Sec. 110(B). Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "evidence": "Lawphil page; Sec. 1 amends Sec. 110(B). Effectivity: 15 days after publication. Published in Times and Malaya on 2006-11-28 (E-Library publication line: \"Times & Malaya 11/28/06\"; any two newspapers, as the clause allows), so effective 2006-12-13.",
       "sha256": "2be1b64c10b3b9aa946f056a57bdd59feb6d08691024b2375c459d3d19ee272f"
     },
     {
@@ -281,7 +281,7 @@
       "kind": "RA",
       "number": "9504",
       "approved": "2008-06-17",
-      "effective": "2008-06-17",
+      "effective": "2008-07-06",
       "changes": [
         {
           "article": "22",
@@ -309,7 +309,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2008/ra_9504_2008.html",
-      "evidence": "Lawphil page; Secs. 1 to 6 amend the sections listed. Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "evidence": "Lawphil page; Secs. 1 to 6 amend the sections listed. Effectivity: 15 days after publication. Published in Malaya and Bulletin on 2008-06-21 (E-Library publication line: \"Malaya 6/21/08 ; Bulletin 6/21/08\", saved as elib-ra9504.html; two newspapers, as the clause allows), so effective 2008-07-06.",
       "sha256": "5eda6d2329c6f5f00585effa705e4426036b3240e39b19e5a9b864d62cc6ec4d"
     },
     {
@@ -328,27 +328,6 @@
       "source": "https://lawphil.net/statutes/repacts/ra2009/ra_9648_2009.html",
       "evidence": "Lawphil page; Sec. 1 amends Sec. 199 as amended by RA 9243. The effectivity clause sets effect on March 20, 2009 or on the expiry of the five-year exemption, which is the same day; the date is before the approval date.",
       "sha256": "65a23601187950bca6a0953cd8cb1a6689e8e7fc5345df349ec1222a9c1b1047"
-    },
-    {
-      "id": "ra10001",
-      "title": "Reducing the taxes on life insurance policies",
-      "kind": "RA",
-      "number": "10001",
-      "approved": "2010-02-23",
-      "effective": "2010-02-23",
-      "changes": [
-        {
-          "article": "123",
-          "action": "amend"
-        },
-        {
-          "article": "183",
-          "action": "amend"
-        }
-      ],
-      "source": "https://lawphil.net/statutes/repacts/ra2010/ra_10001_2010.html",
-      "evidence": "Lawphil page; Secs. 1 and 3 amend Secs. 123 and 183. Effectivity: 15 days after publication; publication date not found; effective set to approved.",
-      "sha256": "ca7356bca6cfe4b4573349b238732cb3c3fa76f6b7f26fbdb4a695567bd32c4d"
     },
     {
       "id": "ra10021",
@@ -397,12 +376,33 @@
       "sha256": "6ce80f39f87bf0b45f72eb25be05af0e21fadd7b089f768525414f46fbb769fb"
     },
     {
+      "id": "ra10001",
+      "title": "Reducing the taxes on life insurance policies",
+      "kind": "RA",
+      "number": "10001",
+      "approved": "2010-02-23",
+      "effective": "2010-04-01",
+      "changes": [
+        {
+          "article": "123",
+          "action": "amend"
+        },
+        {
+          "article": "183",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2010/ra_10001_2010.html",
+      "evidence": "Lawphil page; Secs. 1 and 3 amend Secs. 123 and 183. Effectivity: 15 days after publication. Published in the Manila Times on 2010-03-17 (E-Library publication line; the clause allows a newspaper of general circulation), so effective 2010-04-01. The Official Gazette issue of 2010-10-25 is later.",
+      "sha256": "ca7356bca6cfe4b4573349b238732cb3c3fa76f6b7f26fbdb4a695567bd32c4d"
+    },
+    {
       "id": "ra10351",
       "title": "Restructuring the excise tax on alcohol and tobacco products",
       "kind": "RA",
       "number": "10351",
       "approved": "2012-12-19",
-      "effective": "2012-12-19",
+      "effective": "2012-12-21",
       "changes": [
         {
           "article": "8",
@@ -438,7 +438,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2012/ra_10351_2012.html",
-      "evidence": "Lawphil page; Secs. 1 to 8 amend Secs. 141 to 145, 8, 131 and 288(B) and (C). Effectivity: upon publication in a newspaper; publication date not found; effective set to approved.",
+      "evidence": "Lawphil page; Secs. 1 to 8 amend Secs. 141 to 145, 8, 131 and 288(B) and (C). Effectivity: upon publication in a newspaper; Published in the Manila Bulletin on 2012-12-21 (E-Library publication line; the clause says upon publication in a newspaper of general circulation), so effective 2012-12-21.",
       "sha256": "e8cc3326fdede992ad185a8d6eeb5fda58b06570da68d31ee0829c60a401b369"
     },
     {
@@ -447,7 +447,7 @@
       "kind": "RA",
       "number": "10378",
       "approved": "2013-03-07",
-      "effective": "2013-03-07",
+      "effective": "2013-05-28",
       "changes": [
         {
           "article": "28",
@@ -467,7 +467,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2013/ra_10378_2013.html",
-      "evidence": "Lawphil page; Secs. 1 to 4 amend Secs. 28(A)(3)(a), 109, 118 and 236. Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "evidence": "Lawphil page; Secs. 1 to 4 amend Secs. 28(A)(3)(a), 109, 118 and 236. Effectivity: 15 days after publication. Clause needs the Official Gazette or at least two newspapers. The E-Library publication line lists one newspaper (Manila Bulletin, 2013-03-13) and 109 OG No. 19, 3368 (2013-05-13), so the clause is met on 2013-05-13 and the Act took effect 2013-05-28.",
       "sha256": "80e1928d412f5153cf59309bfd42a06692b049ac6c2d67801ae09240301f13d6"
     },
     {
@@ -476,7 +476,7 @@
       "kind": "RA",
       "number": "10653",
       "approved": "2015-02-12",
-      "effective": "2015-02-12",
+      "effective": "2015-03-01",
       "changes": [
         {
           "article": "32",
@@ -484,7 +484,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2015/ra_10653_2015.html",
-      "evidence": "Lawphil page; Sec. 1 amends Sec. 32(B). Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "evidence": "Lawphil page; Sec. 1 amends Sec. 32(B). Effectivity: 15 days after publication. Published in the Manila Bulletin on 2015-02-14, the one newspaper the E-Library publication line lists; the clause needs at least two newspapers (and 111 OG No. 13, 1750, 2015-03-30, which is not a newspaper), so effective 2015-03-01 on the repo convention for one listed newspaper (as RA 10572 and RA 10655); a second newspaper may have printed it later.",
       "sha256": "65353a35fda6e88fba6531b2f63a75f6812e2abe8ea773a634b9351cf348f864"
     },
     {
@@ -493,7 +493,7 @@
       "kind": "RA",
       "number": "10864",
       "approved": "2016-06-10",
-      "effective": "2016-06-10",
+      "effective": "2016-06-14",
       "changes": [
         {
           "article": "109",
@@ -501,7 +501,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2016/ra_10864_2016.html",
-      "evidence": "Lawphil page; Sec. 1 amends Sec. 109(A) and (F). Effectivity: immediately after publication; publication date not found; effective set to approved.",
+      "evidence": "Lawphil page; Sec. 1 amends Sec. 109(A) and (F). Effectivity: immediately after publication. Published in the Manila Bulletin on 2016-06-14 (E-Library publication line; the clause allows a newspaper of general circulation), so effective 2016-06-14.",
       "sha256": "ea9d8ac60d1138fadcae704cd9ec1ce61d9efb2aec3859739c551d40f16ae1ff"
     },
     {
@@ -843,7 +843,7 @@
       "kind": "RA",
       "number": "11213",
       "approved": "2019-02-14",
-      "effective": "2019-02-14",
+      "effective": "2019-04-16",
       "changes": [
         {
           "article": "270",
@@ -851,7 +851,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2019/ra_11213_2019.html",
-      "evidence": "Lawphil page; Sec. 24 amends Sec. 270; the rest of the Act grants an amnesty and is not listed. Effectivity: 15 days after complete publication; publication date not found; effective set to approved.",
+      "evidence": "Lawphil page; Sec. 24 amends Sec. 270; the rest of the Act grants an amnesty and is not listed. Effectivity: 15 days after complete publication. Published in the Official Gazette on 2019-04-01 (E-Library publication line: 115 OG No. 13, 3018), so effective 2019-04-16.",
       "sha256": "17f89562862da4fc401180c82f034bd951c097f6948f9c74d231af164d294234"
     },
     {
@@ -860,7 +860,7 @@
       "kind": "RA",
       "number": "11256",
       "approved": "2019-03-29",
-      "effective": "2019-03-29",
+      "effective": "2019-07-02",
       "changes": [
         {
           "article": "32",
@@ -872,7 +872,7 @@
         }
       ],
       "source": "https://www.digest.ph/laws/an-act-to-strengthen-the-countrys-gross-international-reserves-gir",
-      "evidence": "Page saved from digest.ph (Lawphil has no page for this law); Sec. 1 amends Sec. 32(B)(7), Sec. 2 amends Sec. 151. Title and approval date March 29, 2019 are on that page. Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "evidence": "Page saved from digest.ph (Lawphil has no page for this law); Sec. 1 amends Sec. 32(B)(7), Sec. 2 amends Sec. 151. Title and approval date March 29, 2019 are on that page. Effectivity: 15 days after publication. Published in the Official Gazette on 2019-06-17 (E-Library publication line: 115 OG No. 24, 5823, saved as elib-ra11256.html), so effective 2019-07-02.",
       "sha256": "448f3222845175f70acc44b0daead20774470ac5b8aa9629bb1957b402485e74"
     },
     {
@@ -1631,7 +1631,7 @@
       "kind": "RA",
       "number": "12214",
       "approved": "2025-05-29",
-      "effective": "2025-05-29",
+      "effective": "2025-06-19",
       "changes": [
         {
           "article": "22",
@@ -1723,7 +1723,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2025/ra_12214_2025.html",
-      "evidence": "Lawphil page; Secs. 3 to 24 amend the sections listed. The title says Sec. 259 but the body amends Sec. 258 (unlawful pursuit of business). Effectivity: after 15 days following complete publication; reports give Manila Bulletin 2025-06-04 and Official Gazette 2025-06-09, and media and KPMG's June 2025 note say it takes effect July 1, 2025, which the clause does not give; publication date not confirmed; effective set to approved. Known gap: no reliable source found that fixes the date.",
+      "evidence": "Lawphil page; Secs. 3 to 24 amend the sections listed. The title says Sec. 259 but the body amends Sec. 258 (unlawful pursuit of business). Effectivity: after 15 days following complete publication; reports give Manila Bulletin 2025-06-04 and Official Gazette 2025-06-09, and media and KPMG's June 2025 note say it takes effect July 1, 2025, which the clause does not give. Published in the Manila Bulletin on 2025-06-04 per the E-Library publication line (and 121 OG No. 23, 5279, 2025-06-09); the clause allows one newspaper, so effective 2025-06-19. Media and KPMG's July 1, 2025 is not the clause's date.",
       "sha256": "c256b99a793432262f3860b8612f85dd49146d45ce098c2026f33aa7d99b82f3"
     },
     {
@@ -1732,7 +1732,7 @@
       "kind": "RA",
       "number": "12235",
       "approved": "2025-08-29",
-      "effective": "2025-08-29",
+      "effective": "2025-09-17",
       "changes": [
         {
           "article": "134",
@@ -1744,7 +1744,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2025/ra_12235_2025.html",
-      "evidence": "Lawphil page; Secs. 1 and 2 amend Secs. 134 and 168. Effectivity: 15 days after publication; publication date not found; effective set to approved.",
+      "evidence": "Lawphil page; Secs. 1 and 2 amend Secs. 134 and 168. Effectivity: 15 days after publication. Published in the Manila Bulletin on 2025-09-02 (E-Library publication line; the clause allows a newspaper of general circulation), so effective 2025-09-17.",
       "sha256": "d910d411e91c2ce9961998ca9330e5859c8d9799b35e6884687da1cada8dfc1b"
     },
     {

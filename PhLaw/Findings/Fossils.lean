@@ -112,15 +112,15 @@ cite art248_ra7659 : rpc.art248 at 1993-12-31 says "shall be punished by reclusi
 other than these five. -/
 theorem steps_between_const_and_ra7659 :
     (rpc.steps.filter (fun s => decide (date! 1987-02-02 ≤ s.date ∧ s.date < date! 1993-12-31))).map
-      (fun s => s.date) = [date! 1987-06-10, date! 1987-06-15, date! 1987-07-28,
-                           date! 1987-09-02, date! 1990-10-26] := by decide +kernel
+      (fun s => s.date) = [date! 1987-06-15, date! 1987-06-29, date! 1987-07-28,
+                           date! 1987-09-02, date! 1990-10-28] := by decide +kernel
 
 /-- At the start, at each of those five dates and on the last day, Art. 25 still
 lists death and Art. 47 still says the death penalty shall be imposed. Nothing in
 the text removed the penalty between the Constitution and RA 7659. -/
 theorem death_never_removed_from_text :
-    [date! 1987-02-02, date! 1987-06-10, date! 1987-06-15, date! 1987-07-28,
-     date! 1987-09-02, date! 1990-10-26, date! 1993-12-30].all
+    [date! 1987-02-02, date! 1987-06-15, date! 1987-06-29, date! 1987-07-28,
+     date! 1987-09-02, date! 1990-10-28, date! 1993-12-30].all
       (fun d => hasAt rpc.art25 d (text! "Capital punishment:\nDeath.") &&
         hasAt rpc.art47 d (text! "The death penalty shall be imposed in all cases in which it must be imposed under existing laws")) = true := by
   decide +kernel

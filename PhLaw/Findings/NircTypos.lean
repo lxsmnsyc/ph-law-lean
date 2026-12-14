@@ -18,12 +18,12 @@ open PhLaw
 
 /-! ## RA 9504, Sec. 24: "Over P5000,000" in the rate table -/
 
-cite sec24_ra9504_row : nirc.sec24 at 2008-06-17 says "Over P5000,000 | P125,000+32% of the excess over P500,000"
-cite sec24_ra9504_row_last : nirc.sec24 at 2016-06-10 says "Over P5000,000 | P125,000+32% of the excess over P500,000"
+cite sec24_ra9504_row : nirc.sec24 at 2008-07-06 says "Over P5000,000 | P125,000+32% of the excess over P500,000"
+cite sec24_ra9504_row_last : nirc.sec24 at 2016-06-14 says "Over P5000,000 | P125,000+32% of the excess over P500,000"
 
 /-! ## RA 10963, Sec. 24(A)(2)(a): words lost from the minimum wage earner proviso -/
 
-cite sec24_ra9504_proviso : nirc.sec24 at 2016-06-10 says "That the holiday pay, overtime pay, night shift differential pay and hazard pay received by such minimum wage earners shall likewise be exempt from income tax"
+cite sec24_ra9504_proviso : nirc.sec24 at 2016-06-14 says "That the holiday pay, overtime pay, night shift differential pay and hazard pay received by such minimum wage earners shall likewise be exempt from income tax"
 cite sec24_ra10963_proviso : nirc.sec24 at 2018-01-01 says "That the holiday pay, pay received by such minimum wage earners shall likewise be exempt from income tax"
 cite sec24_today_proviso : nirc.sec24 at 2026-04-09 says "That the holiday pay, pay received by such minimum wage earners shall likewise be exempt from income tax"
 

@@ -1,0 +1,616 @@
+{
+  "source": {
+    "file": "data/lexifina/laws.csv",
+    "commit": "204a42f73a4b6e5cbf184f95b1bb145fc5a13b1c"
+  },
+  "kinds": {
+    "ours-wrong": "fixed: the date moved, see `fixed`",
+    "theirs-wrong": "lexifina counts the clause wrongly, with the quoted evidence",
+    "reading": "the clause allows both dates; `ours_reading` and `theirs_reading` say which reading each side used",
+    "unsettled": "the sources do not settle it; our date stays",
+    "missing": "no row in laws.csv"
+  },
+  "fixed": [
+    {
+      "instrument": "nirc",
+      "law": "ra10001",
+      "kind": "ours-wrong",
+      "old": "2010-02-23",
+      "new": "2010-04-01",
+      "theirs": "2010-04-01",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/18081",
+      "publication": "S. No. 3502 H. No. 6017; 106 OG No. 43, 6110 (October 25, 2010); Manila Times, March 17, 2010",
+      "evidence": "Manila Times on 2010-03-17; clause: OG or a newspaper of general circulation"
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra10351",
+      "kind": "ours-wrong",
+      "old": "2012-12-19",
+      "new": "2012-12-21",
+      "theirs": "2012-12-21",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/51245",
+      "publication": "109 OG No. 13, 2069 (April 1, 2013); Manila Bulletin, December 21, 2012",
+      "evidence": "Manila Bulletin on 2012-12-21; clause: upon publication in a newspaper"
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra10378",
+      "kind": "ours-wrong",
+      "old": "2013-03-07",
+      "new": "2013-05-28",
+      "theirs": "2013-05-28",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/53405",
+      "publication": "H. No. 6022; 109 OG No. 19, 3368 (May 13, 2013); Manila Bulletin, March 13, 2013",
+      "evidence": "One newspaper (Manila Bulletin, 2013-03-13) does not meet \"at least two newspapers\"; the Official Gazette issue of 2013-05-13 does; clause: OG or at least two newspapers"
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra10653",
+      "kind": "ours-wrong",
+      "old": "2015-02-12",
+      "new": "2015-03-01",
+      "theirs": "2015-04-14",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/61013",
+      "publication": "Manila Bulletin, February 14, 2015; 111 OG No. 13, 1750 (March 30, 2015)",
+      "evidence": "Manila Bulletin on 2015-02-14; clause: at least two newspapers (see differences: reading)"
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra10864",
+      "kind": "ours-wrong",
+      "old": "2016-06-10",
+      "new": "2016-06-14",
+      "theirs": "2016-06-14",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/67178",
+      "publication": "H. No. 5713 S. No. 2987 ; Manila Bulletin (June 14, 2016); 112 OG No. 32, 4999 (August 8, 2016)",
+      "evidence": "Manila Bulletin on 2016-06-14; clause: immediately after complete publication in the OG or a newspaper"
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra11213",
+      "kind": "ours-wrong",
+      "old": "2019-02-14",
+      "new": "2019-04-16",
+      "theirs": "2019-04-16",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/86290",
+      "publication": "115 OG No. 13, 3018 (April 1, 2019)",
+      "evidence": "Official Gazette on 2019-04-01; clause: OG or at least one newspaper"
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra11256",
+      "kind": "ours-wrong",
+      "old": "2019-03-29",
+      "new": "2019-07-02",
+      "theirs": "2019-07-02",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/95834",
+      "publication": "115 OG No. 24, 5823 (June 17, 2019)",
+      "evidence": "Official Gazette on 2019-06-17; clause: OG or a newspaper"
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra12214",
+      "kind": "ours-wrong",
+      "old": "2025-05-29",
+      "new": "2025-06-19",
+      "theirs": "2025-06-19",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/99213",
+      "publication": "Manila Bulletin, June 04, 2025 p.9; 121 OG No. 23, 5279 (June 9, 2025)",
+      "evidence": "Manila Bulletin on 2025-06-04; clause: OG or at least one newspaper; fifteen days counted from publication as for the other laws"
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra12235",
+      "kind": "ours-wrong",
+      "old": "2025-08-29",
+      "new": "2025-09-17",
+      "theirs": "2025-09-17",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/99624",
+      "publication": "Manila Bulletin, September 2, 2025 p.6; 121 OG No. 37, 9574 (September 15, 2025)",
+      "evidence": "Manila Bulletin on 2025-09-02; clause: OG or a newspaper"
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra9243",
+      "kind": "ours-wrong",
+      "old": "2004-02-17",
+      "new": "2004-03-20",
+      "theirs": "2004-03-20",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/289",
+      "publication": "S. No. 2518 H. No. 2266, 4480 and 4481 / 100 OG No. 15, 2101 (Apr. 15, 2004) ; Today & Times 3/5/04 ; 18 VLD 2d 216",
+      "evidence": "Two newspapers (Today and Times) on 2004-03-05; clause: OG or two newspapers"
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra9294",
+      "kind": "ours-wrong",
+      "old": "2004-04-28",
+      "new": "2004-05-21",
+      "theirs": "2004-05-21",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/1518",
+      "publication": "S. No. 2747 H. No. 5246 / 100 OG No. 35, 5739 (Aug. 30, 2004) ; Tribune 5/6/04 ; Malaya 5/6/04 ; 19 VLD 2d 214",
+      "evidence": "Two newspapers (Tribune, Malaya) on 2004-05-06; clause: OG or two newspapers"
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra9361",
+      "kind": "ours-wrong",
+      "old": "2006-11-21",
+      "new": "2006-12-13",
+      "theirs": "2006-12-13",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/1297",
+      "publication": "H. NO. 5742 / 103 OG No. 1, 7 (Jan. 1, 2007) ; Times & Malaya 11/28/06",
+      "evidence": "Two newspapers (Times, Malaya) on 2006-11-28; clause: OG or any two newspapers, whichever comes earlier"
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra9504",
+      "kind": "ours-wrong",
+      "old": "2008-06-17",
+      "new": "2008-07-06",
+      "theirs": "2008-07-06",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/8724",
+      "publication": "S. No. 2393 H. No. 3971 / Malaya 6/21/08 ; Bulletin 6/21/08",
+      "evidence": "Two newspapers (Malaya, Bulletin) on 2008-06-21; clause: OG or at least two newspapers"
+    },
+    {
+      "instrument": "rpc",
+      "law": "eo191",
+      "kind": "ours-wrong",
+      "old": "1987-06-10",
+      "new": "1987-06-29",
+      "theirs": "1987-06-29",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/5/8091",
+      "publication": "83 OG No. 26, 3019 (June 29, 1987)",
+      "evidence": "\"takes effect immediately\", read from publication as for EO 187, EO 200, EO 214 and EO 272; Official Gazette issue of 1987-06-29"
+    },
+    {
+      "instrument": "rpc",
+      "law": "ra11594",
+      "kind": "ours-wrong",
+      "old": "2021-10-29",
+      "new": "2021-11-30",
+      "theirs": "2021-11-30",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/93879",
+      "publication": "117 OG No. 46, 10888 (November 15, 2021)",
+      "evidence": "Official Gazette on 2021-11-15; clause: OG or a newspaper"
+    },
+    {
+      "instrument": "rpc",
+      "law": "ra6968",
+      "kind": "ours-wrong",
+      "old": "1990-10-26",
+      "new": "1990-10-28",
+      "theirs": "1990-10-28",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/1485",
+      "publication": "S. No. 1500 / 86 OG No. 52, 9864 (Dec. 24, 1990) ; Malaya 10/28/90 ; Journal 10/26/90 ; 1 VLD 359 2d",
+      "evidence": "Two newspapers needed; Journal 1990-10-26 and Malaya 1990-10-28 complete the publication on 1990-10-28. Legaldex (secondary) says both on 1990-10-26; the E-Library line does not"
+    }
+  ],
+  "differences": [
+    {
+      "instrument": "family",
+      "law": "ra10572",
+      "kind": "reading",
+      "ours": "2013-06-15",
+      "theirs": "2013-09-17",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/57086",
+      "clause": "take effect fifteen (15) days after its publication in at least two (2) newspapers of general circulation.",
+      "publication": "H. No. 6307; 109 OG No. 35, 5901 (September 2, 2013); Philippine Star, May 31, 2013",
+      "evidence": "The clause needs two newspapers and the E-Library line lists one, the Philippine Star on 2013-05-31. The Official Gazette is not a newspaper, but it prints the Act on 2013-09-02.",
+      "ours_reading": "counts fifteen days from the one newspaper the E-Library lists (2013-05-31); a second newspaper may have printed it the same day or later (2013-06-15)",
+      "theirs_reading": "counts fifteen days from the Official Gazette issue of 2013-09-02 (2013-09-17), the first date the line proves a complete publication"
+    },
+    {
+      "instrument": "family",
+      "law": "ra9858",
+      "kind": "theirs-wrong",
+      "ours": "2010-02-16",
+      "theirs": "2010-03-16",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/17263",
+      "clause": "take effect fifteen (15) days after its complete publication in the Official Gazette or in at least two (2) newspapers of national circulation.",
+      "publication": "S. No. 5279 H. No. 3111; 106 OG No. 9, 1161 (March 1, 2010); Manila Times; Manila Standard Today, February 1, 2010",
+      "evidence": "The clause allows two newspapers. The E-Library line names two newspapers on 2010-02-01, so the clause was met that day and the Act took effect 2010-02-16. Lexifina counts from the Official Gazette issue of 2010-03-01 (2010-03-16) although its own `published` column says 2010-02-01."
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra10653",
+      "kind": "reading",
+      "ours": "2015-03-01",
+      "theirs": "2015-04-14",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/61013",
+      "clause": "take effect fifteen (15) days following its publication in at least two (2) newspapers of general circulation.",
+      "publication": "Manila Bulletin, February 14, 2015; 111 OG No. 13, 1750 (March 30, 2015)",
+      "evidence": "Our date was moved from the approval date (2015-02-12, before any publication) to the one newspaper the E-Library lists. The clause needs two newspapers; the line lists one and an Official Gazette issue.",
+      "ours_reading": "counts fifteen days from the Manila Bulletin of 2015-02-14 (2015-03-01), as for RA 10572 and RA 10655; a second newspaper may have printed it later",
+      "theirs_reading": "counts fifteen days from the Official Gazette issue of 2015-03-30 (2015-04-14)"
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra11534",
+      "kind": "unsettled",
+      "ours": "2021-04-11",
+      "theirs": "2021-04-27",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/93191",
+      "clause": "take effect fifteen (15) days after its complete publication in the Official Gazette or in a newspaper of general circulation.",
+      "publication": "117 OG No. 15, 4446 (April 12, 2021)",
+      "evidence": "The clause allows a newspaper. Our date counts from a Business Mirror issue of 2021-03-27, which PwC Tax Alert 25 reports and the E-Library line does not list. The line gives only the Official Gazette issue of 2021-04-12, which is what lexifina counts (2021-04-27). Both are consistent with the clause; no primary source shows the newspaper date, so ours stays."
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra11976",
+      "kind": "unsettled",
+      "ours": "2024-01-22",
+      "theirs": "2024-01-26",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/96948",
+      "clause": "take effect fifteen (15) days after its publication in the Official Gazette or in a newspaper of general circulation.",
+      "publication": "Daily Tribune, January 11, 2024 p.A6; 120 OG No. 3, 329 ( January 15, 2024 )",
+      "evidence": "The clause counts from the first publication in the Official Gazette or a newspaper. Ours counts from the Official Gazette on 2024-01-07 (KPMG), a tax-firm report that the E-Library line does not confirm. Lexifina counts from the Daily Tribune of 2024-01-11, the first date in the E-Library line. The Official Gazette web posting can come before its printed issue, and its page could not be read here (the site blocks automated requests), so neither date is shown to be the earlier publication and ours stays."
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra12023",
+      "kind": "unsettled",
+      "ours": "2024-10-18",
+      "theirs": "2024-10-19",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/97876",
+      "clause": "take effect fifteen (15) days after its publication in the Official Gazette or in a newspaper of general circulation without the need for the issuance of implementing rules and regulations.",
+      "publication": "Manila Bulletin, October 4, 2024 p.8; 120 OG No. 42, 11621 (October 14, 2024)",
+      "evidence": "The clause counts from the first publication in the Official Gazette or a newspaper. Ours counts from the Official Gazette on 2024-10-03 (EY, VATupdate), a tax-firm report that the E-Library line does not confirm. Lexifina counts from the Manila Bulletin of 2024-10-04, the first date in the E-Library line. The Official Gazette web posting can come before its printed issue, and its page could not be read here (the site blocks automated requests), so neither date is shown to be the earlier publication and ours stays."
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra12066",
+      "kind": "unsettled",
+      "ours": "2024-11-28",
+      "theirs": "2024-12-03",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/98085",
+      "clause": "take effect after fifteen (15) days following its publication in the Official Gazette or in a newspaper of general circulation.",
+      "publication": "120 OG No. 47, 13656 (November 18, 2024)",
+      "evidence": "The clause counts from the first publication in the Official Gazette or a newspaper. Ours counts from an Official Gazette date that PwC Tax Alert 44 implies (effective 2024-11-28), a tax-firm report that the E-Library line does not confirm. Lexifina counts from the Official Gazette issue of 2024-11-18, the first date in the E-Library line. The Official Gazette web posting can come before its printed issue, and its page could not be read here (the site blocks automated requests), so neither date is shown to be the earlier publication and ours stays."
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra12079",
+      "kind": "unsettled",
+      "ours": "2024-12-24",
+      "theirs": "2024-12-26",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/98126",
+      "clause": "take effect after fifteen (15) days following its publication in the Official Gazette or in a national newspaper of general circulation.",
+      "publication": "Manila Bulletin, December 11, 2024 p.7; 120 OG No. 51, 14945 (December 16, 2024)",
+      "evidence": "The clause counts from the first publication in the Official Gazette or a newspaper. Ours counts from the Official Gazette on 2024-12-09 (KPMG, Grant Thornton), a tax-firm report that the E-Library line does not confirm. Lexifina counts from the Manila Bulletin of 2024-12-11, the first date in the E-Library line. The Official Gazette web posting can come before its printed issue, and its page could not be read here (the site blocks automated requests), so neither date is shown to be the earlier publication and ours stays."
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra12253",
+      "kind": "unsettled",
+      "ours": "2025-09-20",
+      "theirs": "2025-09-24",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/99695",
+      "clause": "take effect fifteen (15) days following its complete publication in the Official Gazette or in a newspaper of general circulation.",
+      "publication": "Manila Bulletin, September 09, 2025 p.6; 121 OG No. 38, 9889 (September 22, 2025)",
+      "evidence": "The clause counts from the first publication in the Official Gazette or a newspaper. Ours counts from the Official Gazette on 2025-09-05 (Bloomberg Tax, PwC), a tax-firm report that the E-Library line does not confirm. Lexifina counts from the Manila Bulletin of 2025-09-09, the first date in the E-Library line. The Official Gazette web posting can come before its printed issue, and its page could not be read here (the site blocks automated requests), so neither date is shown to be the earlier publication and ours stays."
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra12316",
+      "kind": "unsettled",
+      "ours": "2026-04-09",
+      "theirs": "2026-04-11",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/101087",
+      "clause": "take effect after fifteen (15) days following its publication in the Official Gazette or in a newspaper of general circulation.",
+      "publication": "Manila Bulletin, March 27, 2026 p.6",
+      "evidence": "The clause counts from the first publication in the Official Gazette or a newspaper. Ours counts from publication on 2026-03-25 (KPMG), a tax-firm report that the E-Library line does not confirm. Lexifina counts from the Manila Bulletin of 2026-03-27, the first date in the E-Library line. The Official Gazette web posting can come before its printed issue, and its page could not be read here (the site blocks automated requests), so neither date is shown to be the earlier publication and ours stays."
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra9224",
+      "kind": "unsettled",
+      "ours": "2003-08-29",
+      "theirs": "2003-09-17",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/304",
+      "clause": "take effect fifteen (15) days after the publication of the approved implementing rules and regulations.",
+      "publication": "H. No. 1454 / 99 OG No. 45, 6995 (Nov. 10, 2003) ; Times 9/2/03 ; 18 VLD 2d 1",
+      "evidence": "The clause runs from publication of the approved implementing rules, not of the Act. The E-Library line gives the Act (Times 2003-09-02, OG 2003-11-10) and no date for the rules. Lexifina counts from the Times date (2003-09-17), which the clause does not name. Our 2003-08-29 is the approval date, a placeholder before any possible effect. No date the clause gives is evidenced, so ours stays."
+    },
+    {
+      "instrument": "rpc",
+      "law": "eo62",
+      "kind": "reading",
+      "ours": "1986-11-24",
+      "theirs": "1986-11-07",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/5/8524",
+      "clause": "takes effect immediately (the Lawphil page; the E-Library page prints the same)",
+      "publication": "82 OG No. 47, 5520 (November 24, 1986)",
+      "evidence": "Signed 1986-11-07, before the Tanada v. Tuvera ruling cited in lexifina's README.",
+      "ours_reading": "\"immediately\" runs from publication, the Official Gazette issue of 1986-11-24, as our other executive orders do (EO 187, EO 191, EO 200, EO 214, EO 272)",
+      "theirs_reading": "\"immediately\" runs from signing, 1986-11-07, because the order was signed before 1986-12-29"
+    },
+    {
+      "instrument": "rpc",
+      "law": "ra10159",
+      "kind": "theirs-wrong",
+      "ours": "2012-05-02",
+      "theirs": "2012-06-12",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/37490",
+      "clause": "take effect fifteen (15) days following its publication in the Official Gazette or in two (2) newspapers of general circulation.",
+      "publication": "S. No. 2808 H. No. 600; 108 OG No. 22, 2608 (May 28, 2012); Manila Bulletin; Philippine Star, April 17, 2012",
+      "evidence": "The clause allows two newspapers. The E-Library line names two newspapers on 2012-04-17, so the Act took effect 2012-05-02. Lexifina counts from the Official Gazette issue of 2012-05-28 (2012-06-12) although its own `published` column says 2012-04-17."
+    },
+    {
+      "instrument": "rpc",
+      "law": "ra10592",
+      "kind": "theirs-wrong",
+      "ours": "2013-06-22",
+      "theirs": "2013-10-08",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/57113",
+      "clause": "take effect fifteen (15) days from its publication in the Official Gazette or in at least two (2) new papers of general circulation.",
+      "publication": "S. No. 3064; H. No. 417; 109 OG No. 38, 6362 (September 23, 2013); Manila Bulletin; Philippine Star, June 7, 2013",
+      "evidence": "The clause allows two newspapers. The E-Library line names two newspapers on 2013-06-07, so the Act took effect 2013-06-22. Lexifina counts from the Official Gazette issue of 2013-09-23 (2013-10-08) although its own `published` column says 2013-06-07."
+    },
+    {
+      "instrument": "rpc",
+      "law": "ra10655",
+      "kind": "reading",
+      "ours": "2015-04-10",
+      "theirs": "2015-05-19",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/61160",
+      "clause": "take effect fifteen (15) days after its complete publication in at least two (2) newspapers of general circulation.",
+      "publication": "H. No. 5280; Manila Bulletin (March 26, 2015 ); 111 OG No. 18, 2516 (May 4, 2015)",
+      "evidence": "The clause needs two newspapers and the E-Library line lists one, the Manila Bulletin on 2015-03-26, and an Official Gazette issue.",
+      "ours_reading": "counts fifteen days from the one listed newspaper (2015-04-10); a second newspaper may have printed it later",
+      "theirs_reading": "counts fifteen days from the Official Gazette issue of 2015-05-04 (2015-05-19)"
+    },
+    {
+      "instrument": "rpc",
+      "law": "ra10667",
+      "kind": "reading",
+      "ours": "2015-08-08",
+      "theirs": "2015-09-15",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/63120",
+      "clause": "take effect fifteen (15) days following its publication in two (2) newspapers of general circulation.",
+      "publication": "H. No. 5286 ; Manila Bulletin (July 24, 2015); 111 OG No. 35, 5116 (August 31, 2015)",
+      "evidence": "The E-Library line lists one newspaper, the Manila Bulletin on 2015-07-24, and an Official Gazette issue. The Philippine Competition Commission states that the Act took effect on 2015-08-08 (https://www.wipo.int/wipolex/en/legislation/details/18400), which is fifteen days after 2015-07-24.",
+      "ours_reading": "counts fifteen days from the Manila Bulletin of 2015-07-24 (2015-08-08), the date the Commission gives",
+      "theirs_reading": "counts fifteen days from the Official Gazette issue of 2015-08-31 (2015-09-15)"
+    },
+    {
+      "instrument": "rpc",
+      "law": "ra120",
+      "kind": "unsettled",
+      "ours": "1947-06-07",
+      "theirs": "1947-06-14",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/9892",
+      "clause": "This Act shall take effect upon its approval.",
+      "publication": "H. No. 37 / 43 OG No. 255 (July, 1947)",
+      "evidence": "The clause is upon approval, and the two sources print different approval dates. Lawphil: \"Approved: June 7, 1947\". E-Library: \"REPUBLIC ACT NO. 120, June 14, 1947 ... Approved, June 14, 1947.\" Lexifina follows the E-Library. Nothing else in the repo settles which printing is right, so ours stays."
+    },
+    {
+      "instrument": "act4103",
+      "law": "act4103",
+      "kind": "missing",
+      "ours": "1933-12-05",
+      "theirs": "",
+      "key": "act-4103",
+      "evidence": "laws.csv has no row `act-4103`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/act4103/instrument.json."
+    },
+    {
+      "instrument": "act4103",
+      "law": "act4225",
+      "kind": "missing",
+      "ours": "1935-08-08",
+      "theirs": "",
+      "key": "act-4225",
+      "evidence": "laws.csv has no row `act-4225`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/act4103/amendments.json."
+    },
+    {
+      "instrument": "civil",
+      "law": "pd1755",
+      "kind": "missing",
+      "ours": "1980-12-24",
+      "theirs": "",
+      "key": "pd-1755",
+      "evidence": "laws.csv has no row `pd-1755`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/civil/amendments.json."
+    },
+    {
+      "instrument": "civil",
+      "law": "ra11057",
+      "kind": "missing",
+      "ours": "2018-08-17",
+      "theirs": "",
+      "key": "ra-11057",
+      "evidence": "laws.csv has no row `ra-11057`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/civil/amendments.json."
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra10021",
+      "kind": "missing",
+      "ours": "2010-03-08",
+      "theirs": "",
+      "key": "ra-10021",
+      "evidence": "laws.csv has no row `ra-10021`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/nirc/amendments.json."
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra10026",
+      "kind": "missing",
+      "ours": "2010-03-11",
+      "theirs": "",
+      "key": "ra-10026",
+      "evidence": "laws.csv has no row `ra-10026`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/nirc/amendments.json."
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra11590",
+      "kind": "missing",
+      "ours": "2021-10-08",
+      "theirs": "",
+      "key": "ra-11590",
+      "evidence": "laws.csv has no row `ra-11590`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/nirc/amendments.json."
+    },
+    {
+      "instrument": "nirc",
+      "law": "ra11635",
+      "kind": "missing",
+      "ours": "2021-12-10",
+      "theirs": "",
+      "key": "ra-11635",
+      "evidence": "laws.csv has no row `ra-11635`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/nirc/amendments.json."
+    },
+    {
+      "instrument": "rpc",
+      "law": "act4117",
+      "kind": "missing",
+      "ours": "1933-12-07",
+      "theirs": "",
+      "key": "act-4117",
+      "evidence": "laws.csv has no row `act-4117`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/rpc/amendments.json."
+    },
+    {
+      "instrument": "rpc",
+      "law": "bp873",
+      "kind": "missing",
+      "ours": "1985-06-12",
+      "theirs": "",
+      "key": "bp-873",
+      "evidence": "laws.csv has no row `bp-873`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/rpc/amendments.json."
+    },
+    {
+      "instrument": "rpc",
+      "law": "ca99",
+      "kind": "missing",
+      "ours": "1937-01-01",
+      "theirs": "",
+      "key": "ca-99",
+      "evidence": "laws.csv has no row `ca-99`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/rpc/amendments.json."
+    },
+    {
+      "instrument": "rpc",
+      "law": "eo214",
+      "kind": "missing",
+      "ours": "1987-07-28",
+      "theirs": "",
+      "key": "eo-214-1987",
+      "evidence": "laws.csv has no row `eo-214-1987`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/rpc/amendments.json."
+    },
+    {
+      "instrument": "rpc",
+      "law": "eo44",
+      "kind": "missing",
+      "ours": "1945-05-31",
+      "theirs": "",
+      "key": "eo-44-1945",
+      "evidence": "laws.csv has no row `eo-44-1945`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/rpc/amendments.json."
+    },
+    {
+      "instrument": "rpc",
+      "law": "pd1974",
+      "kind": "missing",
+      "ours": "1985-05-02",
+      "theirs": "",
+      "key": "pd-1974",
+      "evidence": "laws.csv has no row `pd-1974`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/rpc/amendments.json."
+    },
+    {
+      "instrument": "rpc",
+      "law": "pd1996",
+      "kind": "missing",
+      "ours": "1985-11-05",
+      "theirs": "",
+      "key": "pd-1996",
+      "evidence": "laws.csv has no row `pd-1996`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/rpc/amendments.json."
+    },
+    {
+      "instrument": "rpc",
+      "law": "pd483",
+      "kind": "missing",
+      "ours": "1974-06-13",
+      "theirs": "",
+      "key": "pd-483",
+      "evidence": "laws.csv has no row `pd-483`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/rpc/amendments.json."
+    },
+    {
+      "instrument": "rpc",
+      "law": "pd960",
+      "kind": "missing",
+      "ours": "1976-07-14",
+      "theirs": "",
+      "key": "pd-960",
+      "evidence": "laws.csv has no row `pd-960`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/rpc/amendments.json."
+    },
+    {
+      "instrument": "rpc",
+      "law": "pd969",
+      "kind": "missing",
+      "ours": "1976-07-24",
+      "theirs": "",
+      "key": "pd-969",
+      "evidence": "laws.csv has no row `pd-969`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/rpc/amendments.json."
+    },
+    {
+      "instrument": "rpc",
+      "law": "pd970",
+      "kind": "missing",
+      "ours": "1976-07-24",
+      "theirs": "",
+      "key": "pd-970",
+      "evidence": "laws.csv has no row `pd-970`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/rpc/amendments.json."
+    },
+    {
+      "instrument": "rpc",
+      "law": "ra10951",
+      "kind": "missing",
+      "ours": "2017-09-16",
+      "theirs": "",
+      "key": "ra-10951",
+      "evidence": "laws.csv has no row `ra-10951`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/rpc/amendments.json."
+    },
+    {
+      "instrument": "rpc",
+      "law": "ra8177",
+      "kind": "missing",
+      "ours": "1996-03-20",
+      "theirs": "",
+      "key": "ra-8177",
+      "evidence": "laws.csv has no row `ra-8177`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/rpc/amendments.json."
+    }
+  ],
+  "checks": [
+    {
+      "id": "family-ra8533",
+      "instrument": "family",
+      "law": "ra8533",
+      "date": "1998-03-15",
+      "evidence": "Clause: \"after fifteen (15) days following its publication in the Official Gazette or in two (2) newspapers\". Malaya and the Manila Times printed it on 1998-02-28, so fifteen days later is 1998-03-15. Lexifina agrees. A reading that starts the day after the fifteenth day gives 1998-03-16; neither side uses it, and every other \"fifteen days\" law in the repo and in lexifina counts the same way. Settled: 1998-03-15."
+    },
+    {
+      "id": "civil-1950",
+      "instrument": "civil",
+      "law": "ra386",
+      "date": "1950-08-30",
+      "evidence": "Art. 2270: \"This Code shall take effect one year after such publication.\" E-Library line: \"OG No. 8, 3192 (August, 1949)\", so the month is the line's and the day, 1949-08-30, is lexifina's alone. Lexifina lists 1950-08-30;1987-06-29; the second day is EO 200's rewrite of Art. 2, which we carry as its own law. Settled: 1950-08-30, the day not independently shown."
+    },
+    {
+      "id": "rpc-base",
+      "instrument": "rpc",
+      "law": "act3815",
+      "date": "1932-01-01",
+      "evidence": "Art. 1 of the Code (data/rpc/versions/1932-01-01.json, heading \"Time when Act takes effect\"): \"This Code shall take effect on the first day of January, nineteen hundred and thirty-two.\" Lexifina agrees. Settled."
+    },
+    {
+      "id": "nirc-base",
+      "instrument": "nirc",
+      "law": "ra8424",
+      "date": "1998-01-01",
+      "evidence": "RA 8424 Sec. 8 (Effectivity): \"This Act shall take effect on January 1, 1998.\" (E-Library page, saved as data/nirc/sources/elib-ra8424.html; approved 1997-12-11; OG No. 22, 1 Supp., June 1, 1998). Lexifina agrees. Settled."
+    },
+    {
+      "id": "rpc-earliest-amendment",
+      "instrument": "rpc",
+      "law": "act3999",
+      "date": "1932-12-05",
+      "evidence": "Act No. 3999, the earliest amending law of the Code (approved 1932-12-05), takes effect on approval by its own clause (recorded in data/rpc/amendments.json). Lexifina agrees. Act No. 4117 (1933-12-07) is not in laws.csv; see the missing list. Settled."
+    }
+  ]
+}

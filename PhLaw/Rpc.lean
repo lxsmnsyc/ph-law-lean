@@ -130,11 +130,11 @@ def steps : List Step := [
   ⟨(date! 1985-06-12), law.bp873⟩,
   ⟨(date! 1985-11-05), law.pd1996⟩,
   ⟨(date! 1986-11-24), law.eo62⟩,
-  ⟨(date! 1987-06-10), law.eo191⟩,
   ⟨(date! 1987-06-15), law.eo187⟩,
+  ⟨(date! 1987-06-29), law.eo191⟩,
   ⟨(date! 1987-07-28), law.eo214⟩,
   ⟨(date! 1987-09-02), law.eo272⟩,
-  ⟨(date! 1990-10-26), law.ra6968⟩,
+  ⟨(date! 1990-10-28), law.ra6968⟩,
   ⟨(date! 1993-12-31), law.ra7659⟩,
   ⟨(date! 1995-05-08), law.ra7890⟩,
   ⟨(date! 1996-03-20), law.ra8177⟩,
@@ -147,7 +147,7 @@ def steps : List Step := [
   ⟨(date! 2015-08-08), law.ra10667⟩,
   ⟨(date! 2017-09-16), law.ra10951⟩,
   ⟨(date! 2019-10-01), law.ra11362⟩,
-  ⟨(date! 2021-10-29), law.ra11594⟩,
+  ⟨(date! 2021-11-30), law.ra11594⟩,
   ⟨(date! 2022-03-23), law.ra11648⟩,
   ⟨(date! 2022-07-15), law.ra11862⟩,
   ⟨(date! 2022-08-23), law.ra11926⟩]
@@ -435,19 +435,19 @@ theorem step56 :
     replay (stateAt articles (date! 1985-11-05)) (law.eo62) = some (stateAt articles (date! 1986-11-24)) := by
   decide +kernel
 
-/-- Replaying the laws of 1987-06-10 from the text of the date before gives the text on 1987-06-10. -/
+/-- Replaying the laws of 1987-06-15 from the text of the date before gives the text on 1987-06-15. -/
 theorem step57 :
-    replay (stateAt articles (date! 1986-11-24)) (law.eo191) = some (stateAt articles (date! 1987-06-10)) := by
+    replay (stateAt articles (date! 1986-11-24)) (law.eo187) = some (stateAt articles (date! 1987-06-15)) := by
   decide +kernel
 
-/-- Replaying the laws of 1987-06-15 from the text of the date before gives the text on 1987-06-15. -/
+/-- Replaying the laws of 1987-06-29 from the text of the date before gives the text on 1987-06-29. -/
 theorem step58 :
-    replay (stateAt articles (date! 1987-06-10)) (law.eo187) = some (stateAt articles (date! 1987-06-15)) := by
+    replay (stateAt articles (date! 1987-06-15)) (law.eo191) = some (stateAt articles (date! 1987-06-29)) := by
   decide +kernel
 
 /-- Replaying the laws of 1987-07-28 from the text of the date before gives the text on 1987-07-28. -/
 theorem step59 :
-    replay (stateAt articles (date! 1987-06-15)) (law.eo214) = some (stateAt articles (date! 1987-07-28)) := by
+    replay (stateAt articles (date! 1987-06-29)) (law.eo214) = some (stateAt articles (date! 1987-07-28)) := by
   decide +kernel
 
 /-- Replaying the laws of 1987-09-02 from the text of the date before gives the text on 1987-09-02. -/
@@ -455,14 +455,14 @@ theorem step60 :
     replay (stateAt articles (date! 1987-07-28)) (law.eo272) = some (stateAt articles (date! 1987-09-02)) := by
   decide +kernel
 
-/-- Replaying the laws of 1990-10-26 from the text of the date before gives the text on 1990-10-26. -/
+/-- Replaying the laws of 1990-10-28 from the text of the date before gives the text on 1990-10-28. -/
 theorem step61 :
-    replay (stateAt articles (date! 1987-09-02)) (law.ra6968) = some (stateAt articles (date! 1990-10-26)) := by
+    replay (stateAt articles (date! 1987-09-02)) (law.ra6968) = some (stateAt articles (date! 1990-10-28)) := by
   decide +kernel
 
 /-- Replaying the laws of 1993-12-31 from the text of the date before gives the text on 1993-12-31. -/
 theorem step62 :
-    replay (stateAt articles (date! 1990-10-26)) (law.ra7659) = some (stateAt articles (date! 1993-12-31)) := by
+    replay (stateAt articles (date! 1990-10-28)) (law.ra7659) = some (stateAt articles (date! 1993-12-31)) := by
   decide +kernel
 
 /-- Replaying the laws of 1995-05-08 from the text of the date before gives the text on 1995-05-08. -/
@@ -520,14 +520,14 @@ theorem step73 :
     replay (stateAt articles (date! 2017-09-16)) (law.ra11362) = some (stateAt articles (date! 2019-10-01)) := by
   decide +kernel
 
-/-- Replaying the laws of 2021-10-29 from the text of the date before gives the text on 2021-10-29. -/
+/-- Replaying the laws of 2021-11-30 from the text of the date before gives the text on 2021-11-30. -/
 theorem step74 :
-    replay (stateAt articles (date! 2019-10-01)) (law.ra11594) = some (stateAt articles (date! 2021-10-29)) := by
+    replay (stateAt articles (date! 2019-10-01)) (law.ra11594) = some (stateAt articles (date! 2021-11-30)) := by
   decide +kernel
 
 /-- Replaying the laws of 2022-03-23 from the text of the date before gives the text on 2022-03-23. -/
 theorem step75 :
-    replay (stateAt articles (date! 2021-10-29)) (law.ra11648) = some (stateAt articles (date! 2022-03-23)) := by
+    replay (stateAt articles (date! 2021-11-30)) (law.ra11648) = some (stateAt articles (date! 2022-03-23)) := by
   decide +kernel
 
 /-- Replaying the laws of 2022-07-15 from the text of the date before gives the text on 2022-07-15. -/
@@ -615,8 +615,8 @@ def listed : List (List Edit × List Nat) := [
   (law.bp873, [156]),
   (law.pd1996, [137, 142, 146, 150]),
   (law.eo62, [240]),
-  (law.eo191, [126]),
   (law.eo187, [145, 146, 137, 138, 139, 140, 142, 143, 144, 147, 148, 150, 151, 181, 182, 183]),
+  (law.eo191, [126]),
   (law.eo214, [29]),
   (law.eo272, [126]),
   (law.ra6968, [135, 136, 137, 138]),

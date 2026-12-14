@@ -53,8 +53,8 @@ theorem crossover_values :
 
 /-! ## The RA 9504 table has a gap -/
 
-cite s2008_gap_row : nirc.sec24 at 2008-06-17 says "Over P5000,000 | P125,000+32% of the excess over P500,000"
-cite s2008_gap_row_before : nirc.sec24 at 2008-06-17 says "Over P250,000 but not over P500,000 | P50,000+30% of the excess over P250,000"
+cite s2008_gap_row : nirc.sec24 at 2008-07-06 says "Over P5000,000 | P125,000+32% of the excess over P500,000"
+cite s2008_gap_row_before : nirc.sec24 at 2008-07-06 says "Over P250,000 but not over P500,000 | P50,000+30% of the excess over P250,000"
 
 /-- Read as printed, the 2008 table has no row for incomes from P500,001 to P5,000,000. -/
 theorem schedule_2008_gap (i : Nat) : tax s2008 i = none ↔ 500_000 < i ∧ i ≤ 5_000_000 :=

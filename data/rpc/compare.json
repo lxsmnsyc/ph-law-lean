@@ -2108,7 +2108,7 @@
     },
     {
       "article": "134-A",
-      "edition_closest": "1990-10-26",
+      "edition_closest": "1990-10-28",
       "witness": "umn-rpc",
       "cause": "consolidated",
       "note": "Edition drops or misprints words. Our text follows RA 6968 as printed; the edition and the UMN witness share these errors.",
@@ -2135,7 +2135,7 @@
     },
     {
       "article": "135",
-      "edition_closest": "1990-10-26",
+      "edition_closest": "1990-10-28",
       "witness": "umn-rpc",
       "cause": "consolidated",
       "note": "The edition swaps two penalties: prision mayor (maximum) for a coup participant in government service, reclusion temporal (maximum) for one not in government service. RA 6968 on Lawphil, on the Supreme Court E-Library (elib-ra6968) and on the ChanRobles RA 6968 page reads the other way, as our text does. The saved ChanRobles consolidated page (chanrobles-book2) swaps them like the edition. No signed scan was found.",
@@ -2188,7 +2188,7 @@
     },
     {
       "article": "136",
-      "edition_closest": "1990-10-26",
+      "edition_closest": "1990-10-28",
       "witness": "umn-rpc",
       "cause": "consolidated",
       "note": "Edition drops or misprints words. Our text follows RA 6968 as printed; the edition and the UMN witness share these errors. The edition also lacks ra10951.",
