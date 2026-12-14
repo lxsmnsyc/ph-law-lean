@@ -55,3 +55,7 @@ Done nodes whose folders were removed. Their full text is in git history.
 - civil-replay: Replay the Civil Code history (dropped, merged into civil-edits, milestone civil)
 - civil-base: Parse the 1950 Civil Code text (done, 276000 tokens, milestone civil)
 - civil-survey: List every law that changed the Civil Code text (done, 278000 tokens, milestone civil)
+- civil-edits: Civil Code edits and replayed history (done, 292000 tokens, milestone civil)
+- civil-refs: Civil Code references, fossils and reading findings (done, 430000 tokens, milestone civil)
+- civil-succession: Legitimes as Lean functions (done, 405000 tokens, milestone civil)
+- civil-typos: Civil Code typo findings and the 1950 effective date (done, 148000 tokens, milestone civil)
