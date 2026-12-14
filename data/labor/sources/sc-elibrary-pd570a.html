@@ -1,0 +1,607 @@
+ 
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-US">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>PRESIDENTIAL DECREE NO. 570-A - AMENDING CERTAIN SECTIONS OF PRESIDENTIAL DECREE NO. 442 ENTITLED "LABOR CODE OF THE PHILIPPINES." - Supreme Court E-Library</title>
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/style.css" type="text/css" media="screen" />
+    <link rel="alternate" type="application/rss+xml" title="RSS Feed" href="feed/" />
+    <link rel="pingback" href="xmlrpc.php" />
+    <link rel="shortcut icon" href="https://elibrary.judiciary.gov.ph/assets/images/favicon.ico"/>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/jquery.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/superfish.min.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/supersubs.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/cookies.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/fontResizer.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/theme.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/section_menu.js"></script>
+
+    <!-- START DataTable -->
+
+        <!-- START LOAD SCRIPTS -->
+        
+        <!-- ✅ load jQuery ✅ -->
+        <!-- <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/jquery-3.7.1.min.js"></script> -->
+        <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/DataTables/datatables.css" type="text/css" media="screen" />
+        <!-- ✅ load DataTables ✅ -->
+        <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/DataTables/datatables.js"></script>
+
+        <!-- END LOAD SCRIPTS -->
+    
+        <!-- START RA -->
+        <script>
+            jQuery( function ($) {
+                $('#ra').DataTable({
+                    // Options go here
+                    "processing": true,
+                    //"stateSave": true,
+                    "serverSide": true,
+                    "order":[],
+                    "pagingType": "full_numbers",
+                    "ajax": {
+                        url: "https://elibrary.judiciary.gov.ph/republic_acts/fetch_ra",
+                        type: "POST",
+                        data:{  'csrf_test_name' : 'c019b20336dc70ec3a2ad140daa7f847' },
+                    },
+                    "columnDefs":[{
+                        "targets":[0, 2],
+                        "orderable":false,
+                        /*'targets': [2,],    // this will invoke the below function on all cells
+                        'createdCell': function(td, cellData, rowData, row, col) {
+                            // this will give each cell an ID
+                            $(td).attr('id', 'cms_default_document_title');
+                        },*/
+                    },],
+                });
+            });
+        </script>
+        <!-- END RA -->
+
+             <!-- START PHILREP -->
+        <script>
+            jQuery( function ($) {
+                $('#volumes').DataTable({
+                    "pagingType": "full_numbers",
+                    "order":[[0], "desc"],
+                    "columnDefs":[
+                        {
+							//Targets column 2 (Files column) and prevents from being
+							//orderable
+                            "targets":[2],
+                            "orderable":false,
+                        },
+                        {
+                            // Target column 1 and tells DataTables to order column 1
+							//using data from Column0
+                            "targets": [1],
+                            "orderData": [0],
+                        },
+						
+						{
+							//Hides column 0 and prevents it from being searchable.
+							target: [0],
+							visible: false,
+							searchable: false,
+						},
+                    ],
+                });
+            });
+        </script>
+
+        <!-- START CASE INDEX -->
+        <script>
+            jQuery( function ($) {
+                $('#caseindex').DataTable({
+                    "pagingType": "full_numbers",
+                    "order":[],
+                    "columnDefs":[{
+                        "targets":[0,1],
+                        "orderable":false,
+                    },],
+                });
+            });
+        </script>
+        <!-- END CASEINDEX -->
+
+        <!-- START LAWYERS LIST -->
+        <script>
+            jQuery( function ($) {
+                $('#lawlist').DataTable({
+                    // INITIALIZATION OPTIONS GO HERE.
+                    "processing": true,
+                    //"stateSave": true,
+                    "serverSide": true,
+                    // ORDERING IS ENABLED BUT THERE IS NO DEFAULT ORDER.
+                    "order":[],
+                    "pagingType": "full_numbers",
+                    "ajax": {
+                        url: "https://elibrary.judiciary.gov.ph/lawyers_list/fetch_lawlist",
+                        type: "POST",
+                        data:{  'csrf_test_name' : 'c019b20336dc70ec3a2ad140daa7f847' },
+                    },
+                    "columnDefs":[{
+                        // "targets" ARE THE TABLE COLUMNS THAT ARE TO BE INITIALIZED.
+                        // STARTING WITH 0 AS THE FIRST COLUMN. HERE, TARGETED COLUMNS ARE
+                        // 2, 3, 4.
+                        "targets":[2, 3, 4],
+                        // TARGETED COLUMNS ARE NOT ORDERABLE.
+                        "orderable":false,
+                        /*'targets': [2,],    // this will invoke the below function on all cells
+                        'createdCell': function(td, cellData, rowData, row, col) {
+                            // this will give each cell an ID
+                            $(td).attr('id', 'cms_default_document_title');
+                        },*/
+                    },],
+                });
+            });
+        </script>
+        <!-- END LAWYERS LIST -->
+
+        <!-- START DataTables STYLES -->
+    
+        <!-- START REPUBLIC ACTS STYLES-->
+        <style>
+            table#ra {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+            td#cms_default_document_title {
+                text-align: justify;
+            }
+        
+            td#cms_default_document_title:after {
+                content: "";
+                display: inline-block;
+                width: 100%;
+            }
+        </style>
+        <!-- END REPUBLIC ACTS START STYLES -->
+
+        <!-- START PHILREP STYLES -->
+        <style>
+            table#volumes {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+        </style>
+        <!-- END PHILREP STYLES -->
+
+        <!-- START CASEINDEX STYLES -->
+        <style>
+            table#caseindex {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+        </style>
+        <!-- END CASEINDEX STYLES -->
+
+        <!-- START LAWYERS LIST STYLES -->
+        <style>
+            table#lawlist {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.2em;
+            }
+            
+        </style>
+        <!-- END LAWYERS LIST STYLES -->
+
+        <!-- END DataTables STYLES -->
+    
+    <!-- END DataTable -->
+
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/mystyle.css" type="text/css" media="screen" />
+
+    
+    
+    <!-- remove 04.29.19 for console search-->
+    <!-- <meta name='robots' content='noindex,nofollow' /> -->
+
+    <link rel='stylesheet' id='wp_sidebarlogin_css_styles-css'  href='https://elibrary.judiciary.gov.ph/assets/css/style_login.css?ver=3.3.1' type='text/css' media='all' />
+
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/all.css">
+    <!-- jquery confirm -->
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/jquery-confirm.min.css">
+    <!-- jconfirm modal custom theme -->
+    <style>
+        .jconfirm.jconfirm-custom .jconfirm-bg{
+            background-color: rgba(13,0,45,0.95);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box{
+            color: #ccc;
+            text-align: center;
+            background-color: transparent;
+        }
+
+        /* Exclamation animation start */
+        .jconfirm.jconfirm-custom.jconfirm-open .jconfirm-box .jconfirm-title-c .jconfirm-icon-c {
+            -webkit-transform: scale(1);
+            transform: scale(1);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box div.jconfirm-title-c .jconfirm-icon-c {
+            -webkit-transition: -webkit-transform .5s;
+            transition: -webkit-transform .5s;
+            transition: transform .5s;
+            transition: transform .5s,-webkit-transform .5s;
+            -webkit-transform: scale(0);
+            transform: scale(0);
+            display: block;
+            margin-right: 0;
+            margin-left: 0;
+            margin-bottom: 10px;
+            font-size: 69px;
+            color: #ccc;
+        }
+        /* Exclamation animation end */
+
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-buttons button{
+            font-size: 16px;
+            border-radius: 2px;
+            background: rgb(13,0,45);
+            text-shadow: none;
+            border: none;
+            color: #ccc;
+            padding: 10px;
+            min-width: 100px;
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-buttons button:hover{
+            background: #ccc;
+            color: rgb(13,0,45);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-title-c{
+            font-family: Tahoma, Verdana, serif;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-content{
+            font-family: Tahoma, Verdana, serif;
+            text-align: justify;
+            font-size: 18px;
+        }
+        /* Targets content list item */
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-content li{
+            margin: 20px;
+        }
+        .jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-content-pane{
+        }
+    </style>
+
+<!-- FOR DTSEARCH -->
+<!-- START -->
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_help.html">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_pdfhelp.pdf">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_WebSearchForm.css">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_SearchResults.css">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_Utilities.js">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_SearchResults.js">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_WebSearchForm.js">
+<!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <!-- <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/searchforms/custom.css"> -->
+
+    <style type='text/css'>
+        body{
+            /*background-image:url(searchforms/images/bg-blue.jpg);*/
+            /*background-size: 100% auto;*/
+            background-position:center top;
+            background-color: #193C74;
+            background-repeat:no-repeat;
+            background-position:fixed;
+            /*font-family: "Trebuchet MS";*/
+            font-size:10px;
+            /*color:#FFFFFF;*/
+            margin:0px 0px 0px 0px;
+        }
+        .forms{
+            font-size:10px;
+            border:1px solid #000000;
+        }
+        #cont_left{
+            width: 250px;
+            height: 400px;
+            background-color: #fff;
+            margin-left: 3%;
+            margin-top: 12%;
+            position: relative;
+        }
+        #cont_main{
+            width: 900px;
+            height: 400px;
+            background-color: #fff;
+            top:153px;
+            left: 300px;
+            position: absolute;
+        }
+        table{
+            position: relative;
+            top: 3px;
+        }
+        #copyright{
+            position: fixed;
+            bottom:-1%;
+            right: 1%;
+            z-index: -10;
+        }
+        #bared{
+            position: fixed;
+            bottom:0px;
+            right: 0px;
+            z-index: -9;
+            background-color: #000;
+            width: 2000px;
+            height: 20px;
+            padding-bottom: 2px;
+            padding-right: 2px;
+        }
+        iframe{
+            display:block;
+        }
+        /*change font size from 60px to 40px*/
+        div#blog-line h1 a {font-family: Georgia, serif; font-size:40px;  color:#fff;} 
+
+        /*change font size from 40px to 14px, letter spacing from -2px to 1px*/
+        div#blog-line h1 {font:14px Arial, serif; padding:20px 0; margin:0; color:#fff; letter-spacing:1px;}
+    </style>
+    <script>
+        // this deletes the cookie when called
+        function Delete_Cookie( name, path, domain ) {
+        if ( Get_Cookie( name ) ) document.cookie = name + "=" +
+        ( ( path ) ? ";path=" + path : "") +
+        ( ( domain ) ? ";domain=" + domain : "" ) +
+        ";expires=Thu, 01-Jan-1970 00:00:01 GMT";
+        }
+    </script>
+<!-- FOR DTSEARCH -->
+<!-- END -->
+<script>
+
+</script>
+
+</head>
+<!-- <body onLoad="Delete_Cookie( name, path, domain )"> -->
+<body>
+
+<div id="outline">
+<div id="blog-line">
+    <!-- blog title and tag line -->
+    <h1><a href="https://elibrary.judiciary.gov.ph/">Supreme Court E-Library</a> <br /> Information At Your Fingertips</h1> 
+</div>
+
+<!-- page navigation -->
+<div id="nav" class="clearfix">
+    <ul class="sf-menu">
+        <!--Comment out to remove Home in the header
+        <li class="page_item "><a href="http://10.10.100.51">Home</a></li>-->
+        <li class="page_item page-item-11 current_page_item"><a href="https://elibrary.judiciary.gov.ph/">HOME</a></li>
+        <!-- <li class=""><a href="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/2023 Bar Passers.pdf">2023 Bar Passers</a></li> -->
+        <!-- <li class="page_item page-item-92"><a href="https://elibrary.judiciary.gov.ph/secquestion/secquestion_main">REGISTER HERE</a></li> -->
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/philippinereports">PHILIPPINE REPORTS E-BOOKS</a>
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/republic_acts">REPUBLIC ACTS</a>
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/chiefjusticelist/">CHIEF JUSTICES</a> 
+   <!-- <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/scjmain">JUDICIARY MEMORABILIA HALL</a> -->
+            <ul class="children">
+				 <!--<li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/incumbentjusticelist/">Incumbent Justices</a></li>-->
+				 <!--<li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/chiefjusticelist/">Chief Justices</a></li>-->
+                <!-- <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/associatejusticelist">Associate Justices</a></li> -->
+            </ul> 
+        </li>
+        <li class="page_item page-item-94"><a href="https://elibrary.judiciary.gov.ph/advisory/newsandadvisories/">NEWS & ADVISORIES</a></li>
+        <!--<li class="page_item page-item-544"><a href="links/">Links</a></li>-->
+        <li class="page_item page-item-546"><a href="https://elibrary.judiciary.gov.ph/sitemap/sitemap_main">SITE MAP</a></li>
+        <!--<li class="page_item page-item-548"><a href="feedback/">Feedback</a></li>-->
+        <li class="page_item page-item-84"><a href="https://elibrary.judiciary.gov.ph/aboutus/aboutus_main">ABOUT US</a>
+            <ul class='children'>
+                <li class="page_item page-item-86"><a href="https://elibrary.judiciary.gov.ph/aboutus/scelibrary">The Supreme Court E-Library</a></li>
+            <!-- <li class="page_item page-item-88"><a href="https://elibrary.judiciary.gov.ph/aboutus/elib_history">History of the E-Library</a></li> -->
+                <li class="page_item page-item-90"><a href="https://elibrary.judiciary.gov.ph/aboutus/elibrary_team">The E-Library Development Team</a></li>
+            </ul>
+        </li>
+        <!-- <li class="page_item page-item-548"><a href="https://elibrary.judiciary.gov.ph/contactus/contactus_main">CONTACT US</a></li> -->
+         
+    </ul>
+    <ul id="mail_rss">
+    <!--<li><a href="feed/">RSS</a></li>-->
+    </ul>           
+    <!-- ending header template -->
+</div>
+
+<div id="content" class="clearfix">
+<div id="right">
+<!-- FOR Toggle posts-->
+<p id="toggle-all"><a href="#" id="toggle" class="hide-all">Toggle posts</a></p>
+<!-- For FONT-SIZE changer  -->
+<p id="font-resize">
+<a id="default" href="#">A </a><a id="larger" href="#">A+ </a><a id="largest" href="#">A++</a>
+</p>
+<!-- widget -->
+
+<!---02/28/2022--->
+<!-- Search button only appears when not in the search page. -->
+<div id="wp_sidebarlogin-3" class="widget">
+    <p>
+        <!-- <STRONG>TO START</STRONG> click <STRONG>E-Library Search</STRONG>. -->
+        <center>
+            <b>CLICK THE IMAGE TO SEARCH</b>
+            <a href="https://elibrary.judiciary.gov.ph/search" target="_self">
+                <img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/search_button.png"  alt="Elibrary Search"  title="E-Library Search" />
+            </a>
+        </center>
+  </p>
+</div>
+
+<!-- For Advisory
+<div id="container_faq">
+
+    <table border='0'>
+    <tr valign='center'>
+        <td>ADVISORY:</td>
+    </tr>
+    <tr valign='center'>
+        <td><div align='justify'>The Supreme Court E-Library will undergo a system
+		maintenance on March 28-31, 2024 and will be inaccessible during this period.<br><br>
+		Thank you for your understanding!<br><br></div></td>
+		
+    </tr>   
+</table>
+</div>
+<br>
+-->
+
+
+<div id="container_faq">
+    <center>
+        <!--[<A HREF="https://elibrary.judiciary.gov.ph/secquestion/secquestion_main"><b>REGISTER</b></A>]  | [<A HREF="https://elibrary.judiciary.gov.ph/aboutus/faq"><b>FAQs</b></A>]
+        <b>CONTACT US</b><br>
+        <STRONG>(02)8524-2706</STRONG>-->
+    </center>
+    <table border='0'>
+    <tr valign='center'>
+        <td>CONTACT:</td>
+    </tr>
+    <tr valign='center'>
+        <td>Supreme Court of the Philippines <br>
+		    Library Services,<br> 
+			Padre Faura, Ermita, Manila, Philippines 1000</td>
+    </tr>
+    <tr valign='center'>
+        <td>(632) 8524-2706</td>
+    </tr>
+    <tr valign='center'>
+        <td>libraryservices.sc@judiciary.gov.ph<br></td>
+    </tr>
+</table>
+</div>
+
+<br>
+<div id="container_seal">
+
+<center><a href="https://npcregistration.privacy.gov.ph/certificate/organizationRegistration/64a7c5e47c2074390ec3ccb5" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/CORSeal.jpg"/></a></center>
+   
+</div>
+
+<div class="widget_quick">
+    
+<img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/header.png"/></a>
+    
+<a href="http://sc.judiciary.gov.ph/" title="Supreme Court of the Philippines" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/sc.png"  alt="Supreme Court of the Philippines"  title="Supreme Court of the Philippines" /></a>
+
+<a href="http://ca.judiciary.gov.ph/" title="Cour of Appeals" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/ca.png"  alt="Cour of Appeals"  title="Cour of Appeals" /></a>
+
+<a href="http://sb.judiciary.gov.ph/" title="Sandiganbayan" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/sb.png"  alt="Sandiganbayan"  title="Sandiganbayan" /></a>
+
+<a href="http://cta.judiciary.gov.ph/" title="Court of Tax Appeals" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/cta.png"  alt="Court of Tax Appeals"  title="Court of Tax Appeals" /></a></li>
+
+<a href="http://jbc.judiciary.gov.ph/" title="Judicial and Bar Council" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/jbc.png"  alt="Judicial and Bar Council"  title="Judicial and Bar Council" /></a>
+
+<a href="http://oca.judiciary.gov.ph/" title="Office of the Court Administrator" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/oca.png"  alt="Office of the Court Administrator"  title="Office of the Court Administrator" /></a>
+
+<a href="http://philja.judiciary.gov.ph/" title="Philippine Judicial Academy" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/philja.png"  alt="Philippine Judicial Academy"  title="Philippine Judicial Academy" /></a>
+
+<!--
+<a href="http://pmc.judiciary.gov.ph/" title="Philippine Meditation Center" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/pmc.png"  alt="Philippine Meditation Center"  title="Philippine Meditation Center" /></a>
+-->
+
+</div>
+
+<div id="linkcat-5" class="widget"><h4>Foreign Supreme Courts</h4>
+    <ul class='xoxo blogroll'>
+<li><a href="http://www.scourt.go.kr" target="_blank">Korea, South</a></li>
+<li><a href="http://www.kehakiman.gov.my/jugdment/fc/latest.shtml" target="_blank">Malaysia</a></li>
+<li><a href="http://www.supcourt.gov.sg/" target="_blank">Singapore</a></li>
+<li><a href="http://www.supremecourtus.gov/" target="_blank">United States of America</a></li>
+
+    </ul>
+</div>
+</div>
+<div id="left">
+<div class="single_content">
+<br>    
+<div align='right'><img src='https://elibrary.judiciary.gov.ph/assets/images/printer.png'>&nbsp;&nbsp;<a href='https://elibrary.judiciary.gov.ph/thebookshelf/showdocsfriendly/26/59402' target='_blank'>View printer friendly version</a></div>
+<br>
+   
+				<CENTER>				
+				<H2 style='background-color:#cccccc;padding-top:10px;padding-bottom:10px;'>
+				[ PRESIDENTIAL DECREE NO. 570-A, November 01, 1974 ]</H2>
+				<H3>AMENDING CERTAIN SECTIONS OF PRESIDENTIAL DECREE NO. 442 ENTITLED "LABOR CODE OF THE PHILIPPINES."</H3>
+				</CENTER>
+				<div align="justify"> <strong>WHEREAS</strong>, Presidential Decree No. 442 otherwise known as the Labor Code of the Philippines provided for a transition period of six (6) months between the dates of its promulgation and effectivity; <p></p> <p> <strong>WHEREAS</strong>, this transition period has been utilized by the Department of Labor for extensive and intensive study and discussions of the Labor Code with responsible public officials, labor organizations, employers' organizations, civic, professional and technical associations, educational institutions , and other knowledgeable groups representing various sectors of the economy; </p><p> <strong>WHEREAS</strong>, as a result of such discussion and consultations and in the light of the experience of the Department of Labor, it has been found necessary to make adjustments in the text of the Labor Code to correct significant flaws or to strengthen basic concepts, and in general, to fully align the Labor Code to its broad objectives consistent with the overriding priority of development; </p><p> <strong>NOW, THEREFORE, I, FERDINAND E. MARCOS</strong>, President of the Philippines, by virtue of the powers in me vested by the Constitution, do hereby decree and order: </p><p> <strong>SECTION 1. </strong>Article 6 of the Labor Code is hereby amended to read as follows: </p><blockquote> <p> "Art. 6. <em>Applicability.</em>—All rights and benefits granted to workers under this Code shall, except as may otherwise be provided herein, apply alike to all workers, whether agricultural, or non-agricultural." </p> </blockquote> <p><strong>SECTION 2.</strong> Article 12 of the same Code is hereby amended to read as follows: </p><blockquote> <p> "Art. 12.<em> Statement of Objectives</em>.—It is the policy of the State: </p> <blockquote> <p> (a) To promote and maintain a state of full employment through improved manpower training, allocation and utilization; </p> <p> (b) To protect every citizen desiring to work locally or overseas by securing for him the best possible terms and conditions of employment; </p> <p> (c) To facilitate a free choice of available employment by persons seeking work in conformity with the national interest; </p> <p> (d) To facilitate and regulate the movement of workers in conformity with the national interest; </p> <p> (e) To regulate the employment of aliens, including the establishment of a registration and/or work permit system; </p> <p> (f) To strengthen the network of public employment offices and to undertake the phasing out of private fee-charging employment agencies; and</p> <p> (g) To insure careful selection of Filipino workers for overseas employment in order to protect the good name of the Philippines abroad. "</p> </blockquote> </blockquote> <p> <strong>SECTION 3. </strong>Article 15 of the same Code is hereby amended to read as follows: </p><blockquote> <p> "Art. 15. <em>Power to phase out</em>.—The Department of Labor shall phase out within four (4) years from the effectivity of this Code the operation of all private fee-charging employment agencies, including those engaged in the overseas recruitment and placement of individuals for personal services or for the crew of a vessel. </p> <p> No new application for license to operate a private fee-charging domestic employment agency shall be entertained upon the effectivity of the Code. All existing licenses issued in favor of private fee-charging domestic employment agencies shall be valid only up to the date of their expiration. </p> <p> The public employment offices of the Department of Labor shall absorb the functions and activities of private fee-charging domestic employment agencies. </p> <p> Upon the completion of such phaseout, no person or entity shall directly or indirectly engage, for profit or any pecuniary or material advantage, in any recruitment or placement activity. Non-fee charging employment agencies or placement services undertaken by schools or by civic or charitable organizations or by employers for their own use may continue under such rules and regulations as may be promulgated by the Secretary of Labor." </p> </blockquote> <p> <strong>SECTION 4.</strong> Article 17 of the same Code is hereby amended to read as follows: </p><blockquote> <p> "Art. 17. <em>Composition of Overseas Employment Board</em>.—The Board shall be composed of: </p> <blockquote> <p> The Secretary of Labor as Chairman and a representative each of the Department of Education and Culture, the Department of Foreign Affairs, the Central Bank and the National Manpower and Youth Council, as members. </p> <p> The Board shall be assisted by a Secretariat headed by an Executive Director. The Executive Director shall be appointed by the President of the Philippines upon recommendation of the Secretary of Labor who shall appoint the members of the Secretariat. </p> <p> The Executive Director shall be a Filipino citizen with sufficient experience in manpower administration, including overseas employment activities. </p> <p> The Executive Director shall receive an annual salary of not less than P40,000. </p> <p> The Auditor General shall appoint his representative to the Board to audit its accounts in accordance with auditing laws and pertinent rules and regulations. </p> </blockquote> </blockquote> <p> <strong>SECTION 5. </strong>A new article, to be numbered as Article 20 is hereby inserted after Article 19 of the same Code to read as follows: </p><blockquote> <p> "Art. 20. <em>Registration of immigrant workers</em>.—Any individual desiring to emigrate to any foreign country for the purpose of taking up employment thereat shall, before filing application with the embassy of the country of intended destination, register with the Overseas Employment Development Board. The registration of such immigrant shall include among others, the following information: name, address, civil status, profession, occupation, country of destination. Those who have pending applications at the time of the effectivity of this Code shall likewise register with the Overseas Employment Development Board before they may be issued the corresponding passports." </p> </blockquote> <p> <strong>SECTION 6. </strong>Article 20 of the same Code is hereby renumbered to read as follows: </p><blockquote> <p> "Art. 21.<em> National Seamen Board, Creation of.—</em>There is hereby created a body to be known as the National Seamen Board. </p> <p> It shall: </p> <blockquote> <p> (a) establish and maintain a comprehensive seamen training program. </p> <p> (b) provide free placement services for seamen. </p> <p> (c) obtain the best possible terms and conditions of employment for seamen. </p> <p> (d) secure full implementation of the employment contracts of seamen. </p> <p> (e) maintain a complete registry of all seamen. </p> <p> (f) regulate the activities of agents or representatives of shipping companies in the hiring of seamen for overseas employment." </p> </blockquote> </blockquote> <p> <strong>SECTION 7.</strong> Article 21 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 22. <em>Composition of National Seamen Board</em>.—The Board shall be attached to the Department of Labor for policy and program coordination and shall be composed of: the Secretary of Labor as Chairman, the Commandant of the Philippine Coast Guard, and a representative each of the Department of Foreign Affairs, Maritime Industry Authority, Central Bank, a national seafarers organization and a national shipping association, as members. </p> <p> The Board shall be assisted by a Secretariat headed by an Executive Director. The Executive Director shall be appointed by the President upon recommendation of the Secretary of Labor who shall appoint the members of the Secretariat. </p> <p> The Executive Director shall be a Filipino citizen with sufficient experience in manpower administration, including overseas employment activities. </p> <p> "The Executive Director shall receive an annual salary of not less than P 40,000. </p> </blockquote> <p> The Auditor General shall appoint his representative to the Board to audit its accounts in accordance with auditing laws and pertinent rules and regulations." </p><p> <strong>SECTION 8. </strong>Art. 22 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 23. <em>Boards authorized to collect and utilize fees</em>.—The Overseas Employment Development Board and the National Seamen Board shall have the power to impose and collect fees from workers and employers concerned or both, which shall be deposited to the respective accounts of said Board and be used by them exclusively to promote their objectives." </p> </blockquote> <p> <strong>SECTION 9. </strong>Article 23 of the same Code is hereby renumbered, as Article 24. </p><p> <strong>SECTION 10. </strong>Article 24 of the same Code is hereby renumbered and amended as follows: </p><blockquote> <p> "Art. 25. <em>Authority or license to recruit</em>.—No individual or entity may engage in the business of a private fee-charging employment agency without first obtaining a license from the Department of Labor. </p> <p> No individual or entity may operate a private non-fee charging employment agency without first obtaining an authority from the Department of Labor. </p> <p> The Secretary of Labor shall issue rules and regulations establishing the requirements and the procedures for the issuance of a license or authority. </p> <p> Every existing authority or license to hire or recruit workers on the date of effectivity of this Code shall remain valid for the duration indicated therein unless sooner cancelled, revoked, or suspended for cause by the Secretary of Labor. However, said authority or license to hire or recruit may be renewed provided that the holders thereof shall comply with all applicable provisions of this Code and its implementing rules and regulations." </p> </blockquote> <p> <strong>SECTION 11. </strong>Article 25 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 26. <em>Travel agencies prohibited to recruit</em>.—Travel agencies and sales agencies of airline companies are prohibited from engaging in the business of recruitment and placement of workers for overseas employment whether for profit or not." </p> </blockquote> <p> <strong>SECTION 12. </strong>The following Articles of the same Code are hereby renumbered as follows: </p><blockquote> <p> "Article 26, as Article 27 <br> Article 27, as Article 28 <br> Article 28, as Article 29 <br> Article 29, as Article 30 <br> Article 30, as Article 31 <br> Article 31, as Article 32 <br> Article 32, as Article 33 <br> Article 33, as Article 34 <br> Article 34, as Article 35 <br> Article 35, as Article 36 <br> Article 36, as Article 37." </p> </blockquote> <p> <strong>SECTION 13. </strong>Article 37 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 38. <em>Jurisdiction</em>.—(a) Any violation of the provisions page eight of this Title or its implementing rules and regulations as promulgated by the Secretary of Labor shall fall within the concurrent jurisdiction of the Military Tribunals and the regular courts. The court that first assumes jurisdiction shall exclude the other. </p> <p> (b) All matters or questions involving employer-employee relations, including money claims arising from this Title, shall be under the original and exclusive jurisdiction of the National Labor Relations Commission, except cases involving Filipino seamen employed overseas, which shall fall under the exclusive jurisdiction of the National Seamen Board, whose decision shall be final and inappealable. The Board shall promulgate appropriate rules and regulations governing the processing and settlement of such cases." </p> </blockquote> <p> <strong>SECTION 14. </strong>Article 38 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 39. <em>Penalty</em>.—Persons who are licensees or holders of authority under the provisions of this Title found violating or causing another to violate any provisions of this Title or of the rules and regulations issued thereunder shall, upon conviction thereof, suffer the penalty of imprisonment of not less than two (2) years nor more than five (5) years or a fine of not less than P2,000.00 nor more than P30,000.00, or both such imprisonment and fine, at the discretion of the court; while persons who are not licensees or holders of authority under this Title shall upon conviction thereof suffer the penalty of imprisonment of not less than four (4) years but not more than p35,000.00, or both such fine and imprisonment, at the discretion of the court; <em>Provided, however</em>, that if the offender is a corporation, partnership, association or entity, the penalty shall be imposed upon the guilty officer or officers of the corporation, partnership, association or entity; and if such guilty officer is an alien, in addition to the penalties herein prescribed, he shall be deported without further proceedings. </p> <p> In every case, conviction shall cause and carry the forfeiture of the bond—cash as well as surety—in favor of the Overseas Employment Development Board or the National Seamen Board, as the case may be, both of which are authorized to use the same to promote exclusively their objectives, and also the automatic revocation of the license or authority and all permits and privileges granted to such person or entity under this Title." </p> </blockquote> <p> <strong>SECTION 15. </strong>The following articles of the same Code are hereby renumbered as follows: </p><blockquote> <p> "Article 39, as Article 40<br> Article 40, as Article 41 <br> Article 41, as Article 42 <br> Article 42, as Article 43<br> Article 43, as Article 44 <br> Article 44, as Article 45 <br> Article 45, as Article 46 <br> Article 46, as Article 47 <br> Article 47, as Article 48 <br> Article 48, as Article 49 <br> Article 49, as Article 50 <br> Article 50, as Article 51<br> Article 51, as Article 52."</p> </blockquote> <p> <strong>SECTION 16. </strong>Article 5 2 of the same Code is hereby renumbered as Article 53 and the first paragraph thereof is hereby amended to read as follows: </p><blockquote> <p> "Art. 53. <em>Council Secretariat</em>.—To carry out the objectives of this Title, the Council shall have a Secretariat headed by an Executive Director who shall be assisted by one Deputy Executive Director both of whom shall be career administrators appointed by the President of the Philippines on recommendation of the Secretary of Labor. The Secretariat shall be under the administrative supervision of the Secretary of Labor and shall have an Office of Manpower Planning and Development, a National Manpower Skills Center, regional development centers, and such other offices as may be necessary." </p> </blockquote> <p> <strong>SECTION 17. </strong>The following articles of the same Code are hereby renumbered as follows: </p><blockquote> <p> "Article 53, as Article 54 <br> Article 54, as Article 55 <br> Article 55, as Article 56 <br> Article 56, as Article 57 <br> Article 57, as Article 58<br> Article 58, as Article 59 <br> Article 59, as Article 60 <br> Article 60, as Article 61 <br> Article 61, as Article 62 <br> Article 62, as Article 63 <br> Article 63, as Article 64 <br> Article 64, as Article 65<br> Article 65, as Article 66<br> Article 66, as Article 67 <br> Article 67, as Article 68 <br> Article 68, as Article 69 <br> Article 69, as Article 70 <br> Article 70, as Article 71 <br> Article 71, as Article 72 <br> Article 72, as Article 73<br> Article 73, as Article 74 <br> Article 74, as Article 75<br> Article 75, as Article 76 <br> Article 76, as Article 77 <br> Article 77, as Article 78 <br> Article 78, as Article 79 <br> Article 79, as Article 80 <br> Article 80, as Article 81'</p> </blockquote> <p><strong>SECTION 18. </strong>Article 81 of the same Code is hereby repealed and deleted from the said Code. </p> <p> <strong>SECTION 19. </strong>Article 83 of the same Code is hereby amended to read as follows: </p><blockquote> <p> "Art. 83. <em>Normal hours of work</em>.—The normal hours of work of any employee shall not exceed eight in a day. Health personnel shall hold regular office hours for eight hours a day, for five days a week, or a total of forty hours a week, exclusive of time for lunch, if their services are rendered in cities and municipalities with a population of one million or more or in hospitals and clinics with a bed capacity of at least one hundred, except where the exigencies of the service require that such personnel work for forty-eight hours or six days, in which case they shall be entitled to an additional compensation of at least 25% of their regular wage for work on the sixth day. For purposes of this Article, "health personnel" shall include government and private resident physicians, nurses, nutritionists, dieticians, pharmacists, social workers, laboratory technicians, para-medical technicians, psychologists, midwives, attendants and all other hospital or clinic personnel.</p> </blockquote> <p> <strong>SECTION 20. </strong>Article 91 of the same Code is hereby amended to read as follows: </p><blockquote> <p> "Art. 91.<em> Right to weekly rest day</em>.— It shall be the duty of every employer, whether operating for profit or not, to provide each of his employees a rest period of not less than twenty-four consecutive hours for every seven consecutive days." </p> </blockquote> <p> <strong>SECTION 21. </strong>Article 9 7 of the same Code is hereby amended to read as follows: </p><blockquote> <p> "Art. 97. <em>Statutory minimum wages</em>.—The minimum wage rates for agricultural and non-agricultural employees shall be those prescribed by law in force on the date this Code takes effect. However, the Secretary of Labor may, to the extent necessary to promote employ- ment in severely depressed areas, authorized the payment of sub-minimum wage rates, but in no case lower than fifty (50) per cent of the applicable minimum by enterprises that may be established in such areas to provide employment opportunities to the residents herein, subject to such terms and conditions as he may prescribe to insure the protection and welfare of the workers." </p> </blockquote> <p> <strong>SECTION 22. </strong>Article 104 of the same Code is hereby amended to read as follows: </p><blockquote> <p> "Art. 104. <em>Contractor or sub-contractor</em>.—Whenever an employer enters into a contract with another person for the performance of the former's work, the employees of the contractor and of the latter's sub-contractor, if any, shall be paid in accordance with the provisions of this Code. </p> <p> In the event that the contractor or sub-contractor fails to pay the wages of his employees in accordance with this Code, the employer shall be jointly and severally liable with his contractor or sub-contractor to such employees to the extent of the work performed under the contract, in the same manner and extent that he is liable to employees directly employed by him. </p> <p> The Secretary of Labor may, by appropriate regulations, restrict or prohibit the contracting out of labor to protect the rights of workers established under this Code. In so prohibiting or restricting, he may make appropriate distinctions between labor only contracting as well as differentiations within these types of contracting, and determine who among the parties involved shall be considered the employer for purposes of this Code, to prevent any violation or circumvention of any provision of this Code. </p> <p> There is "labor-only" contracting where the person supplying workers to an employer does not have substantial capital or investment in the form of tools, equipment, machineries, work premises, among others, and the workers recruited and placed by such person are performing activities which are directly related to the principal business of such employer. In such cases, the person or intermediary shall be considered merely as an agent of the employer who shall be responsible to the workers in the same manner and extent as if the latter were directly employed by him." </p> </blockquote> <p> <strong>SECTION 23.</strong> Article III of the same Code is hereby amended to read as follows: </p><blockquote> <p> "Art. III. <em>Wage Deduction</em>.—No employer, in his own behalf or in behalf of any person, shall make any deduction from the wages of his employees except: </p> <blockquote> <p> (a) In cases where the worker is insured with his consent by the employer, and the deduction is to recompense the employer for the amount paid by him as premium on the insurance; </p> <p> (b) For union dues, in cases where the right of the worker or his union to check off has been recognized by the employer or authorized in writing by the individual worker concerned; and</p> <p> (c) In cases where the employer is authorized by law or regulations issued by the Secretary of Labor." </p> </blockquote> </blockquote> <p> <strong>SECTION 24. </strong>Article 127 of the same Code is hereby amended to read as follows: </p><blockquote> <p> "Art. 127. <em>Recovery of wages</em>.—Upon application of any interested party, any regional office of the Department of Labor may certify to the National Labor Relations Commission established under this Code any matter involving the recovery of wages and other benefits owing to an employee under this Code, with legal interest. Any sum thus recovered on behalf of an employee pursuant to this Article shall be held in a special deposit account by and shall be paid, on order of the Secretary of Labor, directly to the employee concerned. Any such sum not paid to the employee because he cannot be located within a period of two (2) years shall be held as a special fund of the Department of Labor to be used exclusively in the administration and enforcement of labor laws." </p> </blockquote> <p> <strong>SECTION 25. </strong>Article 139 of the same Code is hereby amended to read as follows: </p><blockquote> <p> "Art. 139. <em>Coverage</em>.—This Chapter shall apply to all persons rendering services in households for compensation. </p> <p> "Domestic or household service " shall mean service in the employer's home which is usually necessary or desirable for the maintenance and enjoyment thereof and includes ministering to the personal comfort and convenience of the members of the employer's household, including services of family drivers." </p> </blockquote> <p> <strong>SECTION 26. </strong>Article 155 of the same Code is hereby amended to read as follows: </p><blockquote> <p> "Art. 155.<em> Emergency medical and dental services</em>.—It shall be the duty of every employer to furnish his employees in any locality with free medical and dental attendance and facilities consisting of: </p> <blockquote> <p> (a) The services of a full-time registered nurse when the number of employees exceeds fifty (50) but not more than two hundred except when the employer does not maintain hazardous work places, in which case the services of a graduate first-aider shall be provided for the protection of the workers, where no registered nurse is available. The Secretary of Labor shall provide by appropriate regulations the services that shall be required where the number of employees does not exceed fifty and shall determine by appropriate order hazardous work places for purposes of this Article; </p> <p> (b) The services of a full-time registered nurse, a part-time physician and dentist, and an emergency clinic, when the number of employees exceeds two hundred but not more than three hundred; and</p> <p> (c) The services of a full-time physician, dentist and a full-time registered nurse as well as a dental clinic, and an infirmary or emergency hospital with one bed capacity for every one hundred employees, when the number of employees exceeds three hundred. </p> </blockquote> <p> In cases of hazardous work places, no employer shall engage the services of a physician or dentist who cannot stay in the premises of the establishment for at least two hours, in the case of those engaged on part-time basis, and not less than eight hours in the case of those employed on full-time basis. Where the undertaking is non-hazardous in nature, the physician and dentist may be engaged on retained basis, subject to such regulations as the Secretary of Labor may prescribed to insure immediate availability of medical and dental treatment and attendance in case of emergency. "</p> </blockquote> <p> <strong>SECTION 27. </strong>Article 163 of the same Code is hereby amended to read as follows: </p><blockquote> <p> "Art. 163. <em>Administration of safety and health laws</em>.—</p> <p> (a) The Department of Labor shall be solely responsible for the, administration and enforcement of occupational safety and health laws, regulations and standards in all estab¬lishments and workplaces wherever they may be located; however, chartered cities may be allowed to conduct industrial safety inspections of establishments within their respective jurisdiction where they have adequate facilities and competent personnel for the purpose as determined by the Department of Labor and subject to national standards established by the latter. </p> <p> (b) The Secretary of Labor may, through appropriate regulations, collect reasonable fees for the inspection of steam boilers, pressure vessels and pipings and electrical installations, the test and approval for safe use of materials, equipment and other safety devices, and the approval of plans for such materials, equipment and devices. The fee so collected shall be deposited in the national treasury to the credit of the occupational safety and health fund and shall be expended exclusively for the administration and enforcement of safety and other labor laws administered by the Department of Labor."</p> </blockquote> <p> <strong>SECTION 28.</strong> A new provision is hereby substituted in lieu of the original provision of Article 258 of the same Code to read as follows: </p><blockquote> <p> "Art. 258. <em>Right to holiday pay</em>.—</p> <p> (a) Every worker shall be paid his regular daily wage during regular holidays, except in retail and service establishments regularly employing less than 10 workers. </p> <p> (b) The term "holiday" as used in this chapter, shall include: New Year's Day, Maunday Thursday, Good Friday, the ninth of April, the first of May, the twelft of June, the fourth of July, the thirtieth of November, the twenty-fifth and thirtieth of December and the day designated by law for holding a general election. </p> <p> (c) When employer may require work on holidays. - The employer may require an employee to work on any holiday but such employee shall be paid a compensation equivalent to twice his regular rate. </p> </blockquote> <p> <strong>SECTION 29.</strong> Article 258 of the same Code is hereby renumbered as Article 259. </p><p> <strong>SECTION 30. </strong>Article 259 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 260. <em>Statement of objectives</em>.—It is the policy of the State: </p> <blockquote> <p> (a) To promote free collective bargaining, including voluntary arbitration, as a mode of settling labor or industrial disputes; </p> <p> (b) To promote free trade unionism as an agent of democracy, social justice and development; </p> <p> (c) To rationalize and restructure the labor movement in order to eradicate inter-union and intra-union conflicts; </p> <p> (d) To promote the enlightenment of workers concerning their rights and obligations as union members and as employees; </p> <p> (e) To provide an adequate administrative machinery for the expeditious settlement of labor or industrial disputes; and</p> <p> (f) To ensure a stable but dynamic and just industrial peace." </p> </blockquote> </blockquote> <p> <strong>SECTIONS 31.</strong> Article 260 of the same Code is hereby renumbered as Article 261 and the following paragraphs thereof are hereby amended to read as follows: </p><blockquote> <p> "Art. 261. <em>Definitions</em>—</p> <p> (e) "Labor organization" means any union or association of employees which exists in whole or in part for the purpose of collective bargaining or of dealing with employers concerning terms and conditions of employment. </p> <p> (g) "Company union" means any labor organization whose formation, function or administration has been assisted by any act defined as unfair labor practice by this Code. </p> <p> (i) "Unfair labor practice" means any unfair labor practice as expressly defined by this Code. </p> <p> (j) "Labor dispute" includes any controversy or matter concerning terms or conditions of employment or the association or representation of persons in negotiating, fixing, maintaining, changing or arranging the terms and conditions of employment regardless of whether or not the disputants stand in the proximate relation of employers and employees. </p> <p> (1) "Strike" means any temporary stoppage of work by the concerted action of employees as a result of an industrial or labor dispute. </p> <p> (m) "Lockout" means the temporary refusal of an employer to furnish work as a result of an industrial or labor dispute. </p> </blockquote> <p> <strong>SECTION 32. </strong>A new paragraph is hereby added as the last paragraph of Article 261 as renumbered, to read as follows: </p><blockquote> <p> (o) "Industry indispensable to the national interest" means needful or essential to the vital functions of the state where the dispute involves public hazard requiring swift governmental intervention or action and not merely public inconvenience, whether there is an emergency or not."</p> </blockquote> <p> <strong>SECTION 33. </strong>Article 261 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 262. <em>Creation of National Labor Relations Commission</em>.—A National Labor Relations Commission is hereby established in the Department of Labor. It shall be under the administrative supervision of the Secretary of Labor and shall be composed of a chairman and two members representing the public, two members representing the workers, and two members representing the employers. </p> <p> The National Labor Relations Commission shall sit in two divisions composed of one member each representing the public, workers and employers, with the public representative acting as division chairman, and, subject to the approval of the Secretary of Labor, determine through appropriate regulations the cases that the Commission shall decide en banc and those that may be decided by a single division; provided, that the decision of a division shall have the force and effect of a decision of the Commission." </p> </blockquote> <p> <strong>SECTION 34. </strong>Article 26 3 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 264.<em> Appointment and qualifications</em>.—The Chairman and members of the Commission shall have at least five (5) years of experience in handling labor-management relations and the Labor Arbiters shall have at least two years experience in the same field. In addition, the Chairman and two members representing the public shall be members of the bar. </p> <p> The members representing the employers and the members representing the workers shall be chosen from among the nominees of workers organizations and employers organizations respectively. </p> <p> The Chairman and six members of the Commission shall be appointed by the President and shall hold office for a period of six (6) years without prejudice to re-appointment. The Labor Arbiters should likewise be appointed by the President and shall be subject to Civil Service Law and rules and regulations. </p> <p> The Secretary of Labor shall appoint the staff and personnel of the Commission and the regional branches as the needs of the service may require subject to Civil Service Law and rules and regulations." </p> </blockquote> <p> <strong>SECTION 35. </strong>Article 264 of the same Code is hereby renumbered and amended as follows: </p><blockquote> <p> "Art. 265.<em> Salaries</em>.—The Chairman shall receive an annual salary of not less than forty thousand (P40,000.00) pesos. Each of the members shall receive an annual salary of not less than thirty six thousand (P36,000.00) pesos and each of the Labor Arbiters shall receive an annual salary of not less than twenty-four thousand (P24,000.00) pesos." </p> </blockquote> <p> <strong>SECTION 36. </strong>Article 265 of the same Code is hereby numbered and amended as follows: </p><blockquote> <p> "Art. 266.<em> Jurisdiction of the Commission</em>.—The Commission shall have exclusive appellate jurisdiction over all cases decided by the Labor Arbiters and compulsory arbitrators. </p> <p> The Labor Arbiters shall have exclusive jurisdiction to hear and decide the following cases involving all workers, whether agricultural or non-agricultural. </p> <p> (a) Unfair labor practice cases; </p> <p> (b) Unresolved issues in collective bargaining, including wages, hours of work and other terms and conditions of employment which are usually settled through collective bargaining duly certified by the regional offices of the Department of Labor in accordance with the provisions of this Code; </p> <p> (c) All money claims of workers, involving non-payment or underpayment, of wages, overtime compensation, separation pay, maternity leave and other money claims arising from employer-employee relations; except claims for workmen's compensation, social security and medicare benefits; </p> <p> (d) Violations of labor standard laws; </p> <p> (e) Cases involving household services; and</p> <p> (f) All other cases or matters arising from employer-employee relations, unless expressly excluded by this Book." (g) </p> </blockquote> <p> <strong>SECTION 37. </strong>Article 266 of the Labor Code is hereby renumbered as Article 267 and paragraph (d) thereof is hereby amended to read as follows: </p><blockquote> <p> "Art. 267. <em>Powers of the Commission</em>.—</p> <p> (d) To hold any person in contempt, directly or indirectly and impose appropriate penalties therefor. </p> <p> A person guilty of misbehavior in the presence of or so near the Chairman or any member of the Commission or any Labor Arbiter as to obstruct or interrupt the proceedings before the same, including disrespect toward said officials, offensive personalities toward others, or refusal to be sworn or to answer as a witness or to subscribe an affidavit or deposition when lawfully required to do so, may be summarily adjudged in direct contempt by said officials and punished by fine not exceeding two hundred pesos or imprisonment not exceeding five (5) days, or both if it be the Commission, or a member thereof, or by fine not by exceeding one (1) day, or both if it be a Labor Arbiter. </p> <p> The persons adjudged in direct contempt by a labor Arbiter may appeal to the Commission and the execution of the judgment shall be suspended pending the resolution of the appeal upon the filing of such person of a bond on condition that he will abide by and perform the judgment of the Commission should the appeal be decided against him. Judgment of the Commission on direct contempt is immediately executory and non-appealable. </p> <p> In direct contempt shall be dealt with by the Commission or Labor Arbiter in the manner prescribed under Rule 71 of the Revised Rules of the Court. </p> </blockquote> <p> <strong>SECTION 38. </strong>A new paragraph is hereby added as the last paragraph of Article 267 as renumbered to read as follows: </p><blockquote> <p> (e) To enjoin any or all acts involving or arising from any case pending before it which, if not restrained forthwith, may cause grave or irreparable damage to any of the parties to the case or seriously affect social or economic stability. </p> </blockquote> <p> <strong>SECTION 39. </strong>Article 267 of the same Code is hereby renumbered as Article 268. </p><p> <strong>SECTION 40. </strong>Article 269 of the same Code is hereby amended to read as follows: </p><blockquote> <p> "Art. 269. <em>Compulsory arbitrators</em>. - The Commission or any labor arbiter shall have the power to seek the assistance of other government officials and qualified private citizens to act as compulsory arbitrators on cases referred to them and to fix and assess the fees of such compulsory arbitrators, taking into account the nature of the case, the time consumed in hearing of the case, the professional standing of the arbitrators, the financial capacity of the parties, and the fees provided in the rules of court." </p> </blockquote> <p> <strong>SECTION 41. </strong>Chapter III is hereby added under Title II of Book V of the same Code. </p><p> <strong>SECTION 42. </strong>Article 302 of the same Code is hereby transferred to Chapter III as added under Section 37 hereof and renumbered and amended to read as follows: </p><blockquote> <p> "Art. 272. <em>Appeal.</em>—Decisions, awards, or orders of the Labor Arbiters or compulsory arbitrators are final and executory unless appealed to the Commission by any of both of the parties within ten (10) days from receipt of such awards, orders, or decisions. Such appeal may be entertained only on any of the following grounds: </p> <blockquote> <p> (a) If there is prima-facie evidence of abuse of discretion on the Labor Arbiter or Compulsory Arbitrator; </p> <p> (b) If the decision, order, or award was secured through fraud or coercion, including graft and corruption; </p> <p> (c) If made purely on question of law; and</p> <p> (d) If serious errors in the findings of facts are raised which would cause grave or irreparable damage or injury to the appellant. </p> </blockquote> <p> To discourage frivolous or dilatory appeals, the Commission or the Labor Arbiter shall impose reasonable penalty, including fines or censure, upon the erring parties. </p> <p> In all cases, the appellant shall furnish a copy of the memorandum of appeal to the other party who shall file an answer not later than ten (10) days from receipt thereof. </p> <p> The Commission shall decide all cases within twenty (20) working days from receipt of the answer of the appellee. </p> <p> The decision of the Commission shall be final and unappealable, except in the following cases:</p> <blockquote> <p> (a) by certiorari to the Supreme Court on question of law; and</p> <p> (b) where the case involves an industry indispensable to the national interest, in which case it may appealed to the President of the Philippines upon recommendation of the Secretary of Labor within ten (10) days from receipt of such decision by the appealing party. </p> </blockquote> </blockquote> <p> <strong>SECTION 43. </strong>Article 268 of the same Code is hereby transferred to Chapter III as added under Section 37 hereof and renumbered as Article 27 3. </p><p> <strong>SECTION 44. </strong>Article 316 of the same Code is hereby transferred to Chapter III as added under Section 37 hereof and renumbered as Article 274. </p><p> <strong>SECTION 45. </strong>Article 272 of the same Code is hereby renumbered and amended to read as follows: "Art. 275. Bureau of Labor Relations.—The Bureau of Labor Relations and the labor relations divisions in the regional offices of the Department of Labor shall have original and exclusive authority to act, at their own initiative or upon request of either or both parties, on all inter-union and intra-union conflicts, and all disputes, grievances or problems arising from or affecting labor-management relations in all workplaces whether agricultural or non-agricultural, except those arising from the implementation or interpretation of collective bargaining agreements which shall be the subject of grievance procedure and/or voluntary arbitration. </p><p> The Bureau shall have fifteen (15) working days to act on all labor cases, subject to extension by agreement of the parties, after which the Bureau shall certify the cases to the appropriate Labor Arbiters. The 15-working day deadline, however, shall not apply to cases involving deadlocks in collective bargaining which the Bureau shall certify to the appropriate Labor Arbiters only after all possibilities of voluntary settlement shall have been tries."</p><p> <strong>SECTION 46. </strong>The following Articles of the same Code are hereby renumbered as follows: </p><blockquote> <p> "Article 273, as Article 276<br> Article 274, as Article 277 <br> Article 275, as Article 278 <br> Article 276, as Article 279 <br> Article 277, as Article 280 <br> Article 278, as Article 281 <br> Article 279, as Article 282 <br> Article 280, as Article 283 <br> Article 281, as Article 284 <br> Article 282, as Article 285 <br> Article 28 3, as Article 286<br> Article 284, as Article 287 <br> Article 285, as Article 288 <br> Article 286, as Article 289 <br> Article 287, as Article 290"</p> </blockquote> <p> <strong>SECTION 47. </strong>Article 288 of the same Code is hereby renumbered as Article 291 and paragraph (p) thereof is hereby amended to read as follows: </p><blockquote> <p> "Art. 291.<em> Rights and conditions of membership in a labor organization.—</em>The following are the rights and conditions of membership in a labor organization: </p> <blockquote> <p> (p) It shall be the duty of any labor organizations and its officers to inform its members on the provisions of its constitution and by-laws, collective bargaining agreement, the prevailing labor relations system and all their rights and obligations under existing labor laws. </p> </blockquote> <p> For this purpose, registered labor organizations may assess reasonable dues to finance labor relations seminars and other labor education activities. </p> <p> Any violation of the above-rights and conditions of membership shall be a ground for cancellation of union registration or expulsion of an officer from office, whichever is appropriate. At least 30 per cent of all the members of a union or any member or members specifically concerned may report such violation to the Bureau. The Bureau shall have the power to hear and decide any reported violation to mete the appropriate penalty. "</p> </blockquote> <p> <strong>SECTION 48. </strong>Article 289 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 292.<em> Rights of legitimate labor organizations</em>.—A legitimate labor organization shall have the right: </p> <blockquote> <p> (a) To act as the representative of its members for the purpose of collective bargaining; </p> <p> (b) To be certified as the exclusive representative of all the employees in an appropriate collective bargaining unit for purposes of collective bargaining; </p> <p> (c) To own property, real or personal, for the use and benefit of the labor organization and its members; </p> <p> (d) To sue and be sued in its registered name; and</p> <p> (e) To undertake all other activities designed to benefit the organization and its members, including cooperative, housing welfare and other projects not contrary to law. </p> </blockquote> <p> The income and properties of legitimate labor organizations shall be free from taxes, duties and other assessments, including gifts or donations they may receive from fraternal and similar organizations, local or foreign." </p> </blockquote> <p> <strong>SECTION 49.</strong> Article 290 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 293.<em> Coverage and employee's right to self-organization</em>.—All persons employed in commercial, industrial and agricultural enterprises, including religious, medical or educational institutions operating for profit, shall have the right to self-organization and to form, join or assist labor organizations for purposes of collective bargaining. </p> <p> All religious, charitable, medical or educational institutions not operating for profit are exempt from the coverage of this Book. However, this exemption shall not apply to religious, charitable, medical or educational institutions which, on the date of effectivity of this Code, have existing collective bargaining agreements or duly recognized labor organizations of their employees. Moreover, nothing herein shall preclude any employer from voluntarily recognizing any labor organization of its employees for the purpose of collective bargaining. </p> </blockquote> <p> <strong>SECTION 50. </strong>Article 291 of the same Code is hereby renumbered as Article 294. </p><p> <strong>SECTION 51. </strong>Article 292 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 295. <em>Ineligibility of managerial employees to join any labor organization</em>.—Managerial employees are not eligible to join, assist or form any labor organization. </p> </blockquote> <p> <strong>SECTION 52. </strong>Article 293 of the same Code is hereby renumbered as Article 296. </p><p> <strong>SECTION 53. </strong>Article 294 of the same Code is hereby renumbered and paragraph (e) thereof is hereby amended to read as follows: </p><blockquote> <p> "Art. 297. <em>Unfair labor practices of employers</em>.—It shall be unfair labor practice for an employer:</p> <p> (e) To discriminate in regard to wages, hours of work, and other terms and conditions of employment in order to encourage or discourage membership in any labor organization. Nothing in this Code or in any other law shall stop the parties from requiring membership in a recognized collective bargaining agent as a condition for employment, except those employees who are already members of another union at the time of the signing of the collective bargaining agreement. Employees of an appropriate collective bargaining unit who are not members of the recognized collective bargaining agent may be assessed a reasonable fee equivalent to the dues and other fees paid by members of the recognized collective bargaining agent, if such non-union members accept the benefits under the collective agreement: Provided, that the individual authorization required under Article 291, paragraph (o) of this Code shall not apply to the non-members of the recognized collective bargaining agent; </p> </blockquote> <p> <strong>SECTION 54. </strong>The following Articles of the same Code are hereby renumbered as follows: </p><blockquote> <p> "Article 295, as Article 298 <br> Article 296, as Article 299 <br> Article 297, as Article 300 <br> Article 298, as Article 301 <br> Article 299, as Article 302 <br> Article 300, as Article 303 <br> Article 301, as Article 304 "</p> </blockquote> <p> <strong>SECTION 55. </strong>The following Articles are hereby renumbered as follows: </p><blockquote> <p> "Article 303, as Article 305<br> Article 304, as Article 306 <br> Article 305, as Article 307<br> Article 306, as Article 308"</p> </blockquote> <p> <strong>SECTION 56. </strong>Article 30 7 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 309. <em>Appeal on certification election orders</em>.—Any party to an election may appeal the order or results of the election to the Bureau on the ground that the rules and regulations or parts thereof established by the Secretary of Labor for the conduct of the election have been violated. Such appeal shall be decided within fifteen (15) working days." </p> </blockquote> <p> <strong>SECTION 57. </strong>The following Articles are hereby renumbered as follows: </p><blockquote> <p> "Article 308, as Article 310<br> Article 309, as Article 311"</p> </blockquote> <p> <strong>SECTION 58. </strong>Article 310 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 312. <em>Voluntary arbitration</em>.—Disputes, grievances or matters not settled through the grievance procedure shall be referred to and decided or settled through the prescribed voluntary arbitration procedure in the collective bargaining agreement. </p> <p> Every collective bargaining agreement shall designate in advance an arbitrator or panel of arbitrators or include a provision making the selection of such arbitrator or panel of arbitrators definite and certain when the need arises. Such arbitrator or panel of arbitrators shall have exclusive and original jurisdiction to settle or decide all disputes, grievances, or matters arising from the implementation or interpretation of a collective bargaining agreement after going through the grievance procedure. The Labor Arbiter or the Bureau shall not entertain such disputes, grievances or matters. </p> <p> Voluntary arbitration awards or decisions shall be final, inappealable and executory. However, voluntary arbitration awards or decisions on money claims involving an amount exceeding P100,000.00 or 40% of the paid-up capital of the respondent employer, whichever is lower, may be appealed to the National Labor Relations Commission only on the following grounds; </p> <blockquote> <p> (a) abuse of discretion; and</p> <p> (b) gross incompetence." </p> </blockquote> </blockquote> <p> <strong>SECTION 59. </strong>The following Articles of the same Code are hereby renumbered as follows: </p><blockquote> <p> "Article 311, as Article 313 <br> Article 312, as Article 314<br> Article 313, as Article 315<br> Article 314, as Article 316 </p> </blockquote> <p> <strong>SECTION 60. </strong>Article 315 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 317. <em>Miscellaneous provisions</em>.—</p> <p> (a) Pending the restoration of the right to strike and the right to lockout, all strike funds are hereby transformed into labor research and education funds. The collection of strike contribution is hereby prohibited. However, all unions are authorized to collect reasonable contributions for their labor education and research funds. </p> <p> (b) No employer that has no collective agreement may shutdown his establishment or dismiss or terminate the service of regular employees with at least one year of service, except managerial employees as defined in this Book without previous written clearance from the Secretary of Labor. </p> <p> The Secretary of Labor shall be by appropriate regulations provide for the requirements and the procedure for shutting down, dismissing or terminating the service of the members of the collective bargaining agent that has collective agreement with the employer. </p> <p> (c) Any employee whose length of service is more than six (6) months whether employed for a definite period or not, and regardless of whether the service is continuous or broken shall be considered as a regular employee for the purpose of membership in any legitimate labor organization." </p> </blockquote> <p> <strong>SECTION 61. </strong>The following articles of the same Code are hereby renumbered as follows: </p><blockquote> <p> "Article 317, as Article 318 <br> Article 318, as Article 319<br> Article 319, as Article 320<br> Article 320, as Article 321 <br> Article 321, as Article 322 <br> Article 322, as Article 323 <br> Article 323, as Article 324 <br> Article 324, as Article 325<br> Article 325, as Article 326 <br> Article 326, as Article 327" </p> </blockquote> <p> <strong>SECTION 62. </strong>Article 327 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 328. <em>Penalties</em>.—Except as otherwise provided in this Code, any violation of the provision of this Code declared to be unlawful or penal in nature or of the rules and regulations issued thereunder shall be punished with a fine or not less than P1,000 nor more than P10,000, and/or imprisonment for the duration of the violation or non-compliance or until such time that rectification of the violation has been made, at the direction of the appropriate authority." </p> </blockquote> <p> <strong>SECTION 63. </strong>Article 328 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 329. <em>Who are liable when committed by other than natural person</em>.—If the offense is committed by a corporation, trust, firm, partnership, association or any other entity, the penalty shall be imposed upon the guilty officer or officers of such corporation, trust, firm, partnership, association or entity." </p> </blockquote> <p> <strong>SECTION 64. </strong>Article 329 of the same Code is hereby renumbered as Article 330. </p><p> <strong>SECTION 65.</strong> Article 330 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 331. <em>Money claims</em>.—All money claims and benefits arising from employer-employee relations shall be filed within three (3) years from the time the cause of action accrued; otherwise they shall be forever barred. </p> <p> All money claims mentioned above as well as workmen's compensation claims accruing prior to the effectivity of this Code shall be filed with the appropriate entities established under this Code within one year from the date of such effectivity; otherwise they shall be forever barred. Such claims shall be processed and/or determined in accordance with the provisions of this Code and its implementing rules and regulations. </p> </blockquote> <p> <strong>SECTION 66.</strong> Article 331 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 332.<em> Institution of money claims</em>.—Money claims specified in the immediately preceding Article shall be filed before the appropriate entity independently of the criminal action that may be instituted in the proper courts. </p> <p> Pending the final determination of the merits of money claims filed with the appropriate entity, no civil action arising from the same cause of action shall be filed with any court. This provision shall not apply to employees compen¬sation cases which shall be processed and determined strictly in accordance with the pertinent provisions of this Code. </p> </blockquote> <p> <strong>SECTION 67. </strong>The following articles of the same Code are hereby renumbered as follows: </p><blockquote> <p> "Article 332, as Article 333<br> Article 333, as Article 334<br> Article 334, as Article 335<br> Article 335, as Article 336<br> Article 336, as Article 337<br> Article 337, as Article 338"</p> </blockquote> <p> <strong>SECTION 68. </strong>Article 338 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p align="justify"> "Art. 339.<em> Disposition of pending cases</em>.—All cases pending before the Court of Industrial Relations and the National Labor Relations Commission established under Presidential Decree No. 21 on the date of effectivity of this Code shall be transferred to and processed by the corresponding labor relations division of the regional labor office, the Bureau of Labor Relations, or the National Labor Relations Commission created under this Code having cognizance of the same in accordance with the procedure laid down herein and its implementing rules and regulations. Labor relations cases pending appeal with the Secretary of Labor or the Office of the President of the Philippines upon the date of effectivity of this Code shall remain under their respective jurisdiction and shall be decided in accordance with the law, rules and regulations in force at the time of appeal. </p> <p> All workmen’s compensation cases pending before the Workmen's Compensation Units in the regional Office of the Department of Labor on the date of effectivity of this Code shall be transferred and processed in accord-ance with the provisions of this Code and its implementing rules and regulations to the Employees Compensation Commission and to the Social Security System or Government Service Insurance System respectively and as the case may be." </p> </blockquote> <p> <strong>SECTION 69.</strong>The following Articles of the same Code are hereby renumbered as follows: </p><blockquote> <p> "Article 339, as Article 340 <br> Article 340, as Article 341"</p> </blockquote> <p> <strong>SECTION 70. </strong>Article 341 of the same Code is hereby renumbered and amended to read as follows: </p><blockquote> <p> "Art. 342. <em>Repealing clause</em>.—All labor laws not adopted as part of this Code either directly or by reference are hereby repealed. All provisions of existing laws, orders, decrees, rules and regulations inconsistent herewith are likewise repealed." </p> </blockquote> <p> <strong>SECTION 71. </strong>This Decree shall take effect on November 1, 1974. </p><p> DONE in the City of Manila, this 1st day of November, in the year of Our Lord, nineteen hundred and seventy-four. </p><table width="100%" border="0" cellpadding="3"> <tbody><tr> <td colspan="2">&nbsp;</td> <td width="51%">&nbsp;</td> </tr> <tr> <td colspan="2">&nbsp;</td> <td><div align="center"><b>(Sgd.) FERDINAND E. MARCOS<br> </b><em>President of the Philippines</em> </div></td> </tr> <tr> <td colspan="2">&nbsp;</td> <td>&nbsp;</td> </tr> <tr> <td width="6%">&nbsp;</td> <td>By the President:</td> <td>&nbsp;</td> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> </tr> <tr> <td>&nbsp;</td> <td><b>(Sgd.) ALEJANDRO MELCHOR<br> </b><em>Executive Secretary </em></td> <td>&nbsp;</td> </tr> </tbody></table> </div>
+				  
+
+
+  
+</div>
+</div>
+</div>
+<!-- footer template -->
+<div id="appendix" class="clearfix">
+<div class="app_widget">
+<!-- sidebar_bottom_left -->
+</div>
+
+<!-- Comment out to remove Find Widget in sidebar bottom left-->
+<!--
+<div class="widget">
+<h4>Find it!</h4>
+-->
+
+<div id="credits"><center>&copy; Supreme Court E-Library 2019<br />
+This website was designed and developed, and is maintained, by the E-Library Technical Staff in collaboration with the Management Information Systems Office.</center></div>
+</div>
+
+</div>
+
+<!-- <script src="https://elibrary.judiciary.gov.ph/assets/js/jquery-3.3.1.js"></script> -->
+<!-- <script src="https://elibrary.judiciary.gov.ph/assets/js/jquery-confirm.min.js"></script> -->
+
+<!-- <script>
+var jq = jQuery.noConflict();
+    // Checks if first time to visit the site and displays a popup if it is.
+    if(sessionStorage.getItem('firstVisit')){
+        sessionStorage.setItem('firstVisit','1');
+    }else{
+        sessionStorage.setItem('firstVisit','0');
+    }
+    jq(document).ready(function(){
+        if(sessionStorage.getItem('firstVisit') === "0")
+        {
+            jq.alert({
+                icon: 'fas fa-exclamation-triangle',
+                title: 'NOTICE',
+                animation: 'scale',
+                closeAnimation: 'zoom',
+                animationBounce: 2.5,
+                animationSpeed: 500,
+                buttons:{
+                    gotIt: {
+                        text: '<b>Click Here!</b>',
+                    }
+                },
+                boxWidth: '40%',
+                useBootstrap: false,
+                content: ''+
+                '<ol>'+
+                '<li><i>(05-02-2019)</i> Registration for a new E-library account is currently unavailable. However, existing accounts may still be used and accessed. We apologize for any inconvenience.</li>'+						
+                '</ol>',
+                theme: 'custom',
+            });
+        }
+    });
+</script>-->
+
+</body>
+</html>

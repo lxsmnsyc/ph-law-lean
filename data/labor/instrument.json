@@ -1,0 +1,14 @@
+{ "id": "labor", "title": "Labor Code of the Philippines", "unit": "Article",
+  "base": {"law": "pd442", "effective": "1974-11-01", "source": "sources/sc-elibrary-pd442.html"},
+  "groups": [
+    {"module": "Preliminary", "from": "1", "to": "11", "title": "Preliminary Title and Emancipation of Tenants"},
+    {"module": "Book01", "from": "12", "to": "42", "title": "Book I: Pre-Employment"},
+    {"module": "Book02", "from": "43", "to": "81", "title": "Book II: Human Resources Development"},
+    {"module": "Book03", "from": "82", "to": "155", "title": "Book III: Conditions of Employment"},
+    {"module": "Book04/Title01", "from": "156", "to": "165", "title": "Book IV, Title I: Medical, Dental and Occupational Safety"},
+    {"module": "Book04/Title02", "from": "166", "to": "208-k", "title": "Book IV, Title II: Employees Compensation and State Insurance Fund"},
+    {"module": "Book04/Title03", "from": "209", "to": "210", "title": "Book IV, Titles III and IV: Medicare and Other Benefits"},
+    {"module": "Book05", "from": "211", "to": "277", "title": "Book V: Labor Relations"},
+    {"module": "Book06", "from": "278", "to": "287", "title": "Book VI: Post Employment"},
+    {"module": "Book07", "from": "288", "to": "302", "title": "Book VII: Penal Provisions, Prescriptions, Transitory and Final Provisions"}
+  ] }

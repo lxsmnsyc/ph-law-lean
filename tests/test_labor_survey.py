@@ -251,6 +251,9 @@ def test_left_out_pages_saved():
         assert law_id not in by_id(), f"{law_id} is left out in outcome.md"
 
 
+BASE_COPIES = {"pd442.html", "legaldex-pd442.html", "phlaws-pd442.html", "chanrobles-pd570a.html"}
+
+
 def test_sums_file_matches_pages():
     sums = SOURCES / "SHA256SUMS"
     assert sums.exists()
@@ -264,7 +267,8 @@ def test_sums_file_matches_pages():
         assert hashlib.sha256(page.read_bytes()).hexdigest() == digest, name
         # pd442.html is written by labor-base; sc-elibrary-*.html pages carry the publication line;
         # the left-out pages back the decisions in outcome.md; every other page must be a listed law
-        extra = name == "pd442.html" or name.startswith("sc-elibrary-") or name[:-5] in LEFT_OUT
+        # (labor-base also saves second copies of PD 442 and PD 570-A to check its base text against)
+        extra = name in BASE_COPIES or name.startswith("sc-elibrary-") or name[:-5] in LEFT_OUT
         assert name in listed or extra, f"{name} is saved but not listed"
     for name in listed:
         assert any(line.endswith(f"  {name}") for line in lines), f"{name} missing from SHA256SUMS"

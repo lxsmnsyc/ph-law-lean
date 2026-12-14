@@ -141,6 +141,18 @@ import PhLaw.Kernel.Ref
 import PhLaw.Kernel.Replay
 import PhLaw.Kernel.Search
 import PhLaw.Kernel.Text
+import PhLaw.Labor
+import PhLaw.Labor.Book01
+import PhLaw.Labor.Book02
+import PhLaw.Labor.Book03
+import PhLaw.Labor.Book04.Title01
+import PhLaw.Labor.Book04.Title02
+import PhLaw.Labor.Book04.Title03
+import PhLaw.Labor.Book05
+import PhLaw.Labor.Book06
+import PhLaw.Labor.Book07
+import PhLaw.Labor.Edits
+import PhLaw.Labor.Preliminary
 import PhLaw.Nirc
 import PhLaw.Nirc.Edits
 import PhLaw.Nirc.IncomeTax
@@ -1044,6 +1056,9 @@ import PhLawTest.Mutation
 #print axioms PhLaw.family.replay_ok
 #print axioms PhLaw.family.history_ok
 #print axioms PhLaw.family.listed_ok
+#print axioms PhLaw.labor.replay_ok
+#print axioms PhLaw.labor.history_ok
+#print axioms PhLaw.labor.listed_ok
 #print axioms PhLaw.nirc.replay_ok
 #print axioms PhLaw.nirc.history_ok
 #print axioms PhLaw.nirc.listed_ok

@@ -32,7 +32,7 @@ def number(art_id):
 def skip_if_edits_pending(inst):
     """An instrument whose base text and law list are in but whose edits are not (family, until
     `family-edits`) cannot be replayed yet. Skip as soon as one listed law has no edit file."""
-    if inst != "family":  # any other instrument with a listed law and no edit file must still fail
+    if inst not in ("family", "labor"):  # any other instrument with a listed law and no edit file must still fail
         return
     for law in replay.amendments(inst):
         if not list((DATA / inst / "edits").rglob(f"{law['id']}.json")):

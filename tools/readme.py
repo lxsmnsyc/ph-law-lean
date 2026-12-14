@@ -103,6 +103,7 @@ def render_blocks(findings: list[dict]) -> dict[Path, dict[str, str]]:
             "nirc-history": render_history("nirc", "1997"),
             "civil-history": render_history("civil", "1950"),
             "family-history": render_history("family", "1988"),
+            "labor-history": render_history("labor", "1974"),
         },
         FINDINGS: findings_blocks,
     }
