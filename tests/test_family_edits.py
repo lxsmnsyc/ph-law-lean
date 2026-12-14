@@ -163,7 +163,7 @@ def test_difference_counts():
     causes = [v[0] for v in compare().values()]
     assert {c: causes.count(c) for c in set(causes)} == {
         "repealed": 2,
-        "amendment": 5,
+        "amendment": 6,
         "eo227": 1,
         "correction": 1,
         "edition": 1,
