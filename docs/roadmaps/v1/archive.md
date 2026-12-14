@@ -61,3 +61,6 @@ Done nodes whose folders were removed. Their full text is in git history.
 - civil-typos: Civil Code typo findings and the 1950 effective date (done, 148000 tokens, milestone civil)
 - family-code: split into family-base, family-edits, family-refs and family-legitime (2026-12-14)
 - family-base: List the Family Code's amending laws and parse its 1988 text (done, 347000 tokens, milestone civil)
+- build-speed: Cut the peak memory of the Lean build (done, 282508 tokens, milestone integrity)
+- family-edits: Family Code edits and replayed history (done, 203000 tokens, milestone civil)
+- family-legitime: Legitimes under the Family Code (done, 96754 tokens, milestone civil)
