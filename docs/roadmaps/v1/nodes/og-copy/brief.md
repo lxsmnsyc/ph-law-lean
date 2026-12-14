@@ -15,6 +15,7 @@ owns:
 shared:
   - PhLaw/Findings/CivilTypos.lean
   - data/findings/civil-typos.json
+  - data/findings/family-refs.json
   - data/civil/sources/SHA256SUMS
   - data/civil/sources/*
   - data/family/sources/SHA256SUMS
@@ -48,6 +49,7 @@ Use the Official Gazette and E-Library text that lexifina/philippines-law holds 
   - The missing "of" in Art. 8.
   - Art. 103 "one year" against "six months".
   - Spelling variants.
+- `family-refs` records `family-art103-vs-art130` (Art. 103 "one year" against Art. 130 "six months") on the E-Library text of Art. 103. If the Gazette copy settles Art. 103 differently, correct it and update or withdraw that finding in `data/findings/family-refs.json`, which this node then also edits.
 - A correction needs two other copies confirming the true word. Otherwise the lead is a finding about the printed text, or is rejected.
 - Style: `PhLaw/Findings/CivilTypos.lean`.
 
