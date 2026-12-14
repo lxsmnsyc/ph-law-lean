@@ -1,7 +1,8 @@
 ---
 id: build-speed
 title: Cut the peak memory of the Lean build
-status: active
+status: done
+spent: 282508
 priority: should
 type: refactor
 milestone: integrity
