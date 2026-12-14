@@ -26,6 +26,17 @@ shared:
   - FINDINGS.md
   - PhLaw.lean
   - Audit.lean
+  - tools/audit_axioms.py
+  - data/civil/versions/**
+  - data/family/versions/**
+  - PhLaw/Civil/**
+  - PhLaw/Family/**
+  - PhLaw/Numbering/**
+  - PhLaw/Refs/**
+  - data/refs/**
+  - PhLaw/Findings/FamilyRefs.lean
+  - PhLawTest/**
+  - tests/**
 depends_on:
   - on: dates-check
     kind: hard
@@ -52,6 +63,8 @@ Use the Official Gazette and E-Library text that lexifina/philippines-law holds 
 - `family-refs` records `family-art103-vs-art130` (Art. 103 "one year" against Art. 130 "six months") on the E-Library text of Art. 103. If the Gazette copy settles Art. 103 differently, correct it and update or withdraw that finding in `data/findings/family-refs.json`, which this node then also edits.
 - A correction needs two other copies confirming the true word. Otherwise the lead is a finding about the printed text, or is rejected.
 - Style: `PhLaw/Findings/CivilTypos.lean`.
+- A correction changes the base text, so regenerate as the instrument's tools do (`tools/replay.py`, `tools/gen_lean.py`, `tools/gen_numbering.py`, `tools/gen_refs.py`, `tools/gen_root.py`, `bash tools/audit.sh`, `tools/readme.py`). The wide shared paths above exist only for that. List every file a correction touched in `outcome.md`.
+- Keep each new Lean module near 1 GB peak RSS or less; report CPU and RSS per new or changed findings module.
 
 ## Acceptance
 
