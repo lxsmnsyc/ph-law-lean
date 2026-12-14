@@ -90,8 +90,105 @@ def wordsAux : Nat → Nat → Bool → Nat → Nat
     let sp := b == 32 || b == 10
     wordsAux n (v / 256) (!sp) (if !sp && !inw then acc + 1 else acc)
 
+/-- The byte is a space or a newline. -/
+def isSp (v : Nat) : Bool := v % 256 == 32 || v % 256 == 10
+
+/-! The kernel evaluates structural recursion through `brecOn`, which builds a large term for
+each byte it passes, and it reads a long accumulator chain lazily, so one text of 28216 bytes
+(`ordinance.sec1`) made the kernel hold 2 GB and, with `Nat.rec` alone, overflow its stack. The
+words are counted below by `Nat.rec` directly, with no accumulator, and in blocks of 256 bytes
+so no chain is longer than a block. The compiler cannot compile `Nat.rec`, so `wordsAux` is the
+code `implemented_by` points to. `wordsRec_eq` proves the two equal. -/
+
+/-- Words that begin in the low `n` bytes of `v`; `inw` says the byte before was in a word. -/
+noncomputable def cnt (n : Nat) : Nat → Bool → Nat :=
+  Nat.rec (motive := fun _ => Nat → Bool → Nat)
+    (fun _ _ => 0)
+    (fun _ ih v inw => (if !isSp v && !inw then 1 else 0) + ih (v / 256) (!isSp v))
+    n
+
+/-- Whether the byte before byte `a` of `v` was in a word. -/
+def lastInw (a v : Nat) (inw : Bool) : Bool :=
+  if a = 0 then inw else !isSp (v / 256 ^ (a - 1))
+
+theorem cnt_zero (v : Nat) (inw : Bool) : cnt 0 v inw = 0 := rfl
+
+theorem cnt_succ (n v : Nat) (inw : Bool) :
+    cnt (n + 1) v inw = (if !isSp v && !inw then 1 else 0) + cnt n (v / 256) (!isSp v) := rfl
+
+theorem cnt_add : ∀ (a b v : Nat) (inw : Bool),
+    cnt (a + b) v inw = cnt a v inw + cnt b (v / 256 ^ a) (lastInw a v inw)
+  | 0, b, v, inw => by simp [cnt_zero, lastInw]
+  | a + 1, b, v, inw => by
+    have h : a + 1 + b = (a + b) + 1 := by omega
+    rw [h, cnt_succ, cnt_add a b (v / 256) (!isSp v), cnt_succ]
+    have e1 : v / 256 / 256 ^ a = v / 256 ^ (a + 1) := by
+      rw [Nat.div_div_eq_div_mul, Nat.pow_succ, Nat.mul_comm]
+    have e2 : lastInw a (v / 256) (!isSp v) = lastInw (a + 1) v inw := by
+      cases a with
+      | zero => simp [lastInw]
+      | succ a =>
+        simp only [lastInw, Nat.succ_ne_zero, ite_false, Nat.add_sub_cancel]
+        rw [Nat.div_div_eq_div_mul, Nat.pow_succ, Nat.mul_comm]
+    rw [e1, e2, Nat.add_assoc]
+
+/-- Only the low `n` bytes matter, so a block counts on its own 256 bytes and never copies the
+whole text. -/
+theorem cnt_mod : ∀ (n m v : Nat) (inw : Bool), n ≤ m → cnt n (v % 256 ^ m) inw = cnt n v inw
+  | 0, _, _, _, _ => rfl
+  | n + 1, m + 1, v, inw, h => by
+    have e1 : v % 256 ^ (m + 1) % 256 = v % 256 := by
+      apply Nat.mod_mod_of_dvd
+      exact ⟨256 ^ m, by rw [Nat.pow_succ, Nat.mul_comm]⟩
+    have e2 : isSp (v % 256 ^ (m + 1)) = isSp v := by simp only [isSp, e1]
+    have e3 : v % 256 ^ (m + 1) / 256 = v / 256 % 256 ^ m := by
+      rw [Nat.pow_succ, Nat.mul_comm]
+      exact Nat.mod_mul_right_div_self v 256 (256 ^ m)
+    rw [cnt_succ, cnt_succ, e2, e3, cnt_mod n m (v / 256) (!isSp v) (by omega)]
+
+/-- Words of `q` blocks of 256 bytes. -/
+noncomputable def blocks (q : Nat) : Nat → Bool → Nat :=
+  Nat.rec (motive := fun _ => Nat → Bool → Nat)
+    (fun _ _ => 0)
+    (fun _ ih v inw => cnt 256 (v % 256 ^ 256) inw + ih (v / 256 ^ 256) (lastInw 256 v inw))
+    q
+
+theorem blocks_eq : ∀ (q v : Nat) (inw : Bool), blocks q v inw = cnt (256 * q) v inw
+  | 0, v, inw => by rw [Nat.mul_zero, cnt_zero]; rfl
+  | q + 1, v, inw => by
+    have h : 256 * (q + 1) = 256 + 256 * q := by omega
+    rw [h, cnt_add, ← blocks_eq q]
+    show cnt 256 (v % 256 ^ 256) inw + _ = _
+    rw [cnt_mod 256 256 v inw (Nat.le_refl _)]
+    rfl
+
+/-- The words of the low `n` bytes of `v`, with no byte before. -/
+noncomputable def wordsRec (n v : Nat) : Nat :=
+  blocks (n / 256) v false +
+    cnt (n % 256) (v / 256 ^ (256 * (n / 256)) % 256 ^ 256) (lastInw (256 * (n / 256)) v false)
+
+/-- The code of `wordsRec`. -/
+def wordsImpl (n v : Nat) : Nat := wordsAux n v false 0
+
+theorem wordsAux_eq_cnt : ∀ (n v : Nat) (inw : Bool) (acc : Nat),
+    wordsAux n v inw acc = acc + cnt n v inw
+  | 0, v, inw, acc => by rw [cnt_zero]; rfl
+  | n + 1, v, inw, acc => by
+    rw [cnt_succ]
+    show wordsAux n (v / 256) (!isSp v) (if !isSp v && !inw then acc + 1 else acc) = _
+    rw [wordsAux_eq_cnt]
+    by_cases h : (!isSp v && !inw) = true <;> simp [h] <;> omega
+
+theorem wordsRec_eq (n v : Nat) : wordsRec n v = wordsImpl n v := by
+  unfold wordsRec wordsImpl
+  rw [wordsAux_eq_cnt, blocks_eq, cnt_mod _ 256 _ _ (by omega), ← cnt_add, Nat.zero_add]
+  congr 1
+  omega
+
+attribute [implemented_by wordsImpl] wordsRec
+
 /-- The number of words of a text. -/
-def wordCount (t : Text) : Nat := wordsAux t.len t.val false 0
+def wordCount (t : Text) : Nat := wordsRec t.len t.val
 
 theorem word_count_empty : wordCount (text! "") = 0 := by decide +kernel
 
@@ -583,9 +680,96 @@ def spentWords : Nat := entryWords (withStatus .spent entries)
 /-- Words of the provisions classified `partly-spent`. -/
 def partlyWords : Nat := entryWords (withStatus .partlySpent entries)
 
+theorem provWords_foldl (ps : List Provision) (init : Nat) :
+    ps.foldl (fun a p => a + wordCount p.text) init =
+      init + ps.foldl (fun a p => a + wordCount p.text) 0 := by
+  induction ps generalizing init with
+  | nil => simp
+  | cons p ps ih =>
+    simp only [List.foldl_cons, Nat.zero_add]
+    rw [ih (init + _), ih (wordCount p.text)]
+    omega
+
+theorem provWords_append (xs ys : List Provision) :
+    provWords (xs ++ ys) = provWords xs + provWords ys := by
+  simp only [provWords, List.foldl_append]
+  exact provWords_foldl ys _ |>.trans (by rw [Nat.add_comm])
+
+/-- The words of the provisions from `c` on are those of the next `k` plus those from `c + k`. -/
+theorem provWords_slice (ps : List Provision) (c k c' : Nat) (h : c + k = c') :
+    provWords (ps.drop c) = provWords ((ps.drop c).take k) + provWords (ps.drop c') := by
+  subst h
+  rw [← List.drop_drop, ← provWords_append, List.take_append_drop]
+
+/-! The kernel keeps the intermediate terms of a theorem until it ends, and counting 162418 bytes
+in one theorem held 2 GB. The count is split into twelve slices of about 14000 bytes, one
+theorem each. -/
+
+private theorem words_slice_0 : provWords ((allProvisions.drop 0).take 61) = 2235 := by
+  decide +kernel
+
+private theorem words_slice_1 : provWords ((allProvisions.drop 61).take 24) = 2220 := by
+  decide +kernel
+
+private theorem words_slice_2 : provWords ((allProvisions.drop 85).take 19) = 2283 := by
+  decide +kernel
+
+private theorem words_slice_3 : provWords ((allProvisions.drop 104).take 24) = 2244 := by
+  decide +kernel
+
+private theorem words_slice_4 : provWords ((allProvisions.drop 128).take 29) = 2071 := by
+  decide +kernel
+
+private theorem words_slice_5 : provWords ((allProvisions.drop 157).take 31) = 2127 := by
+  decide +kernel
+
+private theorem words_slice_6 : provWords ((allProvisions.drop 188).take 25) = 2131 := by
+  decide +kernel
+
+private theorem words_slice_7 : provWords ((allProvisions.drop 213).take 30) = 1975 := by
+  decide +kernel
+
+private theorem words_slice_8 : provWords ((allProvisions.drop 243).take 36) = 2134 := by
+  decide +kernel
+
+private theorem words_slice_9 : provWords ((allProvisions.drop 279).take 28) = 1479 := by
+  decide +kernel
+
+private theorem words_slice_10 : provWords ((allProvisions.drop 307).take 1) = 3976 := by
+  decide +kernel
+
+private theorem words_slice_11 : provWords (allProvisions.drop 308) = 184 := by
+  decide +kernel
+
 /-- The only count over all 311 provisions. The shares below use this theorem and do not count
 again. -/
-theorem total_words : totalWords = 25059 := by decide +kernel
+theorem total_words : totalWords = 25059 := by
+  have h : totalWords = provWords (allProvisions.drop 0) := rfl
+  have e0 := provWords_slice allProvisions 0 61 61 (by omega)
+  have e1 := provWords_slice allProvisions 61 24 85 (by omega)
+  have e2 := provWords_slice allProvisions 85 19 104 (by omega)
+  have e3 := provWords_slice allProvisions 104 24 128 (by omega)
+  have e4 := provWords_slice allProvisions 128 29 157 (by omega)
+  have e5 := provWords_slice allProvisions 157 31 188 (by omega)
+  have e6 := provWords_slice allProvisions 188 25 213 (by omega)
+  have e7 := provWords_slice allProvisions 213 30 243 (by omega)
+  have e8 := provWords_slice allProvisions 243 36 279 (by omega)
+  have e9 := provWords_slice allProvisions 279 28 307 (by omega)
+  have e10 := provWords_slice allProvisions 307 1 308 (by omega)
+  have s0 := words_slice_0
+  have s1 := words_slice_1
+  have s2 := words_slice_2
+  have s3 := words_slice_3
+  have s4 := words_slice_4
+  have s5 := words_slice_5
+  have s6 := words_slice_6
+  have s7 := words_slice_7
+  have s8 := words_slice_8
+  have s9 := words_slice_9
+  have s10 := words_slice_10
+  have s11 := words_slice_11
+  omega
+
 
 theorem spent_words : spentWords = 475 := by decide +kernel
 
