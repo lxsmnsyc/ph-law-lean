@@ -1,7 +1,8 @@
 ---
 id: refs-check
 title: Prove every reference in today's text resolves
-status: active
+status: done
+spent: 324391
 priority: should
 type: feature
 milestone: integrity
