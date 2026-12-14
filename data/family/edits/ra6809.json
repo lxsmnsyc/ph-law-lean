@@ -1,0 +1,26 @@
+{
+  "law": "ra6809",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "234",
+      "text": "Emancipation takes place by the attainment of majority. Unless otherwise provided, majority commences at the age of eighteen years.",
+      "note": "Sec. 1. The two paragraphs of the 1988 text that list other cases of emancipation are not in the new text."
+    },
+    {
+      "op": "repeal",
+      "article": "235",
+      "note": "Sec. 2."
+    },
+    {
+      "op": "replace",
+      "article": "236",
+      "text": "Emancipation shall terminate parental authority over the person and property of the child who shall then be qualified and responsible for all acts of civil life, save the exceptions established by existing laws in special cases.\nContracting marriage shall require parental consent until the age of twenty-one.\nNothing in this Code shall be construed to derogate from the duty or responsibility of parents and guardians for children and wards below twenty-one years of age mentioned in the second and third paragraphs of Article 2180 of the Civil Code."
+    },
+    {
+      "op": "repeal",
+      "article": "237",
+      "note": "Sec. 2."
+    }
+  ]
+}

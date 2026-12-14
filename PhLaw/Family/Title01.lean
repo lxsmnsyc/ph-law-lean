@@ -159,7 +159,9 @@ def art38 : Article := article "38" [
 
 def art39 : Article := article "39" [
   version (date! 1988-08-03) "eo209" ""
-    (some (text! "The action or defense for the declaration of absolute nullity of a marriage shall not prescribe. However, in the case of marriages celebrated before the effectivity of this Code and falling under Article 36, such action or defense shall prescribe in ten years after this Code shall have taken effect."))]
+    (some (text! "The action or defense for the declaration of absolute nullity of a marriage shall not prescribe. However, in the case of marriages celebrated before the effectivity of this Code and falling under Article 36, such action or defense shall prescribe in ten years after this Code shall have taken effect.")),
+  version (date! 1998-03-15) "ra8533" ""
+    (some (text! "The action or defense for the declaration of absolute nullity of a marriage shall not prescribe."))]
 
 def art40 : Article := article "40" [
   version (date! 1988-08-03) "eo209" ""

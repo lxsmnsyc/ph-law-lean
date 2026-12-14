@@ -59,11 +59,15 @@ def art175 : Article := article "175" [
 
 def art176 : Article := article "176" [
   version (date! 1988-08-03) "eo209" ""
-    (some (text! "Illegitimate children shall use the surname and shall be under the parental authority of their mother, and shall be entitled to support in conformity with this Code. The legitime of each illegitimate child shall consist of one-half of the legitime of a legitimate child. Except for this modification, all other provisions in the Civil Code governing successional rights shall remain in force."))]
+    (some (text! "Illegitimate children shall use the surname and shall be under the parental authority of their mother, and shall be entitled to support in conformity with this Code. The legitime of each illegitimate child shall consist of one-half of the legitime of a legitimate child. Except for this modification, all other provisions in the Civil Code governing successional rights shall remain in force.")),
+  version (date! 2004-03-19) "ra9255" ""
+    (some (text! "Illegitimate children shall use the surname and shall be under the parental authority of their mother, and shall be entitled to support in conformity with this Code. However, illegitimate children may use the surname of their father if their filiation has been expressly recognized by the father through the record of birth appearing in the civil register, or when an admission in a public document or private handwritten instrument is made by the father. Provided, the father has the right to institute an action before the regular courts to prove non-filiation during his lifetime. The legitime of each illegitimate child shall consist of one-half of the legitime of a legitimate child."))]
 
 def art177 : Article := article "177" [
   version (date! 1988-08-03) "eo209" ""
-    (some (text! "Only children conceived and born outside of wedlock of parents who, at the time of the conception of the former, were not disqualified by any impediment to marry each other may be legitimated."))]
+    (some (text! "Only children conceived and born outside of wedlock of parents who, at the time of the conception of the former, were not disqualified by any impediment to marry each other may be legitimated.")),
+  version (date! 2010-02-16) "ra9858" ""
+    (some (text! "Children conceived and born outside of wedlock of parents who, at the time of conception of the former, were not disqualified by any impediment to marry each other, or were so disqualified only because either or both of them were below eighteen (18) years of age, may be legitimated."))]
 
 def art178 : Article := article "178" [
   version (date! 1988-08-03) "eo209" ""

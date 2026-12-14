@@ -6,4 +6,37 @@ import PhLaw.Kernel.Replay
 namespace PhLaw.family.law
 open PhLaw PhLaw.family
 
+/-- RA No. 6809, effective 1989-12-18. -/
+def ra6809 : List Edit := [
+  -- Art. 234, replace
+  .replace 233 (text! "Emancipation takes place by the attainment of majority. Unless otherwise provided, majority commences at the age of eighteen years."),
+  -- Art. 235, repeal
+  .repeal 234,
+  -- Art. 236, replace
+  .replace 235 (text! "Emancipation shall terminate parental authority over the person and property of the child who shall then be qualified and responsible for all acts of civil life, save the exceptions established by existing laws in special cases.\nContracting marriage shall require parental consent until the age of twenty-one.\nNothing in this Code shall be construed to derogate from the duty or responsibility of parents and guardians for children and wards below twenty-one years of age mentioned in the second and third paragraphs of Article 2180 of the Civil Code."),
+  -- Art. 237, repeal
+  .repeal 236]
+
+/-- RA No. 8533, effective 1998-03-15. -/
+def ra8533 : List Edit := [
+  -- Art. 39, replace
+  .replace 38 (text! "The action or defense for the declaration of absolute nullity of a marriage shall not prescribe.")]
+
+/-- RA No. 9255, effective 2004-03-19. -/
+def ra9255 : List Edit := [
+  -- Art. 176, replace
+  .replace 175 (text! "Illegitimate children shall use the surname and shall be under the parental authority of their mother, and shall be entitled to support in conformity with this Code. However, illegitimate children may use the surname of their father if their filiation has been expressly recognized by the father through the record of birth appearing in the civil register, or when an admission in a public document or private handwritten instrument is made by the father. Provided, the father has the right to institute an action before the regular courts to prove non-filiation during his lifetime. The legitime of each illegitimate child shall consist of one-half of the legitime of a legitimate child.")]
+
+/-- RA No. 9858, effective 2010-02-16. -/
+def ra9858 : List Edit := [
+  -- Art. 177, replace
+  .replace 176 (text! "Children conceived and born outside of wedlock of parents who, at the time of conception of the former, were not disqualified by any impediment to marry each other, or were so disqualified only because either or both of them were below eighteen (18) years of age, may be legitimated.")]
+
+/-- RA No. 10572, effective 2013-06-15. -/
+def ra10572 : List Edit := [
+  -- Art. 73, replace
+  .replace 72 (text! "Either spouse may exercise any legitimate profession, occupation, business or activity without the consent of the other. The latter may object only on valid, serious, and moral grounds.\nIn case of disagreement, the court shall decide whether or not:\n(1) The objection is proper, and\n(2) Benefit has accrued to the family prior to the objection or thereafter. If the benefit accrued prior to the objection, the resulting obligation shall be enforced against the community property. If the benefit accrued thereafter, such obligation shall be enforced against the separate property of the spouse who has not obtained consent.\nThe foregoing provisions shall not prejudice the rights of creditors who acted in good faith."),
+  -- Art. 111, replace
+  .replace 110 (text! "Either spouse may mortgage, encumber, alienate or otherwise dispose of his or her exclusive property.")]
+
 end PhLaw.family.law

@@ -52,15 +52,20 @@ def articles : List Article := [
   art251, art252, art253, art254, art255, art256, art257]
 
 /-- The amending laws grouped by the date they took effect. -/
-def steps : List Step := []
+def steps : List Step := [
+  ⟨(date! 1989-12-18), law.ra6809⟩,
+  ⟨(date! 1998-03-15), law.ra8533⟩,
+  ⟨(date! 2004-03-19), law.ra9255⟩,
+  ⟨(date! 2010-02-16), law.ra9858⟩,
+  ⟨(date! 2013-06-15), law.ra10572⟩]
 
 /-- Every edit of every law, in the order they apply. -/
 def edits : List Edit := steps.flatMap (·.edits)
 
 /-- Replaying every edit from the base text of 1988-08-03 gives the text in force on the
-latest date, 1988-08-03. -/
+latest date, 2013-06-15. -/
 theorem replay_ok :
-    replay (stateAt articles (date! 1988-08-03)) edits = some (stateAt articles (date! 1988-08-03)) := by
+    replay (stateAt articles (date! 1988-08-03)) edits = some (stateAt articles (date! 2013-06-15)) := by
   decide +kernel
 
 /-- After each date's laws, the replayed text equals the articles' text on
@@ -69,7 +74,12 @@ theorem history_ok : checkSteps articles (stateAt articles (date! 1988-08-03)) s
   decide +kernel
 
 /-- Each law with the positions of the articles `amendments.json` lists for it. -/
-def listed : List (List Edit × List Nat) := []
+def listed : List (List Edit × List Nat) := [
+  (law.ra6809, [233, 234, 235, 236]),
+  (law.ra8533, [38]),
+  (law.ra9255, [175]),
+  (law.ra9858, [176]),
+  (law.ra10572, [72, 110])]
 
 /-- Every article a law lists in `amendments.json` is touched by an edit of
 that law. -/

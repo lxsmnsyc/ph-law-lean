@@ -7,19 +7,27 @@ open PhLaw
 
 def art234 : Article := article "234" [
   version (date! 1988-08-03) "eo209" ""
-    (some (text! "Emancipation takes place by the attainment of majority. Unless otherwise provided, majority commences at the age of twenty-one years.\nEmancipation also takes place:\n(1) By the marriage of the minor; or\n(2) By the recording in the Civil Register of an agreement in a public instrument executed by the parent exercising parental authority and the minor at least eighteen years of age. Such emancipation shall be irrevocable."))]
+    (some (text! "Emancipation takes place by the attainment of majority. Unless otherwise provided, majority commences at the age of twenty-one years.\nEmancipation also takes place:\n(1) By the marriage of the minor; or\n(2) By the recording in the Civil Register of an agreement in a public instrument executed by the parent exercising parental authority and the minor at least eighteen years of age. Such emancipation shall be irrevocable.")),
+  version (date! 1989-12-18) "ra6809" ""
+    (some (text! "Emancipation takes place by the attainment of majority. Unless otherwise provided, majority commences at the age of eighteen years."))]
 
 def art235 : Article := article "235" [
   version (date! 1988-08-03) "eo209" ""
-    (some (text! "The provisions governing emancipation by recorded agreement shall also apply to an orphan minor and the person exercising parental authority but the agreement must be approved by the court before it is recorded."))]
+    (some (text! "The provisions governing emancipation by recorded agreement shall also apply to an orphan minor and the person exercising parental authority but the agreement must be approved by the court before it is recorded.")),
+  version (date! 1989-12-18) "ra6809" ""
+    none]
 
 def art236 : Article := article "236" [
   version (date! 1988-08-03) "eo209" ""
-    (some (text! "Emancipation for any cause shall terminate parental authority over the person and property of the child who shall then be qualified and responsible for all acts of civil life."))]
+    (some (text! "Emancipation for any cause shall terminate parental authority over the person and property of the child who shall then be qualified and responsible for all acts of civil life.")),
+  version (date! 1989-12-18) "ra6809" ""
+    (some (text! "Emancipation shall terminate parental authority over the person and property of the child who shall then be qualified and responsible for all acts of civil life, save the exceptions established by existing laws in special cases.\nContracting marriage shall require parental consent until the age of twenty-one.\nNothing in this Code shall be construed to derogate from the duty or responsibility of parents and guardians for children and wards below twenty-one years of age mentioned in the second and third paragraphs of Article 2180 of the Civil Code."))]
 
 def art237 : Article := article "237" [
   version (date! 1988-08-03) "eo209" ""
-    (some (text! "The annulment or declaration of nullity of the marriage of a minor or of the recorded agreement mentioned in the foregoing. Articles 234 and 235 shall revive the parental authority over the minor but shall not affect acts and transactions that took place prior to the recording of the final judgment in the Civil Register."))]
+    (some (text! "The annulment or declaration of nullity of the marriage of a minor or of the recorded agreement mentioned in the foregoing. Articles 234 and 235 shall revive the parental authority over the minor but shall not affect acts and transactions that took place prior to the recording of the final judgment in the Civil Register.")),
+  version (date! 1989-12-18) "ra6809" ""
+    none]
 
 register_instrument "family" [art234, art235, art236, art237]
 end PhLaw.family

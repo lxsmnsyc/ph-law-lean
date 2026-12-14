@@ -155,7 +155,9 @@ def art110 : Article := article "110" [
 
 def art111 : Article := article "111" [
   version (date! 1988-08-03) "eo209" ""
-    (some (text! "A spouse of age may mortgage, encumber, alienate or otherwise dispose of his or her exclusive property, without the consent of the other spouse, and appear alone in court to litigate with regard to the same."))]
+    (some (text! "A spouse of age may mortgage, encumber, alienate or otherwise dispose of his or her exclusive property, without the consent of the other spouse, and appear alone in court to litigate with regard to the same.")),
+  version (date! 2013-06-15) "ra10572" ""
+    (some (text! "Either spouse may mortgage, encumber, alienate or otherwise dispose of his or her exclusive property."))]
 
 def art112 : Article := article "112" [
   version (date! 1988-08-03) "eo209" ""
