@@ -68,3 +68,5 @@ Done nodes whose folders were removed. Their full text is in git history.
 - family-refs: Family Code references, conflicts and reading findings (done, 230000 tokens, milestone civil)
 - numbering-proofs: Prove every instrument's numbering has no gap and no duplicate (done, 143199 tokens, milestone integrity)
 - refs-check: Prove every reference in today's text resolves (done, 324391 tokens, milestone integrity)
+- dates-check: Cross-check every effective date against lexifina's law list (done, 241588 tokens, milestone integrity)
+- og-copy: Settle open typo leads with lexifina's Gazette copy (done, 120431 tokens, milestone integrity)
