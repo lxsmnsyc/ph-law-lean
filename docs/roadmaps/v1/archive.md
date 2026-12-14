@@ -59,3 +59,4 @@ Done nodes whose folders were removed. Their full text is in git history.
 - civil-refs: Civil Code references, fossils and reading findings (done, 430000 tokens, milestone civil)
 - civil-succession: Legitimes as Lean functions (done, 405000 tokens, milestone civil)
 - civil-typos: Civil Code typo findings and the 1950 effective date (done, 148000 tokens, milestone civil)
+- family-code: split into family-base, family-edits, family-refs and family-legitime (2026-12-14)
