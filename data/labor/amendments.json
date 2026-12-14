@@ -1,0 +1,2061 @@
+{
+  "laws": [
+    {
+      "id": "pd570a",
+      "title": "Amending certain sections of PD 442 (Books I, II, III and V), renumbering the Code, effective with it",
+      "kind": "PD",
+      "number": "570A",
+      "approved": "1974-11-01",
+      "effective": "1974-11-01",
+      "changes": [
+        {
+          "article": "6",
+          "action": "amend"
+        },
+        {
+          "article": "12",
+          "action": "amend"
+        },
+        {
+          "article": "15",
+          "action": "amend"
+        },
+        {
+          "article": "17",
+          "action": "amend"
+        },
+        {
+          "article": "20",
+          "action": "amend"
+        },
+        {
+          "article": "23",
+          "action": "amend"
+        },
+        {
+          "article": "24",
+          "action": "amend"
+        },
+        {
+          "article": "25",
+          "action": "amend"
+        },
+        {
+          "article": "26",
+          "action": "amend"
+        },
+        {
+          "article": "38",
+          "action": "amend"
+        },
+        {
+          "article": "39",
+          "action": "amend"
+        },
+        {
+          "article": "53",
+          "action": "amend"
+        },
+        {
+          "article": "83",
+          "action": "amend"
+        },
+        {
+          "article": "91",
+          "action": "amend"
+        },
+        {
+          "article": "94",
+          "action": "amend"
+        },
+        {
+          "article": "99",
+          "action": "amend"
+        },
+        {
+          "article": "106",
+          "action": "amend"
+        },
+        {
+          "article": "113",
+          "action": "amend"
+        },
+        {
+          "article": "129",
+          "action": "amend"
+        },
+        {
+          "article": "141",
+          "action": "amend"
+        },
+        {
+          "article": "157",
+          "action": "amend"
+        },
+        {
+          "article": "165",
+          "action": "amend"
+        },
+        {
+          "article": "211",
+          "action": "amend"
+        },
+        {
+          "article": "212",
+          "action": "amend"
+        },
+        {
+          "article": "213",
+          "action": "amend"
+        },
+        {
+          "article": "215",
+          "action": "amend"
+        },
+        {
+          "article": "216",
+          "action": "amend"
+        },
+        {
+          "article": "217",
+          "action": "amend"
+        },
+        {
+          "article": "218",
+          "action": "amend"
+        },
+        {
+          "article": "220",
+          "action": "amend"
+        },
+        {
+          "article": "223",
+          "action": "amend"
+        },
+        {
+          "article": "226",
+          "action": "amend"
+        },
+        {
+          "article": "241",
+          "action": "amend"
+        },
+        {
+          "article": "242",
+          "action": "amend"
+        },
+        {
+          "article": "243",
+          "action": "amend"
+        },
+        {
+          "article": "245",
+          "action": "amend"
+        },
+        {
+          "article": "248",
+          "action": "amend"
+        },
+        {
+          "article": "259",
+          "action": "amend"
+        },
+        {
+          "article": "260",
+          "action": "amend"
+        },
+        {
+          "article": "277",
+          "action": "amend"
+        },
+        {
+          "article": "288",
+          "action": "amend"
+        },
+        {
+          "article": "289",
+          "action": "amend"
+        },
+        {
+          "article": "290",
+          "action": "amend"
+        },
+        {
+          "article": "291",
+          "action": "amend"
+        },
+        {
+          "article": "292",
+          "action": "amend"
+        },
+        {
+          "article": "299",
+          "action": "amend"
+        },
+        {
+          "article": "302",
+          "action": "amend"
+        },
+        {
+          "article": "19",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1974/pd_570a_1974.html",
+      "evidence": "Lawphil page; found because the Lawphil PD 442 page cites it in its notes and by the Lawphil index search for 'Labor Code'. Sec. 1 says 'Article 6 of the Labor Code is hereby amended to read as follows', and Secs. 2 to 70 amend, insert (Sec. 5, a new Art. 20) or renumber and amend the articles listed. NUMBERING: this decree prints the numbers of PD 442 as promulgated and its own new numbers (Sec. 6 'Article 20 is hereby renumbered ... Art. 21'); PD 626 Sec. 6 then renumbered the whole Code, and PD 850 inserted one more article. The ids here are the final pre-2015 numbers, matched by the printed article heading (for example 'Art. 262. Creation of National Labor Relations Commissions' is listed as 213, 'Art. 342. Repealing clause' as 302, 'Art. 258. Right to holiday pay' as 94); the Lawphil page's article headings are the check. The new Art. 20 'Registration of immigrant workers' is listed as insert 19 and the Seamen Board article as 20 for the same reason. Pure renumbering (Secs. 9, 12, 15, 17, 29, 39, 43, 44, 46, 50, 52, 54, 55, 57, 59, 61, 67, 69) is not a change. Sec. 18 repeals the old Art. 81, which has no number left after the renumbering of Secs. 15 to 17, so it has no id here (see outcome). Sec. 64's printed text is missing from the Lawphil page; the clause names it (old Art. 329, 'Offenses', listed as 290). Sec. 71: 'This Decree shall take effect on November 1, 1974', the same day the Code took effect (Art. 2 gives six months after the promulgation of May 1, 1974).",
+      "sha256": "c5d95108783b94f6e34ee8e34615590d403436db93efedb326bb2bde283fadcf"
+    },
+    {
+      "id": "pd626",
+      "title": "Further amending the Labor Code: replaces Title II (Employees' Compensation) and Title III (Medicare) of Book IV, three Book VII articles, renumbers the Code",
+      "kind": "PD",
+      "number": "626",
+      "approved": "1974-12-27",
+      "effective": "1975-01-01",
+      "changes": [
+        {
+          "article": "166",
+          "action": "amend"
+        },
+        {
+          "article": "167",
+          "action": "amend"
+        },
+        {
+          "article": "168",
+          "action": "amend"
+        },
+        {
+          "article": "169",
+          "action": "amend"
+        },
+        {
+          "article": "170",
+          "action": "amend"
+        },
+        {
+          "article": "171",
+          "action": "amend"
+        },
+        {
+          "article": "172",
+          "action": "amend"
+        },
+        {
+          "article": "173",
+          "action": "amend"
+        },
+        {
+          "article": "174",
+          "action": "amend"
+        },
+        {
+          "article": "175",
+          "action": "amend"
+        },
+        {
+          "article": "176",
+          "action": "amend"
+        },
+        {
+          "article": "177",
+          "action": "amend"
+        },
+        {
+          "article": "178",
+          "action": "amend"
+        },
+        {
+          "article": "179",
+          "action": "amend"
+        },
+        {
+          "article": "180",
+          "action": "amend"
+        },
+        {
+          "article": "181",
+          "action": "amend"
+        },
+        {
+          "article": "182",
+          "action": "amend"
+        },
+        {
+          "article": "183",
+          "action": "amend"
+        },
+        {
+          "article": "184",
+          "action": "amend"
+        },
+        {
+          "article": "185",
+          "action": "amend"
+        },
+        {
+          "article": "186",
+          "action": "amend"
+        },
+        {
+          "article": "187",
+          "action": "amend"
+        },
+        {
+          "article": "188",
+          "action": "amend"
+        },
+        {
+          "article": "189",
+          "action": "amend"
+        },
+        {
+          "article": "190",
+          "action": "amend"
+        },
+        {
+          "article": "191",
+          "action": "amend"
+        },
+        {
+          "article": "192",
+          "action": "amend"
+        },
+        {
+          "article": "193",
+          "action": "amend"
+        },
+        {
+          "article": "194",
+          "action": "amend"
+        },
+        {
+          "article": "195",
+          "action": "amend"
+        },
+        {
+          "article": "196",
+          "action": "amend"
+        },
+        {
+          "article": "197",
+          "action": "amend"
+        },
+        {
+          "article": "198",
+          "action": "amend"
+        },
+        {
+          "article": "199",
+          "action": "amend"
+        },
+        {
+          "article": "200",
+          "action": "amend"
+        },
+        {
+          "article": "201",
+          "action": "amend"
+        },
+        {
+          "article": "202",
+          "action": "amend"
+        },
+        {
+          "article": "203",
+          "action": "amend"
+        },
+        {
+          "article": "204",
+          "action": "amend"
+        },
+        {
+          "article": "205",
+          "action": "amend"
+        },
+        {
+          "article": "206",
+          "action": "amend"
+        },
+        {
+          "article": "207",
+          "action": "amend"
+        },
+        {
+          "article": "208",
+          "action": "amend"
+        },
+        {
+          "article": "209",
+          "action": "amend"
+        },
+        {
+          "article": "291",
+          "action": "amend"
+        },
+        {
+          "article": "296",
+          "action": "amend"
+        },
+        {
+          "article": "299",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1974/pd_626_1974.html",
+      "evidence": "Lawphil page; found because the Lawphil PD 442 page's Title II text comes from it and by the Lawphil index search for 'Labor Code'. Sec. 1: 'Title II of Book IV ... is hereby amended to read as follows' (Arts. 164 to 206 as printed), Sec. 2: 'Title III of Book IV on Medicare ... amended' (Art. 207), Sec. 3 Art. 331, Sec. 4 Art. 336, Sec. 5 Art. 339. Sec. 6: 'The numbers of the Articles of the same Code shall be amended by renumbering them consecutively beginning with Art. 1.' NUMBERING: the printed numbers 164 to 207 are the final pre-2015 numbers 166 to 209 minus two (checked by heading: Art. 164 Policy is 166, Art. 206 Applicability is 208, Art. 207 Medical care is 209); 331, 336 and 339 are 291, 296 and 299. A whole title is replaced, so every article of the new title is listed as amend; the old title's articles have no ids to repeal. Sec. 7: 'This Decree shall take effect on January 1, 1975'; approved December 27, 1974 (Lawphil header and 'Done' line).",
+      "sha256": "cc99a2f12ca80774d5962bfa26cb55c02ac7e83458a1c9e8f86b629ff9f86c94"
+    },
+    {
+      "id": "pd643",
+      "title": "Amending Sec. 42 of PD 570-A: appeal from the labor arbiters to the Commission",
+      "kind": "PD",
+      "number": "643",
+      "approved": "1975-01-21",
+      "effective": "1975-01-21",
+      "changes": [
+        {
+          "article": "212",
+          "action": "amend"
+        },
+        {
+          "article": "223",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1975/pd_643_1975.html",
+      "evidence": "Lawphil page; found by the lead list and the Lawphil index search for 'Labor Code'. It further amends two sections of PD 570-A: Sec. 32 'is hereby deleted' (the paragraph (o) PD 570-A added to Art. 261, now 212) and Sec. 42 'Article 302 is hereby renumbered and amended to read as follows' (Art. 272 'Appeal', now 223). It names no article of PD 442 itself, so the ids are the articles the two PD 570-A sections touched; PD 570-A's own entry lists them. Sec. 3: 'This Decree shall take effect on January 21, 1975', its approval date.",
+      "sha256": "4da7a219a85cc6bd13b59e0ad60f6f751d1bb9a1aa4b05e9fdecab8b5813d6c0"
+    },
+    {
+      "id": "pd850",
+      "title": "Amending certain articles of PD 442: Books I, II, III, IV and V (recruitment, manpower, hours of work, service charges, compensation, labor relations)",
+      "kind": "PD",
+      "number": "850",
+      "approved": "1975-12-16",
+      "effective": "1975-12-16",
+      "changes": [
+        {
+          "article": "13",
+          "action": "amend"
+        },
+        {
+          "article": "15",
+          "action": "amend"
+        },
+        {
+          "article": "16",
+          "action": "amend"
+        },
+        {
+          "article": "17",
+          "action": "amend"
+        },
+        {
+          "article": "18",
+          "action": "amend"
+        },
+        {
+          "article": "19",
+          "action": "amend"
+        },
+        {
+          "article": "20",
+          "action": "amend"
+        },
+        {
+          "article": "21",
+          "action": "amend"
+        },
+        {
+          "article": "22",
+          "action": "amend"
+        },
+        {
+          "article": "23",
+          "action": "amend"
+        },
+        {
+          "article": "24",
+          "action": "amend"
+        },
+        {
+          "article": "25",
+          "action": "amend"
+        },
+        {
+          "article": "27",
+          "action": "amend"
+        },
+        {
+          "article": "28",
+          "action": "amend"
+        },
+        {
+          "article": "30",
+          "action": "amend"
+        },
+        {
+          "article": "31",
+          "action": "amend"
+        },
+        {
+          "article": "33",
+          "action": "amend"
+        },
+        {
+          "article": "36",
+          "action": "amend"
+        },
+        {
+          "article": "37",
+          "action": "amend"
+        },
+        {
+          "article": "38",
+          "action": "amend"
+        },
+        {
+          "article": "39",
+          "action": "amend"
+        },
+        {
+          "article": "45",
+          "action": "amend"
+        },
+        {
+          "article": "50",
+          "action": "amend"
+        },
+        {
+          "article": "52",
+          "action": "amend"
+        },
+        {
+          "article": "53",
+          "action": "amend"
+        },
+        {
+          "article": "54",
+          "action": "amend"
+        },
+        {
+          "article": "61",
+          "action": "amend"
+        },
+        {
+          "article": "62",
+          "action": "amend"
+        },
+        {
+          "article": "68",
+          "action": "amend"
+        },
+        {
+          "article": "70",
+          "action": "amend"
+        },
+        {
+          "article": "82",
+          "action": "amend"
+        },
+        {
+          "article": "83",
+          "action": "amend"
+        },
+        {
+          "article": "86",
+          "action": "amend"
+        },
+        {
+          "article": "87",
+          "action": "amend"
+        },
+        {
+          "article": "91",
+          "action": "amend"
+        },
+        {
+          "article": "92",
+          "action": "amend"
+        },
+        {
+          "article": "93",
+          "action": "amend"
+        },
+        {
+          "article": "94",
+          "action": "amend"
+        },
+        {
+          "article": "95",
+          "action": "amend"
+        },
+        {
+          "article": "100",
+          "action": "amend"
+        },
+        {
+          "article": "111",
+          "action": "amend"
+        },
+        {
+          "article": "118",
+          "action": "amend"
+        },
+        {
+          "article": "120",
+          "action": "amend"
+        },
+        {
+          "article": "128",
+          "action": "amend"
+        },
+        {
+          "article": "138",
+          "action": "amend"
+        },
+        {
+          "article": "139",
+          "action": "amend"
+        },
+        {
+          "article": "140",
+          "action": "amend"
+        },
+        {
+          "article": "167",
+          "action": "amend"
+        },
+        {
+          "article": "168",
+          "action": "amend"
+        },
+        {
+          "article": "174",
+          "action": "amend"
+        },
+        {
+          "article": "177",
+          "action": "amend"
+        },
+        {
+          "article": "191",
+          "action": "amend"
+        },
+        {
+          "article": "192",
+          "action": "amend"
+        },
+        {
+          "article": "194",
+          "action": "amend"
+        },
+        {
+          "article": "217",
+          "action": "amend"
+        },
+        {
+          "article": "224",
+          "action": "amend"
+        },
+        {
+          "article": "225",
+          "action": "amend"
+        },
+        {
+          "article": "228",
+          "action": "amend"
+        },
+        {
+          "article": "231",
+          "action": "amend"
+        },
+        {
+          "article": "239",
+          "action": "amend"
+        },
+        {
+          "article": "241",
+          "action": "amend"
+        },
+        {
+          "article": "260",
+          "action": "amend"
+        },
+        {
+          "article": "261",
+          "action": "amend"
+        },
+        {
+          "article": "275",
+          "action": "amend"
+        },
+        {
+          "article": "277",
+          "action": "amend"
+        },
+        {
+          "article": "278",
+          "action": "amend"
+        },
+        {
+          "article": "279",
+          "action": "amend"
+        },
+        {
+          "article": "280",
+          "action": "amend"
+        },
+        {
+          "article": "281",
+          "action": "amend"
+        },
+        {
+          "article": "293",
+          "action": "amend"
+        },
+        {
+          "article": "299",
+          "action": "amend"
+        },
+        {
+          "article": "96",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1975/pd_850_1975.html",
+      "evidence": "Lawphil page; found because the Lawphil PD 442 page cites it in its notes (Arts. 177 and 194) and by the lead list. Sec. 1: 'Article 13 to 39 of Title I, Book One of the Labor Code, except Articles 14, 26, 29, 32, 34 and 35 thereof, are hereby amended to read as follows'; Secs. 2 to 34 amend the others by number; Sec. 14: 'A provision shall be inserted in Book Three ... Service charges' (Art. 96). NUMBERING: Book I and II numbers are the final ones. From Art. 94 on, the decree's own numbers are one lower than the final ones in Books III and IV and in Book V up to Art. 230 (Art. 99 is 100, 167 is 168, 216 is 217, 223 is 224), and ten lower from Art. 265 (Art. 265 Tripartism is 275, Arts. 268 to 271 are 278 to 281, Art. 283 is 293, Art. 289 is 299); Art. 239 and Art. 241 are unchanged; Arts. 261 and 262 (grievance machinery, voluntary arbitration) are 260 and 261. Each id was matched by the printed heading. Sec. 4 names Arts. 82, 83, 86, 87, 91, 92, 93 and 95 but also prints Art. 94 (Right to holiday pay); Art. 94 is listed. Sec. 9 prints 'Art. 119 Wage studies' under 'Article 199' (a typo) and is listed as 120. Sec. 10 says 'Article 27' and prints Art. 127 (Visitorial and enforcement powers), listed as 128. Sec. 36 is a general repeal; the Lawphil header gives December 16, 1975 but the 'Done' line says the 6th day of December (lexifina has 1975-12-16, which is kept). 'This Decree shall take effect immediately.'",
+      "sha256": "434f42bdb6b848c8df69a570b5e4de1ad77fd7e7986ba4f509f01822e8783ece"
+    },
+    {
+      "id": "pd891",
+      "title": "Further amending Title II, Book IV (Employees' Compensation): definitions, disability and death benefits",
+      "kind": "PD",
+      "number": "891",
+      "approved": "1976-02-09",
+      "effective": "1976-02-09",
+      "changes": [
+        {
+          "article": "167",
+          "action": "amend"
+        },
+        {
+          "article": "191",
+          "action": "amend"
+        },
+        {
+          "article": "192",
+          "action": "amend"
+        },
+        {
+          "article": "194",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1976/pd_891_1976.html",
+      "evidence": "Lawphil page; found by the lead list and the Lawphil index search for 'Labor Code'. Secs. 1 to 4: 'Paragraph (y) and (z) of Article 166 are hereby amended, and paragraph (ab) is added', 'Paragraph (a) of Article 190', 'Paragraph (a) of Article 191', 'Article 193 of the Labor Code is hereby amended'. NUMBERING: the decree uses the numbers PD 850 gave, one lower than the final ones: 166 is 167 (Definition of terms), 190 is 191 (Temporary total disability), 191 is 192 (Permanent total disability), 193 is 194 (Death). Sec. 5: 'shall form part of the Labor Code'. Sec. 6 is a general repeal. 'This Decree shall take effect immediately': February 9, 1976.",
+      "sha256": "09abf73f6ded8a8f4a7036c3591b38ced94256e93d410598eea02750d090324b"
+    },
+    {
+      "id": "pd1367",
+      "title": "Further amending Book V: jurisdiction of Labor Arbiters, execution, coverage of self-organization",
+      "kind": "PD",
+      "number": "1367",
+      "approved": "1978-05-01",
+      "effective": "1978-05-01",
+      "changes": [
+        {
+          "article": "217",
+          "action": "amend"
+        },
+        {
+          "article": "223",
+          "action": "amend"
+        },
+        {
+          "article": "243",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1978/pd_1367_1978.html",
+      "evidence": "Lawphil page; found by the lead list and the Lawphil index search for 'Labor Code'. Sec. 1: 'Paragraph (a) of Art. 217 of the Labor Code as amended is hereby further amended'; Sec. 2: 'The last two paragraphs of Art. 223 shall be amended'; Sec. 3: 'Art. 244 of the Labor Code is hereby amended'. NUMBERING: Art. 244 'Coverage and employee's right to self-organization' is 243 in the final numbering (BP 70 Sec. 1 amends the same article and the Lawphil note puts it at 243); 217 and 223 are unchanged. 'This Decree shall take effect immediately': May 1, 1978 (the 'Done' line).",
+      "sha256": "a8cecce48b28a5b3d1d62171e3b473df74350c1610e1e728a066ac145ae1da84"
+    },
+    {
+      "id": "pd1368",
+      "title": "Further amending Title II, Book IV: definitions, powers of the Commission, funds, benefits; adds Art. 208-A",
+      "kind": "PD",
+      "number": "1368",
+      "approved": "1978-05-01",
+      "effective": "1978-05-01",
+      "changes": [
+        {
+          "article": "167",
+          "action": "amend"
+        },
+        {
+          "article": "176",
+          "action": "amend"
+        },
+        {
+          "article": "177",
+          "action": "amend"
+        },
+        {
+          "article": "179",
+          "action": "amend"
+        },
+        {
+          "article": "191",
+          "action": "amend"
+        },
+        {
+          "article": "192",
+          "action": "amend"
+        },
+        {
+          "article": "193",
+          "action": "amend"
+        },
+        {
+          "article": "194",
+          "action": "amend"
+        },
+        {
+          "article": "208-A",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1978/pd_1368_1978.html",
+      "evidence": "Lawphil page; found by the lead list and the Lawphil index search for 'Labor Code'. Sec. 1 'Paragraphs (k), (l) and (y) of Article 167 ... amended further', Sec. 2 Art. 176(b), Sec. 3 Art. 177(d), Sec. 4 Art. 179, Sec. 5 Art. 191(a), Sec. 6 Art. 192(a),(b), Sec. 7 Art. 193(b),(c), Sec. 8 Art. 194, Sec. 9 'A new article is hereby added after Art. 208 ... Art. 208-A. Repeal of laws'. Numbers are the final ones. Sec. 10: 'This Decree shall take effect on May 1st, 1978'.",
+      "sha256": "5f4db0016956cc587274b06867c8126007690afadb30be61fb104df7b9711797"
+    },
+    {
+      "id": "pd1412",
+      "title": "Further amending Book I (employment promotion, overseas recruitment)",
+      "kind": "PD",
+      "number": "1412",
+      "approved": "1978-06-09",
+      "effective": "1978-06-09",
+      "changes": [
+        {
+          "article": "12",
+          "action": "amend"
+        },
+        {
+          "article": "13",
+          "action": "amend"
+        },
+        {
+          "article": "15",
+          "action": "amend"
+        },
+        {
+          "article": "16",
+          "action": "amend"
+        },
+        {
+          "article": "17",
+          "action": "amend"
+        },
+        {
+          "article": "18",
+          "action": "amend"
+        },
+        {
+          "article": "19",
+          "action": "amend"
+        },
+        {
+          "article": "23",
+          "action": "amend"
+        },
+        {
+          "article": "25",
+          "action": "amend"
+        },
+        {
+          "article": "27",
+          "action": "amend"
+        },
+        {
+          "article": "28",
+          "action": "amend"
+        },
+        {
+          "article": "30",
+          "action": "amend"
+        },
+        {
+          "article": "31",
+          "action": "amend"
+        },
+        {
+          "article": "32",
+          "action": "amend"
+        },
+        {
+          "article": "38",
+          "action": "amend"
+        },
+        {
+          "article": "41",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1978/pd_1412_1978.html",
+      "evidence": "Lawphil page; found by the lead list and the Lawphil index search for 'Labor Code'. Sec. 1: 'Articles 12 (f), 13, 15, 16, 17, 18, 19(a), 23, 25, 27, 28, 30, 31, 32 and 38 of Book 1, of the Labor Code are hereby amended to read as follows'. The quoted block also prints Art. 41 ('Prohibition and Penal Sanctions') though the clause does not name it; it is listed because it is printed under the clause's 'to read as follows' (see outcome). Sec. 2 is a repeal of inconsistent laws. 'This Decree shall take effect immediately': June 9, 1978.",
+      "sha256": "b23b0c94f572b0c9e6e5a13b93c863a817f4e2cac08bc835858ed6ca158c516f"
+    },
+    {
+      "id": "bp32",
+      "title": "Amending Arts. 9 and 10 of the Labor Code (tenant-farmer land value and ownership) to match PD 27",
+      "kind": "BP",
+      "number": "32",
+      "approved": "1979-06-06",
+      "effective": "1979-06-06",
+      "changes": [
+        {
+          "article": "9",
+          "action": "amend"
+        },
+        {
+          "article": "10",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/bataspam/bp1979/bp_32_1979.html",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' (title: 'An Act to Amend Articles Nine and Ten, Chapter Two, Preliminary Title, of Presidential Decree Numbered Four Hundred Forty-Two'). Sec. 1 prints Arts. 9 and 10 to read as follows. Sec. 3: 'This Act shall take effect immediately upon its approval'; approved June 6, 1979 (the Supreme Court E-Library line, saved as sc-elibrary-bp32.html, gives OG No. 24, 4769, June 11, 1979).",
+      "sha256": "a2994b3b82267c917be8fb5ab11cbc588ee934732e90e672fea5e4fc203f47b5"
+    },
+    {
+      "id": "pd1641",
+      "title": "Further amending Title II, Book IV: definitions, powers of the Commission, disability and death benefits",
+      "kind": "PD",
+      "number": "1641",
+      "approved": "1979-09-21",
+      "effective": "1980-01-01",
+      "changes": [
+        {
+          "article": "167",
+          "action": "amend"
+        },
+        {
+          "article": "177",
+          "action": "amend"
+        },
+        {
+          "article": "191",
+          "action": "amend"
+        },
+        {
+          "article": "192",
+          "action": "amend"
+        },
+        {
+          "article": "194",
+          "action": "amend"
+        },
+        {
+          "article": "208-A",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1980/pd_1641_1980.html",
+      "evidence": "Lawphil page; found by the lead list and the Lawphil index search for 'Labor Code'. Sec. 1 revises paragraphs (cc) and (dd) of Art. 167, Sec. 2 paragraph (ee), Sec. 3 Art. 177(e), Sec. 4 Art. 191(a), Sec. 5 Art. 192(b), Sec. 6 Art. 194(b) and adds (d), Sec. 7 'Article 208-A ... is hereby further amended' (printed 'Art. 108-A', a typo). Sec. 8: 'This Decree shall take effect on January 1, 1980', which sets effect after the approval date of September 21, 1979 (the 'Done' line).",
+      "sha256": "44e1249c89880d2ac4cb3f3e4d3a82db2a7325c15e3c6d3274091a84043ed803"
+    },
+    {
+      "id": "bp70",
+      "title": "Strengthening the right to self-organization: Arts. 244, 247, the unfair labor practice articles and the penalties article",
+      "kind": "BP",
+      "number": "70",
+      "approved": "1980-05-01",
+      "effective": "1980-05-01",
+      "changes": [
+        {
+          "article": "243",
+          "action": "amend"
+        },
+        {
+          "article": "246",
+          "action": "amend"
+        },
+        {
+          "article": "247",
+          "action": "amend"
+        },
+        {
+          "article": "248",
+          "action": "amend"
+        },
+        {
+          "article": "249",
+          "action": "amend"
+        },
+        {
+          "article": "288",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/bataspam/bp1980/bp_70_1980.html",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code'. Sec. 1: 'Articles 244 and 247 of Presidential Decree Numbered Four hundred forty-two, as amended ... are hereby further amended'; Sec. 2: 'Articles 250, 248, and 249 ... are hereby renumbered to become Articles 248, 249, and 250, respectively, and also amended'; Sec. 3: 'Article 289 ... is likewise amended'. NUMBERING: the act's numbers are one higher than the final ones in this part of Book V (244 is 243, 247 is 246, 248 to 250 are 247 to 249, 289 is 288); the Lawphil page's notes confirm it ('As amended by Batas Pambansa Bilang 70' on Arts. 243, 246, 247). Sec. 4: 'shall take effect immediately upon its approval'; approved May 1, 1980 (E-Library line: OG No. 30, 5182, July 28, 1980, saved as sc-elibrary-bp70.html).",
+      "sha256": "4172ffad65a989272481edb4bd75e9b981d8bf248f8d3cc22c1779a8af40ecd5"
+    },
+    {
+      "id": "pd1691",
+      "title": "Further amending Books I, III and V: Bureau of Employment Services, OEDB, Seamen Board, jurisdiction, appearances, grievance machinery",
+      "kind": "PD",
+      "number": "1691",
+      "approved": "1980-05-01",
+      "effective": "1980-05-01",
+      "changes": [
+        {
+          "article": "15",
+          "action": "amend"
+        },
+        {
+          "article": "17",
+          "action": "amend"
+        },
+        {
+          "article": "20",
+          "action": "amend"
+        },
+        {
+          "article": "35",
+          "action": "amend"
+        },
+        {
+          "article": "128",
+          "action": "amend"
+        },
+        {
+          "article": "217",
+          "action": "amend"
+        },
+        {
+          "article": "222",
+          "action": "amend"
+        },
+        {
+          "article": "260",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1980/pd_1691_1980.html",
+      "evidence": "Lawphil page; found because the Lawphil PD 442 page cites it ('As amended by Presidential Decree No. 1691, May 1, 1980' on Art. 222) and by the lead list. Sec. 1: 'Articles 15, 17, 20 and 35 of Book I ... amended'; Sec. 2: 'Article 128, paragraph (b) of Book III'; Sec. 3: 'Articles 217, 222 and 262 of Book V'. Art. 262 'Grievance Machinery' is 260 in the final numbering (Arts. 260 and 261 are the grievance machinery and voluntary arbitration articles). Sec. 4: 'This Decree shall take effect immediately': May 1, 1980.",
+      "sha256": "9ae12d8046517634c06629cd9616aba9e5e744c8531626e0ddce39861c964e56"
+    },
+    {
+      "id": "pd1692",
+      "title": "Further amending Title II, Book IV: death benefits (Art. 194)",
+      "kind": "PD",
+      "number": "1692",
+      "approved": "1980-05-01",
+      "effective": "1980-05-01",
+      "changes": [
+        {
+          "article": "194",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1980/pd_1692_1980.html",
+      "evidence": "Lawphil page; found by the lead list and the Lawphil index search for 'Labor Code'. Sec. 1: 'Article 194 of PD 442, as amended, is hereby further amended, to read as follows'. Sec. 3: 'This Decree shall take effect immediately': May 1, 1980.",
+      "sha256": "10b16353da9068b5e269d8b4e1eb4ba091cbf831d089a820fdceaf9b67cc27fc"
+    },
+    {
+      "id": "pd1693",
+      "title": "Further amending Art. 38 (illegal recruitment)",
+      "kind": "PD",
+      "number": "1693",
+      "approved": "1980-05-01",
+      "effective": "1980-05-01",
+      "changes": [
+        {
+          "article": "38",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1980/pd_1693_1980.html",
+      "evidence": "Lawphil page; found by the lead list. Sec. 1: 'Article 38 of Presidential Decree No. 442, as amended ... is hereby further amended to read as follows'. Sec. 2: 'This Decree shall take effect immediately': May 1, 1980.",
+      "sha256": "ae59f9bd66155cf477e5076e93dd8a8aceb7d70dd8bbb38b590a4798babceb0d"
+    },
+    {
+      "id": "bp130",
+      "title": "Amending Arts. 214, 217, 231, 232, 234, 249, 250, 251, 257, 262 to 265, 278, 283, 284 and repealing Arts. 220, 228, 266 and parts of two others",
+      "kind": "BP",
+      "number": "130",
+      "approved": "1981-08-21",
+      "effective": "1981-08-21",
+      "changes": [
+        {
+          "article": "214",
+          "action": "amend"
+        },
+        {
+          "article": "217",
+          "action": "amend"
+        },
+        {
+          "article": "231",
+          "action": "amend"
+        },
+        {
+          "article": "232",
+          "action": "amend"
+        },
+        {
+          "article": "234",
+          "action": "amend"
+        },
+        {
+          "article": "248",
+          "action": "amend"
+        },
+        {
+          "article": "249",
+          "action": "amend"
+        },
+        {
+          "article": "250",
+          "action": "amend"
+        },
+        {
+          "article": "256",
+          "action": "amend"
+        },
+        {
+          "article": "260",
+          "action": "amend"
+        },
+        {
+          "article": "261",
+          "action": "amend"
+        },
+        {
+          "article": "263",
+          "action": "amend"
+        },
+        {
+          "article": "264",
+          "action": "amend"
+        },
+        {
+          "article": "272",
+          "action": "amend"
+        },
+        {
+          "article": "277",
+          "action": "amend"
+        },
+        {
+          "article": "282",
+          "action": "amend"
+        },
+        {
+          "article": "283",
+          "action": "amend"
+        },
+        {
+          "article": "220",
+          "action": "repeal"
+        },
+        {
+          "article": "228",
+          "action": "repeal"
+        },
+        {
+          "article": "265",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/bataspam/bp1981/bp_130_1981.html",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' (title lists the articles). Secs. 1 to 15 amend Arts. 214, 217, 231, 232, 234, 249 and 250 (paragraphs deleted), 257, 262, 263, 264, 265, 278 (and new paragraphs), 283, 284. Sec. 16: 'Articles 220, 228, paragraph (f) of Article 251, Article 266, paragraph (b) of Article 273 of the Labor Code and all provisions of said Code and other laws ... inconsistent with the provisions of this Act, are hereby repealed.' NUMBERING: from Art. 249 on, the act's numbers are one higher than the final ones: 249 and 250 (unfair labor practices) are 248 and 249, 251(f) is 250, 257 is 256, 262 and 263 (grievance machinery, voluntary arbitration) are 260 and 261, 264 and 265 (strikes, prohibited activities) are 263 and 264, 266 'Improved offer balloting' is 265 (RA 6715 Sec. 28 calls it 'Article 265 ... repealed by Batas Pambansa Blg. 130'), 273(b) is 272, 278 is 277, 283 and 284 (termination, closure) are 282 and 283. Arts. 220 and 228 keep their numbers. Partial repeals (251(f), 273(b)) are listed as amend. The Lawphil notes confirm the numbers (BP 130 on Arts. 248, 249; the bracketed text of Arts. 220 and 228 'Repealed by Section 16, Batas Pambansa Bilang 130'). Sec. 17: 'This Act shall take effect upon its approval'. The Lawphil page says 'Approved: August 14, 1981'; the Supreme Court E-Library page (saved as sc-elibrary-bp130.html) says 'Approved, August 21, 1981' in its heading and at the end, and lexifina has 1981-08-21, so August 21, 1981 is used (published in OG No. 40, 5101, October 5, 1981).",
+      "sha256": "4bb5d12f6359f10a80e2444e36de1dd71df5ed82cd22990a89df46fbe8966214"
+    },
+    {
+      "id": "bp227",
+      "title": "Amending Arts. 212, 217, 218, 255, 264, 265 and 273 of the Labor Code",
+      "kind": "BP",
+      "number": "227",
+      "approved": "1982-06-01",
+      "effective": "1982-06-01",
+      "changes": [
+        {
+          "article": "212",
+          "action": "amend"
+        },
+        {
+          "article": "217",
+          "action": "amend"
+        },
+        {
+          "article": "218",
+          "action": "amend"
+        },
+        {
+          "article": "254",
+          "action": "amend"
+        },
+        {
+          "article": "263",
+          "action": "amend"
+        },
+        {
+          "article": "264",
+          "action": "amend"
+        },
+        {
+          "article": "272",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/bataspam/bp1982/bp_227_1982.html",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' (title lists the articles). Sec. 1 adds paragraphs (o) and (p) to Art. 212, Sec. 2 Art. 217, Sec. 3 Art. 218(e), Sec. 4 Art. 255, Sec. 5 Art. 264(g), Sec. 6 Art. 265, Sec. 7 Art. 273. NUMBERING: 255 'Injunction prohibited' is 254, 264 (strikes, picketing, lockouts) is 263, 265 (prohibited activities) is 264, 273 (penalties) is 272; the Lawphil notes agree ('As amended by Batas Pambansa Bilang 227' on Art. 264). Sec. 9: 'shall take effect upon its approval': June 1, 1982 (E-Library line: OG No. 31, 4098, July 30, 1984, saved as sc-elibrary-bp227.html).",
+      "sha256": "364e0f705fb9ea2d85844381372dc1b21ebdf5bd0d203ac0a11793dc4ad4d604"
+    },
+    {
+      "id": "pd1920",
+      "title": "Strengthening the campaign against illegal recruitment: amending Art. 38",
+      "kind": "PD",
+      "number": "1920",
+      "approved": "1984-05-01",
+      "effective": "1984-05-01",
+      "changes": [
+        {
+          "article": "38",
+          "action": "amend"
+        }
+      ],
+      "source": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/26/22108",
+      "evidence": "Supreme Court E-Library page (the Lawphil index has no page for this decree); found by lexifina's row pd-1920 and the lead list. Sec. 1: 'Article 38 of the Labor Code is hereby amended to read as follows'. Sec. 2: 'This Decree shall take effect immediately': May 1, 1984.",
+      "sha256": "a75cbfe165eece1edb14de166b068cb792a02e0eac6e2147c7a9b0f6f92a2c71"
+    },
+    {
+      "id": "pd1921",
+      "title": "Further amending Title II, Book IV: Arts. 167, 173, 177, 194 and 201",
+      "kind": "PD",
+      "number": "1921",
+      "approved": "1984-05-01",
+      "effective": "1984-06-01",
+      "changes": [
+        {
+          "article": "167",
+          "action": "amend"
+        },
+        {
+          "article": "173",
+          "action": "amend"
+        },
+        {
+          "article": "177",
+          "action": "amend"
+        },
+        {
+          "article": "194",
+          "action": "amend"
+        },
+        {
+          "article": "201",
+          "action": "amend"
+        }
+      ],
+      "source": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/26/22109",
+      "evidence": "Supreme Court E-Library page (the Lawphil index has no page for this decree); found because the Lawphil PD 442 page cites it in its notes ('As amended by Presidential Decree No. 1921'). Sec. 1 amends paragraphs (i), (j), (k) and (ee) of Art. 167, Sec. 2 Art. 173, Sec. 3 paragraph (g) of Art. 177, Sec. 4 paragraphs (a), (b) and (d) of Art. 194, Sec. 5 Art. 201. Sec. 7: 'This Decree shall take effect June 1, 1984' sets effect on June 1, 1984 (the 'on' is not printed), after the approval date of May 1, 1984.",
+      "sha256": "bcff1c417bbe00564f43580e773e433c71fb8166cc42953feefac58904cf9657"
+    },
+    {
+      "id": "pd2018",
+      "title": "Further amending Arts. 38 and 39 (illegal recruitment and its penalties)",
+      "kind": "PD",
+      "number": "2018",
+      "approved": "1986-01-26",
+      "effective": "1986-01-26",
+      "changes": [
+        {
+          "article": "38",
+          "action": "amend"
+        },
+        {
+          "article": "39",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1986/pd_2018_1986.html",
+      "evidence": "Lawphil page; found by the lead list. Sec. 1: 'Articles 38 and 39 of Presidential Decree No. 442, as amended ... is hereby further amended to read as follows'. Sec. 2: 'This Decree shall take effect immediately'; approved January 26, 1986 (the 'Done' line). It takes effect on approval, so no publication date was needed.",
+      "sha256": "24a290c7bcf2c122502320f3a6601725d46f60ab12fc8ac6a8944d7d9fc74a84"
+    },
+    {
+      "id": "eo47",
+      "title": "Amending Arts. 213 to 216: composition and pay of the National Labor Relations Commission",
+      "kind": "EO",
+      "number": "47",
+      "approved": "1986-09-10",
+      "effective": "1986-09-10",
+      "changes": [
+        {
+          "article": "213",
+          "action": "amend"
+        },
+        {
+          "article": "214",
+          "action": "amend"
+        },
+        {
+          "article": "215",
+          "action": "amend"
+        },
+        {
+          "article": "216",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/executive/execord/eo1986/eo_47_1986.html",
+      "evidence": "Lawphil page; found by the lead list. Sec. 1: 'Article 213, 214, 215, and 216 of the Labor Code, as amended, are hereby amended to read as follows'. Sec. 3: 'This Executive Order shall take effect immediately': September 10, 1986. It takes effect on approval, so no publication date was needed.",
+      "sha256": "ed631332c64892b9c42b553da3b98f808541362f0cd0e0316426b71939e9f40b"
+    },
+    {
+      "id": "eo111",
+      "title": "Amending certain provisions of the Labor Code: apprenticeship, labor organizations, strikes",
+      "kind": "EO",
+      "number": "111",
+      "approved": "1986-12-24",
+      "effective": "1987-03-03",
+      "changes": [
+        {
+          "article": "60",
+          "action": "amend"
+        },
+        {
+          "article": "61",
+          "action": "amend"
+        },
+        {
+          "article": "128",
+          "action": "amend"
+        },
+        {
+          "article": "211",
+          "action": "amend"
+        },
+        {
+          "article": "234",
+          "action": "amend"
+        },
+        {
+          "article": "239",
+          "action": "amend"
+        },
+        {
+          "article": "241",
+          "action": "amend"
+        },
+        {
+          "article": "244",
+          "action": "amend"
+        },
+        {
+          "article": "256",
+          "action": "amend"
+        },
+        {
+          "article": "257",
+          "action": "amend"
+        },
+        {
+          "article": "263",
+          "action": "amend"
+        },
+        {
+          "article": "264",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/executive/execord/eo1986/eo_111_1986.html",
+      "evidence": "Lawphil page; found by the lead list and because the Lawphil PD 442 page cites it in its notes. Secs. 1 to 9: Arts. 60 and 61, Art. 128(b), Art. 211(c), Art. 234(c), Sec. 5 repeals 'the provisions of Article 258 and the second paragraphs of Article 239 and 241 ... relating to ... one-union-one industry', Art. 245, Arts. 257 and 258, Art. 264(c),(f), Art. 265(d). NUMBERING: Art. 245 'Right of employees in the public service' is 244, Arts. 257 and 258 (representation issues) are 256 and 257, Art. 264 (strikes) is 263, Art. 265 (prohibited activities) is 264; the Lawphil notes agree. The repeals of Sec. 5 are listed as amend of 239 and 241 (second paragraphs); the 'Article 258' of Sec. 5 has no matching provision in the final numbering and the two bracketed articles that the Lawphil page marks 'Repealed by Executive Order No. 111' (federation conditions) are not named by number in the order, so no repeal is listed (see outcome). Sec. 10 tells the Ministry to renumber the affected provisions. Sec. 13: takes effect fifteen days after publication in the Official Gazette. Published in 83 OG No. 7, 577 (February 16, 1987) (Supreme Court E-Library line, saved as sc-elibrary-eo111.html), so effective March 3, 1987. lexifina has no row.",
+      "sha256": "18a24f399c78c66b809d03be11bea070dd2d78341566dd70094fbf89c8591caa"
+    },
+    {
+      "id": "eo179",
+      "title": "Further amending Title II, Book IV: definitions, temporary total disability, death benefits",
+      "kind": "EO",
+      "number": "179",
+      "approved": "1987-06-01",
+      "effective": "1987-06-01",
+      "changes": [
+        {
+          "article": "167",
+          "action": "amend"
+        },
+        {
+          "article": "191",
+          "action": "amend"
+        },
+        {
+          "article": "194",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/executive/execord/eo1987/eo_179_1987.html",
+      "evidence": "Lawphil page; found because the Lawphil PD 442 page cites it in its notes ('Section 2, Executive Order No. 179'). Sec. 1 amends paragraph (w) of Art. 167, Sec. 2 Art. 191, Sec. 3 paragraph (d) of Art. 194. Sec. 6: 'This Executive Order shall take effect immediately': June 1, 1987. It takes effect on approval, so no publication date was needed.",
+      "sha256": "728c7093027fff8f16becb0f7ab2c4e47a3152508ed079d8ddfa4ad72f635173"
+    },
+    {
+      "id": "eo252",
+      "title": "Further amending Arts. 213, 214 and 215: National Labor Relations Commission",
+      "kind": "EO",
+      "number": "252",
+      "approved": "1987-07-25",
+      "effective": "1987-07-25",
+      "changes": [
+        {
+          "article": "213",
+          "action": "amend"
+        },
+        {
+          "article": "214",
+          "action": "amend"
+        },
+        {
+          "article": "215",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/executive/execord/eo1987/eo_252_1987.html",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code'. Sec. 1: 'Articles 213, 214 and 215 of Presidential Decree No. 442, as amended, are hereby further amended to read as follows'. Sec. 4: 'This Executive Order shall take effect immediately': July 25, 1987. It takes effect on approval, so no publication date was needed.",
+      "sha256": "f463334976cb475579d24ad69b922e8e46b6dd6c10e4adc9c202866ce96ecd46"
+    },
+    {
+      "id": "ra6715",
+      "title": "Extending protection to labor: strengthening self-organization, collective bargaining, voluntary arbitration and the labor relations machinery (Herrera-Veloso Law)",
+      "kind": "RA",
+      "number": "6715",
+      "approved": "1989-03-02",
+      "effective": "1989-03-21",
+      "changes": [
+        {
+          "article": "110",
+          "action": "amend"
+        },
+        {
+          "article": "129",
+          "action": "amend"
+        },
+        {
+          "article": "211",
+          "action": "amend"
+        },
+        {
+          "article": "212",
+          "action": "amend"
+        },
+        {
+          "article": "213",
+          "action": "amend"
+        },
+        {
+          "article": "214",
+          "action": "amend"
+        },
+        {
+          "article": "215",
+          "action": "amend"
+        },
+        {
+          "article": "216",
+          "action": "amend"
+        },
+        {
+          "article": "217",
+          "action": "amend"
+        },
+        {
+          "article": "218",
+          "action": "amend"
+        },
+        {
+          "article": "221",
+          "action": "amend"
+        },
+        {
+          "article": "223",
+          "action": "amend"
+        },
+        {
+          "article": "224",
+          "action": "amend"
+        },
+        {
+          "article": "226",
+          "action": "amend"
+        },
+        {
+          "article": "230",
+          "action": "amend"
+        },
+        {
+          "article": "231",
+          "action": "amend"
+        },
+        {
+          "article": "232",
+          "action": "amend"
+        },
+        {
+          "article": "241",
+          "action": "amend"
+        },
+        {
+          "article": "242",
+          "action": "amend"
+        },
+        {
+          "article": "245",
+          "action": "amend"
+        },
+        {
+          "article": "247",
+          "action": "amend"
+        },
+        {
+          "article": "250",
+          "action": "amend"
+        },
+        {
+          "article": "255",
+          "action": "amend"
+        },
+        {
+          "article": "256",
+          "action": "amend"
+        },
+        {
+          "article": "257",
+          "action": "amend"
+        },
+        {
+          "article": "259",
+          "action": "amend"
+        },
+        {
+          "article": "260",
+          "action": "amend"
+        },
+        {
+          "article": "261",
+          "action": "amend"
+        },
+        {
+          "article": "263",
+          "action": "amend"
+        },
+        {
+          "article": "269",
+          "action": "amend"
+        },
+        {
+          "article": "272",
+          "action": "amend"
+        },
+        {
+          "article": "274",
+          "action": "amend"
+        },
+        {
+          "article": "275",
+          "action": "amend"
+        },
+        {
+          "article": "277",
+          "action": "amend"
+        },
+        {
+          "article": "279",
+          "action": "amend"
+        },
+        {
+          "article": "253-A",
+          "action": "insert"
+        },
+        {
+          "article": "262",
+          "action": "insert"
+        },
+        {
+          "article": "262-A",
+          "action": "insert"
+        },
+        {
+          "article": "262-B",
+          "action": "insert"
+        },
+        {
+          "article": "265",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1989/ra_6715_1989.html",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' and the lead list. Secs. 1 to 34 each amend an article ('Article 110 ... is hereby further amended'), Sec. 21 'There shall be incorporated after Article 253 ... a new article' (Art. 253-A), Sec. 26 incorporates a new Title VIII-A (Arts. 260, 261, 262, 262-A, 262-B; Arts. 260 and 261 replace the grievance machinery and voluntary arbitration articles, listed as amend, the other three as insert), Sec. 28 'incorporated in lieu of Article 265 ... which was repealed by Batas Pambansa Blg. 130, a new provision' (insert 265, after the repeal in the BP 130 entry). Numbers are the final ones. Sec. 40: fifteen days after publication in the Official Gazette or two national newspapers, whichever comes earlier. Published in 85 OG No. 10, 1968-15 (March 6, 1989) (Supreme Court E-Library line, saved as sc-elibrary-ra6715.html), so effective March 21, 1989.",
+      "sha256": "dd93a4e6fc45f62a334c4854eb0e057f1a2cfba99735832599373c5060d2fe19"
+    },
+    {
+      "id": "ra6725",
+      "title": "Prohibiting discrimination against women in terms and conditions of employment: Art. 135",
+      "kind": "RA",
+      "number": "6725",
+      "approved": "1989-05-12",
+      "effective": "1989-06-01",
+      "changes": [
+        {
+          "article": "135",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1989/ra_6725_1989.html",
+      "evidence": "Lawphil page; found by the lead list and because the Lawphil PD 442 page cites it in its notes. Sec. 1: 'Article One hundred thirty-five of the Labor Code, as amended, is hereby further amended to read as follows'. Sec. 3: fifteen days from publication in at least two national newspapers. Published in the Globe and the Inquirer on May 17, 1989 (Supreme Court E-Library publication line, saved as sc-elibrary-ra6725.html; 84 OG No. 28, 4326, July 10, 1989), so effective June 1, 1989.",
+      "sha256": "f7abbd651de43355bdc559d3e5f9ccd36997e1336bf87d7a278fb84aa1f17567"
+    },
+    {
+      "id": "ra6727",
+      "title": "Wage Rationalization Act: Art. 99 and the Wage Commission and Regional Board articles (Arts. 120 to 127)",
+      "kind": "RA",
+      "number": "6727",
+      "approved": "1989-06-09",
+      "effective": "1989-06-30",
+      "changes": [
+        {
+          "article": "99",
+          "action": "amend"
+        },
+        {
+          "article": "120",
+          "action": "amend"
+        },
+        {
+          "article": "121",
+          "action": "amend"
+        },
+        {
+          "article": "122",
+          "action": "amend"
+        },
+        {
+          "article": "123",
+          "action": "amend"
+        },
+        {
+          "article": "124",
+          "action": "amend"
+        },
+        {
+          "article": "126",
+          "action": "amend"
+        },
+        {
+          "article": "127",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1989/ra_6727_1989.html",
+      "evidence": "Lawphil page; found by the lead list and because the Lawphil PD 442 page cites it in its notes. Sec. 3: 'Article 99 of Presidential Decree No. 442, as amended, is hereby amended and Articles 120, 121, 122, 123, 124, 126 and 127 are hereby incorporated into Presidential Decree No. 442, as amended, to read as follows'. The articles replace the earlier Wage Commission articles, so they are listed as amend, not insert. Art. 125 ('Freedom to bargain') is not named in Sec. 3 and not printed there, though the Lawphil PD 442 page notes RA 6727 on it; it is not listed. Sec. 15: fifteen days after complete publication in the Official Gazette or at least two national newspapers, whichever comes earlier. The Act's implementing rules (printed on the same Lawphil page, Rule I Sec. 2) say the Act 'takes effect on July 1, 1989, 15 days following its complete publication in two newspapers of general circulation on June 15, 1989'. The E-Library line lists one newspaper (Globe, June 15, 1989) and 84 OG No. 25, 3956-1 (June 19, 1989) (saved as sc-elibrary-ra6727.html). Fifteen days from June 15 is June 30, 1989, counted as the other surveys count; see outcome for the readings (July 1 by the rules, July 4 by the Official Gazette).",
+      "sha256": "da867b6249258267145b84f8146a28c363d72f5fa38df8e2ad0c39d9dbc554b7"
+    },
+    {
+      "id": "ra7641",
+      "title": "Retirement pay law: Art. 287",
+      "kind": "RA",
+      "number": "7641",
+      "approved": "1992-12-09",
+      "effective": "1992-12-29",
+      "changes": [
+        {
+          "article": "287",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1992/ra_7641_1992.html",
+      "evidence": "Lawphil page; found by the lead list and the Lawphil index search for 'Labor Code'. Sec. 1: 'Article 287 of Presidential Decree No. 442, as amended ... is hereby amended to read as follows'. Sec. 3: fifteen days after complete publication in the Official Gazette or two national newspapers, whichever comes earlier. Published in the Malaya and the Journal on December 14, 1992 (Supreme Court E-Library publication line, saved as sc-elibrary-ra7641.html; 89 OG No. 2, 180, January 11, 1993), so effective December 29, 1992.",
+      "sha256": "8ed6687a1414800ce31e843bed23b5c4ff5921260f8c88d758c46bc7219f1a5f"
+    },
+    {
+      "id": "ra7655",
+      "title": "Increasing the minimum wage of househelpers: Art. 143",
+      "kind": "RA",
+      "number": "7655",
+      "approved": "1993-08-19",
+      "effective": "1994-01-25",
+      "changes": [
+        {
+          "article": "143",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1993/ra_7655_1993.html",
+      "evidence": "Lawphil page; found by the lead list and because the Lawphil PD 442 page cites it in its notes. Sec. 1: 'Subparagraphs (1), (2) and (3), Article 143 of Presidential Decree No. 442, as amended ... are hereby amended to read as follows'. Sec. 4: fifteen days after publication in the Official Gazette or at least two national newspapers, whichever comes earlier. The Supreme Court E-Library line (saved as sc-elibrary-ra7655.html) lists one newspaper (the Star, September 4, 1993) and 90 OG No. 2, 180 (January 10, 1994). One newspaper does not meet 'at least two'; the Official Gazette does, so effective January 25, 1994.",
+      "sha256": "8af4f5ae3cf69d86c6fabb12394cc1622c9ab497a279f736960a159ef158a8f1"
+    },
+    {
+      "id": "ra7730",
+      "title": "Strengthening the visitorial and enforcement powers of the Secretary of Labor: Art. 128(b)",
+      "kind": "RA",
+      "number": "7730",
+      "approved": "1994-06-02",
+      "effective": "1994-07-14",
+      "changes": [
+        {
+          "article": "128",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1994/ra_7730_1994.html",
+      "evidence": "Lawphil page; found by the lead list and because the Lawphil PD 442 page cites it in its notes. Sec. 1: 'Paragraph (b) of Article 128 of the Labor Code, as amended, is hereby further amended to read as follows'. Sec. 3: fifteen days after publication in the Official Gazette or at least two national newspapers, whichever comes earlier. The E-Library line (saved as sc-elibrary-ra7730.html) lists the Times and the Star on June 29, 1994 (two newspapers) and the Manila Times on June 9, 1994 (one); two newspapers are complete on June 29, so effective July 14, 1994.",
+      "sha256": "78103c9b64502f98372991a43bde9cb4556f38cb49950e574d960b20b08a953b"
+    },
+    {
+      "id": "ra7700",
+      "title": "Concurrent jurisdiction of the NLRC divisions: Art. 213",
+      "kind": "RA",
+      "number": "7700",
+      "approved": "1994-05-01",
+      "effective": "1994-08-09",
+      "changes": [
+        {
+          "article": "213",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1994/ra_7700_1994.html",
+      "evidence": "Lawphil page; found by the lead list and the Lawphil index search for 'Labor Code'. Sec. 1: 'Article 213 of Presidential Decree No. 442, as amended ... fourth paragraph thereof, is hereby further amended to read as follows'. Sec. 3: fifteen days after complete publication in the Official Gazette or two national newspapers, whichever comes earlier. The E-Library line (saved as sc-elibrary-ra7700.html) lists one newspaper (the Journal, May 5, 1994) and 90 OG No. 30, 4346 (July 25, 1994); the Official Gazette is the first complete publication, so effective August 9, 1994.",
+      "sha256": "49eaa6adeb78c8777dbafec672b3f1db49c0f498b5e9e489c50810aa73c7a52a"
+    },
+    {
+      "id": "ra8558",
+      "title": "Retirement age of underground mine workers: Art. 287",
+      "kind": "RA",
+      "number": "8558",
+      "approved": "1998-02-26",
+      "effective": "1998-03-22",
+      "changes": [
+        {
+          "article": "287",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1998/ra_8558_1998.html",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code'. Sec. 1: 'Article 287 of Presidential Decree No. 442, as amended ... is hereby amended to read as follows'. Sec. 2: fifteen days after complete publication in the Official Gazette or at least two national papers, whichever comes earlier. Published in the Malaya and the Manila Times on March 7, 1998 (Supreme Court E-Library publication line, saved as sc-elibrary-ra8558.html), so effective March 22, 1998. lexifina has no row.",
+      "sha256": "1a7ba8762981884b216048db4688e0490f3cabbc51bc8463571088512b98e7a7"
+    },
+    {
+      "id": "ra9347",
+      "title": "Rationalizing the composition and functions of the NLRC: Arts. 213 to 216",
+      "kind": "RA",
+      "number": "9347",
+      "approved": "2006-07-27",
+      "effective": "2006-10-10",
+      "changes": [
+        {
+          "article": "213",
+          "action": "amend"
+        },
+        {
+          "article": "214",
+          "action": "amend"
+        },
+        {
+          "article": "215",
+          "action": "amend"
+        },
+        {
+          "article": "216",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2006/ra_9347_2006.html",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' and the lead list. Secs. 1 to 4 amend Arts. 213, 214, 215 and 216. Sec. 8: fifteen days after publication in the Official Gazette or at least two newspapers, whichever comes earlier. The E-Library line (saved as sc-elibrary-ra9347.html) lists one newspaper (the Standard, August 11, 2006) and 102 OG No. 39, 6489 (September 25, 2006); the Official Gazette is the first complete publication, so effective October 10, 2006.",
+      "sha256": "477795995a176dcbf8ebbd15d68ec5be52e88474f7ddf8e3e8e0dc9d3e4dfa64"
+    },
+    {
+      "id": "ra9481",
+      "title": "Strengthening the right to self-organization: Arts. 234, 238, 239, 245, 256, 257 and new Arts. 234-A, 238-A, 239-A, 242-A, 245-A, 258-A",
+      "kind": "RA",
+      "number": "9481",
+      "approved": "2007-05-25",
+      "effective": "2007-06-14",
+      "changes": [
+        {
+          "article": "234",
+          "action": "amend"
+        },
+        {
+          "article": "238",
+          "action": "amend"
+        },
+        {
+          "article": "239",
+          "action": "amend"
+        },
+        {
+          "article": "245",
+          "action": "amend"
+        },
+        {
+          "article": "256",
+          "action": "amend"
+        },
+        {
+          "article": "257",
+          "action": "amend"
+        },
+        {
+          "article": "234-A",
+          "action": "insert"
+        },
+        {
+          "article": "238-A",
+          "action": "insert"
+        },
+        {
+          "article": "239-A",
+          "action": "insert"
+        },
+        {
+          "article": "242-A",
+          "action": "insert"
+        },
+        {
+          "article": "245-A",
+          "action": "insert"
+        },
+        {
+          "article": "258-A",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2007/ra_9481_2007.html",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' and the lead list. Sec. 1 'Article 234 ... is hereby further amended', Sec. 2 'A new provision is hereby inserted into the Labor Code as Article 234-A', Sec. 3 Art. 238, Sec. 4 Art. 238-A, Sec. 5 Art. 239, Sec. 6 Art. 239-A, Sec. 7 Art. 242-A, Sec. 8 Art. 245, Sec. 9 Art. 245-A, Sec. 10 Art. 256, Sec. 11 Art. 257, Sec. 12 Art. 258-A. Sec. 15: fifteen days after publication in the Official Gazette or at least two newspapers. Published in the Malaya and the Business Mirror on May 30, 2007 (Supreme Court E-Library publication line, saved as sc-elibrary-ra9481.html), so effective June 14, 2007.",
+      "sha256": "29e6dd4a5dafdbd97b11249e111d0500d53d538ea34999e26512ab0f296d9628"
+    },
+    {
+      "id": "ra10151",
+      "title": "Allowing the employment of night workers: repeals Arts. 130 and 131 and adds a chapter on night workers",
+      "kind": "RA",
+      "number": "10151",
+      "approved": "2011-06-21",
+      "effective": "2011-08-16",
+      "changes": [
+        {
+          "article": "155-A",
+          "action": "insert"
+        },
+        {
+          "article": "155-B",
+          "action": "insert"
+        },
+        {
+          "article": "155-C",
+          "action": "insert"
+        },
+        {
+          "article": "155-D",
+          "action": "insert"
+        },
+        {
+          "article": "155-E",
+          "action": "insert"
+        },
+        {
+          "article": "155-F",
+          "action": "insert"
+        },
+        {
+          "article": "155-G",
+          "action": "insert"
+        },
+        {
+          "article": "155-H",
+          "action": "insert"
+        },
+        {
+          "article": "130",
+          "action": "repeal"
+        },
+        {
+          "article": "131",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2011/ra_10151_2011.html",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' and the lead list. Sec. 1 'Article 130 of the Labor Code is hereby repealed', Sec. 2 'Article 131 ... repealed', Sec. 4 'A new chapter is hereby inserted after Book Three, Title III' with Arts. 154 to 161 (Coverage, Health assessment, Mandatory facilities, Transfer, Women night workers, Compensation, Social services, Night work schedules). Secs. 3 and 5 renumber the later articles. NUMBERING: the Act prints the new articles as 154 to 161, numbers in the renumbered Code (DOLE Department Advisory No. 1, s. 2015). In the pre-2015 numbering the chapter follows Art. 155 (the end of Book Three, Title III, Chapter IV), so the eight articles are listed as 155-A to 155-H, in the order printed. Sec. 11: fifteen days after publication in two national newspapers. The E-Library line (saved as sc-elibrary-ra10151.html) lists the Manila Bulletin on June 27, 2011 (one newspaper) and 107 OG No. 31, 3586 (August 1, 2011). The clause names no Official Gazette; counting from the first proof of complete publication, the Official Gazette issue, gives August 16, 2011 (counting from the one newspaper gives July 12, 2011; see outcome).",
+      "sha256": "3c3bc95d7a688af00cf94ff7bebe9a4a0f2731bb854697c7467f3217575d71b5"
+    },
+    {
+      "id": "ra10361",
+      "title": "Domestic Workers Act (Batas Kasambahay): repeals Chapter III, Book Three (Employment of Househelpers, Arts. 141 to 152)",
+      "kind": "RA",
+      "number": "10361",
+      "approved": "2013-01-18",
+      "effective": "2013-02-09",
+      "changes": [
+        {
+          "article": "141",
+          "action": "repeal"
+        },
+        {
+          "article": "142",
+          "action": "repeal"
+        },
+        {
+          "article": "143",
+          "action": "repeal"
+        },
+        {
+          "article": "144",
+          "action": "repeal"
+        },
+        {
+          "article": "145",
+          "action": "repeal"
+        },
+        {
+          "article": "146",
+          "action": "repeal"
+        },
+        {
+          "article": "147",
+          "action": "repeal"
+        },
+        {
+          "article": "148",
+          "action": "repeal"
+        },
+        {
+          "article": "149",
+          "action": "repeal"
+        },
+        {
+          "article": "150",
+          "action": "repeal"
+        },
+        {
+          "article": "151",
+          "action": "repeal"
+        },
+        {
+          "article": "152",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2013/ra_10361_2013.html",
+      "evidence": "Lawphil page; found by the lead list. Sec. 44: 'All articles or provisions of Chapter III (Employment of Househelpers) of Presidential Decree No. 442, as amended and renumbered by Republic Act No. 10151 are hereby expressly repealed.' The chapter is Arts. 141 to 152 in the pre-2015 numbering (Coverage to Employment record; checked against the Lawphil PD 442 page headings). Sec. 45 (effectivity): fifteen days after complete publication in the Official Gazette or in at least two national newspapers. The E-Library line (saved as sc-elibrary-ra10361.html) lists the Philippine Star and the Manila Bulletin on January 25, 2013 (two newspapers) and 109 OG No. 15, 2592 (April 15, 2013), so effective February 9, 2013 (lexifina counts from the Official Gazette, April 30, 2013).",
+      "sha256": "10a9672e36e7cf9b6e5b09385f3fb6e68f24ad029aee6efdc31b9a81df0d5fcc"
+    },
+    {
+      "id": "ra10396",
+      "title": "Strengthening conciliation-mediation: new Art. 228 (mandatory conciliation and endorsement of cases)",
+      "kind": "RA",
+      "number": "10396",
+      "approved": "2013-03-14",
+      "effective": "2013-04-06",
+      "changes": [
+        {
+          "article": "228",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2013/ra_10396_2013.html",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' and the lead list. The title says 'amending ... Article 228'; Sec. 1: 'A new article is hereby inserted in the Labor Code to read as follows: ART. 228. Mandatory Conciliation and Endorsement of Cases.' BP 130 Sec. 16 had repealed Art. 228 (Indorsement of cases to Labor Arbiters), so the new text is listed as insert. Sec. 4: fifteen days after complete publication in the Official Gazette or at least two newspapers. The E-Library line (saved as sc-elibrary-ra10396.html) lists the Philippine Star and the Malaya on March 22, 2013 (two newspapers) and 109 OG No. 21, 3724 (May 27, 2013), so effective April 6, 2013 (lexifina: June 11, 2013, from the Official Gazette).",
+      "sha256": "0bacc7e5a66254a747272a654c316a2603ceeafdccfe12ec407152660d24638d"
+    },
+    {
+      "id": "ra10395",
+      "title": "Strengthening tripartism: Art. 275",
+      "kind": "RA",
+      "number": "10395",
+      "approved": "2013-03-14",
+      "effective": "2013-04-11",
+      "changes": [
+        {
+          "article": "275",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2013/ra_10395_2013.html",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' and the lead list. Sec. 1: 'Article 275 of the Labor Code is hereby amended to read as follows'. Sec. 4: fifteen days after complete publication in the Official Gazette or at least two newspapers of national circulation. The E-Library line (saved as sc-elibrary-ra10395.html) lists the Philippine Star and the Malaya on March 27, 2013 (two newspapers) and 109 OG No. 21, 3723 (May 27, 2013), so effective April 11, 2013 (lexifina counts from the Official Gazette, June 11, 2013).",
+      "sha256": "52dc540a54867327f16e026c4cb5f8b3da2540e65542a08219b282c5a7ca5c3e"
+    },
+    {
+      "id": "ra10741",
+      "title": "Strengthening the operations of the NLRC: Arts. 213 and 215 (printed as 220 and 222)",
+      "kind": "RA",
+      "number": "10741",
+      "approved": "2016-01-12",
+      "effective": "2016-03-08",
+      "changes": [
+        {
+          "article": "213",
+          "action": "amend"
+        },
+        {
+          "article": "215",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2016/ra_10741_2016.html",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' and the lead list. Sec. 1 'Article 220 of Presidential Decree No. 442 ... is hereby further amended', Sec. 2 'Article 222'. Sec. 3: 'Articles 213 and 215 under Title II (National Labor Relations Commission), Chapter I of Book Five ... are renumbered as Articles 220 and 222, respectively, in accordance with Department Advisory Order No. 01, Series of 2015', so the ids are the pre-2015 213 and 215. Sec. 6: fifteen days after publication in the Official Gazette or a newspaper of national circulation. Published in 112 OG No. 8, 875 (February 22, 2016) (Supreme Court E-Library line, saved as sc-elibrary-ra10741.html), so effective March 8, 2016.",
+      "sha256": "d3404e963ad3213ad236dd746380ccf4f48cc97ea068c874d4dfa2ad154bab26"
+    },
+    {
+      "id": "ra10757",
+      "title": "Retirement age of surface mine workers: Art. 287 (printed as 302)",
+      "kind": "RA",
+      "number": "10757",
+      "approved": "2016-04-08",
+      "effective": "2016-04-27",
+      "changes": [
+        {
+          "article": "287",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2016/ra_10757_2016.html",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' and the lead list. Sec. 2: 'Article 302 of Presidential Decree No. 442, as amended ... is hereby amended to read as follows'; Sec. 3: the 'Title II (Retirement), Book Six' article numbered 302 is renumbered in accordance with RA 10151 and the DOLE numbering, so 302 is the pre-2015 Art. 287 (Retirement). Sec. 6: fifteen days after publication in the Official Gazette or a newspaper of general circulation. Published in the Manila Bulletin and the Business Mirror on April 12, 2016 (Supreme Court E-Library publication line, saved as sc-elibrary-ra10757.html), so effective April 27, 2016.",
+      "sha256": "f3cab156493e68b5c8301773d1c51b20f0b4394971224fa37fce69efb7d87daf"
+    },
+    {
+      "id": "ra10789",
+      "title": "Racehorse Jockey Retirement Act: new Art. 302-A (printed number), after Art. 287",
+      "kind": "RA",
+      "number": "10789",
+      "approved": "2016-05-03",
+      "effective": "2016-06-28",
+      "changes": [
+        {
+          "article": "287-A",
+          "action": "insert"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2016/ra_10789_2016.html",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code' and the lead list. Sec. 3: 'The Labor Code of the Philippines is hereby further amended by adding a new Article 302-A'. 302 is the 2015 number of Art. 287 (Retirement; see RA 10757), so the new article follows 287 and is listed as 287-A. Sec. 6: fifteen days after complete publication in the Official Gazette or in a newspaper of general circulation. Published in 112 OG No. 24, 3683 (June 13, 2016) (Supreme Court E-Library line, saved as sc-elibrary-ra10789.html), so effective June 28, 2016.",
+      "sha256": "e1d4d9fcf8e1042c8005b4a4e04ccbe51c2e7242390b9fec9975dd0799f4c9ca"
+    },
+    {
+      "id": "ra11360",
+      "title": "Service charges distributed in full to covered employees: Art. 96",
+      "kind": "RA",
+      "number": "11360",
+      "approved": "2019-08-07",
+      "effective": "2019-10-01",
+      "changes": [
+        {
+          "article": "96",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2019/ra_11360_2019.html",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code'. Sec. 1: 'Article 96 of the Labor Code is amended to read as follows'. Sec. 5: fifteen days after publication in the Official Gazette or at least two newspapers. Published in 115 OG No. 37, 10249 (September 16, 2019) (Supreme Court E-Library line, saved as sc-elibrary-ra11360.html), so effective October 1, 2019.",
+      "sha256": "810f38e379c5084d3129ba45ae30a53995e0a76a2e28575c3ad6ac22e05f3999"
+    }
+  ]
+}

@@ -1,0 +1,608 @@
+ 
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-US">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>BATAS PAMBANSA BLG. 130 - AN ACT AMENDING ARTICLES 214, 217, 231, 232, 234, 249, 250, 251, 257, 262, 263, 264, 265, 278, 283, AND 284 OF PRESIDENTIAL DECREE NUMBERED FOUR HUNDRED AND FORTY-TWO, OTHERWISE KNOWN AS THE LABOR CODE OF THE PHILIPPINES, AS AMENDED, TO FURTHER PROMOTE FREE TRADE UNIONISM AND COLLECTIVE BARGAINING AND FOR OTHER PURPOSES. - Supreme Court E-Library</title>
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/style.css" type="text/css" media="screen" />
+    <link rel="alternate" type="application/rss+xml" title="RSS Feed" href="feed/" />
+    <link rel="pingback" href="xmlrpc.php" />
+    <link rel="shortcut icon" href="https://elibrary.judiciary.gov.ph/assets/images/favicon.ico"/>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/jquery.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/superfish.min.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/supersubs.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/cookies.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/fontResizer.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/theme.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/section_menu.js"></script>
+
+    <!-- START DataTable -->
+
+        <!-- START LOAD SCRIPTS -->
+        
+        <!-- ✅ load jQuery ✅ -->
+        <!-- <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/jquery-3.7.1.min.js"></script> -->
+        <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/DataTables/datatables.css" type="text/css" media="screen" />
+        <!-- ✅ load DataTables ✅ -->
+        <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/DataTables/datatables.js"></script>
+
+        <!-- END LOAD SCRIPTS -->
+    
+        <!-- START RA -->
+        <script>
+            jQuery( function ($) {
+                $('#ra').DataTable({
+                    // Options go here
+                    "processing": true,
+                    //"stateSave": true,
+                    "serverSide": true,
+                    "order":[],
+                    "pagingType": "full_numbers",
+                    "ajax": {
+                        url: "https://elibrary.judiciary.gov.ph/republic_acts/fetch_ra",
+                        type: "POST",
+                        data:{  'csrf_test_name' : '0b941bb2a907dacc06f76b4f1c2a6e4e' },
+                    },
+                    "columnDefs":[{
+                        "targets":[0, 2],
+                        "orderable":false,
+                        /*'targets': [2,],    // this will invoke the below function on all cells
+                        'createdCell': function(td, cellData, rowData, row, col) {
+                            // this will give each cell an ID
+                            $(td).attr('id', 'cms_default_document_title');
+                        },*/
+                    },],
+                });
+            });
+        </script>
+        <!-- END RA -->
+
+             <!-- START PHILREP -->
+        <script>
+            jQuery( function ($) {
+                $('#volumes').DataTable({
+                    "pagingType": "full_numbers",
+                    "order":[[0], "desc"],
+                    "columnDefs":[
+                        {
+							//Targets column 2 (Files column) and prevents from being
+							//orderable
+                            "targets":[2],
+                            "orderable":false,
+                        },
+                        {
+                            // Target column 1 and tells DataTables to order column 1
+							//using data from Column0
+                            "targets": [1],
+                            "orderData": [0],
+                        },
+						
+						{
+							//Hides column 0 and prevents it from being searchable.
+							target: [0],
+							visible: false,
+							searchable: false,
+						},
+                    ],
+                });
+            });
+        </script>
+
+        <!-- START CASE INDEX -->
+        <script>
+            jQuery( function ($) {
+                $('#caseindex').DataTable({
+                    "pagingType": "full_numbers",
+                    "order":[],
+                    "columnDefs":[{
+                        "targets":[0,1],
+                        "orderable":false,
+                    },],
+                });
+            });
+        </script>
+        <!-- END CASEINDEX -->
+
+        <!-- START LAWYERS LIST -->
+        <script>
+            jQuery( function ($) {
+                $('#lawlist').DataTable({
+                    // INITIALIZATION OPTIONS GO HERE.
+                    "processing": true,
+                    //"stateSave": true,
+                    "serverSide": true,
+                    // ORDERING IS ENABLED BUT THERE IS NO DEFAULT ORDER.
+                    "order":[],
+                    "pagingType": "full_numbers",
+                    "ajax": {
+                        url: "https://elibrary.judiciary.gov.ph/lawyers_list/fetch_lawlist",
+                        type: "POST",
+                        data:{  'csrf_test_name' : '0b941bb2a907dacc06f76b4f1c2a6e4e' },
+                    },
+                    "columnDefs":[{
+                        // "targets" ARE THE TABLE COLUMNS THAT ARE TO BE INITIALIZED.
+                        // STARTING WITH 0 AS THE FIRST COLUMN. HERE, TARGETED COLUMNS ARE
+                        // 2, 3, 4.
+                        "targets":[2, 3, 4],
+                        // TARGETED COLUMNS ARE NOT ORDERABLE.
+                        "orderable":false,
+                        /*'targets': [2,],    // this will invoke the below function on all cells
+                        'createdCell': function(td, cellData, rowData, row, col) {
+                            // this will give each cell an ID
+                            $(td).attr('id', 'cms_default_document_title');
+                        },*/
+                    },],
+                });
+            });
+        </script>
+        <!-- END LAWYERS LIST -->
+
+        <!-- START DataTables STYLES -->
+    
+        <!-- START REPUBLIC ACTS STYLES-->
+        <style>
+            table#ra {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+            td#cms_default_document_title {
+                text-align: justify;
+            }
+        
+            td#cms_default_document_title:after {
+                content: "";
+                display: inline-block;
+                width: 100%;
+            }
+        </style>
+        <!-- END REPUBLIC ACTS START STYLES -->
+
+        <!-- START PHILREP STYLES -->
+        <style>
+            table#volumes {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+        </style>
+        <!-- END PHILREP STYLES -->
+
+        <!-- START CASEINDEX STYLES -->
+        <style>
+            table#caseindex {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+        </style>
+        <!-- END CASEINDEX STYLES -->
+
+        <!-- START LAWYERS LIST STYLES -->
+        <style>
+            table#lawlist {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.2em;
+            }
+            
+        </style>
+        <!-- END LAWYERS LIST STYLES -->
+
+        <!-- END DataTables STYLES -->
+    
+    <!-- END DataTable -->
+
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/mystyle.css" type="text/css" media="screen" />
+
+    
+    
+    <!-- remove 04.29.19 for console search-->
+    <!-- <meta name='robots' content='noindex,nofollow' /> -->
+
+    <link rel='stylesheet' id='wp_sidebarlogin_css_styles-css'  href='https://elibrary.judiciary.gov.ph/assets/css/style_login.css?ver=3.3.1' type='text/css' media='all' />
+
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/all.css">
+    <!-- jquery confirm -->
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/jquery-confirm.min.css">
+    <!-- jconfirm modal custom theme -->
+    <style>
+        .jconfirm.jconfirm-custom .jconfirm-bg{
+            background-color: rgba(13,0,45,0.95);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box{
+            color: #ccc;
+            text-align: center;
+            background-color: transparent;
+        }
+
+        /* Exclamation animation start */
+        .jconfirm.jconfirm-custom.jconfirm-open .jconfirm-box .jconfirm-title-c .jconfirm-icon-c {
+            -webkit-transform: scale(1);
+            transform: scale(1);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box div.jconfirm-title-c .jconfirm-icon-c {
+            -webkit-transition: -webkit-transform .5s;
+            transition: -webkit-transform .5s;
+            transition: transform .5s;
+            transition: transform .5s,-webkit-transform .5s;
+            -webkit-transform: scale(0);
+            transform: scale(0);
+            display: block;
+            margin-right: 0;
+            margin-left: 0;
+            margin-bottom: 10px;
+            font-size: 69px;
+            color: #ccc;
+        }
+        /* Exclamation animation end */
+
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-buttons button{
+            font-size: 16px;
+            border-radius: 2px;
+            background: rgb(13,0,45);
+            text-shadow: none;
+            border: none;
+            color: #ccc;
+            padding: 10px;
+            min-width: 100px;
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-buttons button:hover{
+            background: #ccc;
+            color: rgb(13,0,45);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-title-c{
+            font-family: Tahoma, Verdana, serif;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-content{
+            font-family: Tahoma, Verdana, serif;
+            text-align: justify;
+            font-size: 18px;
+        }
+        /* Targets content list item */
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-content li{
+            margin: 20px;
+        }
+        .jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-content-pane{
+        }
+    </style>
+
+<!-- FOR DTSEARCH -->
+<!-- START -->
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_help.html">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_pdfhelp.pdf">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_WebSearchForm.css">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_SearchResults.css">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_Utilities.js">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_SearchResults.js">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_WebSearchForm.js">
+<!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <!-- <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/searchforms/custom.css"> -->
+
+    <style type='text/css'>
+        body{
+            /*background-image:url(searchforms/images/bg-blue.jpg);*/
+            /*background-size: 100% auto;*/
+            background-position:center top;
+            background-color: #193C74;
+            background-repeat:no-repeat;
+            background-position:fixed;
+            /*font-family: "Trebuchet MS";*/
+            font-size:10px;
+            /*color:#FFFFFF;*/
+            margin:0px 0px 0px 0px;
+        }
+        .forms{
+            font-size:10px;
+            border:1px solid #000000;
+        }
+        #cont_left{
+            width: 250px;
+            height: 400px;
+            background-color: #fff;
+            margin-left: 3%;
+            margin-top: 12%;
+            position: relative;
+        }
+        #cont_main{
+            width: 900px;
+            height: 400px;
+            background-color: #fff;
+            top:153px;
+            left: 300px;
+            position: absolute;
+        }
+        table{
+            position: relative;
+            top: 3px;
+        }
+        #copyright{
+            position: fixed;
+            bottom:-1%;
+            right: 1%;
+            z-index: -10;
+        }
+        #bared{
+            position: fixed;
+            bottom:0px;
+            right: 0px;
+            z-index: -9;
+            background-color: #000;
+            width: 2000px;
+            height: 20px;
+            padding-bottom: 2px;
+            padding-right: 2px;
+        }
+        iframe{
+            display:block;
+        }
+        /*change font size from 60px to 40px*/
+        div#blog-line h1 a {font-family: Georgia, serif; font-size:40px;  color:#fff;} 
+
+        /*change font size from 40px to 14px, letter spacing from -2px to 1px*/
+        div#blog-line h1 {font:14px Arial, serif; padding:20px 0; margin:0; color:#fff; letter-spacing:1px;}
+    </style>
+    <script>
+        // this deletes the cookie when called
+        function Delete_Cookie( name, path, domain ) {
+        if ( Get_Cookie( name ) ) document.cookie = name + "=" +
+        ( ( path ) ? ";path=" + path : "") +
+        ( ( domain ) ? ";domain=" + domain : "" ) +
+        ";expires=Thu, 01-Jan-1970 00:00:01 GMT";
+        }
+    </script>
+<!-- FOR DTSEARCH -->
+<!-- END -->
+<script>
+
+</script>
+
+</head>
+<!-- <body onLoad="Delete_Cookie( name, path, domain )"> -->
+<body>
+
+<div id="outline">
+<div id="blog-line">
+    <!-- blog title and tag line -->
+    <h1><a href="https://elibrary.judiciary.gov.ph/">Supreme Court E-Library</a> <br /> Information At Your Fingertips</h1> 
+</div>
+
+<!-- page navigation -->
+<div id="nav" class="clearfix">
+    <ul class="sf-menu">
+        <!--Comment out to remove Home in the header
+        <li class="page_item "><a href="http://10.10.100.51">Home</a></li>-->
+        <li class="page_item page-item-11 current_page_item"><a href="https://elibrary.judiciary.gov.ph/">HOME</a></li>
+        <!-- <li class=""><a href="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/2023 Bar Passers.pdf">2023 Bar Passers</a></li> -->
+        <!-- <li class="page_item page-item-92"><a href="https://elibrary.judiciary.gov.ph/secquestion/secquestion_main">REGISTER HERE</a></li> -->
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/philippinereports">PHILIPPINE REPORTS E-BOOKS</a>
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/republic_acts">REPUBLIC ACTS</a>
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/chiefjusticelist/">CHIEF JUSTICES</a> 
+   <!-- <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/scjmain">JUDICIARY MEMORABILIA HALL</a> -->
+            <ul class="children">
+				 <!--<li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/incumbentjusticelist/">Incumbent Justices</a></li>-->
+				 <!--<li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/chiefjusticelist/">Chief Justices</a></li>-->
+                <!-- <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/associatejusticelist">Associate Justices</a></li> -->
+            </ul> 
+        </li>
+        <li class="page_item page-item-94"><a href="https://elibrary.judiciary.gov.ph/advisory/newsandadvisories/">NEWS & ADVISORIES</a></li>
+        <!--<li class="page_item page-item-544"><a href="links/">Links</a></li>-->
+        <li class="page_item page-item-546"><a href="https://elibrary.judiciary.gov.ph/sitemap/sitemap_main">SITE MAP</a></li>
+        <!--<li class="page_item page-item-548"><a href="feedback/">Feedback</a></li>-->
+        <li class="page_item page-item-84"><a href="https://elibrary.judiciary.gov.ph/aboutus/aboutus_main">ABOUT US</a>
+            <ul class='children'>
+                <li class="page_item page-item-86"><a href="https://elibrary.judiciary.gov.ph/aboutus/scelibrary">The Supreme Court E-Library</a></li>
+            <!-- <li class="page_item page-item-88"><a href="https://elibrary.judiciary.gov.ph/aboutus/elib_history">History of the E-Library</a></li> -->
+                <li class="page_item page-item-90"><a href="https://elibrary.judiciary.gov.ph/aboutus/elibrary_team">The E-Library Development Team</a></li>
+            </ul>
+        </li>
+        <!-- <li class="page_item page-item-548"><a href="https://elibrary.judiciary.gov.ph/contactus/contactus_main">CONTACT US</a></li> -->
+         
+    </ul>
+    <ul id="mail_rss">
+    <!--<li><a href="feed/">RSS</a></li>-->
+    </ul>           
+    <!-- ending header template -->
+</div>
+
+<div id="content" class="clearfix">
+<div id="right">
+<!-- FOR Toggle posts-->
+<p id="toggle-all"><a href="#" id="toggle" class="hide-all">Toggle posts</a></p>
+<!-- For FONT-SIZE changer  -->
+<p id="font-resize">
+<a id="default" href="#">A </a><a id="larger" href="#">A+ </a><a id="largest" href="#">A++</a>
+</p>
+<!-- widget -->
+
+<!---02/28/2022--->
+<!-- Search button only appears when not in the search page. -->
+<div id="wp_sidebarlogin-3" class="widget">
+    <p>
+        <!-- <STRONG>TO START</STRONG> click <STRONG>E-Library Search</STRONG>. -->
+        <center>
+            <b>CLICK THE IMAGE TO SEARCH</b>
+            <a href="https://elibrary.judiciary.gov.ph/search" target="_self">
+                <img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/search_button.png"  alt="Elibrary Search"  title="E-Library Search" />
+            </a>
+        </center>
+  </p>
+</div>
+
+<!-- For Advisory
+<div id="container_faq">
+
+    <table border='0'>
+    <tr valign='center'>
+        <td>ADVISORY:</td>
+    </tr>
+    <tr valign='center'>
+        <td><div align='justify'>The Supreme Court E-Library will undergo a system
+		maintenance on March 28-31, 2024 and will be inaccessible during this period.<br><br>
+		Thank you for your understanding!<br><br></div></td>
+		
+    </tr>   
+</table>
+</div>
+<br>
+-->
+
+
+<div id="container_faq">
+    <center>
+        <!--[<A HREF="https://elibrary.judiciary.gov.ph/secquestion/secquestion_main"><b>REGISTER</b></A>]  | [<A HREF="https://elibrary.judiciary.gov.ph/aboutus/faq"><b>FAQs</b></A>]
+        <b>CONTACT US</b><br>
+        <STRONG>(02)8524-2706</STRONG>-->
+    </center>
+    <table border='0'>
+    <tr valign='center'>
+        <td>CONTACT:</td>
+    </tr>
+    <tr valign='center'>
+        <td>Supreme Court of the Philippines <br>
+		    Library Services,<br> 
+			Padre Faura, Ermita, Manila, Philippines 1000</td>
+    </tr>
+    <tr valign='center'>
+        <td>(632) 8524-2706</td>
+    </tr>
+    <tr valign='center'>
+        <td>libraryservices.sc@judiciary.gov.ph<br></td>
+    </tr>
+</table>
+</div>
+
+<br>
+<div id="container_seal">
+
+<center><a href="https://npcregistration.privacy.gov.ph/certificate/organizationRegistration/64a7c5e47c2074390ec3ccb5" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/CORSeal.jpg"/></a></center>
+   
+</div>
+
+<div class="widget_quick">
+    
+<img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/header.png"/></a>
+    
+<a href="http://sc.judiciary.gov.ph/" title="Supreme Court of the Philippines" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/sc.png"  alt="Supreme Court of the Philippines"  title="Supreme Court of the Philippines" /></a>
+
+<a href="http://ca.judiciary.gov.ph/" title="Cour of Appeals" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/ca.png"  alt="Cour of Appeals"  title="Cour of Appeals" /></a>
+
+<a href="http://sb.judiciary.gov.ph/" title="Sandiganbayan" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/sb.png"  alt="Sandiganbayan"  title="Sandiganbayan" /></a>
+
+<a href="http://cta.judiciary.gov.ph/" title="Court of Tax Appeals" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/cta.png"  alt="Court of Tax Appeals"  title="Court of Tax Appeals" /></a></li>
+
+<a href="http://jbc.judiciary.gov.ph/" title="Judicial and Bar Council" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/jbc.png"  alt="Judicial and Bar Council"  title="Judicial and Bar Council" /></a>
+
+<a href="http://oca.judiciary.gov.ph/" title="Office of the Court Administrator" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/oca.png"  alt="Office of the Court Administrator"  title="Office of the Court Administrator" /></a>
+
+<a href="http://philja.judiciary.gov.ph/" title="Philippine Judicial Academy" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/philja.png"  alt="Philippine Judicial Academy"  title="Philippine Judicial Academy" /></a>
+
+<!--
+<a href="http://pmc.judiciary.gov.ph/" title="Philippine Meditation Center" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/pmc.png"  alt="Philippine Meditation Center"  title="Philippine Meditation Center" /></a>
+-->
+
+</div>
+
+<div id="linkcat-5" class="widget"><h4>Foreign Supreme Courts</h4>
+    <ul class='xoxo blogroll'>
+<li><a href="http://www.scourt.go.kr" target="_blank">Korea, South</a></li>
+<li><a href="http://www.kehakiman.gov.my/jugdment/fc/latest.shtml" target="_blank">Malaysia</a></li>
+<li><a href="http://www.supcourt.gov.sg/" target="_blank">Singapore</a></li>
+<li><a href="http://www.supremecourtus.gov/" target="_blank">United States of America</a></li>
+
+    </ul>
+</div>
+</div>
+<div id="left">
+<div class="single_content">
+<br>    
+<div align='right'><img src='https://elibrary.judiciary.gov.ph/assets/images/printer.png'>&nbsp;&nbsp;<a href='https://elibrary.judiciary.gov.ph/thebookshelf/showdocsfriendly/25/18452' target='_blank'>View printer friendly version</a></div>
+<br>
+   
+				C. B. No. 45 / 77 OG No. 40, 5101 (October 5, 1981)
+				<CENTER>				
+				<H2 style='background-color:#cccccc;padding-top:10px;padding-bottom:10px;'>
+				[ BATAS PAMBANSA BLG. 130, August 21, 1981 ]</H2>
+				<H3>AN ACT AMENDING ARTICLES 214, 217, 231, 232, 234, 249, 250, 251, 257, 262, 263, 264, 265, 278, 283, AND 284 OF PRESIDENTIAL DECREE NUMBERED FOUR HUNDRED AND FORTY-TWO, OTHERWISE KNOWN AS THE LABOR CODE OF THE PHILIPPINES, AS AMENDED, TO FURTHER PROMOTE FREE TRADE UNIONISM AND COLLECTIVE BARGAINING AND FOR OTHER PURPOSES.</H3>
+				</CENTER>
+				<p><div align="justify"><em>Be it enacted by the Batasang Pambansa in session assembled: </em> <p>SECTION 1. Article 214 of the Labor Code, of the Philippines is hereby amended to read as follows: </p> <blockquote> <p>"ART. 214. <em>Headquarters and branches</em>.—The Commission shall have its main office in Metropolitan Manila and its Chairman shall exercise supervision over labor arbiters and all its personnel. It shall establish as many branches as there are regional offices of the Ministry of Labor and Employment, with as many labor arbiters as shall be necessary for its effective operation, each branch to be headed by an executive labor arbiter who shall be a member of the Integrated Bar of the Philippines." </p></blockquote> <p>SEC. 2. Subparagraph (2) of paragraph (a) and paragraph (b) of Article 217 of the Labor Code are amended to read as follows: </p> <blockquote> <p>"(2) Those that involve wages, hours of work and other terms and conditions of employment; and" </p> <p>"(b) The Commission shall have exclusive appellate jurisdiction over all cases decided by Labor Arbiters." </p></blockquote> <p>SEC. 3. Article 231 is hereby amended to read as follows: </p> <blockquote> <p>"ART. 231. <em>Registry of unions and file of collective agreements</em>.—The Bureau shall keep a registry of legitimate labor organizations. </p> <p>"It shall also maintain a file of all collective agreements and other related agreements and records of settlements of labor disputes, and copies of all orders and decisions of voluntary arbitrators. The file shall be open and accessible to interested parties under conditions prescribed by the Minister of Labor and Employment, provided that no specific information submitted in confidence shall be disclosed unless authorized by the Minister, or when it is at issue in any judicial litigation or when public interest or national security so requires. </p> <p>"Parties shall submit copies of their collective agreement to the Bureau through the regional offices. Such agreements shall be accompanied with a verified proof of ratification by the majority of all the workers in the bargaining unit. </p> <p>"The Bureau shall also maintain a file, and shall undertake or assist in the publication of all final decisions, orders, and awards of the Minister of Labor and Employment and the Commission." </p></blockquote> <p>SEC. 4. Article 232 of the Labor Code is amended to read as follows: </p> <blockquote> <p>"ART. 232. <em>Prohibition on certification election</em>.— The Bureau shall not entertain any petition for certification election or any other action which may disturb the administration of existing collective bargaining agreements affecting the parties except under Articles 254 and 257 of this Code." </p></blockquote> <p>SEC. 5. Article 234 of the Labor Code is hereby amended to read as follows: </p> <blockquote> <p>"ART. 234. <em>Requirements of registration</em>.—Any applicant labor organization, association or group of unions or workers shall acquire legal personality and shall be entitled to the rights and privileges granted by law to legitimate labor organizations upon issuance of the certificate of registration, based on the following requirements : </p> <blockquote> <p>"(a) Fifty-peso (P50.00) registration fee; </p> <p>"(b) The names of its officers, their addresses, the principal address of the labor organization, the minutes of the organizational meetings and the list of the workers who participated in such meetings; </p> <p>"(c) The names of all its members comprising at least thirty (30%) per cent of all the employees in the bargaining unit where it seeks to operate; </p> <p>"(d) If the applicant has been in existence for one or more years, copies of its annual financial reports; and </p> <p>"(e) Four (4) copies of the constitution and by-laws of the applicant union, the minutes of its adoption or ratification, and the list of the members who participated in it." </p></blockquote></blockquote> <p>SEC. 6. Article 249 of the Labor Code, as amended, is further amended by deleting paragraph (i), and renumbering paragraph (j) as paragraph (i), as follows: </p> <blockquote> <p>"ART. 249. <em>Unfair labor practices of employers</em>.— It shall be unlawful for an employer to commit any of the following unfair labor practices: </p> <blockquote> <p>"(a) To interfere with, restrain or coerce employees in the exercise of their right to self-organization; </p> <p>"(b) To require as a condition for employment that a person or an employee shall not join a labor organization or shall withdraw from one to which he belongs; </p> <p>(c) To contract out services or functions being performed by union members when such will interfere with, restrain or coerce employees in the exercise of their right to self-organization; </p> <p>"(d) To initiate, dominate, assist or otherwise interfere with the formation or administration of any labor organization, including the giving of financial or other support to it or its organizers or officers; </p> <p>"(e) To discriminate in regard to hire or tenure of employment or any term or condition of employment in order to encourage or discourage membership in any labor organization. Nothing in this Code or in any other law shall prevent the parties from requiring membership in a recognized collective bargaining agent as a condition for employment, except of those employees who are already members of another union at the time of the signing of the collective bargaining agreement. Employees belonging to an appropriate collective bargaining unit who are not members of the recognized collective bargaining agent may be assessed a reasonable fee equivalent to the dues and other fees paid by members of the recognized collective bargaining agent, if such non-union members accept the benefits under the collective agreement: <em>Provided</em>, That the individual authorization required under Article 242, paragraph (o) of this Code shall not apply to non-members of the recognized collective bargaining agent; </p> <p>"(f) To dismiss, discharge, or otherwise prejudice or discriminate against an employee for having given or feeling about to give testimony under this Code; </p> <p>"(g) To violate the duty to bargain collectively as prescribed by this Code; </p> <p>"(h) To pay negotiation or attorney's fees to the union or its officers or agents as part of the settlement of any issue in collective bargaining or any other dispute; or </p> <p>"(i) To violate a collective bargaining agreement. </p></blockquote> <p>"The provisions of the preceding paragraph notwithstanding, only the officers and agents of corporations, associations or partnerships who have actually participated in, authorized or ratified unfair labor practices shall be held criminally liable." </p></blockquote> <p>SEC. 7. Article 250 of the Labor Code, as amended, is further amended by deleting paragraph (f) and renumbering paragraph (g) thereof as paragraph (f), as follows: </p> <blockquote> <p>"ART. 250. <em>Unfair labor practices of labor organizations</em>.—It shall be unlawful for a labor organization, its officers, agents or representatives to commit any of the following unfair labor practices: </p> <blockquote> <p>"(a) To restrain or coerce employees in the exercise of their right to self-organization: <em>Provided</em>, That the labor organization shall have the right to prescribe its own rules with respect to the acquisition or retention of membership; </p> <p>"(b) To cause or attempt to cause an employer to discriminate against an employee, including discrimination against an employee with respect to whom membership in such organization has been denied or terminated on any ground other than the usual terms and conditions under which membership or continuation of membership is made available to other members; </p> <p>"(c) To violate the duty, or refuse to bargain collectively with the employer, provided that it is the representative of the employees; </p> <p>"(d) To cause or attempt to cause an employer to pay or deliver or agree to pay or deliver any money or other things of value, in the nature of an exaction, for services which are not performed or not to be performed, including the demand for a fee for union negotiations; </p> <p>"(e) To ask for or accept negotiation or attorney's fees from employers as part of the settlement of any issue in collective bargaining or any other dispute; or </p> <p>"(f) To violate a collective bargaining agreement. </p></blockquote> <p>"The provisions of the preceding paragraph notwithstanding, only the officers, members of governing boards, representatives or agents or members of labor associations or organizations who have actually participated in, authorized or ratified unfair labor practices shall be held criminally liable." </p></blockquote> <p>SEC. 8. Article 257 of the Labor Code is hereby amended to read as follows: </p> <blockquote> <p>"ART. 257. <em>Procedure governing representation issues</em>.—When a question concerning the representation of employees is submitted to the Ministry, a Med-Arbiter shall hear and decide such controversy and certify to the parties in writing the name of the labor organization that has been designated or selected by the majority of the workers in the appropriate bargaining unit as the exclusive bargaining agent. If there is any reasonable doubt as to which union the employees have chosen as their representative for the purpose of collective bargaining, the Med-Arbiter shall order an election by secret ballot to be conducted by the Ministry to ascertain the freely chosen representative of the employees concerned, under such rules and regulations as the Ministry may prescribe, at which election representatives of the contending parties shall have the right to act as inspectors. The labor union receiving the majority of the valid votes cast shall be certified as the exclusive bargaining representative of the workers. </p> <p>"No certification election issue shall be entertained if a collective agreement which has been submitted in accordance with Article 231 of this Code exists between the employer and a legitimate labor organization except within sixty (60) days prior to the expiration of the life of such collective agreement." </p></blockquote> <p>SEC. 9. Article 262 of the Labor Code is hereby amended to read as follows: </p> <blockquote> <p>"ART. 262. <em>Grievance machinery</em>.—Whenever a grievance arises from the interpretation or implementation of a collective agreement, including disciplinary actions imposed on members of the bargaining unit, the employer and the bargaining representative shall meet to adjust the grievance. Where there is no collective agreement and in cases where the grievances procedure as provided herein does not apply, grievances shall be subject to negotiation, conciliation or arbitration as provided elsewhere in this Code." </p></blockquote> <p>SEC. 10. Article 263 of the Labor Code is hereby amended to read as follows: </p> <blockquote> <p>"ART. 263. <em>Voluntary arbitration</em>.—All grievances referred to in the immediately preceding Article which are not settled through the grievance procedure provided in the collective agreement shall be referred to voluntary arbitration prescribed in said agreement: <em>Provided</em>, That termination disputes shall be governed by Article 278 of this Code, as amended, unless the parties agree to submit them to voluntary arbitration. </p> <p>"Every collective agreement shall designate in advance an arbitrator or panel of arbitrators chosen by the parties or include provisions on the procedure for the selection of such arbitrator or panel of arbitrators. The, Ministry shall compile a list of qualified arbitrators and make the same available to the parties. Such arbitrator or panel of arbitrators shall have exclusive original jurisdiction to hear and decide all unsettled grievances referred to in the immediately preceding paragraph. </p> <p>"Voluntary arbitration awards or decisions shall be final, unappealable, and executory." </p></blockquote> <p>SEC. 11. Article 264 of the Labor Code is hereby amended to read as follows: </p> <blockquote> <p>"ART. 264. <em>Strikes, picketing, and lockouts</em>.—(a) It is the policy of the State to encourage free trade unionism and free collective bargaining. </p> <p>" (b) Workers shall have the right to engage in concerted activities for purposes of collective bargaining or for their mutual benefit and protection. The right of legitimate labor organizations to strike and picket and of employers to lockout, consistent with the national interest, shall continue to be recognized and respected. However, no labor union may strike and no employer may declare a lockout on grounds involving inter-union and intra-union disputes. </p> <p>"(c) In cases of bargaining deadlocks, the certified or duly recognized bargaining representative may file a notice of strike or the employer may file a notice of lockout with the Ministry at least thirty (30) days before the intended date thereof. In cases of unfair labor practices, the period of notice shall be shortened to fifteen (15) days; and in the absence of a duly certified or recognized bargaining representative, the notice of strike may be filed by any legitimate labor organization in behalf of its members. </p> <p>"(d) The notice must be in accordance with such implementing rules and regulations as the Minister of Labor and Employment may promulgate. </p> <p>"(e) During the cooling-off period, it shall be the duty of the Ministry to exert all efforts at mediation and conciliation to effect a voluntary settlement. Should the dispute remain unsettled until the lapse of the requisite number of days from the mandatory filing of the notice, the labor union may strike or the employer may declare a lockout. </p> <p>"(f) A decision to declare a strike must be approved by at least two-thirds (2/3) of the total union membership in the bargaining unit concerned obtained by secret ballot in meetings or referenda. A decision to declare a lockout must be approved by at least two-thirds (2/3) of the board of directors of the employer corporation or association or of the partners in a partnership obtained by secret ballot in a meeting called for the purpose. The decision shall be valid for the duration of the dispute based on substantially the same grounds considered when the strike or lockout vote was taken. The Ministry may, at its own initiative or upon the request of any affected party, supervise the conduct of the secret balloting. In every case, the union or the employer shall furnish the Ministry the results of the voting at least seven (7) days before the intended strike or lockout, subject to the cooling-off period herein provided. </p> <p>"(g) In labor disputes causing or likely to cause strikes or lockouts adversely affecting the national interest, such as may occur in but not limited to public utilities, companies engaged in the generation or distribution of energy, banks, hospitals, and those within export processing zones, the Minister of Labor and Employment may assume jurisdiction over the dispute and decide it or certify the same to the Commission for compulsory arbitration. Such assumption or certification shall have the effect of automatically enjoining the intended or impending strike or lockout. If one has already taken place at the time of assumption or certification, all striking or locked out employees shall immediately return to work and the employers shall immediately resume operations and readmit all workers under the same terms and conditions prevailing before the strike or lockout. The Minister may seek the assistance of law enforcement agencies to ensure compliance with this provision as well as with such orders as he may issue to enforce the same. </p> <p>"The foregoing notwithstanding, the President of the Philippines shall have authority to intervene at any time and exercise jurisdiction over any labor dispute adversely affecting the national interest in order to settle or terminate the same. </p> <p>"(h) Before or at any stage of the compulsory arbitration process, the parties may opt to submit their dispute to voluntary arbitration. </p> <p>"(i) The Minister of Labor and Employment, the Commission or the voluntary arbitrator shall decide or resolve the dispute within thirty (30) working days from the date of the assumption or jurisdiction or the certification or submission of the dispute, as the case may be. The decision of the Minister, the Commission or the voluntary arbitrator shall be final and immediately executory." </p></blockquote> <p>SEC. 12. Article 265 of the Labor Code is hereby amended to read as follows: </p> <blockquote> <p>"ART. 265. <em>Prohibited activities</em>.—It shall be unlawful for any labor organization or employer to declare a strike or lockout without first having bargained collectively in accordance with Title VII of this Book or without first having filed the notice required in the preceding Article or without the necessary strike or lockout vote first having been obtained and reported to the Ministry. </p> <p>"It shall likewise be unlawful to declare a strike or lockout after assumption of jurisdiction by the President or the Minister or after certification or submission of the dispute to compulsory or voluntary arbitration or during the pendency of cases involving the same grounds for the strike or lockout. </p> <p>"Any worker whose employment has been terminated as a consequence of an unlawful lockout shall be entitled to reinstatement with full back wages. Any union officer who knowingly participates in an illegal strike and any worker or union officer who knowingly participates in the commission of illegal acts during a strike may be declared to have lost his employment status." </p></blockquote> <p>SEC. 13. Paragraphs (a) and (b) of Article 278 of the Labor Code are hereby amended as follows: </p> <blockquote> <p>"(a) All unions are authorized to collect reasonable contributions for their labor education and research funds. </p> <p>"(b) Subject to the constitutional right of workers to security of tenure and their right to be protected against dismissal except for a just or authorized cause and without prejudice to the requirement of notice under Article 284 of this Code, the clearance to terminate employment shall no longer be necessary. </p> <p>"However, the employer shall furnish the worker whose employment is sought to be terminated a written notice containing a statement of the causes for termination and shall afford the latter ample opportunity to be heard and to defend himself with the assistance of his representative if he so desires in accordance with company rules and regulations promulgated pursuant to guidelines set by the Ministry of Labor and Employment. Any decision taken by the employer shall be without prejudice to the right of the worker to contest the validity or legality of his dismissal by filing a complaint with the regional branch of the National Labor Relations Commission. The burden of proving that the termination was for a valid or authorized cause shall rest on the employer. The Ministry may suspend the effects of the termination pending resolution of the case in the event of a <em>prima facie</em> finding by the Ministry that the termination may cause a serious labor dispute or is in implementation of a mass lay-off." </p></blockquote> <p>SEC. 14. Article 278 of the Labor Code is further amended by adding thereto the following new paragraphs: </p> <blockquote> <p>"(e) The Minister of Labor and Employment and the Minister of the Budget shall cause to be created or reclassified in accordance with law such positions as may be necessary to carry out the objectives of this Code and cause the upgrading of the salaries of the personnel involved in the Labor Relations System of the Ministry. Funds needed for this purpose shall be provided out of the Special Activities Fund appropriated by Batas Pambansa Blg. 80 and from annual appropriations thereafter. </p> <p>"(f) A special Voluntary Arbitration Fund is hereby established in the Bureau to cover voluntary arbitration fees incurred by indigent parties, and for such other related purposes to promote and develop a voluntary arbitration program as may be authorized by the Minister. Funds needed for this purpose shall be provided out of the Special Activities Fund appropriated by Batas Pambansa Blg. 80 and from annual appropriations thereafter. </p> <p>"(g) The Ministry shall help promote and gradually develop, with the agreement of labor organizations and employers, labor-management cooperation programs at appropriate levels of the enterprise based on shared responsibility and mutual respect in order to ensure industrial peace and improvement in productivity, working conditions and the quality of working life. </p> <p>"(h) In establishments where no labor organization exists, labor-management committees may be formed voluntarily by workers and employers for the purpose of promoting industrial peace." </p></blockquote> <p>SEC. 15. Articles 283 and 284 of the Labor Code are hereby amended to read as follows: </p> <blockquote> <p>"ART. 283. <em>Termination by employer</em>.—An employer may terminate an employment for any of the following just causes: </p> <blockquote> <p>"(a) Serious misconduct or willful disobedience by the employee of the lawful orders of his employer or representative in connection with his work; </p> <p>"(b) Gross and habitual neglect by the employee of his duties; </p> <p>"(c) Fraud or willful breach by the employee of the trust reposed in him by his employer or duly authorized representative; </p> <p>"(d) Commission of a crime or offense by the employee against the person of his employer or any immediate member of his family or his duly authorized representative; and </p> <p>"(e) Other causes analogous to the foregoing." </p></blockquote> <p>"ART. 284. <em>Closure of establishment and reduction of personnel</em>.—The employer may also terminate the employment of any employee due to the installation of labor-saving devices, redundancy, retrenchment to prevent losses or the closing or cessation of operation of the establishment or undertaking unless the closing is for the purpose of circumventing the provisions of this title, by serving a written notice on the workers and the Ministry of Labor and Employment at least one (1) month before the intended date thereof. In case of termination due to the installation of labor-saving devices or redundancy, the worker affected thereby shall be entitled to a separation pay equivalent to at least his one (1) month pay or to at least one (1) month pay for every year of service, whichever is higher. In case of retrenchment to prevent losses and in cases of closures or cessation of operations of establishment or undertaking not due to serious business losses or financial reverses, the separation pay shall be equivalent to one (1) month pay or at least one-half (1/2) month pay for every year of service, whichever is higher. A fraction of at least six (6) months shall be considered one (1) whole year." </p></blockquote> <p>SEC. 16. Articles 220, 228, paragraph (f) of Article 251, Article 266, paragraph (b) of Article 273 of the Labor Code, and all provisions of said Code and other laws, orders, decrees and rules and regulations inconsistent with the provisions of this Act, are hereby repealed. </p> <p>SEC. 17. This Act shall take effect upon its approval. </p> <p>Approved, August 21, 1981. </p></div></p>
+				  
+
+
+  
+</div>
+</div>
+</div>
+<!-- footer template -->
+<div id="appendix" class="clearfix">
+<div class="app_widget">
+<!-- sidebar_bottom_left -->
+</div>
+
+<!-- Comment out to remove Find Widget in sidebar bottom left-->
+<!--
+<div class="widget">
+<h4>Find it!</h4>
+-->
+
+<div id="credits"><center>&copy; Supreme Court E-Library 2019<br />
+This website was designed and developed, and is maintained, by the E-Library Technical Staff in collaboration with the Management Information Systems Office.</center></div>
+</div>
+
+</div>
+
+<!-- <script src="https://elibrary.judiciary.gov.ph/assets/js/jquery-3.3.1.js"></script> -->
+<!-- <script src="https://elibrary.judiciary.gov.ph/assets/js/jquery-confirm.min.js"></script> -->
+
+<!-- <script>
+var jq = jQuery.noConflict();
+    // Checks if first time to visit the site and displays a popup if it is.
+    if(sessionStorage.getItem('firstVisit')){
+        sessionStorage.setItem('firstVisit','1');
+    }else{
+        sessionStorage.setItem('firstVisit','0');
+    }
+    jq(document).ready(function(){
+        if(sessionStorage.getItem('firstVisit') === "0")
+        {
+            jq.alert({
+                icon: 'fas fa-exclamation-triangle',
+                title: 'NOTICE',
+                animation: 'scale',
+                closeAnimation: 'zoom',
+                animationBounce: 2.5,
+                animationSpeed: 500,
+                buttons:{
+                    gotIt: {
+                        text: '<b>Click Here!</b>',
+                    }
+                },
+                boxWidth: '40%',
+                useBootstrap: false,
+                content: ''+
+                '<ol>'+
+                '<li><i>(05-02-2019)</i> Registration for a new E-library account is currently unavailable. However, existing accounts may still be used and accessed. We apologize for any inconvenience.</li>'+						
+                '</ol>',
+                theme: 'custom',
+            });
+        }
+    });
+</script>-->
+
+</body>
+</html>
