@@ -54,5 +54,10 @@ None. PD 1412 Art. 28 is not printed in the law (see 5); PD 1412 Art. 41 is prin
 - `lake exe dump labor` lists articles in module order (Book01 first, Preliminary last), not code order, so compare by id.
 - Edit ids follow the list. The Lean root's `listed_ok` checks each listed article is touched.
 - Ids to know: holiday pay is 94 (209-y repealed), foreign service 21, remittance 22, reports 33, limitation of liability 172, ULP concept 247, grievance 260, voluntary arbitration 261, strikes 263, prohibited activities 264, penalties 272, Art. 296 heading is "Termination of the workmen's compensation program".
-- Edits keep punctuation as printed (for example PD 1412's Art. 12(f) repeats "It is the policy of the State:"). OCR slips fixed through `corrections` (13).
+- Edits keep punctuation as printed (for example PD 1412's Art. 12(f) repeats "It is the policy of the State:"). OCR slips fixed through `corrections` (12).
 - README block regenerated (`tools/readme.py`), because it counts laws and versions. The README table row still says "Base text of 1974 only"; not edited (outside this node's paths).
+
+## Files edited outside the brief's owned paths
+
+- `README.md` (generated history block only), by `tools/readme.py`.
+- `tests/test_labor_survey.py` is a shared path: PD 570-A left the list (no law on or before the base date; `pd570a.html` is a base copy), the PD 626 and BP 130 tests expect the new list, and the page check skips lower-case legacy ids.
