@@ -1,7 +1,7 @@
 ---
 id: civil-typos
 title: Civil Code typo findings and the 1950 effective date
-status: todo
+status: active
 priority: should
 type: feature
 milestone: civil

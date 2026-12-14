@@ -1,7 +1,8 @@
 ---
 id: civil-succession
 title: Legitimes as Lean functions
-status: active
+status: done
+spent: 405000
 priority: should
 type: feature
 milestone: civil
