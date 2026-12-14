@@ -351,8 +351,8 @@ def test_sources_hash_and_verify_passes():
         assert hashlib.sha256((SOURCES / name).read_bytes()).hexdigest() == digest, name
     for law_id in by_id():
         assert f"{law_id}.html" in listed and f"sc-elibrary-{law_id}.html" in listed
-    assert listed == {f"{law_id}.html" for law_id in by_id()} | {f"sc-elibrary-{law_id}.html" for law_id in by_id()} | EXTRA_PAGES
-    assert sorted(p.name for p in SOURCES.glob("*.html")) == sorted(listed)
+    assert listed == {f"{law_id}.html" for law_id in by_id()} | {f"sc-elibrary-{law_id}.html" for law_id in by_id()} | EXTRA_PAGES | {f"lexifina/art-{n}.md" for n in ("008", "073", "103", "130")}
+    assert sorted(p.name for p in SOURCES.glob("*.html")) == sorted(n for n in listed if "/" not in n)
     result = subprocess.run(
         [sys.executable, str(ROOT / "tools" / "survey.py"), "family", "verify"], capture_output=True, text=True
     )

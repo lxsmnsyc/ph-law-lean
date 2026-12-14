@@ -1,0 +1,33 @@
+{
+  "findings": [
+    {
+      "id": "family-typo-art8-office-the",
+      "instrument": [
+        "family"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Art. 8 says the marriage is solemnized 'in the office the consul-general, consul or vice-consul' and the sense is 'in the office of the consul-general'. The Supreme Court E-Library and Lawphil print it without 'of', and so does the lexifina corpus, whose text is the E-Library text. No copy prints 'of', so the word is not confirmed and the text is not corrected. No law has edited Art. 8, so the 1988 and 2013 texts are the same.",
+      "articles": [
+        "family.art8"
+      ],
+      "names": [
+        "PhLaw.Findings.FamilyTypos.art8_1988",
+        "PhLaw.Findings.FamilyTypos.art8_now"
+      ],
+      "file": "PhLaw/Findings/FamilyTypos.lean",
+      "quotes": [
+        {
+          "article": "family.art8",
+          "at": "1988-08-03",
+          "text": "or in the office the consul-general, consul or vice-consul"
+        },
+        {
+          "article": "family.art8",
+          "at": "2013-06-15",
+          "text": "or in the office the consul-general, consul or vice-consul"
+        }
+      ]
+    }
+  ]
+}

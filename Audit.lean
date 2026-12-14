@@ -121,6 +121,7 @@ import PhLaw.Findings.ConstReadingA
 import PhLaw.Findings.ConstReadingB
 import PhLaw.Findings.ConstSunsets
 import PhLaw.Findings.FamilyRefs
+import PhLaw.Findings.FamilyTypos
 import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
 import PhLaw.Findings.NircHistory
@@ -515,6 +516,8 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Findings.FamilyRefs.fc86
 #print axioms PhLaw.Findings.FamilyRefs.fc83
 #print axioms PhLaw.Findings.FamilyRefs.civil_targets_have_text
+#print axioms PhLaw.Findings.FamilyTypos.art8_1988
+#print axioms PhLaw.Findings.FamilyTypos.art8_now
 #print axioms PhLaw.Findings.Fossils.ra9346_prohibits
 #print axioms PhLaw.Findings.Fossils.ra9346_amended_accordingly
 #print axioms PhLaw.Findings.Fossils.art25_scale

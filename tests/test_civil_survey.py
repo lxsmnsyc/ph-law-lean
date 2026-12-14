@@ -210,7 +210,7 @@ def test_sums_file_matches_pages():
         # Code, for the comparison) by civil-edits, and sc-elibrary-ra386.html (a third copy) by
         # civil-typos; every other page must be a listed law
         extra = {"ra386.html", "corpusjuris-ra386.html", "sc-elibrary-ra386.html"}
-        assert name.strip() in listed or name.strip() in extra, f"{name} is saved but not listed"
+        assert name.strip() in listed or name.strip() in extra or name.strip().startswith("lexifina/"), f"{name} is saved but not listed"
     for name in listed:
         assert any(line.endswith(f"  {name}") for line in lines), f"{name} missing from SHA256SUMS"
 
