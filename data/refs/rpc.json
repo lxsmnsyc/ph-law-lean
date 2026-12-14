@@ -1,0 +1,852 @@
+{
+  "instrument": "rpc",
+  "date": "2022-08-23",
+  "units": 379,
+  "units_with_text": 364,
+  "mentions": 85,
+  "refs": [
+    {
+      "source": "9",
+      "target_inst": "rpc",
+      "target": "25",
+      "mentions": 1,
+      "quotes": [
+        "Article 25"
+      ],
+      "ok": true
+    },
+    {
+      "source": "12",
+      "target_inst": "rpc",
+      "target": "80",
+      "mentions": 2,
+      "quotes": [
+        "article 80"
+      ],
+      "ok": false,
+      "finding": "refs-check-art80-named-by-12-24"
+    },
+    {
+      "source": "13",
+      "target_inst": "rpc",
+      "target": "80",
+      "mentions": 1,
+      "quotes": [
+        "article 80"
+      ],
+      "ok": false,
+      "finding": "contradiction-arts13-68-101-vs-ra9344-sec6"
+    },
+    {
+      "source": "18",
+      "target_inst": "rpc",
+      "target": "17",
+      "mentions": 1,
+      "quotes": [
+        "article 17"
+      ],
+      "ok": true
+    },
+    {
+      "source": "22",
+      "target_inst": "rpc",
+      "target": "62",
+      "mentions": 1,
+      "quotes": [
+        "article 62"
+      ],
+      "ok": true
+    },
+    {
+      "source": "23",
+      "target_inst": "rpc",
+      "target": "344",
+      "mentions": 1,
+      "quotes": [
+        "article 344"
+      ],
+      "ok": true
+    },
+    {
+      "source": "24",
+      "target_inst": "rpc",
+      "target": "80",
+      "mentions": 1,
+      "quotes": [
+        "article 80"
+      ],
+      "ok": false,
+      "finding": "refs-check-art80-named-by-12-24"
+    },
+    {
+      "source": "58",
+      "target_inst": "rpc",
+      "target": "19",
+      "mentions": 1,
+      "quotes": [
+        "article 19"
+      ],
+      "ok": true
+    },
+    {
+      "source": "60",
+      "target_inst": "rpc",
+      "target": "50",
+      "mentions": 1,
+      "quotes": [
+        "articles 50 to 57"
+      ],
+      "ok": true
+    },
+    {
+      "source": "60",
+      "target_inst": "rpc",
+      "target": "57",
+      "mentions": 1,
+      "quotes": [
+        "articles 50 to 57"
+      ],
+      "ok": true
+    },
+    {
+      "source": "64",
+      "target_inst": "rpc",
+      "target": "76",
+      "mentions": 1,
+      "quotes": [
+        "articles 76 and 77"
+      ],
+      "ok": true
+    },
+    {
+      "source": "64",
+      "target_inst": "rpc",
+      "target": "77",
+      "mentions": 1,
+      "quotes": [
+        "articles 76 and 77"
+      ],
+      "ok": true
+    },
+    {
+      "source": "67",
+      "target_inst": "rpc",
+      "target": "12",
+      "mentions": 1,
+      "quotes": [
+        "article 12"
+      ],
+      "ok": true
+    },
+    {
+      "source": "68",
+      "target_inst": "rpc",
+      "target": "80",
+      "mentions": 1,
+      "quotes": [
+        "article 80"
+      ],
+      "ok": false,
+      "finding": "contradiction-arts13-68-101-vs-ra9344-sec6"
+    },
+    {
+      "source": "69",
+      "target_inst": "rpc",
+      "target": "11",
+      "mentions": 1,
+      "quotes": [
+        "articles 11 and 12"
+      ],
+      "ok": true
+    },
+    {
+      "source": "69",
+      "target_inst": "rpc",
+      "target": "12",
+      "mentions": 1,
+      "quotes": [
+        "articles 11 and 12"
+      ],
+      "ok": true
+    },
+    {
+      "source": "71",
+      "target_inst": "rpc",
+      "target": "61",
+      "mentions": 1,
+      "quotes": [
+        "article 61"
+      ],
+      "ok": true
+    },
+    {
+      "source": "73",
+      "target_inst": "rpc",
+      "target": "40",
+      "mentions": 1,
+      "quotes": [
+        "articles 40, 41, 42, 43, 44, and 45"
+      ],
+      "ok": true
+    },
+    {
+      "source": "73",
+      "target_inst": "rpc",
+      "target": "41",
+      "mentions": 1,
+      "quotes": [
+        "articles 40, 41, 42, 43, 44, and 45"
+      ],
+      "ok": true
+    },
+    {
+      "source": "73",
+      "target_inst": "rpc",
+      "target": "42",
+      "mentions": 1,
+      "quotes": [
+        "articles 40, 41, 42, 43, 44, and 45"
+      ],
+      "ok": true
+    },
+    {
+      "source": "73",
+      "target_inst": "rpc",
+      "target": "43",
+      "mentions": 1,
+      "quotes": [
+        "articles 40, 41, 42, 43, 44, and 45"
+      ],
+      "ok": true
+    },
+    {
+      "source": "73",
+      "target_inst": "rpc",
+      "target": "44",
+      "mentions": 1,
+      "quotes": [
+        "articles 40, 41, 42, 43, 44, and 45"
+      ],
+      "ok": true
+    },
+    {
+      "source": "73",
+      "target_inst": "rpc",
+      "target": "45",
+      "mentions": 1,
+      "quotes": [
+        "articles 40, 41, 42, 43, 44, and 45"
+      ],
+      "ok": true
+    },
+    {
+      "source": "74",
+      "target_inst": "rpc",
+      "target": "40",
+      "mentions": 1,
+      "quotes": [
+        "article 40"
+      ],
+      "ok": true
+    },
+    {
+      "source": "79",
+      "target_inst": "rpc",
+      "target": "12",
+      "mentions": 1,
+      "quotes": [
+        "article 12"
+      ],
+      "ok": true
+    },
+    {
+      "source": "83",
+      "target_inst": "rpc",
+      "target": "40",
+      "mentions": 1,
+      "quotes": [
+        "Article 40"
+      ],
+      "ok": true
+    },
+    {
+      "source": "88-a",
+      "target_inst": "rpc",
+      "target": "88",
+      "mentions": 1,
+      "quotes": [
+        "Article 88"
+      ],
+      "ok": true
+    },
+    {
+      "source": "89",
+      "target_inst": "rpc",
+      "target": "344",
+      "mentions": 1,
+      "quotes": [
+        "article 344"
+      ],
+      "ok": true
+    },
+    {
+      "source": "95",
+      "target_inst": "rpc",
+      "target": "159",
+      "mentions": 1,
+      "quotes": [
+        "article 159"
+      ],
+      "ok": true
+    },
+    {
+      "source": "97",
+      "target_inst": "rpc",
+      "target": "29",
+      "mentions": 1,
+      "quotes": [
+        "Article 29"
+      ],
+      "ok": true
+    },
+    {
+      "source": "98",
+      "target_inst": "rpc",
+      "target": "158",
+      "mentions": 2,
+      "quotes": [
+        "Article 158"
+      ],
+      "ok": true
+    },
+    {
+      "source": "101",
+      "target_inst": "rpc",
+      "target": "12",
+      "mentions": 3,
+      "quotes": [
+        "article 12"
+      ],
+      "ok": true
+    },
+    {
+      "source": "101",
+      "target_inst": "rpc",
+      "target": "11",
+      "mentions": 2,
+      "quotes": [
+        "article 11"
+      ],
+      "ok": true
+    },
+    {
+      "source": "104",
+      "target_inst": "rpc",
+      "target": "100",
+      "mentions": 1,
+      "quotes": [
+        "articles 100, 101, 102, and 103"
+      ],
+      "ok": true
+    },
+    {
+      "source": "104",
+      "target_inst": "rpc",
+      "target": "101",
+      "mentions": 1,
+      "quotes": [
+        "articles 100, 101, 102, and 103"
+      ],
+      "ok": true
+    },
+    {
+      "source": "104",
+      "target_inst": "rpc",
+      "target": "102",
+      "mentions": 1,
+      "quotes": [
+        "articles 100, 101, 102, and 103"
+      ],
+      "ok": true
+    },
+    {
+      "source": "104",
+      "target_inst": "rpc",
+      "target": "103",
+      "mentions": 1,
+      "quotes": [
+        "articles 100, 101, 102, and 103"
+      ],
+      "ok": true
+    },
+    {
+      "source": "112",
+      "target_inst": "rpc",
+      "target": "100",
+      "mentions": 1,
+      "quotes": [
+        "articles 100, 101, 102, and 103"
+      ],
+      "ok": true
+    },
+    {
+      "source": "112",
+      "target_inst": "rpc",
+      "target": "101",
+      "mentions": 1,
+      "quotes": [
+        "articles 100, 101, 102, and 103"
+      ],
+      "ok": true
+    },
+    {
+      "source": "112",
+      "target_inst": "rpc",
+      "target": "102",
+      "mentions": 1,
+      "quotes": [
+        "articles 100, 101, 102, and 103"
+      ],
+      "ok": true
+    },
+    {
+      "source": "112",
+      "target_inst": "rpc",
+      "target": "103",
+      "mentions": 1,
+      "quotes": [
+        "articles 100, 101, 102, and 103"
+      ],
+      "ok": true
+    },
+    {
+      "source": "126",
+      "target_inst": "rpc",
+      "target": "124",
+      "mentions": 1,
+      "quotes": [
+        "article 124"
+      ],
+      "ok": true
+    },
+    {
+      "source": "138",
+      "target_inst": "rpc",
+      "target": "134",
+      "mentions": 1,
+      "quotes": [
+        "article 134"
+      ],
+      "ok": true
+    },
+    {
+      "source": "152",
+      "target_inst": "rpc",
+      "target": "148",
+      "mentions": 1,
+      "quotes": [
+        "Articles 148 and 151"
+      ],
+      "ok": true
+    },
+    {
+      "source": "152",
+      "target_inst": "rpc",
+      "target": "151",
+      "mentions": 1,
+      "quotes": [
+        "Articles 148 and 151"
+      ],
+      "ok": true
+    },
+    {
+      "source": "153",
+      "target_inst": "rpc",
+      "target": "131",
+      "mentions": 1,
+      "quotes": [
+        "Articles 131 and 132"
+      ],
+      "ok": true
+    },
+    {
+      "source": "153",
+      "target_inst": "rpc",
+      "target": "132",
+      "mentions": 1,
+      "quotes": [
+        "Articles 131 and 132"
+      ],
+      "ok": true
+    },
+    {
+      "source": "153",
+      "target_inst": "rpc",
+      "target": "85",
+      "mentions": 1,
+      "quotes": [
+        "Article 85"
+      ],
+      "ok": true
+    },
+    {
+      "source": "155",
+      "target_inst": "rpc",
+      "target": "153",
+      "mentions": 1,
+      "quotes": [
+        "Article 153"
+      ],
+      "ok": true
+    },
+    {
+      "source": "158",
+      "target_inst": "rpc",
+      "target": "98",
+      "mentions": 1,
+      "quotes": [
+        "article 98"
+      ],
+      "ok": true
+    },
+    {
+      "source": "160",
+      "target_inst": "rpc",
+      "target": "62",
+      "mentions": 1,
+      "quotes": [
+        "article 62"
+      ],
+      "ok": true
+    },
+    {
+      "source": "248",
+      "target_inst": "rpc",
+      "target": "246",
+      "mentions": 1,
+      "quotes": [
+        "Article 246"
+      ],
+      "ok": true
+    },
+    {
+      "source": "249",
+      "target_inst": "rpc",
+      "target": "246",
+      "mentions": 1,
+      "quotes": [
+        "article 246"
+      ],
+      "ok": true
+    },
+    {
+      "source": "250",
+      "target_inst": "rpc",
+      "target": "50",
+      "mentions": 1,
+      "quotes": [
+        "article 50"
+      ],
+      "ok": true
+    },
+    {
+      "source": "250",
+      "target_inst": "rpc",
+      "target": "51",
+      "mentions": 1,
+      "quotes": [
+        "article 51"
+      ],
+      "ok": true
+    },
+    {
+      "source": "255",
+      "target_inst": "rpc",
+      "target": "246",
+      "mentions": 1,
+      "quotes": [
+        "Article 246"
+      ],
+      "ok": true
+    },
+    {
+      "source": "255",
+      "target_inst": "rpc",
+      "target": "248",
+      "mentions": 1,
+      "quotes": [
+        "Article 248"
+      ],
+      "ok": true
+    },
+    {
+      "source": "259",
+      "target_inst": "rpc",
+      "target": "256",
+      "mentions": 1,
+      "quotes": [
+        "Article 256"
+      ],
+      "ok": true
+    },
+    {
+      "source": "263",
+      "target_inst": "rpc",
+      "target": "246",
+      "mentions": 1,
+      "quotes": [
+        "article 246"
+      ],
+      "ok": true
+    },
+    {
+      "source": "263",
+      "target_inst": "rpc",
+      "target": "248",
+      "mentions": 1,
+      "quotes": [
+        "article 248"
+      ],
+      "ok": true
+    },
+    {
+      "source": "266-D",
+      "target_inst": "rpc",
+      "target": "266-A",
+      "mentions": 1,
+      "quotes": [
+        "Article 266-A"
+      ],
+      "ok": true
+    },
+    {
+      "source": "285",
+      "target_inst": "rpc",
+      "target": "282",
+      "mentions": 1,
+      "quotes": [
+        "Article 282"
+      ],
+      "ok": true
+    },
+    {
+      "source": "294",
+      "target_inst": "rpc",
+      "target": "263",
+      "mentions": 2,
+      "quotes": [
+        "Article 263"
+      ],
+      "ok": true
+    },
+    {
+      "source": "302",
+      "target_inst": "rpc",
+      "target": "299",
+      "mentions": 2,
+      "quotes": [
+        "Article 299",
+        "Articles 294, 295, 297, 299, 300, and 302"
+      ],
+      "ok": true
+    },
+    {
+      "source": "302",
+      "target_inst": "rpc",
+      "target": "294",
+      "mentions": 1,
+      "quotes": [
+        "Articles 294, 295, 297, 299, 300, and 302"
+      ],
+      "ok": true
+    },
+    {
+      "source": "302",
+      "target_inst": "rpc",
+      "target": "295",
+      "mentions": 1,
+      "quotes": [
+        "Articles 294, 295, 297, 299, 300, and 302"
+      ],
+      "ok": true
+    },
+    {
+      "source": "302",
+      "target_inst": "rpc",
+      "target": "297",
+      "mentions": 1,
+      "quotes": [
+        "Articles 294, 295, 297, 299, 300, and 302"
+      ],
+      "ok": true
+    },
+    {
+      "source": "302",
+      "target_inst": "rpc",
+      "target": "300",
+      "mentions": 1,
+      "quotes": [
+        "Articles 294, 295, 297, 299, 300, and 302"
+      ],
+      "ok": true
+    },
+    {
+      "source": "302",
+      "target_inst": "rpc",
+      "target": "302",
+      "mentions": 1,
+      "quotes": [
+        "Articles 294, 295, 297, 299, 300, and 302"
+      ],
+      "ok": true
+    },
+    {
+      "source": "303",
+      "target_inst": "rpc",
+      "target": "299",
+      "mentions": 1,
+      "quotes": [
+        "articles 299 and 302"
+      ],
+      "ok": true
+    },
+    {
+      "source": "303",
+      "target_inst": "rpc",
+      "target": "302",
+      "mentions": 1,
+      "quotes": [
+        "articles 299 and 302"
+      ],
+      "ok": true
+    },
+    {
+      "source": "339",
+      "target_inst": "rpc",
+      "target": "337",
+      "mentions": 1,
+      "quotes": [
+        "articles 337 and 338"
+      ],
+      "ok": true
+    },
+    {
+      "source": "339",
+      "target_inst": "rpc",
+      "target": "338",
+      "mentions": 1,
+      "quotes": [
+        "articles 337 and 338"
+      ],
+      "ok": true
+    },
+    {
+      "source": "345",
+      "target_inst": "rpc",
+      "target": "333",
+      "mentions": 1,
+      "quotes": [
+        "articles 333 and 334"
+      ],
+      "ok": true
+    },
+    {
+      "source": "345",
+      "target_inst": "rpc",
+      "target": "334",
+      "mentions": 1,
+      "quotes": [
+        "articles 333 and 334"
+      ],
+      "ok": true
+    },
+    {
+      "source": "362",
+      "target_inst": "rpc",
+      "target": "354",
+      "mentions": 1,
+      "quotes": [
+        "article 354"
+      ],
+      "ok": true
+    },
+    {
+      "source": "365",
+      "target_inst": "rpc",
+      "target": "64",
+      "mentions": 1,
+      "quotes": [
+        "Article 64"
+      ],
+      "ok": true
+    },
+    {
+      "source": "366",
+      "target_inst": "rpc",
+      "target": "22",
+      "mentions": 1,
+      "quotes": [
+        "article 22"
+      ],
+      "ok": true
+    }
+  ],
+  "other_law": [
+    {
+      "source": "367",
+      "quote": "sections 6 and 18",
+      "law": "Act 666"
+    },
+    {
+      "source": "367",
+      "quote": "sections 9, 10, 11, and 12",
+      "law": "Act 1508"
+    },
+    {
+      "source": "367",
+      "quote": "section 4",
+      "law": "Act 1524"
+    },
+    {
+      "source": "367",
+      "quote": "sections 1, 2, and 6",
+      "law": "Act 1533"
+    },
+    {
+      "source": "367",
+      "quote": "sections 3 and 4",
+      "law": "Act 1697"
+    },
+    {
+      "source": "367",
+      "quote": "sections 1, 2, 3, 4, 5, 6, 7",
+      "law": "Act 1757"
+    },
+    {
+      "source": "367",
+      "quote": "sections 2, 3, 4, 5, 6, 8, and 9",
+      "law": "Act 2381"
+    },
+    {
+      "source": "367",
+      "quote": "sections 102, 2670, 2671, and 2672",
+      "law": "Act 2711"
+    },
+    {
+      "source": "367",
+      "quote": "sections 1, 2, 3, and 5",
+      "law": "Act 3247"
+    },
+    {
+      "source": "367",
+      "quote": "section 106",
+      "law": "Orders, No. 58, series of 1900"
+    }
+  ],
+  "out_of_scope": {
+    "relative": 99,
+    "words": 2,
+    "division": 0,
+    "unread": 0
+  }
+}

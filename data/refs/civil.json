@@ -1,0 +1,3005 @@
+{
+  "instrument": "civil",
+  "date": "2018-08-17",
+  "units": 2270,
+  "units_with_text": 1968,
+  "mentions": 308,
+  "refs": [
+    {
+      "source": "47",
+      "target_inst": "civil",
+      "target": "44",
+      "mentions": 1,
+      "quotes": [
+        "article 44"
+      ],
+      "ok": true
+    },
+    {
+      "source": "222",
+      "target_inst": "civil",
+      "target": "2035",
+      "mentions": 1,
+      "quotes": [
+        "article 2035"
+      ],
+      "ok": true
+    },
+    {
+      "source": "223",
+      "target_inst": "civil",
+      "target": "232",
+      "mentions": 1,
+      "quotes": [
+        "articles 232 and 243"
+      ],
+      "ok": true
+    },
+    {
+      "source": "223",
+      "target_inst": "civil",
+      "target": "243",
+      "mentions": 1,
+      "quotes": [
+        "articles 232 and 243"
+      ],
+      "ok": true
+    },
+    {
+      "source": "229",
+      "target_inst": "civil",
+      "target": "226",
+      "mentions": 1,
+      "quotes": [
+        "article 226"
+      ],
+      "ok": true
+    },
+    {
+      "source": "239",
+      "target_inst": "civil",
+      "target": "232",
+      "mentions": 1,
+      "quotes": [
+        "article 232"
+      ],
+      "ok": true
+    },
+    {
+      "source": "241",
+      "target_inst": "civil",
+      "target": "226",
+      "mentions": 1,
+      "quotes": [
+        "article 226"
+      ],
+      "ok": true
+    },
+    {
+      "source": "244",
+      "target_inst": "civil",
+      "target": "226",
+      "mentions": 1,
+      "quotes": [
+        "articles 226 to 228 and 235 to 238"
+      ],
+      "ok": true
+    },
+    {
+      "source": "244",
+      "target_inst": "civil",
+      "target": "228",
+      "mentions": 1,
+      "quotes": [
+        "articles 226 to 228 and 235 to 238"
+      ],
+      "ok": true
+    },
+    {
+      "source": "244",
+      "target_inst": "civil",
+      "target": "235",
+      "mentions": 1,
+      "quotes": [
+        "articles 226 to 228 and 235 to 238"
+      ],
+      "ok": true
+    },
+    {
+      "source": "244",
+      "target_inst": "civil",
+      "target": "238",
+      "mentions": 1,
+      "quotes": [
+        "articles 226 to 228 and 235 to 238"
+      ],
+      "ok": true
+    },
+    {
+      "source": "245",
+      "target_inst": "civil",
+      "target": "243",
+      "mentions": 2,
+      "quotes": [
+        "article 243"
+      ],
+      "ok": true
+    },
+    {
+      "source": "246",
+      "target_inst": "civil",
+      "target": "231",
+      "mentions": 1,
+      "quotes": [
+        "article 231"
+      ],
+      "ok": true
+    },
+    {
+      "source": "247",
+      "target_inst": "civil",
+      "target": "243",
+      "mentions": 1,
+      "quotes": [
+        "article 243"
+      ],
+      "ok": true
+    },
+    {
+      "source": "247",
+      "target_inst": "civil",
+      "target": "231",
+      "mentions": 1,
+      "quotes": [
+        "article 231"
+      ],
+      "ok": true
+    },
+    {
+      "source": "249",
+      "target_inst": "civil",
+      "target": "231",
+      "mentions": 2,
+      "quotes": [
+        "article 231"
+      ],
+      "ok": true
+    },
+    {
+      "source": "250",
+      "target_inst": "civil",
+      "target": "231",
+      "mentions": 1,
+      "quotes": [
+        "article 231"
+      ],
+      "ok": true
+    },
+    {
+      "source": "251",
+      "target_inst": "civil",
+      "target": "243",
+      "mentions": 1,
+      "quotes": [
+        "article 243"
+      ],
+      "ok": true
+    },
+    {
+      "source": "251",
+      "target_inst": "civil",
+      "target": "231",
+      "mentions": 1,
+      "quotes": [
+        "article 231"
+      ],
+      "ok": true
+    },
+    {
+      "source": "251",
+      "target_inst": "civil",
+      "target": "247",
+      "mentions": 1,
+      "quotes": [
+        "articles 247, 248 and 249"
+      ],
+      "ok": true
+    },
+    {
+      "source": "251",
+      "target_inst": "civil",
+      "target": "248",
+      "mentions": 1,
+      "quotes": [
+        "articles 247, 248 and 249"
+      ],
+      "ok": true
+    },
+    {
+      "source": "251",
+      "target_inst": "civil",
+      "target": "249",
+      "mentions": 1,
+      "quotes": [
+        "articles 247, 248 and 249"
+      ],
+      "ok": true
+    },
+    {
+      "source": "305",
+      "target_inst": "civil",
+      "target": "294",
+      "mentions": 1,
+      "quotes": [
+        "article 294"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "308",
+      "target_inst": "civil",
+      "target": "294",
+      "mentions": 1,
+      "quotes": [
+        "articles 294 and 305"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "308",
+      "target_inst": "civil",
+      "target": "305",
+      "mentions": 1,
+      "quotes": [
+        "articles 294 and 305"
+      ],
+      "ok": true
+    },
+    {
+      "source": "368",
+      "target_inst": "civil",
+      "target": "287",
+      "mentions": 1,
+      "quotes": [
+        "article 287"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "373",
+      "target_inst": "civil",
+      "target": "370",
+      "mentions": 1,
+      "quotes": [
+        "article 370"
+      ],
+      "ok": true
+    },
+    {
+      "source": "387",
+      "target_inst": "civil",
+      "target": "383",
+      "mentions": 1,
+      "quotes": [
+        "article 383"
+      ],
+      "ok": true
+    },
+    {
+      "source": "448",
+      "target_inst": "civil",
+      "target": "546",
+      "mentions": 1,
+      "quotes": [
+        "articles 546 and 548"
+      ],
+      "ok": true
+    },
+    {
+      "source": "448",
+      "target_inst": "civil",
+      "target": "548",
+      "mentions": 1,
+      "quotes": [
+        "articles 546 and 548"
+      ],
+      "ok": true
+    },
+    {
+      "source": "454",
+      "target_inst": "civil",
+      "target": "447",
+      "mentions": 1,
+      "quotes": [
+        "article 447"
+      ],
+      "ok": true
+    },
+    {
+      "source": "455",
+      "target_inst": "civil",
+      "target": "450",
+      "mentions": 1,
+      "quotes": [
+        "article 450"
+      ],
+      "ok": true
+    },
+    {
+      "source": "456",
+      "target_inst": "civil",
+      "target": "2176",
+      "mentions": 1,
+      "quotes": [
+        "article 2176"
+      ],
+      "ok": true
+    },
+    {
+      "source": "489",
+      "target_inst": "civil",
+      "target": "492",
+      "mentions": 1,
+      "quotes": [
+        "article 492"
+      ],
+      "ok": true
+    },
+    {
+      "source": "495",
+      "target_inst": "civil",
+      "target": "498",
+      "mentions": 1,
+      "quotes": [
+        "article 498"
+      ],
+      "ok": true
+    },
+    {
+      "source": "549",
+      "target_inst": "civil",
+      "target": "546",
+      "mentions": 1,
+      "quotes": [
+        "article 546"
+      ],
+      "ok": true
+    },
+    {
+      "source": "549",
+      "target_inst": "civil",
+      "target": "443",
+      "mentions": 1,
+      "quotes": [
+        "article 443"
+      ],
+      "ok": true
+    },
+    {
+      "source": "555",
+      "target_inst": "civil",
+      "target": "537",
+      "mentions": 1,
+      "quotes": [
+        "article 537"
+      ],
+      "ok": true
+    },
+    {
+      "source": "598",
+      "target_inst": "civil",
+      "target": "758",
+      "mentions": 1,
+      "quotes": [
+        "articles 758 and 759"
+      ],
+      "ok": true
+    },
+    {
+      "source": "598",
+      "target_inst": "civil",
+      "target": "759",
+      "mentions": 1,
+      "quotes": [
+        "articles 758 and 759"
+      ],
+      "ok": true
+    },
+    {
+      "source": "657",
+      "target_inst": "civil",
+      "target": "640",
+      "mentions": 1,
+      "quotes": [
+        "articles 640 and 641"
+      ],
+      "ok": true
+    },
+    {
+      "source": "657",
+      "target_inst": "civil",
+      "target": "641",
+      "mentions": 1,
+      "quotes": [
+        "articles 640 and 641"
+      ],
+      "ok": true
+    },
+    {
+      "source": "669",
+      "target_inst": "civil",
+      "target": "670",
+      "mentions": 1,
+      "quotes": [
+        "article 670"
+      ],
+      "ok": true
+    },
+    {
+      "source": "672",
+      "target_inst": "civil",
+      "target": "670",
+      "mentions": 1,
+      "quotes": [
+        "article 670"
+      ],
+      "ok": true
+    },
+    {
+      "source": "673",
+      "target_inst": "civil",
+      "target": "671",
+      "mentions": 1,
+      "quotes": [
+        "article 671"
+      ],
+      "ok": true
+    },
+    {
+      "source": "673",
+      "target_inst": "civil",
+      "target": "670",
+      "mentions": 1,
+      "quotes": [
+        "article 670"
+      ],
+      "ok": true
+    },
+    {
+      "source": "718",
+      "target_inst": "civil",
+      "target": "438",
+      "mentions": 1,
+      "quotes": [
+        "article 438"
+      ],
+      "ok": true
+    },
+    {
+      "source": "747",
+      "target_inst": "civil",
+      "target": "749",
+      "mentions": 1,
+      "quotes": [
+        "article 749"
+      ],
+      "ok": true
+    },
+    {
+      "source": "752",
+      "target_inst": "civil",
+      "target": "750",
+      "mentions": 1,
+      "quotes": [
+        "article 750"
+      ],
+      "ok": true
+    },
+    {
+      "source": "763",
+      "target_inst": "civil",
+      "target": "760",
+      "mentions": 1,
+      "quotes": [
+        "article 760"
+      ],
+      "ok": true
+    },
+    {
+      "source": "768",
+      "target_inst": "civil",
+      "target": "760",
+      "mentions": 1,
+      "quotes": [
+        "article 760"
+      ],
+      "ok": true
+    },
+    {
+      "source": "771",
+      "target_inst": "civil",
+      "target": "752",
+      "mentions": 1,
+      "quotes": [
+        "article 752"
+      ],
+      "ok": true
+    },
+    {
+      "source": "771",
+      "target_inst": "civil",
+      "target": "911",
+      "mentions": 1,
+      "quotes": [
+        "articles 911 and 912"
+      ],
+      "ok": true
+    },
+    {
+      "source": "771",
+      "target_inst": "civil",
+      "target": "912",
+      "mentions": 1,
+      "quotes": [
+        "articles 911 and 912"
+      ],
+      "ok": true
+    },
+    {
+      "source": "809",
+      "target_inst": "civil",
+      "target": "805",
+      "mentions": 1,
+      "quotes": [
+        "article 805"
+      ],
+      "ok": true
+    },
+    {
+      "source": "820",
+      "target_inst": "civil",
+      "target": "805",
+      "mentions": 1,
+      "quotes": [
+        "article 805"
+      ],
+      "ok": true
+    },
+    {
+      "source": "867",
+      "target_inst": "civil",
+      "target": "863",
+      "mentions": 2,
+      "quotes": [
+        "article 863"
+      ],
+      "ok": true
+    },
+    {
+      "source": "869",
+      "target_inst": "civil",
+      "target": "863",
+      "mentions": 1,
+      "quotes": [
+        "article 863"
+      ],
+      "ok": true
+    },
+    {
+      "source": "887",
+      "target_inst": "civil",
+      "target": "287",
+      "mentions": 1,
+      "quotes": [
+        "article 287"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "957",
+      "target_inst": "civil",
+      "target": "928",
+      "mentions": 1,
+      "quotes": [
+        "article 928"
+      ],
+      "ok": true
+    },
+    {
+      "source": "962",
+      "target_inst": "civil",
+      "target": "1006",
+      "mentions": 1,
+      "quotes": [
+        "article 1006"
+      ],
+      "ok": true
+    },
+    {
+      "source": "962",
+      "target_inst": "civil",
+      "target": "987",
+      "mentions": 1,
+      "quotes": [
+        "article 987, paragraph 2"
+      ],
+      "ok": true
+    },
+    {
+      "source": "983",
+      "target_inst": "civil",
+      "target": "895",
+      "mentions": 1,
+      "quotes": [
+        "article 895"
+      ],
+      "ok": true
+    },
+    {
+      "source": "995",
+      "target_inst": "civil",
+      "target": "1001",
+      "mentions": 1,
+      "quotes": [
+        "article 1001"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1025",
+      "target_inst": "civil",
+      "target": "41",
+      "mentions": 1,
+      "quotes": [
+        "article 41"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1028",
+      "target_inst": "civil",
+      "target": "739",
+      "mentions": 1,
+      "quotes": [
+        "article 739"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1029",
+      "target_inst": "civil",
+      "target": "1013",
+      "mentions": 1,
+      "quotes": [
+        "article 1013"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1034",
+      "target_inst": "civil",
+      "target": "1032",
+      "mentions": 1,
+      "quotes": [
+        "article 1032"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1044",
+      "target_inst": "civil",
+      "target": "1030",
+      "mentions": 1,
+      "quotes": [
+        "article 1030"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1059",
+      "target_inst": "civil",
+      "target": "2239",
+      "mentions": 1,
+      "quotes": [
+        "articles 2239 to 2251"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1059",
+      "target_inst": "civil",
+      "target": "2251",
+      "mentions": 1,
+      "quotes": [
+        "articles 2239 to 2251"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1059",
+      "target_inst": "civil",
+      "target": "2244",
+      "mentions": 1,
+      "quotes": [
+        "article 2244, No. 8"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1083",
+      "target_inst": "civil",
+      "target": "494",
+      "mentions": 1,
+      "quotes": [
+        "article 494"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1128",
+      "target_inst": "civil",
+      "target": "526",
+      "mentions": 1,
+      "quotes": [
+        "articles 526, 527, 528, and 529"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1128",
+      "target_inst": "civil",
+      "target": "527",
+      "mentions": 1,
+      "quotes": [
+        "articles 526, 527, 528, and 529"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1128",
+      "target_inst": "civil",
+      "target": "528",
+      "mentions": 1,
+      "quotes": [
+        "articles 526, 527, 528, and 529"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1128",
+      "target_inst": "civil",
+      "target": "529",
+      "mentions": 1,
+      "quotes": [
+        "articles 526, 527, 528, and 529"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1132",
+      "target_inst": "civil",
+      "target": "559",
+      "mentions": 1,
+      "quotes": [
+        "articles 559 and 1505"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1132",
+      "target_inst": "civil",
+      "target": "1505",
+      "mentions": 1,
+      "quotes": [
+        "articles 559 and 1505"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1140",
+      "target_inst": "civil",
+      "target": "1132",
+      "mentions": 1,
+      "quotes": [
+        "articles 1132"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1140",
+      "target_inst": "civil",
+      "target": "559",
+      "mentions": 1,
+      "quotes": [
+        "articles 559, 1505, and 1133"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1140",
+      "target_inst": "civil",
+      "target": "1505",
+      "mentions": 1,
+      "quotes": [
+        "articles 559, 1505, and 1133"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1140",
+      "target_inst": "civil",
+      "target": "1133",
+      "mentions": 1,
+      "quotes": [
+        "articles 559, 1505, and 1133"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1143",
+      "target_inst": "civil",
+      "target": "649",
+      "mentions": 1,
+      "quotes": [
+        "article 649"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1148",
+      "target_inst": "civil",
+      "target": "1140",
+      "mentions": 1,
+      "quotes": [
+        "articles 1140 to 1142, and 1144 to 1147"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1148",
+      "target_inst": "civil",
+      "target": "1142",
+      "mentions": 1,
+      "quotes": [
+        "articles 1140 to 1142, and 1144 to 1147"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1148",
+      "target_inst": "civil",
+      "target": "1144",
+      "mentions": 1,
+      "quotes": [
+        "articles 1140 to 1142, and 1144 to 1147"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1148",
+      "target_inst": "civil",
+      "target": "1147",
+      "mentions": 1,
+      "quotes": [
+        "articles 1140 to 1142, and 1144 to 1147"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1161",
+      "target_inst": "civil",
+      "target": "2177",
+      "mentions": 1,
+      "quotes": [
+        "article 2177"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1165",
+      "target_inst": "civil",
+      "target": "1170",
+      "mentions": 1,
+      "quotes": [
+        "article 1170"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1173",
+      "target_inst": "civil",
+      "target": "1171",
+      "mentions": 1,
+      "quotes": [
+        "articles 1171 and 2201, paragraph 2"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1173",
+      "target_inst": "civil",
+      "target": "2201",
+      "mentions": 1,
+      "quotes": [
+        "articles 1171 and 2201, paragraph 2"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1180",
+      "target_inst": "civil",
+      "target": "1197",
+      "mentions": 1,
+      "quotes": [
+        "article 1197"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1190",
+      "target_inst": "civil",
+      "target": "1187",
+      "mentions": 1,
+      "quotes": [
+        "article 1187"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1191",
+      "target_inst": "civil",
+      "target": "1385",
+      "mentions": 1,
+      "quotes": [
+        "articles 1385 and 1388"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1191",
+      "target_inst": "civil",
+      "target": "1388",
+      "mentions": 1,
+      "quotes": [
+        "articles 1385 and 1388"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1194",
+      "target_inst": "civil",
+      "target": "1189",
+      "mentions": 1,
+      "quotes": [
+        "article 1189"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1215",
+      "target_inst": "civil",
+      "target": "1219",
+      "mentions": 1,
+      "quotes": [
+        "article 1219"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1239",
+      "target_inst": "civil",
+      "target": "1427",
+      "mentions": 1,
+      "quotes": [
+        "article 1427"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1265",
+      "target_inst": "civil",
+      "target": "1165",
+      "mentions": 1,
+      "quotes": [
+        "article 1165"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1287",
+      "target_inst": "civil",
+      "target": "301",
+      "mentions": 1,
+      "quotes": [
+        "article 301"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "1290",
+      "target_inst": "civil",
+      "target": "1279",
+      "mentions": 1,
+      "quotes": [
+        "article 1279"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1293",
+      "target_inst": "civil",
+      "target": "1236",
+      "mentions": 1,
+      "quotes": [
+        "articles 1236 and 1237"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1293",
+      "target_inst": "civil",
+      "target": "1237",
+      "mentions": 1,
+      "quotes": [
+        "articles 1236 and 1237"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1329",
+      "target_inst": "civil",
+      "target": "1327",
+      "mentions": 1,
+      "quotes": [
+        "article 1327"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1358",
+      "target_inst": "civil",
+      "target": "1403",
+      "mentions": 1,
+      "quotes": [
+        "articles 1403, No. 2, and 1405"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1358",
+      "target_inst": "civil",
+      "target": "1405",
+      "mentions": 1,
+      "quotes": [
+        "articles 1403, No. 2, and 1405"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1386",
+      "target_inst": "civil",
+      "target": "1381",
+      "mentions": 1,
+      "quotes": [
+        "article 1381"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1404",
+      "target_inst": "civil",
+      "target": "1317",
+      "mentions": 1,
+      "quotes": [
+        "article 1317"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1405",
+      "target_inst": "civil",
+      "target": "1403",
+      "mentions": 1,
+      "quotes": [
+        "article 1403"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1406",
+      "target_inst": "civil",
+      "target": "1357",
+      "mentions": 1,
+      "quotes": [
+        "Article 1357"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1447",
+      "target_inst": "civil",
+      "target": "1442",
+      "mentions": 1,
+      "quotes": [
+        "article 1442"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1480",
+      "target_inst": "civil",
+      "target": "1163",
+      "mentions": 1,
+      "quotes": [
+        "articles 1163 to 1165, and 1262"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1480",
+      "target_inst": "civil",
+      "target": "1165",
+      "mentions": 1,
+      "quotes": [
+        "articles 1163 to 1165, and 1262"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1480",
+      "target_inst": "civil",
+      "target": "1262",
+      "mentions": 1,
+      "quotes": [
+        "articles 1163 to 1165, and 1262"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1489",
+      "target_inst": "civil",
+      "target": "290",
+      "mentions": 1,
+      "quotes": [
+        "article 290"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "1490",
+      "target_inst": "civil",
+      "target": "191",
+      "mentions": 1,
+      "quotes": [
+        "article 191"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "1496",
+      "target_inst": "civil",
+      "target": "1497",
+      "mentions": 1,
+      "quotes": [
+        "articles 1497 to 1501"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1496",
+      "target_inst": "civil",
+      "target": "1501",
+      "mentions": 1,
+      "quotes": [
+        "articles 1497 to 1501"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1501",
+      "target_inst": "civil",
+      "target": "1498",
+      "mentions": 1,
+      "quotes": [
+        "article 1498"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1523",
+      "target_inst": "civil",
+      "target": "1503",
+      "mentions": 1,
+      "quotes": [
+        "article 1503"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1525",
+      "target_inst": "civil",
+      "target": "1525",
+      "mentions": 1,
+      "quotes": [
+        "articles 1525 to 1535"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1525",
+      "target_inst": "civil",
+      "target": "1535",
+      "mentions": 1,
+      "quotes": [
+        "articles 1525 to 1535"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1536",
+      "target_inst": "civil",
+      "target": "1198",
+      "mentions": 1,
+      "quotes": [
+        "article 1198"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1538",
+      "target_inst": "civil",
+      "target": "1189",
+      "mentions": 1,
+      "quotes": [
+        "article 1189"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1543",
+      "target_inst": "civil",
+      "target": "1539",
+      "mentions": 1,
+      "quotes": [
+        "articles 1539 and 1542"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1543",
+      "target_inst": "civil",
+      "target": "1542",
+      "mentions": 1,
+      "quotes": [
+        "articles 1539 and 1542"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1567",
+      "target_inst": "civil",
+      "target": "1561",
+      "mentions": 1,
+      "quotes": [
+        "articles 1561, 1562, 1564, 1565 and 1566"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1567",
+      "target_inst": "civil",
+      "target": "1562",
+      "mentions": 1,
+      "quotes": [
+        "articles 1561, 1562, 1564, 1565 and 1566"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1567",
+      "target_inst": "civil",
+      "target": "1564",
+      "mentions": 1,
+      "quotes": [
+        "articles 1561, 1562, 1564, 1565 and 1566"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1567",
+      "target_inst": "civil",
+      "target": "1565",
+      "mentions": 1,
+      "quotes": [
+        "articles 1561, 1562, 1564, 1565 and 1566"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1567",
+      "target_inst": "civil",
+      "target": "1566",
+      "mentions": 1,
+      "quotes": [
+        "articles 1561, 1562, 1564, 1565 and 1566"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1580",
+      "target_inst": "civil",
+      "target": "1567",
+      "mentions": 1,
+      "quotes": [
+        "article 1567"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1588",
+      "target_inst": "civil",
+      "target": "1523",
+      "mentions": 1,
+      "quotes": [
+        "article 1523"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1591",
+      "target_inst": "civil",
+      "target": "1191",
+      "mentions": 1,
+      "quotes": [
+        "article 1191"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1595",
+      "target_inst": "civil",
+      "target": "1596",
+      "mentions": 1,
+      "quotes": [
+        "article 1596"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1599",
+      "target_inst": "civil",
+      "target": "1191",
+      "mentions": 1,
+      "quotes": [
+        "article 1191"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1599",
+      "target_inst": "civil",
+      "target": "1526",
+      "mentions": 1,
+      "quotes": [
+        "article 1526"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1601",
+      "target_inst": "civil",
+      "target": "1616",
+      "mentions": 1,
+      "quotes": [
+        "article 1616"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1604",
+      "target_inst": "civil",
+      "target": "1602",
+      "mentions": 1,
+      "quotes": [
+        "article 1602"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1605",
+      "target_inst": "civil",
+      "target": "1602",
+      "mentions": 1,
+      "quotes": [
+        "articles 1602 and 1604"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1605",
+      "target_inst": "civil",
+      "target": "1604",
+      "mentions": 1,
+      "quotes": [
+        "articles 1602 and 1604"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1606",
+      "target_inst": "civil",
+      "target": "1601",
+      "mentions": 1,
+      "quotes": [
+        "article 1601"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1607",
+      "target_inst": "civil",
+      "target": "1616",
+      "mentions": 1,
+      "quotes": [
+        "article 1616"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1611",
+      "target_inst": "civil",
+      "target": "498",
+      "mentions": 1,
+      "quotes": [
+        "article 498"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1624",
+      "target_inst": "civil",
+      "target": "1475",
+      "mentions": 1,
+      "quotes": [
+        "article 1475"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1628",
+      "target_inst": "civil",
+      "target": "1616",
+      "mentions": 1,
+      "quotes": [
+        "article 1616"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1646",
+      "target_inst": "civil",
+      "target": "1490",
+      "mentions": 1,
+      "quotes": [
+        "articles 1490 and 1491"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1646",
+      "target_inst": "civil",
+      "target": "1491",
+      "mentions": 1,
+      "quotes": [
+        "articles 1490 and 1491"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1659",
+      "target_inst": "civil",
+      "target": "1654",
+      "mentions": 1,
+      "quotes": [
+        "articles 1654 and 1657"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1659",
+      "target_inst": "civil",
+      "target": "1657",
+      "mentions": 1,
+      "quotes": [
+        "articles 1654 and 1657"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1663",
+      "target_inst": "civil",
+      "target": "1654",
+      "mentions": 1,
+      "quotes": [
+        "article 1654"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1670",
+      "target_inst": "civil",
+      "target": "1682",
+      "mentions": 1,
+      "quotes": [
+        "articles 1682 and 1687"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1670",
+      "target_inst": "civil",
+      "target": "1687",
+      "mentions": 1,
+      "quotes": [
+        "articles 1682 and 1687"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1673",
+      "target_inst": "civil",
+      "target": "1682",
+      "mentions": 1,
+      "quotes": [
+        "articles 1682 and 1687"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1673",
+      "target_inst": "civil",
+      "target": "1687",
+      "mentions": 1,
+      "quotes": [
+        "articles 1682 and 1687"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1673",
+      "target_inst": "civil",
+      "target": "1657",
+      "mentions": 1,
+      "quotes": [
+        "article 1657"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1674",
+      "target_inst": "civil",
+      "target": "539",
+      "mentions": 1,
+      "quotes": [
+        "article 539"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1675",
+      "target_inst": "civil",
+      "target": "1673",
+      "mentions": 1,
+      "quotes": [
+        "article 1673"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1675",
+      "target_inst": "civil",
+      "target": "1682",
+      "mentions": 1,
+      "quotes": [
+        "articles 1682 and 1687"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1675",
+      "target_inst": "civil",
+      "target": "1687",
+      "mentions": 1,
+      "quotes": [
+        "articles 1682 and 1687"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1679",
+      "target_inst": "civil",
+      "target": "1251",
+      "mentions": 1,
+      "quotes": [
+        "article 1251"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1733",
+      "target_inst": "civil",
+      "target": "1734",
+      "mentions": 1,
+      "quotes": [
+        "articles 1734, 1735, and 1745, Nos. 5, 6, and 7"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1733",
+      "target_inst": "civil",
+      "target": "1735",
+      "mentions": 1,
+      "quotes": [
+        "articles 1734, 1735, and 1745, Nos. 5, 6, and 7"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1733",
+      "target_inst": "civil",
+      "target": "1745",
+      "mentions": 1,
+      "quotes": [
+        "articles 1734, 1735, and 1745, Nos. 5, 6, and 7"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1733",
+      "target_inst": "civil",
+      "target": "7",
+      "mentions": 1,
+      "quotes": [
+        "articles 1734, 1735, and 1745, Nos. 5, 6, and 7"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1733",
+      "target_inst": "civil",
+      "target": "1755",
+      "mentions": 1,
+      "quotes": [
+        "articles 1755 and 1756"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1733",
+      "target_inst": "civil",
+      "target": "1756",
+      "mentions": 1,
+      "quotes": [
+        "articles 1755 and 1756"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1735",
+      "target_inst": "civil",
+      "target": "1733",
+      "mentions": 1,
+      "quotes": [
+        "article 1733"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1736",
+      "target_inst": "civil",
+      "target": "1738",
+      "mentions": 1,
+      "quotes": [
+        "article 1738"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1739",
+      "target_inst": "civil",
+      "target": "1734",
+      "mentions": 1,
+      "quotes": [
+        "article 1734, No. 2"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1754",
+      "target_inst": "civil",
+      "target": "1733",
+      "mentions": 1,
+      "quotes": [
+        "articles 1733 to 1753"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1754",
+      "target_inst": "civil",
+      "target": "1753",
+      "mentions": 1,
+      "quotes": [
+        "articles 1733 to 1753"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1754",
+      "target_inst": "civil",
+      "target": "1998",
+      "mentions": 1,
+      "quotes": [
+        "articles 1998 and 2000 to 2003"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1754",
+      "target_inst": "civil",
+      "target": "2000",
+      "mentions": 1,
+      "quotes": [
+        "articles 1998 and 2000 to 2003"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1754",
+      "target_inst": "civil",
+      "target": "2003",
+      "mentions": 1,
+      "quotes": [
+        "articles 1998 and 2000 to 2003"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1756",
+      "target_inst": "civil",
+      "target": "1733",
+      "mentions": 1,
+      "quotes": [
+        "articles 1733 and 1755"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1756",
+      "target_inst": "civil",
+      "target": "1755",
+      "mentions": 1,
+      "quotes": [
+        "articles 1733 and 1755"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1757",
+      "target_inst": "civil",
+      "target": "1733",
+      "mentions": 1,
+      "quotes": [
+        "articles 1733 and 1755"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1757",
+      "target_inst": "civil",
+      "target": "1755",
+      "mentions": 1,
+      "quotes": [
+        "articles 1733 and 1755"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1764",
+      "target_inst": "civil",
+      "target": "2206",
+      "mentions": 1,
+      "quotes": [
+        "Article 2206"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1768",
+      "target_inst": "civil",
+      "target": "1772",
+      "mentions": 1,
+      "quotes": [
+        "article 1772"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1769",
+      "target_inst": "civil",
+      "target": "1825",
+      "mentions": 1,
+      "quotes": [
+        "article 1825"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1792",
+      "target_inst": "civil",
+      "target": "1252",
+      "mentions": 1,
+      "quotes": [
+        "article 1252"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1803",
+      "target_inst": "civil",
+      "target": "1801",
+      "mentions": 1,
+      "quotes": [
+        "article 1801"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1809",
+      "target_inst": "civil",
+      "target": "1807",
+      "mentions": 1,
+      "quotes": [
+        "article 1807"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1811",
+      "target_inst": "civil",
+      "target": "291",
+      "mentions": 1,
+      "quotes": [
+        "article 291"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "1814",
+      "target_inst": "civil",
+      "target": "1827",
+      "mentions": 1,
+      "quotes": [
+        "article 1827"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1819",
+      "target_inst": "civil",
+      "target": "1818",
+      "mentions": 4,
+      "quotes": [
+        "article 1818"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1824",
+      "target_inst": "civil",
+      "target": "1822",
+      "mentions": 1,
+      "quotes": [
+        "articles 1822 and 1823"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1824",
+      "target_inst": "civil",
+      "target": "1823",
+      "mentions": 1,
+      "quotes": [
+        "articles 1822 and 1823"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1831",
+      "target_inst": "civil",
+      "target": "1813",
+      "mentions": 1,
+      "quotes": [
+        "article 1813 or 1814"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1831",
+      "target_inst": "civil",
+      "target": "1814",
+      "mentions": 1,
+      "quotes": [
+        "article 1813 or 1814"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1832",
+      "target_inst": "civil",
+      "target": "1833",
+      "mentions": 1,
+      "quotes": [
+        "article 1833"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1832",
+      "target_inst": "civil",
+      "target": "1834",
+      "mentions": 1,
+      "quotes": [
+        "article 1834"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1834",
+      "target_inst": "civil",
+      "target": "1825",
+      "mentions": 1,
+      "quotes": [
+        "article 1825"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1837",
+      "target_inst": "civil",
+      "target": "1835",
+      "mentions": 1,
+      "quotes": [
+        "article 1835"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1839",
+      "target_inst": "civil",
+      "target": "1797",
+      "mentions": 1,
+      "quotes": [
+        "article 1797"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1840",
+      "target_inst": "civil",
+      "target": "1837",
+      "mentions": 1,
+      "quotes": [
+        "article 1837"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1841",
+      "target_inst": "civil",
+      "target": "1837",
+      "mentions": 1,
+      "quotes": [
+        "article 1837"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1841",
+      "target_inst": "civil",
+      "target": "1840",
+      "mentions": 1,
+      "quotes": [
+        "article 1840"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1847",
+      "target_inst": "civil",
+      "target": "1865",
+      "mentions": 1,
+      "quotes": [
+        "article 1865"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1849",
+      "target_inst": "civil",
+      "target": "1865",
+      "mentions": 1,
+      "quotes": [
+        "article 1865"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1851",
+      "target_inst": "civil",
+      "target": "1856",
+      "mentions": 1,
+      "quotes": [
+        "articles 1856 and 1857"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1851",
+      "target_inst": "civil",
+      "target": "1857",
+      "mentions": 1,
+      "quotes": [
+        "articles 1856 and 1857"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1852",
+      "target_inst": "civil",
+      "target": "1848",
+      "mentions": 1,
+      "quotes": [
+        "article 1848"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1853",
+      "target_inst": "civil",
+      "target": "1844",
+      "mentions": 1,
+      "quotes": [
+        "article 1844"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1859",
+      "target_inst": "civil",
+      "target": "1865",
+      "mentions": 1,
+      "quotes": [
+        "article 1865"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1859",
+      "target_inst": "civil",
+      "target": "1847",
+      "mentions": 1,
+      "quotes": [
+        "articles 1847 and 1858"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1859",
+      "target_inst": "civil",
+      "target": "1858",
+      "mentions": 1,
+      "quotes": [
+        "articles 1847 and 1858"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1864",
+      "target_inst": "civil",
+      "target": "1860",
+      "mentions": 1,
+      "quotes": [
+        "article 1860"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1865",
+      "target_inst": "civil",
+      "target": "1844",
+      "mentions": 1,
+      "quotes": [
+        "article 1844"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1867",
+      "target_inst": "civil",
+      "target": "1844",
+      "mentions": 1,
+      "quotes": [
+        "article 1844"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1916",
+      "target_inst": "civil",
+      "target": "1544",
+      "mentions": 1,
+      "quotes": [
+        "article 1544"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1944",
+      "target_inst": "civil",
+      "target": "1951",
+      "mentions": 1,
+      "quotes": [
+        "article 1951"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1948",
+      "target_inst": "civil",
+      "target": "765",
+      "mentions": 1,
+      "quotes": [
+        "article 765"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1950",
+      "target_inst": "civil",
+      "target": "1941",
+      "mentions": 1,
+      "quotes": [
+        "articles 1941 and 1949"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1950",
+      "target_inst": "civil",
+      "target": "1949",
+      "mentions": 1,
+      "quotes": [
+        "articles 1941 and 1949"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1955",
+      "target_inst": "civil",
+      "target": "1249",
+      "mentions": 1,
+      "quotes": [
+        "articles 1249 and 1250"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1955",
+      "target_inst": "civil",
+      "target": "1250",
+      "mentions": 1,
+      "quotes": [
+        "articles 1249 and 1250"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1959",
+      "target_inst": "civil",
+      "target": "2212",
+      "mentions": 1,
+      "quotes": [
+        "article 2212"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1983",
+      "target_inst": "civil",
+      "target": "1896",
+      "mentions": 1,
+      "quotes": [
+        "article 1896"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1985",
+      "target_inst": "civil",
+      "target": "1212",
+      "mentions": 1,
+      "quotes": [
+        "articles 1212 and 1214"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1985",
+      "target_inst": "civil",
+      "target": "1214",
+      "mentions": 1,
+      "quotes": [
+        "articles 1212 and 1214"
+      ],
+      "ok": true
+    },
+    {
+      "source": "1997",
+      "target_inst": "civil",
+      "target": "2168",
+      "mentions": 1,
+      "quotes": [
+        "article 2168"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2003",
+      "target_inst": "civil",
+      "target": "1998",
+      "mentions": 1,
+      "quotes": [
+        "articles 1998 to 2001"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2003",
+      "target_inst": "civil",
+      "target": "2001",
+      "mentions": 1,
+      "quotes": [
+        "articles 1998 to 2001"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2012",
+      "target_inst": "civil",
+      "target": "739",
+      "mentions": 1,
+      "quotes": [
+        "article 739"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2017",
+      "target_inst": "civil",
+      "target": "2014",
+      "mentions": 1,
+      "quotes": [
+        "article 2014 and 2016"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2017",
+      "target_inst": "civil",
+      "target": "2016",
+      "mentions": 1,
+      "quotes": [
+        "article 2014 and 2016"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2038",
+      "target_inst": "civil",
+      "target": "1330",
+      "mentions": 1,
+      "quotes": [
+        "article 1330"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2044",
+      "target_inst": "civil",
+      "target": "2038",
+      "mentions": 1,
+      "quotes": [
+        "articles 2038, 2039, and 2040"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2044",
+      "target_inst": "civil",
+      "target": "2039",
+      "mentions": 1,
+      "quotes": [
+        "articles 2038, 2039, and 2040"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2044",
+      "target_inst": "civil",
+      "target": "2040",
+      "mentions": 1,
+      "quotes": [
+        "articles 2038, 2039, and 2040"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2050",
+      "target_inst": "civil",
+      "target": "1236",
+      "mentions": 1,
+      "quotes": [
+        "articles 1236 and 1237"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2050",
+      "target_inst": "civil",
+      "target": "1237",
+      "mentions": 1,
+      "quotes": [
+        "articles 1236 and 1237"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2062",
+      "target_inst": "civil",
+      "target": "2059",
+      "mentions": 1,
+      "quotes": [
+        "article 2059"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2062",
+      "target_inst": "civil",
+      "target": "2058",
+      "mentions": 1,
+      "quotes": [
+        "article 2058"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2082",
+      "target_inst": "civil",
+      "target": "2056",
+      "mentions": 1,
+      "quotes": [
+        "article 2056"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2086",
+      "target_inst": "civil",
+      "target": "2052",
+      "mentions": 1,
+      "quotes": [
+        "article 2052"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2125",
+      "target_inst": "civil",
+      "target": "2085",
+      "mentions": 1,
+      "quotes": [
+        "article 2085"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2139",
+      "target_inst": "civil",
+      "target": "2085",
+      "mentions": 1,
+      "quotes": [
+        "article 2085"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2139",
+      "target_inst": "civil",
+      "target": "2089",
+      "mentions": 1,
+      "quotes": [
+        "articles 2089 to 2091"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2139",
+      "target_inst": "civil",
+      "target": "2091",
+      "mentions": 1,
+      "quotes": [
+        "articles 2089 to 2091"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2144",
+      "target_inst": "civil",
+      "target": "1317",
+      "mentions": 1,
+      "quotes": [
+        "articles 1317, 1403, No. 1, and 1404"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2144",
+      "target_inst": "civil",
+      "target": "1403",
+      "mentions": 1,
+      "quotes": [
+        "articles 1317, 1403, No. 1, and 1404"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2144",
+      "target_inst": "civil",
+      "target": "1404",
+      "mentions": 1,
+      "quotes": [
+        "articles 1317, 1403, No. 1, and 1404"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2153",
+      "target_inst": "civil",
+      "target": "2144",
+      "mentions": 1,
+      "quotes": [
+        "article 2144"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2158",
+      "target_inst": "civil",
+      "target": "1984",
+      "mentions": 1,
+      "quotes": [
+        "article 1984"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2171",
+      "target_inst": "civil",
+      "target": "719",
+      "mentions": 1,
+      "quotes": [
+        "articles 719 and 720"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2171",
+      "target_inst": "civil",
+      "target": "720",
+      "mentions": 1,
+      "quotes": [
+        "articles 719 and 720"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2172",
+      "target_inst": "civil",
+      "target": "546",
+      "mentions": 1,
+      "quotes": [
+        "article 546"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2173",
+      "target_inst": "civil",
+      "target": "1236",
+      "mentions": 1,
+      "quotes": [
+        "articles 1236 and 1237"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2173",
+      "target_inst": "civil",
+      "target": "1237",
+      "mentions": 1,
+      "quotes": [
+        "articles 1236 and 1237"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2178",
+      "target_inst": "civil",
+      "target": "1172",
+      "mentions": 1,
+      "quotes": [
+        "articles 1172 to 1174"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2178",
+      "target_inst": "civil",
+      "target": "1174",
+      "mentions": 1,
+      "quotes": [
+        "articles 1172 to 1174"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2180",
+      "target_inst": "civil",
+      "target": "2176",
+      "mentions": 2,
+      "quotes": [
+        "article 2176"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2184",
+      "target_inst": "civil",
+      "target": "2180",
+      "mentions": 1,
+      "quotes": [
+        "article 2180"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2192",
+      "target_inst": "civil",
+      "target": "1723",
+      "mentions": 1,
+      "quotes": [
+        "article 1723"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2195",
+      "target_inst": "civil",
+      "target": "1157",
+      "mentions": 1,
+      "quotes": [
+        "article 1157"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2206",
+      "target_inst": "civil",
+      "target": "291",
+      "mentions": 1,
+      "quotes": [
+        "article 291"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "2219",
+      "target_inst": "civil",
+      "target": "309",
+      "mentions": 1,
+      "quotes": [
+        "article 309"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2219",
+      "target_inst": "civil",
+      "target": "21",
+      "mentions": 1,
+      "quotes": [
+        "articles 21, 26, 27, 28, 29, 30, 32, 34, and 35"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2219",
+      "target_inst": "civil",
+      "target": "26",
+      "mentions": 1,
+      "quotes": [
+        "articles 21, 26, 27, 28, 29, 30, 32, 34, and 35"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2219",
+      "target_inst": "civil",
+      "target": "27",
+      "mentions": 1,
+      "quotes": [
+        "articles 21, 26, 27, 28, 29, 30, 32, 34, and 35"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2219",
+      "target_inst": "civil",
+      "target": "28",
+      "mentions": 1,
+      "quotes": [
+        "articles 21, 26, 27, 28, 29, 30, 32, 34, and 35"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2219",
+      "target_inst": "civil",
+      "target": "29",
+      "mentions": 1,
+      "quotes": [
+        "articles 21, 26, 27, 28, 29, 30, 32, 34, and 35"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2219",
+      "target_inst": "civil",
+      "target": "30",
+      "mentions": 1,
+      "quotes": [
+        "articles 21, 26, 27, 28, 29, 30, 32, 34, and 35"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2219",
+      "target_inst": "civil",
+      "target": "32",
+      "mentions": 1,
+      "quotes": [
+        "articles 21, 26, 27, 28, 29, 30, 32, 34, and 35"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2219",
+      "target_inst": "civil",
+      "target": "34",
+      "mentions": 1,
+      "quotes": [
+        "articles 21, 26, 27, 28, 29, 30, 32, 34, and 35"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2219",
+      "target_inst": "civil",
+      "target": "35",
+      "mentions": 1,
+      "quotes": [
+        "articles 21, 26, 27, 28, 29, 30, 32, 34, and 35"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2222",
+      "target_inst": "civil",
+      "target": "1157",
+      "mentions": 1,
+      "quotes": [
+        "article 1157"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2243",
+      "target_inst": "civil",
+      "target": "2241",
+      "mentions": 1,
+      "quotes": [
+        "article 2241"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2243",
+      "target_inst": "civil",
+      "target": "2242",
+      "mentions": 1,
+      "quotes": [
+        "article 2242"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2244",
+      "target_inst": "civil",
+      "target": "2241",
+      "mentions": 3,
+      "quotes": [
+        "articles 2241, No. 1, and 2242, No. 1"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2244",
+      "target_inst": "civil",
+      "target": "2242",
+      "mentions": 3,
+      "quotes": [
+        "articles 2241, No. 1, and 2242, No. 1"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2251",
+      "target_inst": "civil",
+      "target": "2244",
+      "mentions": 1,
+      "quotes": [
+        "article 2244"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2251",
+      "target_inst": "civil",
+      "target": "2245",
+      "mentions": 1,
+      "quotes": [
+        "article 2245"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2261",
+      "target_inst": "civil",
+      "target": "302",
+      "mentions": 1,
+      "quotes": [
+        "article 302"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "2262",
+      "target_inst": "civil",
+      "target": "320",
+      "mentions": 1,
+      "quotes": [
+        "article 320"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "2264",
+      "target_inst": "civil",
+      "target": "89",
+      "mentions": 1,
+      "quotes": [
+        "article 89"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "2264",
+      "target_inst": "civil",
+      "target": "287",
+      "mentions": 1,
+      "quotes": [
+        "article 287"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "2266",
+      "target_inst": "civil",
+      "target": "315",
+      "mentions": 1,
+      "quotes": [
+        "Article 315"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "2266",
+      "target_inst": "civil",
+      "target": "101",
+      "mentions": 1,
+      "quotes": [
+        "Articles 101 and 88"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "2266",
+      "target_inst": "civil",
+      "target": "88",
+      "mentions": 1,
+      "quotes": [
+        "Articles 101 and 88"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "2266",
+      "target_inst": "civil",
+      "target": "283",
+      "mentions": 1,
+      "quotes": [
+        "Articles 283, 284, and 289"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "2266",
+      "target_inst": "civil",
+      "target": "284",
+      "mentions": 1,
+      "quotes": [
+        "Articles 283, 284, and 289"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "2266",
+      "target_inst": "civil",
+      "target": "289",
+      "mentions": 1,
+      "quotes": [
+        "Articles 283, 284, and 289"
+      ],
+      "ok": false,
+      "finding": "civil-refs-dead-references"
+    },
+    {
+      "source": "2266",
+      "target_inst": "civil",
+      "target": "838",
+      "mentions": 1,
+      "quotes": [
+        "Article 838"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2266",
+      "target_inst": "civil",
+      "target": "1359",
+      "mentions": 1,
+      "quotes": [
+        "Articles 1359 to 1369"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2266",
+      "target_inst": "civil",
+      "target": "1369",
+      "mentions": 1,
+      "quotes": [
+        "Articles 1359 to 1369"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2266",
+      "target_inst": "civil",
+      "target": "476",
+      "mentions": 1,
+      "quotes": [
+        "Articles 476 to 481"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2266",
+      "target_inst": "civil",
+      "target": "481",
+      "mentions": 1,
+      "quotes": [
+        "Articles 476 to 481"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2266",
+      "target_inst": "civil",
+      "target": "2029",
+      "mentions": 1,
+      "quotes": [
+        "Articles 2029 to 2031"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2266",
+      "target_inst": "civil",
+      "target": "2031",
+      "mentions": 1,
+      "quotes": [
+        "Articles 2029 to 2031"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2267",
+      "target_inst": "civil",
+      "target": "29",
+      "mentions": 1,
+      "quotes": [
+        "Article 29"
+      ],
+      "ok": true
+    },
+    {
+      "source": "2267",
+      "target_inst": "civil",
+      "target": "33",
+      "mentions": 1,
+      "quotes": [
+        "Article 33"
+      ],
+      "ok": true
+    }
+  ],
+  "other_law": [],
+  "out_of_scope": {
+    "relative": 150,
+    "words": 0,
+    "division": 1,
+    "unread": 0
+  }
+}

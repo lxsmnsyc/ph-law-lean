@@ -1,0 +1,723 @@
+{
+  "instrument": "family",
+  "date": "2013-06-15",
+  "units": 257,
+  "units_with_text": 255,
+  "mentions": 76,
+  "refs": [
+    {
+      "source": "4",
+      "target_inst": "family",
+      "target": "35",
+      "mentions": 1,
+      "quotes": [
+        "Article 35"
+      ],
+      "ok": true
+    },
+    {
+      "source": "4",
+      "target_inst": "family",
+      "target": "45",
+      "mentions": 1,
+      "quotes": [
+        "Article 45"
+      ],
+      "ok": true
+    },
+    {
+      "source": "5",
+      "target_inst": "family",
+      "target": "37",
+      "mentions": 1,
+      "quotes": [
+        "Articles 37 and 38"
+      ],
+      "ok": true
+    },
+    {
+      "source": "5",
+      "target_inst": "family",
+      "target": "38",
+      "mentions": 1,
+      "quotes": [
+        "Articles 37 and 38"
+      ],
+      "ok": true
+    },
+    {
+      "source": "7",
+      "target_inst": "family",
+      "target": "31",
+      "mentions": 1,
+      "quotes": [
+        "Article 31"
+      ],
+      "ok": true
+    },
+    {
+      "source": "7",
+      "target_inst": "family",
+      "target": "32",
+      "mentions": 1,
+      "quotes": [
+        "Article 32"
+      ],
+      "ok": true
+    },
+    {
+      "source": "7",
+      "target_inst": "family",
+      "target": "10",
+      "mentions": 1,
+      "quotes": [
+        "Article 10"
+      ],
+      "ok": true
+    },
+    {
+      "source": "8",
+      "target_inst": "family",
+      "target": "29",
+      "mentions": 1,
+      "quotes": [
+        "Article 29"
+      ],
+      "ok": true
+    },
+    {
+      "source": "16",
+      "target_inst": "family",
+      "target": "7",
+      "mentions": 1,
+      "quotes": [
+        "Article 7"
+      ],
+      "ok": true
+    },
+    {
+      "source": "23",
+      "target_inst": "family",
+      "target": "6",
+      "mentions": 1,
+      "quotes": [
+        "Article 6"
+      ],
+      "ok": true
+    },
+    {
+      "source": "23",
+      "target_inst": "family",
+      "target": "8",
+      "mentions": 1,
+      "quotes": [
+        "Article 8"
+      ],
+      "ok": true
+    },
+    {
+      "source": "26",
+      "target_inst": "family",
+      "target": "35",
+      "mentions": 1,
+      "quotes": [
+        "Articles 35(1)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "35",
+      "target_inst": "family",
+      "target": "41",
+      "mentions": 1,
+      "quotes": [
+        "Article 41"
+      ],
+      "ok": true
+    },
+    {
+      "source": "35",
+      "target_inst": "family",
+      "target": "53",
+      "mentions": 1,
+      "quotes": [
+        "Article 53"
+      ],
+      "ok": true
+    },
+    {
+      "source": "41",
+      "target_inst": "civil",
+      "target": "391",
+      "mentions": 1,
+      "quotes": [
+        "Article 391"
+      ],
+      "ok": true
+    },
+    {
+      "source": "47",
+      "target_inst": "family",
+      "target": "45",
+      "mentions": 5,
+      "quotes": [
+        "Article 45"
+      ],
+      "ok": true
+    },
+    {
+      "source": "50",
+      "target_inst": "family",
+      "target": "43",
+      "mentions": 1,
+      "quotes": [
+        "Article 43"
+      ],
+      "ok": true
+    },
+    {
+      "source": "50",
+      "target_inst": "family",
+      "target": "44",
+      "mentions": 1,
+      "quotes": [
+        "Article 44"
+      ],
+      "ok": true
+    },
+    {
+      "source": "50",
+      "target_inst": "family",
+      "target": "40",
+      "mentions": 1,
+      "quotes": [
+        "Articles 40 and 45"
+      ],
+      "ok": true
+    },
+    {
+      "source": "50",
+      "target_inst": "family",
+      "target": "45",
+      "mentions": 1,
+      "quotes": [
+        "Articles 40 and 45"
+      ],
+      "ok": true
+    },
+    {
+      "source": "50",
+      "target_inst": "family",
+      "target": "102",
+      "mentions": 1,
+      "quotes": [
+        "Articles 102 and 129"
+      ],
+      "ok": true
+    },
+    {
+      "source": "50",
+      "target_inst": "family",
+      "target": "129",
+      "mentions": 1,
+      "quotes": [
+        "Articles 102 and 129"
+      ],
+      "ok": true
+    },
+    {
+      "source": "54",
+      "target_inst": "family",
+      "target": "36",
+      "mentions": 1,
+      "quotes": [
+        "Article 36"
+      ],
+      "ok": true
+    },
+    {
+      "source": "54",
+      "target_inst": "family",
+      "target": "53",
+      "mentions": 1,
+      "quotes": [
+        "Article 53"
+      ],
+      "ok": true
+    },
+    {
+      "source": "62",
+      "target_inst": "family",
+      "target": "49",
+      "mentions": 1,
+      "quotes": [
+        "Article 49"
+      ],
+      "ok": true
+    },
+    {
+      "source": "63",
+      "target_inst": "family",
+      "target": "43",
+      "mentions": 1,
+      "quotes": [
+        "Article 43(2)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "63",
+      "target_inst": "family",
+      "target": "213",
+      "mentions": 1,
+      "quotes": [
+        "Article 213"
+      ],
+      "ok": true
+    },
+    {
+      "source": "71",
+      "target_inst": "family",
+      "target": "70",
+      "mentions": 1,
+      "quotes": [
+        "Article 70"
+      ],
+      "ok": true
+    },
+    {
+      "source": "76",
+      "target_inst": "family",
+      "target": "66",
+      "mentions": 1,
+      "quotes": [
+        "Articles 66, 67, 128, 135 and 136"
+      ],
+      "ok": true
+    },
+    {
+      "source": "76",
+      "target_inst": "family",
+      "target": "67",
+      "mentions": 1,
+      "quotes": [
+        "Articles 66, 67, 128, 135 and 136"
+      ],
+      "ok": true
+    },
+    {
+      "source": "76",
+      "target_inst": "family",
+      "target": "128",
+      "mentions": 1,
+      "quotes": [
+        "Articles 66, 67, 128, 135 and 136"
+      ],
+      "ok": true
+    },
+    {
+      "source": "76",
+      "target_inst": "family",
+      "target": "135",
+      "mentions": 1,
+      "quotes": [
+        "Articles 66, 67, 128, 135 and 136"
+      ],
+      "ok": true
+    },
+    {
+      "source": "76",
+      "target_inst": "family",
+      "target": "136",
+      "mentions": 1,
+      "quotes": [
+        "Articles 66, 67, 128, 135 and 136"
+      ],
+      "ok": true
+    },
+    {
+      "source": "78",
+      "target_inst": "family",
+      "target": "14",
+      "mentions": 1,
+      "quotes": [
+        "Article 14"
+      ],
+      "ok": true
+    },
+    {
+      "source": "86",
+      "target_inst": "family",
+      "target": "81",
+      "mentions": 1,
+      "quotes": [
+        "Article 81"
+      ],
+      "ok": true
+    },
+    {
+      "source": "89",
+      "target_inst": "family",
+      "target": "77",
+      "mentions": 1,
+      "quotes": [
+        "Article 77"
+      ],
+      "ok": true
+    },
+    {
+      "source": "99",
+      "target_inst": "family",
+      "target": "134",
+      "mentions": 1,
+      "quotes": [
+        "Articles 134 to 138"
+      ],
+      "ok": true
+    },
+    {
+      "source": "99",
+      "target_inst": "family",
+      "target": "138",
+      "mentions": 1,
+      "quotes": [
+        "Articles 134 to 138"
+      ],
+      "ok": true
+    },
+    {
+      "source": "102",
+      "target_inst": "family",
+      "target": "94",
+      "mentions": 1,
+      "quotes": [
+        "Article 94"
+      ],
+      "ok": true
+    },
+    {
+      "source": "102",
+      "target_inst": "family",
+      "target": "43",
+      "mentions": 1,
+      "quotes": [
+        "Articles 43, No. (2) and 63"
+      ],
+      "ok": true
+    },
+    {
+      "source": "102",
+      "target_inst": "family",
+      "target": "51",
+      "mentions": 1,
+      "quotes": [
+        "Article 51"
+      ],
+      "ok": true
+    },
+    {
+      "source": "105",
+      "target_inst": "family",
+      "target": "256",
+      "mentions": 1,
+      "quotes": [
+        "Article 256"
+      ],
+      "ok": true
+    },
+    {
+      "source": "107",
+      "target_inst": "family",
+      "target": "88",
+      "mentions": 1,
+      "quotes": [
+        "Articles 88 and 89"
+      ],
+      "ok": true
+    },
+    {
+      "source": "107",
+      "target_inst": "family",
+      "target": "89",
+      "mentions": 1,
+      "quotes": [
+        "Articles 88 and 89"
+      ],
+      "ok": true
+    },
+    {
+      "source": "126",
+      "target_inst": "family",
+      "target": "134",
+      "mentions": 1,
+      "quotes": [
+        "Articles 134 to 138"
+      ],
+      "ok": true
+    },
+    {
+      "source": "126",
+      "target_inst": "family",
+      "target": "138",
+      "mentions": 1,
+      "quotes": [
+        "Articles 134 to 138"
+      ],
+      "ok": true
+    },
+    {
+      "source": "129",
+      "target_inst": "family",
+      "target": "121",
+      "mentions": 1,
+      "quotes": [
+        "Article 121"
+      ],
+      "ok": true
+    },
+    {
+      "source": "129",
+      "target_inst": "family",
+      "target": "51",
+      "mentions": 1,
+      "quotes": [
+        "Article 51"
+      ],
+      "ok": true
+    },
+    {
+      "source": "135",
+      "target_inst": "family",
+      "target": "101",
+      "mentions": 1,
+      "quotes": [
+        "Article 101"
+      ],
+      "ok": true
+    },
+    {
+      "source": "141",
+      "target_inst": "family",
+      "target": "67",
+      "mentions": 1,
+      "quotes": [
+        "Article 67"
+      ],
+      "ok": true
+    },
+    {
+      "source": "160",
+      "target_inst": "family",
+      "target": "155",
+      "mentions": 1,
+      "quotes": [
+        "Article 155"
+      ],
+      "ok": true
+    },
+    {
+      "source": "160",
+      "target_inst": "family",
+      "target": "157",
+      "mentions": 3,
+      "quotes": [
+        "Article 157"
+      ],
+      "ok": true
+    },
+    {
+      "source": "166",
+      "target_inst": "family",
+      "target": "164",
+      "mentions": 1,
+      "quotes": [
+        "Article 164"
+      ],
+      "ok": true
+    },
+    {
+      "source": "175",
+      "target_inst": "family",
+      "target": "173",
+      "mentions": 1,
+      "quotes": [
+        "Article 173"
+      ],
+      "ok": true
+    },
+    {
+      "source": "175",
+      "target_inst": "family",
+      "target": "172",
+      "mentions": 1,
+      "quotes": [
+        "Article 172"
+      ],
+      "ok": true
+    },
+    {
+      "source": "196",
+      "target_inst": "family",
+      "target": "194",
+      "mentions": 1,
+      "quotes": [
+        "Article 194"
+      ],
+      "ok": true
+    },
+    {
+      "source": "201",
+      "target_inst": "family",
+      "target": "195",
+      "mentions": 1,
+      "quotes": [
+        "Articles 195 and 196"
+      ],
+      "ok": true
+    },
+    {
+      "source": "201",
+      "target_inst": "family",
+      "target": "196",
+      "mentions": 1,
+      "quotes": [
+        "Articles 195 and 196"
+      ],
+      "ok": true
+    },
+    {
+      "source": "216",
+      "target_inst": "family",
+      "target": "214",
+      "mentions": 1,
+      "quotes": [
+        "Art. 214"
+      ],
+      "ok": true
+    },
+    {
+      "source": "236",
+      "target_inst": "civil",
+      "target": "2180",
+      "mentions": 1,
+      "quotes": [
+        "Article 2180"
+      ],
+      "ok": true
+    },
+    {
+      "source": "249",
+      "target_inst": "family",
+      "target": "223",
+      "mentions": 1,
+      "quotes": [
+        "Articles 223, 225 and 235"
+      ],
+      "ok": true
+    },
+    {
+      "source": "249",
+      "target_inst": "family",
+      "target": "225",
+      "mentions": 1,
+      "quotes": [
+        "Articles 223, 225 and 235"
+      ],
+      "ok": true
+    },
+    {
+      "source": "249",
+      "target_inst": "family",
+      "target": "235",
+      "mentions": 1,
+      "quotes": [
+        "Articles 223, 225 and 235"
+      ],
+      "ok": false,
+      "finding": "family-art249-repealed-ref"
+    },
+    {
+      "source": "253",
+      "target_inst": "family",
+      "target": "41",
+      "mentions": 1,
+      "quotes": [
+        "Articles 41, 51, 69, 73, 96, 124 and 217"
+      ],
+      "ok": true
+    },
+    {
+      "source": "253",
+      "target_inst": "family",
+      "target": "51",
+      "mentions": 1,
+      "quotes": [
+        "Articles 41, 51, 69, 73, 96, 124 and 217"
+      ],
+      "ok": true
+    },
+    {
+      "source": "253",
+      "target_inst": "family",
+      "target": "69",
+      "mentions": 1,
+      "quotes": [
+        "Articles 41, 51, 69, 73, 96, 124 and 217"
+      ],
+      "ok": true
+    },
+    {
+      "source": "253",
+      "target_inst": "family",
+      "target": "73",
+      "mentions": 1,
+      "quotes": [
+        "Articles 41, 51, 69, 73, 96, 124 and 217"
+      ],
+      "ok": true
+    },
+    {
+      "source": "253",
+      "target_inst": "family",
+      "target": "96",
+      "mentions": 1,
+      "quotes": [
+        "Articles 41, 51, 69, 73, 96, 124 and 217"
+      ],
+      "ok": true
+    },
+    {
+      "source": "253",
+      "target_inst": "family",
+      "target": "124",
+      "mentions": 1,
+      "quotes": [
+        "Articles 41, 51, 69, 73, 96, 124 and 217"
+      ],
+      "ok": true
+    },
+    {
+      "source": "253",
+      "target_inst": "family",
+      "target": "217",
+      "mentions": 1,
+      "quotes": [
+        "Articles 41, 51, 69, 73, 96, 124 and 217"
+      ],
+      "ok": true
+    }
+  ],
+  "other_law": [
+    {
+      "source": "254",
+      "quote": "Articles 17, 18, 19, 27, 28, 29, 30, 31, 39, 40, 41, and 42",
+      "law": "Presidential Decree No. 603"
+    }
+  ],
+  "out_of_scope": {
+    "relative": 33,
+    "words": 0,
+    "division": 0,
+    "unread": 0
+  }
+}

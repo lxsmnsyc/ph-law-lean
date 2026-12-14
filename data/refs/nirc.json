@@ -1,0 +1,2798 @@
+{
+  "instrument": "nirc",
+  "date": "2026-04-09",
+  "units": 339,
+  "units_with_text": 335,
+  "mentions": 355,
+  "refs": [
+    {
+      "source": "5",
+      "target_inst": "nirc",
+      "target": "6",
+      "mentions": 1,
+      "quotes": [
+        "Section 6(F)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "6",
+      "target_inst": "nirc",
+      "target": "113",
+      "mentions": 1,
+      "quotes": [
+        "Sections 113 and 237"
+      ],
+      "ok": true
+    },
+    {
+      "source": "6",
+      "target_inst": "nirc",
+      "target": "237",
+      "mentions": 1,
+      "quotes": [
+        "Sections 113 and 237"
+      ],
+      "ok": true
+    },
+    {
+      "source": "6",
+      "target_inst": "nirc",
+      "target": "204",
+      "mentions": 1,
+      "quotes": [
+        "Sec. 204"
+      ],
+      "ok": true
+    },
+    {
+      "source": "7",
+      "target_inst": "nirc",
+      "target": "204",
+      "mentions": 1,
+      "quotes": [
+        "Sec. 204"
+      ],
+      "ok": true
+    },
+    {
+      "source": "12",
+      "target_inst": "nirc",
+      "target": "269",
+      "mentions": 1,
+      "quotes": [
+        "Sections 269 and 270"
+      ],
+      "ok": true
+    },
+    {
+      "source": "12",
+      "target_inst": "nirc",
+      "target": "270",
+      "mentions": 1,
+      "quotes": [
+        "Sections 269 and 270"
+      ],
+      "ok": true
+    },
+    {
+      "source": "17",
+      "target_inst": "nirc",
+      "target": "16",
+      "mentions": 1,
+      "quotes": [
+        "Section 16"
+      ],
+      "ok": true
+    },
+    {
+      "source": "20",
+      "target_inst": "nirc",
+      "target": "270",
+      "mentions": 2,
+      "quotes": [
+        "Section 270"
+      ],
+      "ok": true
+    },
+    {
+      "source": "20",
+      "target_inst": "nirc",
+      "target": "204",
+      "mentions": 1,
+      "quotes": [
+        "Section 204"
+      ],
+      "ok": true
+    },
+    {
+      "source": "20",
+      "target_inst": "nirc",
+      "target": "290",
+      "mentions": 1,
+      "quotes": [
+        "Section 290"
+      ],
+      "ok": true
+    },
+    {
+      "source": "22",
+      "target_inst": "nirc",
+      "target": "57",
+      "mentions": 1,
+      "quotes": [
+        "Section 57"
+      ],
+      "ok": true
+    },
+    {
+      "source": "22",
+      "target_inst": "nirc",
+      "target": "39",
+      "mentions": 2,
+      "quotes": [
+        "Section 39(A)(1)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "24",
+      "target_inst": "nirc",
+      "target": "31",
+      "mentions": 3,
+      "quotes": [
+        "Section 31"
+      ],
+      "ok": true
+    },
+    {
+      "source": "24",
+      "target_inst": "nirc",
+      "target": "23",
+      "mentions": 1,
+      "quotes": [
+        "Section 23"
+      ],
+      "ok": true
+    },
+    {
+      "source": "24",
+      "target_inst": "nirc",
+      "target": "51",
+      "mentions": 1,
+      "quotes": [
+        "Section 51(D)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "24",
+      "target_inst": "nirc",
+      "target": "22",
+      "mentions": 1,
+      "quotes": [
+        "Section 22(HH)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "24",
+      "target_inst": "nirc",
+      "target": "109",
+      "mentions": 3,
+      "quotes": [
+        "Section 109(BB)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "24",
+      "target_inst": "nirc",
+      "target": "116",
+      "mentions": 2,
+      "quotes": [
+        "Section 116"
+      ],
+      "ok": true
+    },
+    {
+      "source": "24",
+      "target_inst": "nirc",
+      "target": "24",
+      "mentions": 2,
+      "quotes": [
+        "Section 24"
+      ],
+      "ok": true
+    },
+    {
+      "source": "24",
+      "target_inst": "nirc",
+      "target": "39",
+      "mentions": 2,
+      "quotes": [
+        "Section 39(B)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "24",
+      "target_inst": "nirc",
+      "target": "127",
+      "mentions": 1,
+      "quotes": [
+        "Section 127(A)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "24",
+      "target_inst": "nirc",
+      "target": "6",
+      "mentions": 1,
+      "quotes": [
+        "Section 6(E)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "25",
+      "target_inst": "nirc",
+      "target": "24",
+      "mentions": 2,
+      "quotes": [
+        "Section 24"
+      ],
+      "ok": true
+    },
+    {
+      "source": "25",
+      "target_inst": "nirc",
+      "target": "22",
+      "mentions": 2,
+      "quotes": [
+        "Section 22(G)",
+        "Section 22(II)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "25",
+      "target_inst": "nirc",
+      "target": "28",
+      "mentions": 1,
+      "quotes": [
+        "Section 28"
+      ],
+      "ok": true
+    },
+    {
+      "source": "25",
+      "target_inst": "nirc",
+      "target": "27",
+      "mentions": 1,
+      "quotes": [
+        "Section 27(G)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "27",
+      "target_inst": "nirc",
+      "target": "22",
+      "mentions": 2,
+      "quotes": [
+        "Section 22(B)",
+        "Section 22(II)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "27",
+      "target_inst": "nirc",
+      "target": "294",
+      "mentions": 1,
+      "quotes": [
+        "Section 294(C)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "27",
+      "target_inst": "nirc",
+      "target": "127",
+      "mentions": 1,
+      "quotes": [
+        "Section 127(A)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "27",
+      "target_inst": "nirc",
+      "target": "125-A",
+      "mentions": 1,
+      "quotes": [
+        "Section 125-A"
+      ],
+      "ok": true
+    },
+    {
+      "source": "27",
+      "target_inst": "nirc",
+      "target": "27",
+      "mentions": 1,
+      "quotes": [
+        "Section 27(A)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "28",
+      "target_inst": "nirc",
+      "target": "294",
+      "mentions": 1,
+      "quotes": [
+        "Section 294(C)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "28",
+      "target_inst": "nirc",
+      "target": "27",
+      "mentions": 3,
+      "quotes": [
+        "Section 27(A)",
+        "Section 27(D)",
+        "Section 27(E)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "28",
+      "target_inst": "nirc",
+      "target": "57",
+      "mentions": 2,
+      "quotes": [
+        "Sections 57 and 58",
+        "Section 57(A)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "28",
+      "target_inst": "nirc",
+      "target": "58",
+      "mentions": 1,
+      "quotes": [
+        "Sections 57 and 58"
+      ],
+      "ok": true
+    },
+    {
+      "source": "28",
+      "target_inst": "nirc",
+      "target": "22",
+      "mentions": 2,
+      "quotes": [
+        "Section 22"
+      ],
+      "ok": true
+    },
+    {
+      "source": "28",
+      "target_inst": "nirc",
+      "target": "28",
+      "mentions": 2,
+      "quotes": [
+        "Section 28(A)(1)",
+        "Section 28(B)(1)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "32",
+      "target_inst": "nirc",
+      "target": "22",
+      "mentions": 1,
+      "quotes": [
+        "Section 22(BB)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "33",
+      "target_inst": "nirc",
+      "target": "57",
+      "mentions": 1,
+      "quotes": [
+        "Section 57(A)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "33",
+      "target_inst": "nirc",
+      "target": "25",
+      "mentions": 2,
+      "quotes": [
+        "Section 25"
+      ],
+      "ok": true
+    },
+    {
+      "source": "34",
+      "target_inst": "nirc",
+      "target": "24",
+      "mentions": 2,
+      "quotes": [
+        "Sections 24(A)",
+        "Section 24"
+      ],
+      "ok": true
+    },
+    {
+      "source": "34",
+      "target_inst": "nirc",
+      "target": "33",
+      "mentions": 1,
+      "quotes": [
+        "Section 33"
+      ],
+      "ok": true
+    },
+    {
+      "source": "34",
+      "target_inst": "nirc",
+      "target": "27",
+      "mentions": 2,
+      "quotes": [
+        "Section 27(B)",
+        "Sections 27(A) and 28(A)(l)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "34",
+      "target_inst": "nirc",
+      "target": "36",
+      "mentions": 2,
+      "quotes": [
+        "Section 36"
+      ],
+      "ok": true
+    },
+    {
+      "source": "34",
+      "target_inst": "nirc",
+      "target": "39",
+      "mentions": 1,
+      "quotes": [
+        "Section 39"
+      ],
+      "ok": true
+    },
+    {
+      "source": "34",
+      "target_inst": "nirc",
+      "target": "22",
+      "mentions": 2,
+      "quotes": [
+        "Section 22",
+        "Section 22(T)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "34",
+      "target_inst": "nirc",
+      "target": "38",
+      "mentions": 1,
+      "quotes": [
+        "Section 38"
+      ],
+      "ok": true
+    },
+    {
+      "source": "34",
+      "target_inst": "nirc",
+      "target": "28",
+      "mentions": 1,
+      "quotes": [
+        "Sections 27(A) and 28(A)(l)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "34",
+      "target_inst": "nirc",
+      "target": "32",
+      "mentions": 2,
+      "quotes": [
+        "Section 32"
+      ],
+      "ok": true
+    },
+    {
+      "source": "36",
+      "target_inst": "nirc",
+      "target": "34",
+      "mentions": 1,
+      "quotes": [
+        "Section 34"
+      ],
+      "ok": true
+    },
+    {
+      "source": "38",
+      "target_inst": "nirc",
+      "target": "34",
+      "mentions": 1,
+      "quotes": [
+        "Section 34"
+      ],
+      "ok": true
+    },
+    {
+      "source": "39",
+      "target_inst": "nirc",
+      "target": "34",
+      "mentions": 1,
+      "quotes": [
+        "Section 34"
+      ],
+      "ok": true
+    },
+    {
+      "source": "43",
+      "target_inst": "nirc",
+      "target": "22",
+      "mentions": 1,
+      "quotes": [
+        "Section 22(Q)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "44",
+      "target_inst": "nirc",
+      "target": "43",
+      "mentions": 1,
+      "quotes": [
+        "Section 43"
+      ],
+      "ok": true
+    },
+    {
+      "source": "46",
+      "target_inst": "nirc",
+      "target": "47",
+      "mentions": 1,
+      "quotes": [
+        "Section 47"
+      ],
+      "ok": true
+    },
+    {
+      "source": "51",
+      "target_inst": "nirc",
+      "target": "24",
+      "mentions": 3,
+      "quotes": [
+        "Section 24(A)(2)(a)",
+        "Section 24(B)(3)",
+        "Section 24(B)(4)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "51",
+      "target_inst": "nirc",
+      "target": "32",
+      "mentions": 1,
+      "quotes": [
+        "Section 32(A)(1)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "51",
+      "target_inst": "nirc",
+      "target": "79",
+      "mentions": 1,
+      "quotes": [
+        "Section 79"
+      ],
+      "ok": true
+    },
+    {
+      "source": "51",
+      "target_inst": "nirc",
+      "target": "57",
+      "mentions": 1,
+      "quotes": [
+        "Section 57(A)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "51",
+      "target_inst": "nirc",
+      "target": "22",
+      "mentions": 1,
+      "quotes": [
+        "Section 22(HH)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "51",
+      "target_inst": "nirc",
+      "target": "23",
+      "mentions": 1,
+      "quotes": [
+        "Section 23(C)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "51",
+      "target_inst": "nirc",
+      "target": "31",
+      "mentions": 1,
+      "quotes": [
+        "Section 31"
+      ],
+      "ok": true
+    },
+    {
+      "source": "52",
+      "target_inst": "nirc",
+      "target": "31",
+      "mentions": 1,
+      "quotes": [
+        "Section 31"
+      ],
+      "ok": true
+    },
+    {
+      "source": "52",
+      "target_inst": "nirc",
+      "target": "47",
+      "mentions": 1,
+      "quotes": [
+        "Section 47"
+      ],
+      "ok": true
+    },
+    {
+      "source": "52",
+      "target_inst": "nirc",
+      "target": "27",
+      "mentions": 1,
+      "quotes": [
+        "Sections 27(D)(4), 28(A)(1), and 28(B)(5)(c)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "52",
+      "target_inst": "nirc",
+      "target": "28",
+      "mentions": 2,
+      "quotes": [
+        "Sections 27(D)(4), 28(A)(1), and 28(B)(5)(c)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "53",
+      "target_inst": "nirc",
+      "target": "56",
+      "mentions": 1,
+      "quotes": [
+        "Section 56"
+      ],
+      "ok": true
+    },
+    {
+      "source": "55",
+      "target_inst": "nirc",
+      "target": "32",
+      "mentions": 1,
+      "quotes": [
+        "Section 32"
+      ],
+      "ok": true
+    },
+    {
+      "source": "56",
+      "target_inst": "nirc",
+      "target": "24",
+      "mentions": 2,
+      "quotes": [
+        "Sections 24(B)(3), 24(B)(4), 25(A)(1), 27(D)(4), 27(D)(5), 28(A)(1) and 28(B)(5)(c)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "56",
+      "target_inst": "nirc",
+      "target": "25",
+      "mentions": 1,
+      "quotes": [
+        "Sections 24(B)(3), 24(B)(4), 25(A)(1), 27(D)(4), 27(D)(5), 28(A)(1) and 28(B)(5)(c)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "56",
+      "target_inst": "nirc",
+      "target": "27",
+      "mentions": 2,
+      "quotes": [
+        "Sections 24(B)(3), 24(B)(4), 25(A)(1), 27(D)(4), 27(D)(5), 28(A)(1) and 28(B)(5)(c)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "56",
+      "target_inst": "nirc",
+      "target": "28",
+      "mentions": 2,
+      "quotes": [
+        "Sections 24(B)(3), 24(B)(4), 25(A)(1), 27(D)(4), 27(D)(5), 28(A)(1) and 28(B)(5)(c)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "56",
+      "target_inst": "nirc",
+      "target": "49",
+      "mentions": 1,
+      "quotes": [
+        "Section 49"
+      ],
+      "ok": true
+    },
+    {
+      "source": "57",
+      "target_inst": "nirc",
+      "target": "24",
+      "mentions": 1,
+      "quotes": [
+        "Section 24(B), 25(A), 25(B), 27(D), 28(A)(1), 28(A)(4), 28(A)(6), 28(B), 33 , and 282"
+      ],
+      "ok": true
+    },
+    {
+      "source": "57",
+      "target_inst": "nirc",
+      "target": "25",
+      "mentions": 2,
+      "quotes": [
+        "Section 24(B), 25(A), 25(B), 27(D), 28(A)(1), 28(A)(4), 28(A)(6), 28(B), 33 , and 282"
+      ],
+      "ok": true
+    },
+    {
+      "source": "57",
+      "target_inst": "nirc",
+      "target": "27",
+      "mentions": 1,
+      "quotes": [
+        "Section 24(B), 25(A), 25(B), 27(D), 28(A)(1), 28(A)(4), 28(A)(6), 28(B), 33 , and 282"
+      ],
+      "ok": true
+    },
+    {
+      "source": "57",
+      "target_inst": "nirc",
+      "target": "28",
+      "mentions": 4,
+      "quotes": [
+        "Section 24(B), 25(A), 25(B), 27(D), 28(A)(1), 28(A)(4), 28(A)(6), 28(B), 33 , and 282"
+      ],
+      "ok": true
+    },
+    {
+      "source": "57",
+      "target_inst": "nirc",
+      "target": "33",
+      "mentions": 1,
+      "quotes": [
+        "Section 24(B), 25(A), 25(B), 27(D), 28(A)(1), 28(A)(4), 28(A)(6), 28(B), 33 , and 282"
+      ],
+      "ok": true
+    },
+    {
+      "source": "57",
+      "target_inst": "nirc",
+      "target": "282",
+      "mentions": 1,
+      "quotes": [
+        "Section 24(B), 25(A), 25(B), 27(D), 28(A)(1), 28(A)(4), 28(A)(6), 28(B), 33 , and 282"
+      ],
+      "ok": true
+    },
+    {
+      "source": "57",
+      "target_inst": "nirc",
+      "target": "58",
+      "mentions": 1,
+      "quotes": [
+        "Section 58"
+      ],
+      "ok": true
+    },
+    {
+      "source": "58",
+      "target_inst": "nirc",
+      "target": "57",
+      "mentions": 4,
+      "quotes": [
+        "Section 57"
+      ],
+      "ok": true
+    },
+    {
+      "source": "58",
+      "target_inst": "nirc",
+      "target": "68",
+      "mentions": 1,
+      "quotes": [
+        "Section 68"
+      ],
+      "ok": true
+    },
+    {
+      "source": "58",
+      "target_inst": "nirc",
+      "target": "204",
+      "mentions": 1,
+      "quotes": [
+        "Section 204"
+      ],
+      "ok": true
+    },
+    {
+      "source": "58",
+      "target_inst": "nirc",
+      "target": "56",
+      "mentions": 1,
+      "quotes": [
+        "Section 56"
+      ],
+      "ok": true
+    },
+    {
+      "source": "58",
+      "target_inst": "nirc",
+      "target": "40",
+      "mentions": 1,
+      "quotes": [
+        "Section 40"
+      ],
+      "ok": true
+    },
+    {
+      "source": "58",
+      "target_inst": "nirc",
+      "target": "269",
+      "mentions": 1,
+      "quotes": [
+        "Section 269"
+      ],
+      "ok": true
+    },
+    {
+      "source": "60",
+      "target_inst": "nirc",
+      "target": "63",
+      "mentions": 1,
+      "quotes": [
+        "Section 63"
+      ],
+      "ok": true
+    },
+    {
+      "source": "60",
+      "target_inst": "nirc",
+      "target": "64",
+      "mentions": 1,
+      "quotes": [
+        "Section 64"
+      ],
+      "ok": true
+    },
+    {
+      "source": "68",
+      "target_inst": "nirc",
+      "target": "69",
+      "mentions": 1,
+      "quotes": [
+        "Section 69"
+      ],
+      "ok": true
+    },
+    {
+      "source": "73",
+      "target_inst": "nirc",
+      "target": "27",
+      "mentions": 1,
+      "quotes": [
+        "Section 27"
+      ],
+      "ok": true
+    },
+    {
+      "source": "74",
+      "target_inst": "nirc",
+      "target": "24",
+      "mentions": 1,
+      "quotes": [
+        "Sections 24 and 25(A)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "74",
+      "target_inst": "nirc",
+      "target": "25",
+      "mentions": 1,
+      "quotes": [
+        "Sections 24 and 25(A)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "76",
+      "target_inst": "nirc",
+      "target": "27",
+      "mentions": 1,
+      "quotes": [
+        "Section 27"
+      ],
+      "ok": true
+    },
+    {
+      "source": "77",
+      "target_inst": "nirc",
+      "target": "75",
+      "mentions": 2,
+      "quotes": [
+        "Section 75",
+        "Sections 75 and 76"
+      ],
+      "ok": true
+    },
+    {
+      "source": "77",
+      "target_inst": "nirc",
+      "target": "76",
+      "mentions": 2,
+      "quotes": [
+        "Section 76",
+        "Sections 75 and 76"
+      ],
+      "ok": true
+    },
+    {
+      "source": "79",
+      "target_inst": "nirc",
+      "target": "22",
+      "mentions": 1,
+      "quotes": [
+        "Section 22(HH)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "79",
+      "target_inst": "nirc",
+      "target": "24",
+      "mentions": 2,
+      "quotes": [
+        "Section 24(A)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "79",
+      "target_inst": "nirc",
+      "target": "49",
+      "mentions": 1,
+      "quotes": [
+        "Section 49"
+      ],
+      "ok": true
+    },
+    {
+      "source": "83",
+      "target_inst": "nirc",
+      "target": "68",
+      "mentions": 1,
+      "quotes": [
+        "Section 68"
+      ],
+      "ok": true
+    },
+    {
+      "source": "84",
+      "target_inst": "nirc",
+      "target": "85",
+      "mentions": 1,
+      "quotes": [
+        "Sections 85 and 86"
+      ],
+      "ok": true
+    },
+    {
+      "source": "84",
+      "target_inst": "nirc",
+      "target": "86",
+      "mentions": 1,
+      "quotes": [
+        "Sections 85 and 86"
+      ],
+      "ok": true
+    },
+    {
+      "source": "86",
+      "target_inst": "nirc",
+      "target": "91",
+      "mentions": 1,
+      "quotes": [
+        "Section 91"
+      ],
+      "ok": true
+    },
+    {
+      "source": "90",
+      "target_inst": "nirc",
+      "target": "86",
+      "mentions": 2,
+      "quotes": [
+        "Section 86"
+      ],
+      "ok": true
+    },
+    {
+      "source": "90",
+      "target_inst": "nirc",
+      "target": "84",
+      "mentions": 1,
+      "quotes": [
+        "Section 84"
+      ],
+      "ok": true
+    },
+    {
+      "source": "91",
+      "target_inst": "nirc",
+      "target": "84",
+      "mentions": 2,
+      "quotes": [
+        "Section 84"
+      ],
+      "ok": true
+    },
+    {
+      "source": "91",
+      "target_inst": "nirc",
+      "target": "203",
+      "mentions": 1,
+      "quotes": [
+        "Section 203"
+      ],
+      "ok": true
+    },
+    {
+      "source": "92",
+      "target_inst": "nirc",
+      "target": "203",
+      "mentions": 1,
+      "quotes": [
+        "Section 203"
+      ],
+      "ok": true
+    },
+    {
+      "source": "98",
+      "target_inst": "nirc",
+      "target": "99",
+      "mentions": 1,
+      "quotes": [
+        "Section 99"
+      ],
+      "ok": true
+    },
+    {
+      "source": "100",
+      "target_inst": "nirc",
+      "target": "24",
+      "mentions": 1,
+      "quotes": [
+        "Section 24(D)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "102",
+      "target_inst": "nirc",
+      "target": "88",
+      "mentions": 1,
+      "quotes": [
+        "Section 88(B)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "103",
+      "target_inst": "nirc",
+      "target": "101",
+      "mentions": 1,
+      "quotes": [
+        "Section 101"
+      ],
+      "ok": true
+    },
+    {
+      "source": "105",
+      "target_inst": "nirc",
+      "target": "106",
+      "mentions": 1,
+      "quotes": [
+        "Sections 106 to 108"
+      ],
+      "ok": true
+    },
+    {
+      "source": "105",
+      "target_inst": "nirc",
+      "target": "108",
+      "mentions": 1,
+      "quotes": [
+        "Sections 106 to 108"
+      ],
+      "ok": true
+    },
+    {
+      "source": "106",
+      "target_inst": "nirc",
+      "target": "125-A",
+      "mentions": 1,
+      "quotes": [
+        "Section 125-A"
+      ],
+      "ok": true
+    },
+    {
+      "source": "108",
+      "target_inst": "nirc",
+      "target": "119",
+      "mentions": 1,
+      "quotes": [
+        "Section 119"
+      ],
+      "ok": true
+    },
+    {
+      "source": "108",
+      "target_inst": "nirc",
+      "target": "106",
+      "mentions": 1,
+      "quotes": [
+        "Section 106"
+      ],
+      "ok": true
+    },
+    {
+      "source": "108",
+      "target_inst": "nirc",
+      "target": "125-A",
+      "mentions": 1,
+      "quotes": [
+        "Section 125-A"
+      ],
+      "ok": true
+    },
+    {
+      "source": "108",
+      "target_inst": "nirc",
+      "target": "27",
+      "mentions": 1,
+      "quotes": [
+        "Section 27(G)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "108-A",
+      "target_inst": "nirc",
+      "target": "114",
+      "mentions": 1,
+      "quotes": [
+        "Section 114(D)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "108-B",
+      "target_inst": "nirc",
+      "target": "236",
+      "mentions": 1,
+      "quotes": [
+        "Section 236(F)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "108-B",
+      "target_inst": "nirc",
+      "target": "114",
+      "mentions": 1,
+      "quotes": [
+        "Section 114(D)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "109",
+      "target_inst": "nirc",
+      "target": "40",
+      "mentions": 1,
+      "quotes": [
+        "Section 40(C)(2)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "109",
+      "target_inst": "nirc",
+      "target": "106",
+      "mentions": 1,
+      "quotes": [
+        "Section 106"
+      ],
+      "ok": true
+    },
+    {
+      "source": "110",
+      "target_inst": "nirc",
+      "target": "113",
+      "mentions": 1,
+      "quotes": [
+        "Section 113"
+      ],
+      "ok": true
+    },
+    {
+      "source": "110",
+      "target_inst": "nirc",
+      "target": "111",
+      "mentions": 1,
+      "quotes": [
+        "Section 111"
+      ],
+      "ok": true
+    },
+    {
+      "source": "110",
+      "target_inst": "nirc",
+      "target": "236",
+      "mentions": 1,
+      "quotes": [
+        "Section 236"
+      ],
+      "ok": true
+    },
+    {
+      "source": "110",
+      "target_inst": "nirc",
+      "target": "112",
+      "mentions": 1,
+      "quotes": [
+        "Section 112"
+      ],
+      "ok": true
+    },
+    {
+      "source": "110",
+      "target_inst": "nirc",
+      "target": "34",
+      "mentions": 1,
+      "quotes": [
+        "Section 34(E)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "112",
+      "target_inst": "nirc",
+      "target": "106",
+      "mentions": 2,
+      "quotes": [
+        "Section 106(A)(2)(a)(1)",
+        "Section 106(C)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "112",
+      "target_inst": "nirc",
+      "target": "108",
+      "mentions": 2,
+      "quotes": [
+        "Section 108"
+      ],
+      "ok": true
+    },
+    {
+      "source": "112",
+      "target_inst": "nirc",
+      "target": "269",
+      "mentions": 1,
+      "quotes": [
+        "Section 269"
+      ],
+      "ok": true
+    },
+    {
+      "source": "112-A",
+      "target_inst": "nirc",
+      "target": "106",
+      "mentions": 1,
+      "quotes": [
+        "Section 106"
+      ],
+      "ok": true
+    },
+    {
+      "source": "113",
+      "target_inst": "nirc",
+      "target": "113",
+      "mentions": 1,
+      "quotes": [
+        "Section 113"
+      ],
+      "ok": true
+    },
+    {
+      "source": "113",
+      "target_inst": "nirc",
+      "target": "233",
+      "mentions": 1,
+      "quotes": [
+        "Section 233"
+      ],
+      "ok": true
+    },
+    {
+      "source": "113",
+      "target_inst": "nirc",
+      "target": "106",
+      "mentions": 3,
+      "quotes": [
+        "Sections 106 and 108",
+        "Section 106 or 108"
+      ],
+      "ok": true
+    },
+    {
+      "source": "113",
+      "target_inst": "nirc",
+      "target": "108",
+      "mentions": 3,
+      "quotes": [
+        "Sections 106 and 108",
+        "Section 106 or 108"
+      ],
+      "ok": true
+    },
+    {
+      "source": "113",
+      "target_inst": "nirc",
+      "target": "248",
+      "mentions": 1,
+      "quotes": [
+        "Section 248(B)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "113",
+      "target_inst": "nirc",
+      "target": "110",
+      "mentions": 2,
+      "quotes": [
+        "Section 110"
+      ],
+      "ok": true
+    },
+    {
+      "source": "113",
+      "target_inst": "nirc",
+      "target": "109",
+      "mentions": 1,
+      "quotes": [
+        "Section 109"
+      ],
+      "ok": true
+    },
+    {
+      "source": "114",
+      "target_inst": "nirc",
+      "target": "236",
+      "mentions": 2,
+      "quotes": [
+        "Section 236"
+      ],
+      "ok": true
+    },
+    {
+      "source": "114",
+      "target_inst": "nirc",
+      "target": "106",
+      "mentions": 1,
+      "quotes": [
+        "Sections 106 and 108"
+      ],
+      "ok": true
+    },
+    {
+      "source": "114",
+      "target_inst": "nirc",
+      "target": "108",
+      "mentions": 1,
+      "quotes": [
+        "Sections 106 and 108"
+      ],
+      "ok": true
+    },
+    {
+      "source": "115",
+      "target_inst": "nirc",
+      "target": "114",
+      "mentions": 1,
+      "quotes": [
+        "Section 114"
+      ],
+      "ok": true
+    },
+    {
+      "source": "115",
+      "target_inst": "nirc",
+      "target": "236",
+      "mentions": 1,
+      "quotes": [
+        "Section 236"
+      ],
+      "ok": true
+    },
+    {
+      "source": "116",
+      "target_inst": "nirc",
+      "target": "109",
+      "mentions": 1,
+      "quotes": [
+        "Section 109(CC)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "119",
+      "target_inst": "nirc",
+      "target": "236",
+      "mentions": 1,
+      "quotes": [
+        "Section 236"
+      ],
+      "ok": true
+    },
+    {
+      "source": "119",
+      "target_inst": "nirc",
+      "target": "128",
+      "mentions": 1,
+      "quotes": [
+        "Section 128"
+      ],
+      "ok": true
+    },
+    {
+      "source": "121",
+      "target_inst": "nirc",
+      "target": "32",
+      "mentions": 1,
+      "quotes": [
+        "Section 32"
+      ],
+      "ok": true
+    },
+    {
+      "source": "124",
+      "target_inst": "nirc",
+      "target": "123",
+      "mentions": 2,
+      "quotes": [
+        "Section 123"
+      ],
+      "ok": true
+    },
+    {
+      "source": "127",
+      "target_inst": "nirc",
+      "target": "24",
+      "mentions": 1,
+      "quotes": [
+        "Sections 24(C), 27(D)(2), 28(A)(8)(c), and 28(B)(5)(c)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "127",
+      "target_inst": "nirc",
+      "target": "27",
+      "mentions": 1,
+      "quotes": [
+        "Sections 24(C), 27(D)(2), 28(A)(8)(c), and 28(B)(5)(c)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "127",
+      "target_inst": "nirc",
+      "target": "28",
+      "mentions": 2,
+      "quotes": [
+        "Sections 24(C), 27(D)(2), 28(A)(8)(c), and 28(B)(5)(c)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "128",
+      "target_inst": "nirc",
+      "target": "116",
+      "mentions": 1,
+      "quotes": [
+        "Section 116"
+      ],
+      "ok": true
+    },
+    {
+      "source": "130",
+      "target_inst": "nirc",
+      "target": "148",
+      "mentions": 1,
+      "quotes": [
+        "Sections 148 and 151(A)(4)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "130",
+      "target_inst": "nirc",
+      "target": "151",
+      "mentions": 2,
+      "quotes": [
+        "Sections 148 and 151(A)(4)",
+        "Section 151"
+      ],
+      "ok": true
+    },
+    {
+      "source": "134",
+      "target_inst": "nirc",
+      "target": "168",
+      "mentions": 1,
+      "quotes": [
+        "Section 168"
+      ],
+      "ok": true
+    },
+    {
+      "source": "134",
+      "target_inst": "nirc",
+      "target": "141",
+      "mentions": 2,
+      "quotes": [
+        "Section 141"
+      ],
+      "ok": true
+    },
+    {
+      "source": "134",
+      "target_inst": "nirc",
+      "target": "106",
+      "mentions": 1,
+      "quotes": [
+        "Section 106(A)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "134",
+      "target_inst": "nirc",
+      "target": "148",
+      "mentions": 1,
+      "quotes": [
+        "Section 148(d)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "135",
+      "target_inst": "nirc",
+      "target": "135-A",
+      "mentions": 1,
+      "quotes": [
+        "Section 135-A"
+      ],
+      "ok": true
+    },
+    {
+      "source": "135-A",
+      "target_inst": "nirc",
+      "target": "135",
+      "mentions": 1,
+      "quotes": [
+        "Section 135"
+      ],
+      "ok": true
+    },
+    {
+      "source": "135-A",
+      "target_inst": "nirc",
+      "target": "269",
+      "mentions": 1,
+      "quotes": [
+        "Section 269"
+      ],
+      "ok": true
+    },
+    {
+      "source": "141",
+      "target_inst": "nirc",
+      "target": "133",
+      "mentions": 1,
+      "quotes": [
+        "Section 133"
+      ],
+      "ok": true
+    },
+    {
+      "source": "141",
+      "target_inst": "nirc",
+      "target": "254",
+      "mentions": 1,
+      "quotes": [
+        "Section 254"
+      ],
+      "ok": true
+    },
+    {
+      "source": "142",
+      "target_inst": "nirc",
+      "target": "254",
+      "mentions": 1,
+      "quotes": [
+        "Section 254"
+      ],
+      "ok": true
+    },
+    {
+      "source": "143",
+      "target_inst": "nirc",
+      "target": "254",
+      "mentions": 1,
+      "quotes": [
+        "Section 254"
+      ],
+      "ok": true
+    },
+    {
+      "source": "144",
+      "target_inst": "nirc",
+      "target": "254",
+      "mentions": 2,
+      "quotes": [
+        "Section 254"
+      ],
+      "ok": true
+    },
+    {
+      "source": "145",
+      "target_inst": "nirc",
+      "target": "254",
+      "mentions": 1,
+      "quotes": [
+        "Section 254"
+      ],
+      "ok": true
+    },
+    {
+      "source": "146",
+      "target_inst": "nirc",
+      "target": "147",
+      "mentions": 1,
+      "quotes": [
+        "Section 147"
+      ],
+      "ok": true
+    },
+    {
+      "source": "148-A",
+      "target_inst": "nirc",
+      "target": "171",
+      "mentions": 1,
+      "quotes": [
+        "Section 171"
+      ],
+      "ok": true
+    },
+    {
+      "source": "150-B",
+      "target_inst": "nirc",
+      "target": "130",
+      "mentions": 2,
+      "quotes": [
+        "Sections 130 and 131",
+        "Section 130(c)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "150-B",
+      "target_inst": "nirc",
+      "target": "131",
+      "mentions": 1,
+      "quotes": [
+        "Sections 130 and 131"
+      ],
+      "ok": true
+    },
+    {
+      "source": "150-B",
+      "target_inst": "nirc",
+      "target": "268",
+      "mentions": 1,
+      "quotes": [
+        "Section 268"
+      ],
+      "ok": true
+    },
+    {
+      "source": "150-B",
+      "target_inst": "nirc",
+      "target": "254",
+      "mentions": 1,
+      "quotes": [
+        "Section 254"
+      ],
+      "ok": true
+    },
+    {
+      "source": "151",
+      "target_inst": "nirc",
+      "target": "32",
+      "mentions": 1,
+      "quotes": [
+        "Section 32(B)(7)(i)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "151-A",
+      "target_inst": "nirc",
+      "target": "151",
+      "mentions": 2,
+      "quotes": [
+        "Section 151(B)(1)",
+        "Section 151"
+      ],
+      "ok": true
+    },
+    {
+      "source": "151-A",
+      "target_inst": "nirc",
+      "target": "34",
+      "mentions": 2,
+      "quotes": [
+        "Section 34(B)(2)(d)",
+        "Section 34(C)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "151-A",
+      "target_inst": "nirc",
+      "target": "151-B",
+      "mentions": 1,
+      "quotes": [
+        "Section 151-B"
+      ],
+      "ok": true
+    },
+    {
+      "source": "151-B",
+      "target_inst": "nirc",
+      "target": "31",
+      "mentions": 1,
+      "quotes": [
+        "Section 31"
+      ],
+      "ok": true
+    },
+    {
+      "source": "151-B",
+      "target_inst": "nirc",
+      "target": "151",
+      "mentions": 1,
+      "quotes": [
+        "Section 151(B)(1)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "151-B",
+      "target_inst": "nirc",
+      "target": "151-A",
+      "mentions": 2,
+      "quotes": [
+        "Section 151-A(B)(2)",
+        "Section 151-A"
+      ],
+      "ok": true
+    },
+    {
+      "source": "151-B",
+      "target_inst": "nirc",
+      "target": "34",
+      "mentions": 1,
+      "quotes": [
+        "Section 34(L)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "151-C",
+      "target_inst": "nirc",
+      "target": "151-A",
+      "mentions": 1,
+      "quotes": [
+        "Sections 151-A and 151-B"
+      ],
+      "ok": true
+    },
+    {
+      "source": "151-C",
+      "target_inst": "nirc",
+      "target": "151-B",
+      "mentions": 1,
+      "quotes": [
+        "Sections 151-A and 151-B"
+      ],
+      "ok": true
+    },
+    {
+      "source": "151-D",
+      "target_inst": "nirc",
+      "target": "14",
+      "mentions": 1,
+      "quotes": [
+        "Section 14"
+      ],
+      "ok": true
+    },
+    {
+      "source": "163",
+      "target_inst": "nirc",
+      "target": "235",
+      "mentions": 1,
+      "quotes": [
+        "Section 235"
+      ],
+      "ok": true
+    },
+    {
+      "source": "171",
+      "target_inst": "nirc",
+      "target": "148-A",
+      "mentions": 1,
+      "quotes": [
+        "Section 148-A"
+      ],
+      "ok": true
+    },
+    {
+      "source": "196",
+      "target_inst": "nirc",
+      "target": "6",
+      "mentions": 1,
+      "quotes": [
+        "Section 6(E)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "196",
+      "target_inst": "nirc",
+      "target": "101",
+      "mentions": 1,
+      "quotes": [
+        "Section 101(a)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "199",
+      "target_inst": "nirc",
+      "target": "173",
+      "mentions": 1,
+      "quotes": [
+        "Section173"
+      ],
+      "ok": true
+    },
+    {
+      "source": "199",
+      "target_inst": "nirc",
+      "target": "40",
+      "mentions": 1,
+      "quotes": [
+        "Section 40(c)(2)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "203",
+      "target_inst": "nirc",
+      "target": "222",
+      "mentions": 1,
+      "quotes": [
+        "Section 222"
+      ],
+      "ok": true
+    },
+    {
+      "source": "204",
+      "target_inst": "nirc",
+      "target": "229",
+      "mentions": 1,
+      "quotes": [
+        "Section 229"
+      ],
+      "ok": true
+    },
+    {
+      "source": "204",
+      "target_inst": "nirc",
+      "target": "269",
+      "mentions": 1,
+      "quotes": [
+        "Section 269"
+      ],
+      "ok": true
+    },
+    {
+      "source": "204",
+      "target_inst": "nirc",
+      "target": "230",
+      "mentions": 1,
+      "quotes": [
+        "Section 230"
+      ],
+      "ok": true
+    },
+    {
+      "source": "209",
+      "target_inst": "nirc",
+      "target": "208",
+      "mentions": 1,
+      "quotes": [
+        "Section 208"
+      ],
+      "ok": true
+    },
+    {
+      "source": "222",
+      "target_inst": "nirc",
+      "target": "203",
+      "mentions": 1,
+      "quotes": [
+        "Section 203"
+      ],
+      "ok": true
+    },
+    {
+      "source": "223",
+      "target_inst": "nirc",
+      "target": "203",
+      "mentions": 1,
+      "quotes": [
+        "Sections 203 and 222"
+      ],
+      "ok": true
+    },
+    {
+      "source": "223",
+      "target_inst": "nirc",
+      "target": "222",
+      "mentions": 1,
+      "quotes": [
+        "Sections 203 and 222"
+      ],
+      "ok": true
+    },
+    {
+      "source": "229",
+      "target_inst": "nirc",
+      "target": "204",
+      "mentions": 1,
+      "quotes": [
+        "Section 204"
+      ],
+      "ok": true
+    },
+    {
+      "source": "234",
+      "target_inst": "nirc",
+      "target": "232",
+      "mentions": 1,
+      "quotes": [
+        "Section 232"
+      ],
+      "ok": true
+    },
+    {
+      "source": "235",
+      "target_inst": "nirc",
+      "target": "5",
+      "mentions": 1,
+      "quotes": [
+        "Section 5(B)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "236",
+      "target_inst": "nirc",
+      "target": "109",
+      "mentions": 8,
+      "quotes": [
+        "Section 109(A)",
+        "Section 109(CC)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "236",
+      "target_inst": "nirc",
+      "target": "275",
+      "mentions": 1,
+      "quotes": [
+        "Section 275"
+      ],
+      "ok": true
+    },
+    {
+      "source": "237-A",
+      "target_inst": "nirc",
+      "target": "34",
+      "mentions": 1,
+      "quotes": [
+        "Section 34(A)(1)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "237-A",
+      "target_inst": "nirc",
+      "target": "21",
+      "mentions": 2,
+      "quotes": [
+        "Section 21(B)",
+        "Section 21(b)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "237-A",
+      "target_inst": "nirc",
+      "target": "270",
+      "mentions": 1,
+      "quotes": [
+        "Section 270"
+      ],
+      "ok": true
+    },
+    {
+      "source": "245",
+      "target_inst": "nirc",
+      "target": "248",
+      "mentions": 1,
+      "quotes": [
+        "Section 248"
+      ],
+      "ok": true
+    },
+    {
+      "source": "257",
+      "target_inst": "nirc",
+      "target": "232",
+      "mentions": 3,
+      "quotes": [
+        "Section 232",
+        "Section 232(B)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "257",
+      "target_inst": "nirc",
+      "target": "234",
+      "mentions": 1,
+      "quotes": [
+        "Section 234"
+      ],
+      "ok": true
+    },
+    {
+      "source": "258",
+      "target_inst": "nirc",
+      "target": "236",
+      "mentions": 1,
+      "quotes": [
+        "Section 236"
+      ],
+      "ok": true
+    },
+    {
+      "source": "259",
+      "target_inst": "nirc",
+      "target": "67",
+      "mentions": 1,
+      "quotes": [
+        "Section 67"
+      ],
+      "ok": true
+    },
+    {
+      "source": "264",
+      "target_inst": "nirc",
+      "target": "237",
+      "mentions": 1,
+      "quotes": [
+        "Section 237"
+      ],
+      "ok": true
+    },
+    {
+      "source": "265-B",
+      "target_inst": "nirc",
+      "target": "164",
+      "mentions": 1,
+      "quotes": [
+        "Section 164"
+      ],
+      "ok": true
+    },
+    {
+      "source": "269",
+      "target_inst": "nirc",
+      "target": "112",
+      "mentions": 1,
+      "quotes": [
+        "Sections 112, 135-A, and 204"
+      ],
+      "ok": true
+    },
+    {
+      "source": "269",
+      "target_inst": "nirc",
+      "target": "135-A",
+      "mentions": 1,
+      "quotes": [
+        "Sections 112, 135-A, and 204"
+      ],
+      "ok": true
+    },
+    {
+      "source": "269",
+      "target_inst": "nirc",
+      "target": "204",
+      "mentions": 1,
+      "quotes": [
+        "Sections 112, 135-A, and 204"
+      ],
+      "ok": true
+    },
+    {
+      "source": "270",
+      "target_inst": "nirc",
+      "target": "6",
+      "mentions": 2,
+      "quotes": [
+        "Sections 6(F) and 71",
+        "Section 6(F)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "270",
+      "target_inst": "nirc",
+      "target": "71",
+      "mentions": 1,
+      "quotes": [
+        "Sections 6(F) and 71"
+      ],
+      "ok": true
+    },
+    {
+      "source": "273",
+      "target_inst": "nirc",
+      "target": "207",
+      "mentions": 1,
+      "quotes": [
+        "Section 207"
+      ],
+      "ok": true
+    },
+    {
+      "source": "280",
+      "target_inst": "rpc",
+      "target": "39",
+      "mentions": 1,
+      "quotes": [
+        "Article 39"
+      ],
+      "ok": true
+    },
+    {
+      "source": "283",
+      "target_inst": "nirc",
+      "target": "106",
+      "mentions": 1,
+      "quotes": [
+        "Sections 106, 108 and 116"
+      ],
+      "ok": true
+    },
+    {
+      "source": "283",
+      "target_inst": "nirc",
+      "target": "108",
+      "mentions": 1,
+      "quotes": [
+        "Sections 106, 108 and 116"
+      ],
+      "ok": true
+    },
+    {
+      "source": "283",
+      "target_inst": "nirc",
+      "target": "116",
+      "mentions": 1,
+      "quotes": [
+        "Sections 106, 108 and 116"
+      ],
+      "ok": true
+    },
+    {
+      "source": "286",
+      "target_inst": "nirc",
+      "target": "123",
+      "mentions": 1,
+      "quotes": [
+        "Section 123"
+      ],
+      "ok": true
+    },
+    {
+      "source": "287-A",
+      "target_inst": "nirc",
+      "target": "151-A",
+      "mentions": 2,
+      "quotes": [
+        "Sections 151-A(A)(1) and 151-A(E)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "288",
+      "target_inst": "nirc",
+      "target": "138",
+      "mentions": 1,
+      "quotes": [
+        "Sections 138, 139, 140 and 142"
+      ],
+      "ok": true
+    },
+    {
+      "source": "288",
+      "target_inst": "nirc",
+      "target": "139",
+      "mentions": 1,
+      "quotes": [
+        "Sections 138, 139, 140 and 142"
+      ],
+      "ok": true
+    },
+    {
+      "source": "288",
+      "target_inst": "nirc",
+      "target": "140",
+      "mentions": 1,
+      "quotes": [
+        "Sections 138, 139, 140 and 142"
+      ],
+      "ok": true
+    },
+    {
+      "source": "288",
+      "target_inst": "nirc",
+      "target": "142",
+      "mentions": 1,
+      "quotes": [
+        "Sections 138, 139, 140 and 142"
+      ],
+      "ok": true
+    },
+    {
+      "source": "288",
+      "target_inst": "nirc",
+      "target": "108",
+      "mentions": 1,
+      "quotes": [
+        "Section 108"
+      ],
+      "ok": true
+    },
+    {
+      "source": "288-A",
+      "target_inst": "nirc",
+      "target": "288-A",
+      "mentions": 1,
+      "quotes": [
+        "Section 288-A"
+      ],
+      "ok": true
+    },
+    {
+      "source": "289",
+      "target_inst": "nirc",
+      "target": "3",
+      "mentions": 2,
+      "quotes": [
+        "Section 3"
+      ],
+      "ok": true
+    },
+    {
+      "source": "293",
+      "target_inst": "nirc",
+      "target": "294",
+      "mentions": 1,
+      "quotes": [
+        "Sections 294(D)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "294",
+      "target_inst": "nirc",
+      "target": "295",
+      "mentions": 1,
+      "quotes": [
+        "Sections 295, 296, and 296-A"
+      ],
+      "ok": true
+    },
+    {
+      "source": "294",
+      "target_inst": "nirc",
+      "target": "296",
+      "mentions": 2,
+      "quotes": [
+        "Sections 295, 296, and 296-A",
+        "Section 296"
+      ],
+      "ok": true
+    },
+    {
+      "source": "294",
+      "target_inst": "nirc",
+      "target": "296-A",
+      "mentions": 1,
+      "quotes": [
+        "Sections 295, 296, and 296-A"
+      ],
+      "ok": true
+    },
+    {
+      "source": "294",
+      "target_inst": "nirc",
+      "target": "27",
+      "mentions": 1,
+      "quotes": [
+        "Section 27(E)(4)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "294",
+      "target_inst": "nirc",
+      "target": "294",
+      "mentions": 1,
+      "quotes": [
+        "Sections 294(A)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "295",
+      "target_inst": "nirc",
+      "target": "296",
+      "mentions": 2,
+      "quotes": [
+        "Sections 296 and 296-A"
+      ],
+      "ok": true
+    },
+    {
+      "source": "295",
+      "target_inst": "nirc",
+      "target": "296-A",
+      "mentions": 2,
+      "quotes": [
+        "Sections 296 and 296-A"
+      ],
+      "ok": true
+    },
+    {
+      "source": "295",
+      "target_inst": "nirc",
+      "target": "294",
+      "mentions": 3,
+      "quotes": [
+        "Section 294(C)",
+        "Section 294(D)",
+        "Section 294(E)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "295",
+      "target_inst": "nirc",
+      "target": "109",
+      "mentions": 1,
+      "quotes": [
+        "Sections 109(U) and 135(A)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "295",
+      "target_inst": "nirc",
+      "target": "135",
+      "mentions": 1,
+      "quotes": [
+        "Sections 109(U) and 135(A)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "296",
+      "target_inst": "nirc",
+      "target": "294",
+      "mentions": 5,
+      "quotes": [
+        "Sections 294(B)",
+        "Sections 294(D)",
+        "Section 294(C)",
+        "Section 294(E)",
+        "Section 294(D)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "296",
+      "target_inst": "nirc",
+      "target": "106",
+      "mentions": 1,
+      "quotes": [
+        "Sections 106, 108, and 109"
+      ],
+      "ok": true
+    },
+    {
+      "source": "296",
+      "target_inst": "nirc",
+      "target": "108",
+      "mentions": 1,
+      "quotes": [
+        "Sections 106, 108, and 109"
+      ],
+      "ok": true
+    },
+    {
+      "source": "296",
+      "target_inst": "nirc",
+      "target": "109",
+      "mentions": 1,
+      "quotes": [
+        "Sections 106, 108, and 109"
+      ],
+      "ok": true
+    },
+    {
+      "source": "296",
+      "target_inst": "nirc",
+      "target": "300",
+      "mentions": 1,
+      "quotes": [
+        "Section 300"
+      ],
+      "ok": true
+    },
+    {
+      "source": "296-A",
+      "target_inst": "nirc",
+      "target": "294",
+      "mentions": 8,
+      "quotes": [
+        "Sections 294(B)",
+        "Section 294(E)",
+        "Section 294(D)",
+        "Section 294(C)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "296-A",
+      "target_inst": "nirc",
+      "target": "293",
+      "mentions": 1,
+      "quotes": [
+        "Section 293(J)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "296-A",
+      "target_inst": "nirc",
+      "target": "106",
+      "mentions": 1,
+      "quotes": [
+        "Sections 106, 108 and 109"
+      ],
+      "ok": true
+    },
+    {
+      "source": "296-A",
+      "target_inst": "nirc",
+      "target": "108",
+      "mentions": 1,
+      "quotes": [
+        "Sections 106, 108 and 109"
+      ],
+      "ok": true
+    },
+    {
+      "source": "296-A",
+      "target_inst": "nirc",
+      "target": "109",
+      "mentions": 1,
+      "quotes": [
+        "Sections 106, 108 and 109"
+      ],
+      "ok": true
+    },
+    {
+      "source": "297",
+      "target_inst": "nirc",
+      "target": "297",
+      "mentions": 1,
+      "quotes": [
+        "Sections 297(A)(1)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "300",
+      "target_inst": "nirc",
+      "target": "296",
+      "mentions": 1,
+      "quotes": [
+        "Section 296"
+      ],
+      "ok": true
+    },
+    {
+      "source": "301",
+      "target_inst": "nirc",
+      "target": "295",
+      "mentions": 1,
+      "quotes": [
+        "Sections 295, 296, and 296-A"
+      ],
+      "ok": true
+    },
+    {
+      "source": "301",
+      "target_inst": "nirc",
+      "target": "296",
+      "mentions": 1,
+      "quotes": [
+        "Sections 295, 296, and 296-A"
+      ],
+      "ok": true
+    },
+    {
+      "source": "301",
+      "target_inst": "nirc",
+      "target": "296-A",
+      "mentions": 1,
+      "quotes": [
+        "Sections 295, 296, and 296-A"
+      ],
+      "ok": true
+    },
+    {
+      "source": "304",
+      "target_inst": "nirc",
+      "target": "237",
+      "mentions": 2,
+      "quotes": [
+        "Sections 237 and 237(a)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "305",
+      "target_inst": "nirc",
+      "target": "294",
+      "mentions": 1,
+      "quotes": [
+        "Section 294"
+      ],
+      "ok": true
+    },
+    {
+      "source": "308",
+      "target_inst": "nirc",
+      "target": "305",
+      "mentions": 1,
+      "quotes": [
+        "Section 305"
+      ],
+      "ok": true
+    },
+    {
+      "source": "308",
+      "target_inst": "nirc",
+      "target": "306",
+      "mentions": 1,
+      "quotes": [
+        "Sections 306 and 307"
+      ],
+      "ok": true
+    },
+    {
+      "source": "308",
+      "target_inst": "nirc",
+      "target": "307",
+      "mentions": 1,
+      "quotes": [
+        "Sections 306 and 307"
+      ],
+      "ok": true
+    },
+    {
+      "source": "311",
+      "target_inst": "nirc",
+      "target": "294",
+      "mentions": 2,
+      "quotes": [
+        "Section 294(D)",
+        "Section 294(E)"
+      ],
+      "ok": true
+    }
+  ],
+  "other_law": [
+    {
+      "source": "22",
+      "quote": "Section 2",
+      "law": "Republic Act No. 337"
+    },
+    {
+      "source": "22",
+      "quote": "Section 2(D)(C)",
+      "law": "Republic Act No. 337"
+    },
+    {
+      "source": "51",
+      "quote": "Section 3(G)",
+      "law": "Republic Act No. 11641"
+    },
+    {
+      "source": "146",
+      "quote": "Section 12",
+      "law": "Act No. 2613"
+    },
+    {
+      "source": "151-A",
+      "quote": "Section 5",
+      "law": "Republic Act No. 7942"
+    },
+    {
+      "source": "265-A",
+      "quote": "Section 1401",
+      "law": "Republic Act No. 10863"
+    },
+    {
+      "source": "270",
+      "quote": "Section 26",
+      "law": "Republic Act No. 6388"
+    },
+    {
+      "source": "283",
+      "quote": "Section 150",
+      "law": "Republic Act No. 7160"
+    },
+    {
+      "source": "284",
+      "quote": "Section 21",
+      "law": "Presidential Decree No. 898"
+    },
+    {
+      "source": "286",
+      "quote": "Section 418",
+      "law": "Presidential Decree No. 612"
+    },
+    {
+      "source": "287-A",
+      "quote": "Section 5",
+      "law": "Republic Act No.7942"
+    },
+    {
+      "source": "287-A",
+      "quote": "Section 8",
+      "law": "Executive Order No. 79"
+    },
+    {
+      "source": "288",
+      "quote": "Section 3",
+      "law": "Republic Act No. 7171"
+    },
+    {
+      "source": "288",
+      "quote": "Section 8",
+      "law": "Republic Act No. 8240"
+    },
+    {
+      "source": "289",
+      "quote": "Section 3",
+      "law": "Republic Act No. 7171"
+    },
+    {
+      "source": "297-A",
+      "quote": "Section 9",
+      "law": "Republic Act No. 11032"
+    },
+    {
+      "source": "305",
+      "quote": "Section 3",
+      "law": "Republic Act No. 10963"
+    }
+  ],
+  "out_of_scope": {
+    "relative": 189,
+    "words": 0,
+    "division": 0,
+    "unread": 0
+  }
+}

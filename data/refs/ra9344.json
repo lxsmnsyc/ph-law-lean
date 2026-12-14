@@ -1,0 +1,258 @@
+{
+  "instrument": "ra9344",
+  "date": null,
+  "units": 79,
+  "units_with_text": 79,
+  "mentions": 22,
+  "refs": [
+    {
+      "source": "sec4",
+      "target_inst": "ra9344",
+      "target": "sec3",
+      "mentions": 1,
+      "quotes": [
+        "Section 3(b)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec4",
+      "target_inst": "ra9344",
+      "target": "sec6",
+      "mentions": 1,
+      "quotes": [
+        "Section 6(a)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec4",
+      "target_inst": "rpc",
+      "target": "152",
+      "mentions": 1,
+      "quotes": [
+        "Article 152"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec4",
+      "target_inst": "ra9344",
+      "target": "sec20",
+      "mentions": 1,
+      "quotes": [
+        "Sections 20, 20-A and 20-B"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec4",
+      "target_inst": "ra9344",
+      "target": "sec20-A",
+      "mentions": 1,
+      "quotes": [
+        "Sections 20, 20-A and 20-B"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec4",
+      "target_inst": "ra9344",
+      "target": "sec20-B",
+      "mentions": 1,
+      "quotes": [
+        "Sections 20, 20-A and 20-B"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec6",
+      "target_inst": "ra9344",
+      "target": "sec20",
+      "mentions": 1,
+      "quotes": [
+        "Section 20"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec10",
+      "target_inst": "ra9344",
+      "target": "sec8",
+      "mentions": 1,
+      "quotes": [
+        "Section 8"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec10",
+      "target_inst": "ra9344",
+      "target": "sec9",
+      "mentions": 1,
+      "quotes": [
+        "Section 9"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec21",
+      "target_inst": "ra9344",
+      "target": "sec7",
+      "mentions": 1,
+      "quotes": [
+        "Section 7"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec22",
+      "target_inst": "ra9344",
+      "target": "sec20",
+      "mentions": 1,
+      "quotes": [
+        "Section 20"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec26",
+      "target_inst": "ra9344",
+      "target": "sec30",
+      "mentions": 1,
+      "quotes": [
+        "Section 30"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec27",
+      "target_inst": "ra9344",
+      "target": "sec23",
+      "mentions": 1,
+      "quotes": [
+        "Section 23(a)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec28",
+      "target_inst": "ra9344",
+      "target": "sec23",
+      "mentions": 1,
+      "quotes": [
+        "Section 23(a)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec33",
+      "target_inst": "ra9344",
+      "target": "sec27",
+      "mentions": 1,
+      "quotes": [
+        "Sections 27 and 28"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec33",
+      "target_inst": "ra9344",
+      "target": "sec28",
+      "mentions": 1,
+      "quotes": [
+        "Sections 27 and 28"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec36",
+      "target_inst": "ra9344",
+      "target": "sec34",
+      "mentions": 1,
+      "quotes": [
+        "Sections 34 and 35"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec36",
+      "target_inst": "ra9344",
+      "target": "sec35",
+      "mentions": 1,
+      "quotes": [
+        "Sections 34 and 35"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec49",
+      "target_inst": "ra9344",
+      "target": "sec20",
+      "mentions": 1,
+      "quotes": [
+        "Sections 20, 20-A and 20-B"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec49",
+      "target_inst": "ra9344",
+      "target": "sec20-A",
+      "mentions": 1,
+      "quotes": [
+        "Sections 20, 20-A and 20-B"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec49",
+      "target_inst": "ra9344",
+      "target": "sec20-B",
+      "mentions": 1,
+      "quotes": [
+        "Sections 20, 20-A and 20-B"
+      ],
+      "ok": true
+    },
+    {
+      "source": "sec58",
+      "target_inst": "rpc",
+      "target": "202",
+      "mentions": 1,
+      "quotes": [
+        "Section 202"
+      ],
+      "ok": false,
+      "finding": "refs-check-ra9344-names-art202"
+    }
+  ],
+  "other_law": [
+    {
+      "source": "sec2",
+      "quote": "Article 40",
+      "law": "United Nations Convention"
+    },
+    {
+      "source": "sec4",
+      "quote": "Section 9(b)",
+      "law": "same Rule"
+    },
+    {
+      "source": "sec36",
+      "quote": "Section 8",
+      "law": "Family Courts Act"
+    },
+    {
+      "source": "sec42",
+      "quote": "Section 4",
+      "law": "Presidential Decree No. 968"
+    }
+  ],
+  "out_of_scope": {
+    "relative": 4,
+    "words": 0,
+    "division": 0,
+    "unread": 0
+  }
+}

@@ -10,7 +10,7 @@ Each finding is one entry in `data/findings/*.json`. It has a category, a kind a
 Many statements name their reading with the word "Reading". If you reject the reading, the finding falls.
 
 <!-- readme:summary -->
-180 findings in 20 files under `data/findings/`.
+182 findings in 21 files under `data/findings/`.
 
 | Category | Lean | Read | Total |
 |---|---:|---:|---:|
@@ -18,9 +18,9 @@ Many statements name their reading with the word "Reading". If you reject the re
 | contradiction | 4 | 15 | 19 |
 | model | 33 | 3 | 36 |
 | history | 16 | 5 | 21 |
-| reference | 17 | 3 | 20 |
+| reference | 19 | 3 | 22 |
 | typo | 5 | 58 | 63 |
-| total | 93 | 87 | 180 |
+| total | 95 | 87 | 182 |
 <!-- /readme:summary -->
 
 ## Fossils
@@ -173,6 +173,8 @@ A provision that points to an article, a term or a law that is missing, repealed
 - **reference-art266a-this-act** (Lean, [PhLaw/Findings/ReadingBook2b.lean](PhLaw/Findings/ReadingBook2b.lean)). Art. 266-A defines "non-abusive" and "non-exploitative" "as used in this Act", but the text sits in the Code, and the article never says "this Code". The phrase "As used in this Act" first appears in the 2022-03-23 text (RA 11648); the text in force on 2022-03-22 does not have "this Act". Reading: "This Act" is read as a reference to the amending law, not to the Code, which has no defined term "this Act".
 - **reference-art336-repealed-art335** (Lean, [PhLaw/Findings/ReadingBook2b.lean](PhLaw/Findings/ReadingBook2b.lean)). Art. 336 punishes acts of lasciviousness "under any of the circumstances mentioned in the preceding article", and the preceding article, Art. 335, has no text today. Reading: "The preceding article" is read as Art. 335, the article numbered before 336.
 - **reference-art271-two-preceding-articles** (Lean, [PhLaw/Findings/ReadingBook2b.lean](PhLaw/Findings/ReadingBook2b.lean)). Art. 271's second paragraph covers crimes in "the two preceding articles", which are Art. 270 and Art. 269, and gives a lower penalty for the father or mother "of the minor". The word "minor" is not in Art. 269, which punishes an arrest to deliver a person to the authorities. Reading: "The two preceding articles" is read as Arts. 269 and 270, the two numbered before 271. The finding claims only that Art. 269 has no word "minor"; it does not claim a parent cannot arrest a child, or that Art. 270 has the same gap.
+- **refs-check-art80-named-by-12-24** (Lean, [PhLaw/Findings/RefsCheck.lean](PhLaw/Findings/RefsCheck.lean)). Art. 12 (the third exemption, and again in its last sentence, 'said article 80') and Art. 24 (item 2) name Art. 80 of the Revised Penal Code, the suspension of sentence of minor delinquents. Art. 80 has no text on 2022-08-23: it had four versions from 1932, and PD 1179 repealed it from 1977-08-15. Arts. 12 and 24 have one version each, from 1932, so no law updated their words. The reference reader of tools/gen_refs.py finds four references to Art. 80, from Arts. 12, 13, 24 and 68; Arts. 13 and 68 are in contradiction-arts13-68-101-vs-ra9344-sec6. A theorem for each of Arts. 12 and 24 proves that the reference fails on today's text (the target key starts no key of a unit with text).
+- **refs-check-ra9344-names-art202** (Lean, [PhLaw/Findings/RefsCheck.lean](PhLaw/Findings/RefsCheck.lean)). RA 9344 Sec. 58 exempts persons below eighteen from prosecution 'for the crime of vagrancy and prostitution under Section 202 of the Revised Penal Code'. The code prints articles, and the Article that holds this crime is Art. 202. Art. 202 had a text on 2022-07-14 (as amended by RA 10158) and has none from 2022-07-15, when RA 11862 repealed it. So the provision names a crime that is no longer in the code. The reference reader reads 'Section 202' as Art. 202 because the target is a code of articles. A theorem proves that the reference fails on today's text. Whether the exemption still has an object, because other law punishes the conduct, is not a question the text answers.
 <!-- /readme:findings-reference -->
 
 ## Typos

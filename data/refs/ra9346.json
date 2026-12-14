@@ -1,0 +1,26 @@
+{
+  "instrument": "ra9346",
+  "date": null,
+  "units": 5,
+  "units_with_text": 5,
+  "mentions": 1,
+  "refs": [
+    {
+      "source": "sec4",
+      "target_inst": "const",
+      "target": "art7.sec19",
+      "mentions": 1,
+      "quotes": [
+        "Section 19, Article VII of the Constitution"
+      ],
+      "ok": true
+    }
+  ],
+  "other_law": [],
+  "out_of_scope": {
+    "relative": 0,
+    "words": 0,
+    "division": 0,
+    "unread": 0
+  }
+}

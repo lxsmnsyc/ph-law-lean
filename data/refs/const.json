@@ -1,0 +1,266 @@
+{
+  "instrument": "const",
+  "date": null,
+  "units": 311,
+  "units_with_text": 306,
+  "mentions": 25,
+  "refs": [
+    {
+      "source": "art3.sec3",
+      "target_inst": "const",
+      "target": "art3.sec2",
+      "mentions": 1,
+      "quotes": [
+        "this or the preceding section"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art3.sec12",
+      "target_inst": "const",
+      "target": "art3.sec17",
+      "mentions": 1,
+      "quotes": [
+        "Section 17 hereof"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art3.sec12",
+      "target_inst": "const",
+      "target": "art3.sec12",
+      "mentions": 1,
+      "quotes": [
+        "this Section"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art4.sec2",
+      "target_inst": "const",
+      "target": "art4.sec1",
+      "mentions": 1,
+      "quotes": [
+        "paragraph (3), Section 1 hereof"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art6.sec5",
+      "target_inst": "const",
+      "target": "art6.sec5",
+      "mentions": 1,
+      "quotes": [
+        "this section"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art7.sec7",
+      "target_inst": "const",
+      "target": "art7.sec7",
+      "mentions": 1,
+      "quotes": [
+        "the next preceding paragraph"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art7.sec10",
+      "target_inst": "const",
+      "target": "art6.sec26",
+      "mentions": 1,
+      "quotes": [
+        "paragraph 2, Section 26, Article VI of this Constitution"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art7.sec10",
+      "target_inst": "const",
+      "target": "art6.sec25",
+      "mentions": 1,
+      "quotes": [
+        "paragraph 4, Section 25, Article VI of this Constitution"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art8.sec2",
+      "target_inst": "const",
+      "target": "art8.sec5",
+      "mentions": 1,
+      "quotes": [
+        "Section 5 hereof"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art9C.sec6",
+      "target_inst": "const",
+      "target": "art9C",
+      "mentions": 1,
+      "quotes": [
+        "this Article"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art9D.sec2",
+      "target_inst": "const",
+      "target": "art9D",
+      "mentions": 1,
+      "quotes": [
+        "this Article"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art10.sec11",
+      "target_inst": "const",
+      "target": "art10.sec10",
+      "mentions": 1,
+      "quotes": [
+        "Section 10 hereof"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art11.sec3",
+      "target_inst": "const",
+      "target": "art11.sec3",
+      "mentions": 1,
+      "quotes": [
+        "this section"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art11.sec8",
+      "target_inst": "const",
+      "target": "art9A.sec2",
+      "mentions": 1,
+      "quotes": [
+        "Section 2 of Article IX-A of this Constitution"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art12.sec2",
+      "target_inst": "const",
+      "target": "art12.sec2",
+      "mentions": 1,
+      "quotes": [
+        "this provision"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art12.sec8",
+      "target_inst": "const",
+      "target": "art12.sec7",
+      "mentions": 1,
+      "quotes": [
+        "Section 7 of this Article"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art12.sec22",
+      "target_inst": "const",
+      "target": "art12",
+      "mentions": 1,
+      "quotes": [
+        "this Article"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art14.sec4",
+      "target_inst": "const",
+      "target": "art14.sec4",
+      "mentions": 1,
+      "quotes": [
+        "this subsection"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art17.sec2",
+      "target_inst": "const",
+      "target": "art17.sec2",
+      "mentions": 1,
+      "quotes": [
+        "this section"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art17.sec4",
+      "target_inst": "const",
+      "target": "art17.sec1",
+      "mentions": 1,
+      "quotes": [
+        "Section 1 hereof"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art17.sec4",
+      "target_inst": "const",
+      "target": "art17.sec2",
+      "mentions": 1,
+      "quotes": [
+        "Section 2 hereof"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art18.sec7",
+      "target_inst": "const",
+      "target": "art6.sec5",
+      "mentions": 1,
+      "quotes": [
+        "paragraph (2), Section 5 of Article VI of this Constitution"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art18.sec14",
+      "target_inst": "const",
+      "target": "art8.sec15",
+      "mentions": 1,
+      "quotes": [
+        "paragraphs (3) and (4), Section 15 of Article VIII of this Constitution"
+      ],
+      "ok": true
+    },
+    {
+      "source": "art18.sec23",
+      "target_inst": "const",
+      "target": "art16.sec11",
+      "mentions": 1,
+      "quotes": [
+        "paragraph (2), Section 11 of Article XVI of this Constitution"
+      ],
+      "ok": true
+    },
+    {
+      "source": "ordinance.sec3",
+      "target_inst": "const",
+      "target": "art6.sec5",
+      "mentions": 1,
+      "quotes": [
+        "paragraph (3), Section 5 of Article VI of the Constitution"
+      ],
+      "ok": true
+    }
+  ],
+  "other_law": [],
+  "out_of_scope": {
+    "relative": 9,
+    "words": 0,
+    "division": 0,
+    "unread": 7
+  }
+}
