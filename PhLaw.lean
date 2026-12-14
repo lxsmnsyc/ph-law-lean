@@ -134,6 +134,7 @@ import PhLaw.Isl
 import PhLaw.Kernel
 import PhLaw.Kernel.Article
 import PhLaw.Kernel.Cite
+import PhLaw.Kernel.Numbering
 import PhLaw.Kernel.Replay
 import PhLaw.Kernel.Search
 import PhLaw.Kernel.Text
@@ -166,6 +167,15 @@ import PhLaw.Nirc.Title11
 import PhLaw.Nirc.Title12
 import PhLaw.Nirc.Title13
 import PhLaw.Nirc.Title14
+import PhLaw.Numbering
+import PhLaw.Numbering.Act4103
+import PhLaw.Numbering.Civil
+import PhLaw.Numbering.Const
+import PhLaw.Numbering.Family
+import PhLaw.Numbering.Nirc
+import PhLaw.Numbering.Ra9344
+import PhLaw.Numbering.Ra9346
+import PhLaw.Numbering.Rpc
 import PhLaw.Penalty
 import PhLaw.Penalty.Basic
 import PhLaw.Penalty.Cites
