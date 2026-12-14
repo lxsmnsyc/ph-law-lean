@@ -685,6 +685,18 @@
     },
     {
       "instrument": "labor",
+      "law": "eo126",
+      "kind": "unsettled",
+      "ours": "1987-01-31",
+      "theirs": "1987-03-30",
+      "key": "eo-126-1987",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/5/7796",
+      "clause": "This Executive Order shall take effect immediately upon its approval.",
+      "publication": "not saved",
+      "evidence": "The clause ties effect to approval, which the Lawphil page dates January 31, 1987 (lexifina's approval column says 1987-01-30). lexifina's in-force date, 1987-03-30, is not explained by the clause; it may count from a later Official Gazette issue. No publication line is saved, so the approval date stays."
+    },
+    {
+      "instrument": "labor",
       "law": "eo179",
       "kind": "missing",
       "ours": "1987-06-08",
