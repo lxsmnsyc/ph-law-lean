@@ -1,0 +1,99 @@
+{
+  "law": "ra10151",
+  "edits": [
+    {
+      "op": "insert",
+      "article": "155-A",
+      "after": "155",
+      "heading": "Coverage.",
+      "text": "This chapter' shall apply to all persons, who shall be employed or permitted or suffered to work at night, except those employed in agriculture, stock raising, fishing, maritime transport and inland navigation, during a period of not less than seven (7) consecutive hours, including the interval from midnight to five o'clock in the morning, to be determined by the Secretary of Labor and Employment, after consulting the workers' representatives/labor organizations and employers.\n'Night worker' means any employed person whose work requires performance of a substantial number of hours of night work which exceeds a specified limit. This limit shall be fixed by the Secretary of Labor after consulting the workers' representatives/labor organizations and employers.",
+      "note": "Sec. 4 prints this article as Art. 154; Sec. 5 renumbers the later articles, and DOLE's 2015 numbering follows."
+    },
+    {
+      "op": "insert",
+      "article": "155-B",
+      "after": "155-A",
+      "heading": "Health Assessment.",
+      "text": "At their request, workers shall have the right to undergo a health assessment without charge and to receive advice on how to reduce or avoid health problems associated with their work:\n(a) Before taking up an assignment as a night worker;\n(b) At regular intervals during such an assignment; and\n(c) If they experience health problems during such, an assignment which are not caused by factors other than the performance of night work.\nWith the exception of a finding of unfitness for night work, the findings of such assessments shall not be transmitted to others without the workers' consent and shall not be used to their detriment.",
+      "note": "Sec. 4 prints this article as Art. 155; Sec. 5 renumbers the later articles, and DOLE's 2015 numbering follows."
+    },
+    {
+      "op": "insert",
+      "article": "155-C",
+      "after": "155-B",
+      "heading": "Mandatory Facilities.",
+      "text": "Suitable first-aid facilities shall be made available for workers performing night work, including arrangements where such workers, where necessary, can be taken immediately to a place for appropriate treatment. The employers are likewise required to provide safe and healthful working conditions and adequate or reasonable facilities such as sleeping or resting quarters in the establishment and transportation from the work premises to the nearest point of their residence subject to exceptions and guidelines to be provided by the DOLE.",
+      "note": "Sec. 4 prints this article as Art. 156; Sec. 5 renumbers the later articles, and DOLE's 2015 numbering follows."
+    },
+    {
+      "op": "insert",
+      "article": "155-D",
+      "after": "155-C",
+      "heading": "Transfer.",
+      "text": "Night workers who are certified as unfit for night work, due to health reasons, shall be transferred, whenever practicable, to a similar job for which they are fit to work.\nIf such transfer to a similar job is not practicable, these workers shall be granted the same benefits as other workers who are unable to work, or to secure employment during such period.\nA night worker certified as temporarily unfit for night work shall be given the same protection against dismissal or notice of dismissal as other workers who are prevented from working for reasons of health.",
+      "note": "Sec. 4 prints this article as Art. 157; Sec. 5 renumbers the later articles, and DOLE's 2015 numbering follows."
+    },
+    {
+      "op": "insert",
+      "article": "155-E",
+      "after": "155-D",
+      "heading": "Women Night Workers.",
+      "text": "Measures shall be taken to ensure that an alternative to night work is available to women workers who would otherwise be called upon to perform such work:\n(a) Before and after childbirth, for a period of at least sixteen (16) weeks, which shall be divided between the time before and after childbirth;\n(b) For additional periods, in respect of which a medical certificate IS produced stating that said additional periods are necessary for the health of the mother or child:\n(1) During pregnancy;\n(2) During a specified time beyond the period, after childbirth is fixed pursuant to subparagraph (a) above, the length of which shall be determined by the DOLE after consulting the labor organizations and employers.\nDuring the periods referred to in this article:\n(i) A woman worker shall not be dismissed or given notice of dismissal, except for just or authorized causes provided for in this Code that are not connected with pregnancy, childbirth and childcare responsibilities.\n(ii) A woman worker shall not lose the benefits regarding her status, seniority, and access to promotion which may attach to her regular night work position.\nPregnant women and nursing mothers may be allowed to work at night only if a competent physician, other than the company physician, shall certify their fitness to render night work, and specify, in the case of pregnant employees, the period of the pregnancy that they can safely work.\nThe measures referred to in this article may include transfer to day work where this is possible, the provision of social security benefits or an extension of maternity leave.\nThe provisions of this article shall not leave the effect of reducing the protection and benefits connected with maternity leave under existing laws.",
+      "note": "Sec. 4 prints this article as Art. 158; Sec. 5 renumbers the later articles, and DOLE's 2015 numbering follows."
+    },
+    {
+      "op": "insert",
+      "article": "155-F",
+      "after": "155-E",
+      "heading": "Compensation.",
+      "text": "The compensation for night workers in the form of working time, pay or similar benefits shall recognize the exceptional nature of night work.",
+      "note": "Sec. 4 prints this article as Art. 159; Sec. 5 renumbers the later articles, and DOLE's 2015 numbering follows."
+    },
+    {
+      "op": "insert",
+      "article": "155-G",
+      "after": "155-F",
+      "heading": "Social Services.",
+      "text": "Appropriate social services shall be provided for night workers and, where necessary, for workers performing night work.",
+      "note": "Sec. 4 prints this article as Art. 160; Sec. 5 renumbers the later articles, and DOLE's 2015 numbering follows."
+    },
+    {
+      "op": "insert",
+      "article": "155-H",
+      "after": "155-G",
+      "heading": "Night Work Schedules.",
+      "text": "Before introducing work schedules requiring the services of night workers, the employer shall consult the workers' representatives/labor organizations concerned on the details of such schedules and the forms of organization of night work that are best adapted to the establishment and its personnel, as well as on the occupational health measures and social services which are required. In establishments employing night workers, consultation shall take place regularly.",
+      "note": "Sec. 4 prints this article as Art. 161; Sec. 5 renumbers the later articles, and DOLE's 2015 numbering follows."
+    },
+    {
+      "op": "repeal",
+      "article": "130",
+      "note": "Sec. 1."
+    },
+    {
+      "op": "repeal",
+      "article": "131",
+      "note": "Sec. 2."
+    }
+  ],
+  "corrections": [
+    {
+      "article": "155-C",
+      "from": "first·aid",
+      "to": "first-aid",
+      "source": "sc-elibrary-ra10151"
+    },
+    {
+      "article": "155-E",
+      "from": "work .at night",
+      "to": "work at night",
+      "source": "sc-elibrary-ra10151"
+    },
+    {
+      "article": "155-E",
+      "from": "winch a medical",
+      "to": "which a medical",
+      "source": "sc-elibrary-ra10151"
+    }
+  ]
+}

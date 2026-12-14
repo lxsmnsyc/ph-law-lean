@@ -1,0 +1,19 @@
+{
+  "law": "ra11360",
+  "edits": [
+    {
+      "op": "replace",
+      "article": "96",
+      "heading": "Service Charges.",
+      "text": "All service charges collected by hotels, restaurants and similar establishments shall be distributed completely and equally among the covered workers except managerial employees.\nIn the event that the minimum wage is increased by law of wage order, service charges paid to the covered employees shall not be considered in determining the employer's compliance with the increased minimum age.\nTo facilitate resolution of any dispute between the management and the employees on the distribution of service charges, a grievance mechanism shall be established. If no grievance mechanism is established or if inadequate, the grievance shall be referred to the regional office of the Department of Labor and Employment which has jurisdiction over the workplace for conciliation.\nFor purposes of this Article, managerial employees refer to any person vested with powers or prerogatives to lay down and execute management policies or hire, transfer, suspend, pay-off, recall, discharge, assign or discipline employees or to effectively recommend such managerial actions."
+    }
+  ],
+  "corrections": [
+    {
+      "article": "96",
+      "from": "established.ᇈWᑭHIL If",
+      "to": "established. If",
+      "source": "sc-elibrary-ra11360"
+    }
+  ]
+}

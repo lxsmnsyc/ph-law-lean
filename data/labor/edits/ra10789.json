@@ -1,0 +1,27 @@
+{
+  "law": "ra10789",
+  "edits": [
+    {
+      "op": "insert",
+      "article": "287-A",
+      "after": "287",
+      "heading": "Retirement Age of Racehorse Jockeys.",
+      "text": "A professional racehorse jockey who is duly licensed by the Philippine Racing Commission (PHILRACOM) shall be compulsorily retired upon reaching the age of fifty-five (55) years and shall be entitled to all retirement benefits provided for under Article 302 of this Code: Provided, That he shall pay additional premiums to the Social Security System (SSS) as may be prescribed in the implementing rules and regulations of this Act.\nNothing in this Article shall deprive any racehorse jockey of the benefits he is entitled to under existing laws, company policies or practices.",
+      "note": "The page prints the 2015 number 302-A."
+    }
+  ],
+  "corrections": [
+    {
+      "article": "287-A",
+      "from": "fifty-fice (55)",
+      "to": "fifty-five (55)",
+      "source": "sc-elibrary-ra10789"
+    },
+    {
+      "article": "287-A",
+      "from": "this Act.ℒαwρhi৷",
+      "to": "this Act.",
+      "source": "sc-elibrary-ra10789"
+    }
+  ]
+}
