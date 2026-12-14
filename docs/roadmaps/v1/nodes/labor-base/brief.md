@@ -1,7 +1,8 @@
 ---
 id: labor-base
 title: Parse the 1974 Labor Code text
-status: active
+status: done
+spent: 451449
 priority: should
 type: feature
 milestone: labor

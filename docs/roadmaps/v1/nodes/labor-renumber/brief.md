@@ -9,9 +9,9 @@ outline: true
 size: S
 added: 2026-12-14
 depends_on:
-  - on: labor-base
+  - on: labor-edits-b
     kind: hard
-    why: needs the article ids
+    why: needs today's text and ids
 ---
 
 # Map the Labor Code's 2015 renumbering

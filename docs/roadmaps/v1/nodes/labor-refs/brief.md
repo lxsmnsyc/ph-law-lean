@@ -9,9 +9,9 @@ outline: true
 size: M
 added: 2026-12-14
 depends_on:
-  - on: labor-edits
+  - on: labor-renumber
     kind: hard
-    why: reads today's text and the history
+    why: reads the renumbering map and today's text
 ---
 
 # Labor Code references, fossils and reading findings

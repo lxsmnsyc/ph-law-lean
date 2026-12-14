@@ -9,7 +9,7 @@ outline: true
 size: M
 added: 2026-12-14
 depends_on:
-  - on: labor-edits
+  - on: labor-edits-b
     kind: hard
     why: cites today's text
 ---

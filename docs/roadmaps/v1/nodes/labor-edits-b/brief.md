@@ -1,27 +1,24 @@
 ---
-id: labor-edits
-title: Labor Code edits and replayed history
+id: labor-edits-b
+title: Labor Code edits, 1986 to today, and the replayed history
 status: todo
 priority: should
 type: feature
 milestone: labor
 outline: true
-size: L
-added: 2026-12-14
+size: M
+added: 2026-12-15
 depends_on:
-  - on: labor-base
+  - on: labor-edits-a
     kind: hard
-    why: edits apply to the base text
-  - on: labor-renumber
-    kind: hard
-    why: one node at a time
+    why: continues the replay from the last version of 1986
 ---
 
-# Labor Code edits and replayed history
+# Labor Code edits, 1986 to today, and the replayed history
 
 ## Goal
 
-Extract the edits of every law in `data/labor/amendments.json` into `data/labor/edits/`, replay them in Lean from the base to today, and compare today's text with a consolidated copy, as the civil and family edits nodes did. Split into two nodes by date when refined if the survey lists more than about 30 laws.
+Write the edits for EO 47 to RA 11360 (23 laws, about 120 changes), replay to today's text, prove it in Lean, and compare today's text with Lawphil's consolidated copy, explaining every difference. Add the README `labor-history` block and remove the `labor` skip from `tests/test_instrument.py`.
 
 ## Notes from labor-survey (decided 2026-12-14)
 
