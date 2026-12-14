@@ -22,11 +22,18 @@ cite foreign_service_before : art35a at 1975-12-15 says "labor attaches or labor
 cite foreign_service_after : art21 at 1975-12-16 says "the labor attaches, the labor reporting officers duly designated"
 cite night_shift : art86 at 1975-12-16 says "night shift differential of no less than ten percent"
 
--- PD 823, effective 1975-11-03: Secs. 4 to 9 and 12 become Arts. 266 to 272 (the decree names no article).
+-- PD 823, effective 1975-11-03: Secs. 4 to 9, 11 and 12 become Arts. 266 to 272 (the decree names no article).
 cite arrest_before : art266 at 1975-11-02 is repealed
 cite arrest_pd823 : art266 at 1975-11-03 says "no union members or union organizers may be arrested or detained"
 cite aliens_pd823 : art269 at 1975-11-03 says "All aliens, natural or juridical"
 cite deportation_pd823 : art272 at 1975-11-03 says "immediate and summary deportation"
+
+-- PD 835, effective 1975-11-27, and PD 849, effective 1975-12-16: Secs. 8 and 11 of PD 823 are amended.
+cite agents_pd835 : art270 at 1975-11-27 says "No Filipino individual, organization or entity may act as agent"
+cite agents_before_pd835 : art272 at 1975-11-26 says "shall forthwith be arrested and taken into custody"
+cite penalties_pd835 : art272 at 1975-11-27 says "rectification of the violation has been made"
+cite agents_gone_pd849 : art270 at 1975-12-16 says "Trade union activities"
+cite penalties_pd849 : art272 at 1975-12-16 says "General Order No. 2-A and General Order No. 49"
 
 -- BP 70, effective 1980-05-01: the concept of unfair labor practice moves from 249-a to 247.
 cite concept_before : art249a at 1980-04-30 says "The concept of unfair labor practice is hereby modified"
@@ -36,9 +43,10 @@ cite concept_after : art247 at 1980-05-01 says "Unfair labor practices violate t
 -- BP 130, effective 1981-08-21: Art. 220 and paragraph (b) of Art. 273 (id 272) repealed.
 cite arbiters_assistance : art220 at 1981-08-20 says "assistance of other government officials"
 cite arbiters_repealed : art220 at 1981-08-21 is repealed
-cite deportation_repealed : art272 at 1981-08-21 is repealed
+cite deportation_before_bp130 : art272 at 1981-08-20 says "immediate and summary deportation"
+cite deportation_after_bp130 : art272 at 1981-08-21 says "General Order No. 2-A"
 
--- BP 227, effective 1982-06-01: Art. 273 (id 272) is printed whole and takes effect again.
+-- BP 227, effective 1982-06-01: Art. 273 (id 272) is printed whole.
 cite penalties_bp227 : art272 at 1982-06-01 says "Any person violating any of the provisions of Article 265"
 
 -- PD 2018, effective 1986-01-26: illegal recruitment as economic sabotage.
