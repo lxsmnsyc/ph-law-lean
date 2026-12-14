@@ -1,7 +1,7 @@
 ---
 id: family-refs
 title: Family Code references, conflicts and reading findings
-status: todo
+status: active
 priority: should
 type: feature
 milestone: civil
@@ -19,6 +19,7 @@ shared:
   - Audit.lean
   - data/family/sources/SHA256SUMS
   - data/family/sources/*.html
+  - data/family/corrections.json
 depends_on:
   - on: family-edits
     kind: hard
@@ -39,6 +40,7 @@ Write the Family Code's findings in `data/findings/family-refs.json`, with `PhLa
   - **Cross-instrument conflicts.** Family Code Art. 176 (one-half of a legitimate child's legitime for every illegitimate child) against Civil Code Arts. 895 and 287, which keep the natural and spurious classes. Both texts are in the repo now, so both can be cited. Do the same for Art. 254's repeal list against the Civil Code articles that `civil` shows as repealed.
   - **Age of majority:** RA 6809 against the Family Code articles that still say twenty-one, if any survive in today's text.
   - Leads from the `family-base` and `family-edits` outcomes: implied repeals and unclear amendments.
+  - From the review of `family-edits`: Art. 26 as committed says "the Filipino spouse" (E-Library copy), while the saved EO 227 page prints "Filipino spouses". Settle which one EO 227 enacted. If the base text is wrong, fix it through `data/family/corrections.json` with its source.
 - Case law is a non-goal. Findings state what the texts say.
 
 ## Acceptance

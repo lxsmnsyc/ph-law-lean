@@ -1,7 +1,8 @@
 ---
 id: family-edits
 title: Family Code edits and replayed history
-status: active
+status: done
+spent: 203000
 priority: should
 type: feature
 milestone: civil
