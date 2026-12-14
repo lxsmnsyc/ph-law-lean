@@ -1,4 +1,5 @@
-import Lean
+import Lean.Elab.Command
+import Lean.Meta.Eval
 import PhLaw.Kernel.Article
 
 /-

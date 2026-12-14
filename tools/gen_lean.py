@@ -10,7 +10,7 @@ its first letter in upper case (`act4103` -> `Act4103`). Writes:
 - PhLaw/<Id>/Edits.lean: each amending law as a `List Edit`, its edits keyed by
   the article's position in the latest version.
 - PhLaw/<Id>.lean: the article list, the replay steps and the theorems
-  `replay_ok`, `history_ok` and `listed_ok`, in namespace `PhLaw.<id>`.
+  `step<n>` (one per date), `history_ok`, `replay_ok` and `listed_ok`, in namespace `PhLaw.<id>`.
 
 Lean names are `PhLaw.<id>.<prefix><n>`, where the prefix is the first three
 letters of `unit` in lower case (`Article` -> `art266A`, `Section` -> `sec24`).
@@ -276,18 +276,37 @@ def render_root(names: Names, data: dict, groups: list, pos: dict[str, int]) -> 
         parts.append(f"  ⟨{date_lit(step['date'])}, {edits}⟩{end}\n")
     parts.append("\n/-- Every edit of every law, in the order they apply. -/\n")
     parts.append("def edits : List Edit := steps.flatMap (·.edits)\n\n")
+    # One theorem per step, each its own kernel run, so no single run holds the
+    # whole history. `checkSteps_cons` and `replay_of_checkSteps` (Kernel/Replay.lean)
+    # join them into the two whole-history theorems.
+    n = len(data["steps"])
+    width = max(2, len(str(n)))
+    prev = base
+    chain = "checkSteps_nil _ _"
+    for i, step in enumerate(data["steps"], start=1):
+        cur = date_lit(step["date"])
+        edits = " ++ ".join(f"law.{law_id}" for law_id in step["laws"])
+        parts.append(
+            f"/-- Replaying the laws of {step['date']} from the text of the date before gives the text on {step['date']}. -/\n"
+            f"theorem step{i:0{width}d} :\n"
+            f"    replay (stateAt articles {prev}) ({edits}) = some (stateAt articles {cur}) := by\n"
+            "  decide +kernel\n\n"
+        )
+        prev = cur
+    for i in range(n, 0, -1):
+        chain = f"checkSteps_cons _ _ _ _ step{i:0{width}d} ({chain})"
+    parts.append(
+        "/-- After each date's laws, the replayed text equals the articles' text on\n"
+        "that date, for every date. -/\n"
+        "theorem history_ok : checkSteps articles (stateAt articles " + base + ") steps = true :=\n"
+        f"  {chain}\n\n"
+    )
     parts.append(
         f"/-- Replaying every edit from the base text of {data['base']} gives the text in force on the\n"
         f"latest date, {data['latest']}. -/\n"
         "theorem replay_ok :\n"
-        f"    replay (stateAt articles {base}) edits = some (stateAt articles {latest}) := by\n"
-        "  decide +kernel\n\n"
-    )
-    parts.append(
-        "/-- After each date's laws, the replayed text equals the articles' text on\n"
-        "that date, for every date. -/\n"
-        "theorem history_ok : checkSteps articles (stateAt articles " + base + ") steps = true := by\n"
-        "  decide +kernel\n\n"
+        f"    replay (stateAt articles {base}) edits = some (stateAt articles {latest}) :=\n"
+        "  replay_of_checkSteps articles steps _ history_ok\n\n"
     )
     parts.append("/-- Each law with the positions of the articles `amendments.json` lists for it. -/\n")
     empty = not data["steps"]

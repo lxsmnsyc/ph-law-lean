@@ -315,16 +315,51 @@ def steps : List Step := [
 /-- Every edit of every law, in the order they apply. -/
 def edits : List Edit := steps.flatMap (·.edits)
 
-/-- Replaying every edit from the base text of 1950-08-30 gives the text in force on the
-latest date, 2018-08-17. -/
-theorem replay_ok :
-    replay (stateAt articles (date! 1950-08-30)) edits = some (stateAt articles (date! 2018-08-17)) := by
+/-- Replaying the laws of 1969-06-18 from the text of the date before gives the text on 1969-06-18. -/
+theorem step01 :
+    replay (stateAt articles (date! 1950-08-30)) (law.ra6268) = some (stateAt articles (date! 1969-06-18)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1972-07-22 from the text of the date before gives the text on 1972-07-22. -/
+theorem step02 :
+    replay (stateAt articles (date! 1969-06-18)) (law.ra6514) = some (stateAt articles (date! 1972-07-22)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1975-06-10 from the text of the date before gives the text on 1975-06-10. -/
+theorem step03 :
+    replay (stateAt articles (date! 1972-07-22)) (law.pd603) = some (stateAt articles (date! 1975-06-10)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1980-12-24 from the text of the date before gives the text on 1980-12-24. -/
+theorem step04 :
+    replay (stateAt articles (date! 1975-06-10)) (law.pd1755) = some (stateAt articles (date! 1980-12-24)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1987-06-29 from the text of the date before gives the text on 1987-06-29. -/
+theorem step05 :
+    replay (stateAt articles (date! 1980-12-24)) (law.eo200) = some (stateAt articles (date! 1987-06-29)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1988-08-03 from the text of the date before gives the text on 1988-08-03. -/
+theorem step06 :
+    replay (stateAt articles (date! 1987-06-29)) (law.eo209) = some (stateAt articles (date! 1988-08-03)) := by
+  decide +kernel
+
+/-- Replaying the laws of 2018-08-17 from the text of the date before gives the text on 2018-08-17. -/
+theorem step07 :
+    replay (stateAt articles (date! 1988-08-03)) (law.ra11057) = some (stateAt articles (date! 2018-08-17)) := by
   decide +kernel
 
 /-- After each date's laws, the replayed text equals the articles' text on
 that date, for every date. -/
-theorem history_ok : checkSteps articles (stateAt articles (date! 1950-08-30)) steps = true := by
-  decide +kernel
+theorem history_ok : checkSteps articles (stateAt articles (date! 1950-08-30)) steps = true :=
+  checkSteps_cons _ _ _ _ step01 (checkSteps_cons _ _ _ _ step02 (checkSteps_cons _ _ _ _ step03 (checkSteps_cons _ _ _ _ step04 (checkSteps_cons _ _ _ _ step05 (checkSteps_cons _ _ _ _ step06 (checkSteps_cons _ _ _ _ step07 (checkSteps_nil _ _)))))))
+
+/-- Replaying every edit from the base text of 1950-08-30 gives the text in force on the
+latest date, 2018-08-17. -/
+theorem replay_ok :
+    replay (stateAt articles (date! 1950-08-30)) edits = some (stateAt articles (date! 2018-08-17)) :=
+  replay_of_checkSteps articles steps _ history_ok
 
 /-- Each law with the positions of the articles `amendments.json` lists for it. -/
 def listed : List (List Edit × List Nat) := [

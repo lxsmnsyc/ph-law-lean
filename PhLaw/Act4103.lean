@@ -24,16 +24,26 @@ def steps : List Step := [
 /-- Every edit of every law, in the order they apply. -/
 def edits : List Edit := steps.flatMap (·.edits)
 
-/-- Replaying every edit from the base text of 1933-12-05 gives the text in force on the
-latest date, 1965-06-19. -/
-theorem replay_ok :
-    replay (stateAt articles (date! 1933-12-05)) edits = some (stateAt articles (date! 1965-06-19)) := by
+/-- Replaying the laws of 1935-08-08 from the text of the date before gives the text on 1935-08-08. -/
+theorem step01 :
+    replay (stateAt articles (date! 1933-12-05)) (law.act4225) = some (stateAt articles (date! 1935-08-08)) := by
+  decide +kernel
+
+/-- Replaying the laws of 1965-06-19 from the text of the date before gives the text on 1965-06-19. -/
+theorem step02 :
+    replay (stateAt articles (date! 1935-08-08)) (law.ra4203) = some (stateAt articles (date! 1965-06-19)) := by
   decide +kernel
 
 /-- After each date's laws, the replayed text equals the articles' text on
 that date, for every date. -/
-theorem history_ok : checkSteps articles (stateAt articles (date! 1933-12-05)) steps = true := by
-  decide +kernel
+theorem history_ok : checkSteps articles (stateAt articles (date! 1933-12-05)) steps = true :=
+  checkSteps_cons _ _ _ _ step01 (checkSteps_cons _ _ _ _ step02 (checkSteps_nil _ _))
+
+/-- Replaying every edit from the base text of 1933-12-05 gives the text in force on the
+latest date, 1965-06-19. -/
+theorem replay_ok :
+    replay (stateAt articles (date! 1933-12-05)) edits = some (stateAt articles (date! 1965-06-19)) :=
+  replay_of_checkSteps articles steps _ history_ok
 
 /-- Each law with the positions of the articles `amendments.json` lists for it. -/
 def listed : List (List Edit × List Nat) := [
