@@ -8,12 +8,12 @@ globs = ["PhLaw", "PhLaw.+"]
 # Check the theorems of a file one after another. By default Lean checks them on
 # parallel threads, and the kernel runs of one file then hold their memory
 # together.
-leanOptions = { "Elab.async" = false }
+leanOptions = { Elab.async = false }
 
 [[lean_lib]]
 name = "PhLawTest"
 globs = ["PhLawTest", "PhLawTest.+"]
-leanOptions = { "Elab.async" = false }
+leanOptions = { Elab.async = false }
 
 # Not a default target: PhLaw/Dump.lean is written by a later node.
 [[lean_exe]]
