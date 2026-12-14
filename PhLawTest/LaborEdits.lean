@@ -1,7 +1,7 @@
 import PhLaw.Labor
 
 /-
-The Labor Code edits of 1975 to 1986 read back at dates on both sides of some laws.
+The Labor Code edits of 1975 to 2019 read back at dates on both sides of some laws.
 The replay itself (`PhLaw.labor.replay_ok`) is proved in PhLaw/Labor.lean.
 -/
 open PhLaw PhLaw.labor
@@ -34,6 +34,46 @@ cite arbiters_repealed : art220 at 1981-08-21 is repealed
 -- PD 2018, effective 1986-01-26: illegal recruitment as economic sabotage.
 cite penalties_before : art39 at 1986-01-25 says "imprisonment of not less than two years nor more than five years"
 cite penalties_sabotage : art39 at 1986-01-26 says "economic sabotage"
+
+-- EO 47, effective 1986-10-13: the National Labor Relations Commission is reorganized.
+cite nlrc_before_eo47 : art213 at 1986-10-12 says "composed of a chairman and two members representing the public"
+cite nlrc_eo47 : art213 at 1986-10-13 says "composed of the Minister of Labor and Employment as Chairman and nine (9) Commissioners"
+
+-- EO 126, effective 1987-01-31: the ECC Executive Director joins the Employees' Compensation Commission.
+cite ecc_before_eo126 : art176 at 1987-01-30 says "composed of four ex-officio members"
+cite ecc_eo126 : art176 at 1987-01-31 says "the Executive Director of the ECC"
+
+-- EO 111, effective 1987-03-03: the federation conditions article is repealed.
+cite federations_before : art237a at 1987-03-02 says "No federation or national union shall be registered"
+cite federations_repealed : art237a at 1987-03-03 is repealed
+
+-- RA 6715, effective 1989-03-21: Chapter on grievance machinery and voluntary arbitration; new Art. 253-A.
+cite grievance_before : art259a at 1989-03-20 says "The parties to a collective bargaining shall include in their agreement"
+cite grievance_old_id_gone : art259a at 1989-03-21 is repealed
+cite grievance_after : art260 at 1989-03-21 says "provisions that will ensure the mutual observance of its terms and conditions"
+cite cba_term : art253A at 1989-03-21 says "be for a term of five (5) years"
+
+-- RA 6727, effective 1989-06-30: the Wage Boards.
+cite wage_boards : art122 at 1989-06-30 says "Regional Tripartite Wages and Productivity Boards"
+cite wage_order_effectivity_gone : art124a at 1989-06-30 is repealed
+
+-- RA 10151, effective 2011-08-16: night work is allowed; Arts. 130 and 131 are repealed.
+cite night_work_before : art130 at 2011-08-15 says "No woman, regardless of age, shall be employed"
+cite night_work_repealed : art130 at 2011-08-16 is repealed
+cite night_workers : art155A at 2011-08-16 says "permitted or suffered to work at night"
+
+-- RA 10361, effective 2013-02-09: Chapter III (Employment of Househelpers) is repealed.
+cite househelpers_repealed : art142 at 2013-02-09 is repealed
+
+-- RA 10396, effective 2013-04-06: Art. 228 is restored.
+cite conciliation_before : art228 at 2013-04-05 is repealed
+cite conciliation_after : art228 at 2013-04-06 says "mandatory conciliation-mediation"
+
+-- RA 10789, effective 2016-06-28: Art. 287-A (printed 302-A) for racehorse jockeys.
+cite jockeys : art287A at 2016-06-28 says "fifty-five (55) years"
+
+-- RA 11360, effective 2019-10-01: service charges are distributed in full.
+cite service_charges : art96 at 2019-10-01 says "distributed completely and equally among the covered workers"
 
 /-- error: cite: Art. 94 on 1975-12-15 has no text -/
 #guard_msgs in

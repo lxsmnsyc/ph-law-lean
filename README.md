@@ -8,13 +8,13 @@ Philippine law as Lean 4 programs.
 | National Internal Revenue Code of 1997 (RA 8424) | `nirc` | Full history from 1998, income tax schedules |
 | Civil Code of the Philippines (RA 386, 1950) | `civil` | Full history from 1950, legitime model |
 | Family Code of the Philippines (EO 209, 1987) | `family` | Full history from 1988 |
-| Labor Code of the Philippines (PD 442, 1974) | `labor` | Base text of 1974 only |
+| Labor Code of the Philippines (PD 442, 1974) | `labor` | Full history from 1974 |
 | 1987 Constitution | `const` | One version, cross-references, vote and martial law models, spent provisions |
 | RA 9346 (death penalty abolished) | `ra9346` | One version |
 | RA 9344, as amended by RA 10630 (juvenile justice) | `ra9344` | One version |
 | Act No. 4103 (Indeterminate Sentence Law) | `act4103` | One version, sentence model |
 
-- For the RPC, the NIRC, the Civil Code and the Family Code, Lean's kernel replays every amending law from the base text to the text in force today.
+- For the RPC, the NIRC, the Civil Code, the Family Code and the Labor Code, Lean's kernel replays every amending law from the base text to the text in force today.
 - The RPC penalty rules and the Indeterminate Sentence Law are Lean functions with proved properties.
 - The six graduated income tax schedules the NIRC has printed since 1998 (Sec. 24(A)(2)) are Lean functions. Each is checked against its text with a `cite` and proved continuous and monotone. Every schedule but one is proved to cover every income: the 2008 table, as RA 9504 printed it, has no row from P500,001 to P5,000,000.
 - The legitimes of the compulsory heirs under Civil Code Arts. 887 to 901 are a Lean function. It is proved never to give away more than the whole estate, and to keep the ratios the Code sets between heirs. A second model, `PhLaw.Family.Legitime`, applies the Family Code's Art. 176 (one-half of a legitimate child's legitime for each illegitimate child) on top of the same Civil Code articles.
@@ -83,9 +83,9 @@ Family Code:
 Labor Code:
 
 <!-- readme:labor-history -->
-- 41 amending laws in `data/labor/amendments.json`, from pd626 (1975-01-01) to ra11360 (2019-10-01).
-- 16 dated versions in `data/labor/versions/`, from 1974-11-01 to 1986-01-26.
-- 366 articles in the 1986-01-26 version. 71 of them have no text.
+- 42 amending laws in `data/labor/amendments.json`, from pd626 (1975-01-01) to ra11360 (2019-10-01).
+- 39 dated versions in `data/labor/versions/`, from 1974-11-01 to 2019-10-01.
+- 388 articles in the 2019-10-01 version. 87 of them have no text.
 - 17 corrections to the 1974 source text in `data/labor/corrections.json`.
 <!-- /readme:labor-history -->
 

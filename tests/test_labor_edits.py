@@ -1,8 +1,8 @@
-"""Node `labor-edits-a`: the Labor Code edits of the 19 laws effective from 1975-01-01 to 1986-01-26
-(PD 626 to PD 2018), their replay on the 1974 base, the Lean read-back and the amendment list fixes.
+"""Nodes `labor-edits-a` and `labor-edits-b`: the Labor Code edits of the 42 laws from PD 626 (1975-01-01)
+to RA 11360 (2019-10-01), their replay on the 1974 base, the Lean read-back and the amendment list fixes.
 
-The laws from EO 47 (1986-10-13) on are `labor-edits-b`. `amendments.json` lists them already, but they
-have no edit files yet, so the replay here runs on the first 19 laws (`replay_laws`).
+`labor-edits-a` is the first 19 laws (to PD 2018, 1986-01-26); `labor-edits-b` is EO 47 on. The tests marked
+`old_` look at the state after PD 2018 (the end of the first period); the others run on the whole list.
 """
 
 import json
@@ -21,8 +21,8 @@ import replay  # noqa: E402
 
 LABOR = DATA / "labor"
 SOURCES = LABOR / "sources"
-LAST = "1986-01-26"
-FIRST_OF_B = "1986-10-13"
+LAST_A = "1986-01-26"
+LAST = "2019-10-01"
 
 # Ids that are repealed by the end of this period, with the law that repeals them.
 REPEALED_BY = {
@@ -34,6 +34,14 @@ REPEALED_BY = {
     "pd850": ["19-a", "19-b", "23-a", "35-a", "87-a", "91-a", "209-y", "223-a", "259-b"],
     "bp70": ["249-a"],
     "bp130": ["220", "228"],
+}
+# Repeals of labor-edits-b: EO 111 Sec. 5 (federation conditions), RA 6715 (259-a), RA 6727 (124-a), RA 10151, RA 10361.
+REPEALED_BY_B = {
+    "eo111": ["237-a"],
+    "ra6715": ["259-a"],
+    "ra6727": ["124-a"],
+    "ra10151": ["130", "131"],
+    "ra10361": [str(n) for n in range(141, 153)],
 }
 # 1974 ids with a lower-case suffix that nothing removes in this period (leads for labor-refs).
 LEGACY_LEFT = ["124-a", "237-a", "259-a"]
@@ -61,9 +69,26 @@ def page_words(name):
     return words(flat(" ".join(parse_labor.plain(t) for t, _ in walker.lines)))
 
 
+def page_text_lines(name):
+    raw = (SOURCES / f"{name}.html").read_bytes()
+    try:
+        page = raw.decode("utf-8")
+    except UnicodeDecodeError:
+        page = raw.decode("cp1252", "replace")
+    walker = parse_labor.Walker()
+    walker.feed(page)
+    walker.flush()
+    return [parse_labor.plain(t) for t, _ in walker.lines]
+
+
 @pytest.fixture(scope="module")
 def laws():
-    return [law for law in replay.amendments("labor") if law["effective"] < FIRST_OF_B]
+    return replay.amendments("labor")
+
+
+@pytest.fixture(scope="module")
+def old_laws(laws):
+    return [law for law in laws if law["effective"] <= LAST_A]
 
 
 @pytest.fixture(scope="module")
@@ -72,13 +97,19 @@ def versions(laws):
     return replay.replay_laws(base, laws, lambda law_id: load_json(replay.edit_file("labor", law_id)))
 
 
+@pytest.fixture(scope="module")
+def old_versions(versions):
+    return [v for v in versions if v["date"] <= LAST_A]
+
+
 def edit_data(law_id):
     return load_json(replay.edit_file("labor", law_id))
 
 
-def test_nineteen_laws_one_edit_file_each(laws):
-    assert [law["id"] for law in laws][0] == "pd626" and len(laws) == 19
-    assert laws[-1]["id"] == "pd2018" and laws[-1]["effective"] == LAST
+def test_forty_two_laws_one_edit_file_each(laws, old_laws):
+    assert [law["id"] for law in laws][0] == "pd626" and len(laws) == 42 and len(old_laws) == 19
+    assert old_laws[-1]["id"] == "pd2018" and old_laws[-1]["effective"] == LAST_A
+    assert laws[-1]["id"] == "ra11360" and laws[-1]["effective"] == LAST
     on_disk = sorted(p.stem for p in (LABOR / "edits").rglob("*.json"))
     assert on_disk == sorted(law["id"] for law in laws)
     assert "pd570a" not in [law["id"] for law in replay.amendments("labor")]
@@ -107,7 +138,10 @@ def test_edits_follow_the_contract(laws):
 def test_one_version_per_date(laws, versions):
     dates = [v["date"] for v in versions]
     assert dates == ["1974-11-01"] + sorted({law["effective"] for law in laws})
-    assert dates[-1] == LAST and len(dates) == 16
+    assert dates[-1] == LAST and len(dates) == 39
+    for version in versions[1:]:
+        assert (LABOR / "versions" / f"{version['date']}.json").is_file()
+    assert sorted(p.stem for p in (LABOR / "versions").glob("*.json")) == dates
 
 
 def test_committed_versions_equal_replay(versions):
@@ -141,6 +175,8 @@ def test_replaced_text_is_printed_in_the_law(laws, versions):
         for edit in data["edits"]:
             if edit["op"] == "repeal":
                 continue
+            if law["id"] == "eo126":
+                continue  # prints no article text; test_eo126_adds_the_executive_director checks it
             kept = (before.get(edit["article"]) or {}).get("text") or ""
             kept_words = [words(p) for p in kept.split("\n")]
             for para in edit["text"].split("\n"):
@@ -154,22 +190,27 @@ def test_replaced_text_is_printed_in_the_law(laws, versions):
             assert edit["text"].count('"') % 2 == 0, (law["id"], edit["article"])
 
 
-def test_repeals_are_the_listed_ones(laws, versions):
-    for law_id, ids in REPEALED_BY.items():
+def test_repeals_are_the_listed_ones(old_laws, old_versions, laws, versions):
+    for law_id, ids in {**REPEALED_BY, **REPEALED_BY_B}.items():
         got = [e["article"] for e in edit_data(law_id)["edits"] if e["op"] == "repeal"]
         assert got == ids or sorted(got) == sorted(ids), law_id
-    latest = {a["id"]: a["text"] for a in versions[-1]["articles"]}
+    # at the end of the first period the repeals are exactly those of REPEALED_BY
+    latest = {a["id"]: a["text"] for a in old_versions[-1]["articles"]}
     nulls = sorted(k for k, v in latest.items() if v is None)
     assert nulls == sorted(i for ids in REPEALED_BY.values() for i in ids)
 
 
-def test_legacy_ids_left_are_listed(versions):
-    latest = {a["id"]: a["text"] for a in versions[-1]["articles"]}
+def test_legacy_ids_left_are_listed(old_versions, versions):
+    latest = {a["id"]: a["text"] for a in old_versions[-1]["articles"]}
     left = [k for k, v in latest.items() if v is not None and re.search(r"-[a-z]+$", k)]
     assert left == LEGACY_LEFT
+    # labor-edits-b takes the three over: EO 111 (237-a), RA 6715 (259-a), RA 6727 (124-a)
+    latest = {a["id"]: a["text"] for a in versions[-1]["articles"]}
+    assert not [k for k, v in latest.items() if v is not None and re.search(r"-[a-z]+$", k)]
 
 
-def test_the_five_ids_the_base_holds_under_another_id(versions):
+def test_the_five_ids_the_base_holds_under_another_id(old_versions):
+    versions = old_versions
     """21 (35-a), 22 (33), 94 (209-y), 172 (167-b), 247 (249-a): the new id carries the text."""
     latest = {a["id"]: a["text"] for a in versions[-1]["articles"]}
     assert latest["35-a"] is None and latest["21"].startswith("To provide ample protection to Filipino workers abroad")
@@ -206,8 +247,8 @@ def test_only_listed_articles_change(laws, versions):
     assert set(base) <= set(latest)
 
 
-def test_text_notes(versions):
-    latest = {a["id"]: a["text"] for a in versions[-1]["articles"]}
+def test_text_notes(old_versions):
+    latest = {a["id"]: a["text"] for a in old_versions[-1]["articles"]}
     assert "212" in latest and "(o)" not in latest["212"].split("(n)")[0]
     assert latest["212"].count("\n(o) \"Strike-breaker\"") == 1 and latest["212"].count("\n(p) ") == 1
     assert latest["264"].count("1avvphi1") == 0 and latest["264"].startswith("(a) No labor organization")
@@ -248,3 +289,51 @@ def test_lean_text_equals_every_version_file(versions):
         assert dumped["date"] == version["date"]
         assert {a["id"]: a for a in dumped["articles"]} == {a["id"]: a for a in data["articles"]}
         assert len(dumped["articles"]) == len(data["articles"])
+
+
+def test_eo126_adds_the_executive_director(versions):
+    """EO 126 Sec. 19(c) prints no article text: Art. 176 (a) takes one more ex-officio member."""
+    data = edit_data("eo126")
+    assert [(e["op"], e["article"]) for e in data["edits"]] == [("replace", "176")]
+    by_date = {v["date"]: {a["id"]: a for a in v["articles"]} for v in versions}
+    before, after = by_date["1986-10-13"]["176"]["text"], by_date["1987-01-31"]["176"]["text"]
+    assert "four ex-officio members" in before and "five ex-officio members" in after
+    assert after.replace("five ex-officio members", "four ex-officio members").replace(
+        ", the Executive Director of the ECC;", ";"
+    ) == before
+    assert "Executive Director of the ECC as an ex-oficio member" in flat(" ".join(page_text_lines("eo126")))
+
+
+def test_new_ids_and_moves_of_labor_edits_b(versions):
+    latest = {a["id"]: a for a in versions[-1]["articles"]}
+    # RA 10151: 155-A to 155-H follow 155, in order; 130 and 131 repealed
+    order = [a["id"] for a in versions[-1]["articles"]]
+    assert order[order.index("155") : order.index("155") + 9] == ["155"] + [f"155-{c}" for c in "ABCDEFGH"]
+    assert latest["130"]["text"] is None and latest["131"]["text"] is None
+    # RA 10361: Chapter III of Book Three, Title III
+    assert all(latest[str(n)]["text"] is None for n in range(141, 153)) and latest["140"]["text"]
+    assert latest["153"]["text"] and latest["153"]["heading"] == "Regulation of Industrial Homework."
+    # RA 10396 restores 228 under its new heading
+    assert latest["228"]["heading"] == "Mandatory Conciliation and Endorsement of Cases." and latest["228"]["text"]
+    # RA 10789: 287-A follows 287 (the page prints 302-A)
+    assert order[order.index("287") + 1] == "287-A" and "fifty-five (55) years" in latest["287-A"]["text"]
+    # RA 6715: 253-A, 262, 262-A, 262-B, 265, 269 are new; 260 and 261 carry the merged chapter
+    for art_id in ("253-A", "262", "262-A", "262-B", "265", "269"):
+        assert latest[art_id]["text"], art_id
+    assert latest["260"]["heading"] == "Grievance machinery and voluntary arbitration."
+    # RA 6727: 122 is new; 99 is regional minimum wages
+    assert latest["122"]["text"].startswith("There is hereby created Regional Tripartite Wages")
+    assert latest["99"]["heading"] == "Regional Minimum Wages."
+    # RA 11360 is the last law
+    assert latest["96"]["text"].startswith("All service charges collected by hotels, restaurants")
+    # the NLRC articles carry the latest law (RA 10741 for 213 and 215, RA 9347 for 214 and 216)
+    assert "twenty-three (23) members" in latest["213"]["text"] and "seventy (70) years" in latest["215"]["text"]
+    assert "eighth" in latest["214"]["text"] or "eight" in latest["214"]["text"]
+
+
+def test_eo111_second_paragraphs_go(versions):
+    by_date = {v["date"]: {a["id"]: a for a in v["articles"]} for v in versions}
+    for art_id in ("238", "240"):
+        before, after = by_date["1987-01-31"][art_id]["text"], by_date["1987-03-03"][art_id]["text"]
+        assert before.split("\n")[:1] == after.split("\n") and len(before.split("\n")) == 2
+    assert by_date["1987-03-03"]["237-a"]["text"] is None and by_date["1987-01-31"]["237-a"]["text"]

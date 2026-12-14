@@ -25,7 +25,7 @@ PROMULGATED = date(1974, 5, 1)
 CODE_EFFECTIVE = date(1974, 11, 1)
 
 # Pages saved to support a left-out decision (outcome.md says why each law is not in the list).
-LEFT_OUT = {"pd608", "pd823", "pd865", "pd1391", "eo126", "eo247", "eo797", "eo950", "ra6640", "ra8042", "ra11058", "ra11210"}
+LEFT_OUT = {"pd608", "pd823", "pd865", "pd1391", "eo247", "eo797", "eo950", "ra6640", "ra8042", "ra11058", "ra11210"}
 
 pytestmark = pytest.mark.skipif(not PATH.exists(), reason="no amendments.json yet")
 
@@ -74,10 +74,10 @@ PRINTED = {
     "bp130": {"248": "249", "249": "250", "250": "251", "256": "257", "260": "262", "261": "263", "263": "264",
               "264": "265", "265": "266", "272": "273", "277": "278", "282": "283", "283": "284"},
     "bp227": {"254": "255", "263": "264", "264": "265", "272": "273"},
-    "eo111": {"244": "245", "256": "257", "257": "258", "263": "264", "264": "265"},
+    "eo111": {"238": "239", "240": "241", "244": "245", "256": "257", "257": "258", "263": "264", "264": "265"},
 }
 # Laws whose ids are checked by their own tests below.
-OWN_TESTS = {"pd643", "ra10151", "ra10361", "ra10741", "ra10757", "ra10789"}
+OWN_TESTS = {"eo126", "pd643", "ra10151", "ra10361", "ra10741", "ra10757", "ra10789"}
 
 
 def test_top_level():
@@ -172,6 +172,15 @@ def test_changed_articles_are_printed_in_the_page(law):
         assert found, f"{law['id']}: article {article} (printed {printed.get(article, article)}) not on the page"
 
 
+def test_eo126_names_no_article():
+    """EO 126 Sec. 19(c) reorganizes the ECC without naming Art. 176; the Lawphil PD 442 page marks 176."""
+    text = page_text("eo126")
+    assert "Employees' Compensation Commission which is hereby reorganized to include the Executive Director of the ECC as an ex-oficio member" in text
+    assert "This Executive Order shall take effect immediately upon its approval" in text
+    assert [c for c in by_id()["eo126"]["changes"]] == [{"article": "176", "action": "amend"}]
+    assert "Section 19 [c], Executive Order No. 126" in page_text("pd442")
+
+
 def test_pd570a_clauses():
     text = page_text("pd570a")
     assert "Section 71. This Decree shall take effect on November 1, 1974" in text
@@ -203,13 +212,15 @@ def test_bp130_repeals():
 def test_ra6715_inserts_after_bp130_repeal():
     text = page_text("ra6715")
     assert "in lieu of Article 265 of the same Code , which was repealed by Batas Pambansa Blg. 130" in text.replace(" ,", " ,")
-    assert {"253-A", "262", "262-A", "262-B", "265"} == articles("ra6715", "insert")
+    # 269 does not exist before the Act (the base holds none), so its Sec. 29 is an insert too
+    assert {"253-A", "262", "262-A", "262-B", "265", "269"} == articles("ra6715", "insert")
 
 
 def test_ra6727_articles():
     text = page_text("ra6727")
     assert "Article 99 of Presidential Decree No. 442, as amended, is hereby amended and Articles 120, 121, 122, 123, 124, 126 and 127 are hereby incorporated" in text
-    assert articles("ra6727") == {"99", "120", "121", "122", "123", "124", "126", "127"}
+    assert articles("ra6727", "amend") == {"99", "120", "121", "123", "124", "126", "127"}
+    assert articles("ra6727", "insert") == {"122"} and articles("ra6727", "repeal") == {"124-a"}
 
 
 def test_ra9481_new_articles():
