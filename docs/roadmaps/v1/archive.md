@@ -71,3 +71,6 @@ Done nodes whose folders were removed. Their full text is in git history.
 - dates-check: Cross-check every effective date against lexifina's law list (done, 241588 tokens, milestone integrity)
 - og-copy: Settle open typo leads with lexifina's Gazette copy (done, 120431 tokens, milestone integrity)
 - labor-code: Labor Code (dropped, split into labor-survey, labor-base, labor-renumber, labor-edits, labor-refs, labor-typos, labor-pay, milestone labor, 2026-12-14)
+- labor-base: Parse the 1974 Labor Code text (done, 451449 tokens, milestone labor)
+- labor-edits-a: Labor Code edits, 1975 to 1986, and the amendment list fixes (done, 491475 tokens, milestone labor)
+- labor-survey: List every law that changed the Labor Code text (done, 410313 tokens, milestone labor)
