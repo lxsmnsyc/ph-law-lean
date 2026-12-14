@@ -1284,7 +1284,7 @@
         }
       ],
       "source": "https://lawphil.net/statutes/presdecs/pd1986/pd_2018_1986.html",
-      "evidence": "Lawphil page; found by the lead list. Sec. 1: 'Articles 38 and 39 of Presidential Decree No. 442, as amended ... is hereby further amended to read as follows'. Sec. 2: 'This Decree shall take effect immediately'; approved January 26, 1986 (the 'Done' line). It takes effect on approval, so no publication date was needed.",
+      "evidence": "Lawphil page; found by the lead list. Sec. 1: 'Articles 38 and 39 of Presidential Decree No. 442, as amended ... is hereby further amended to read as follows'. Sec. 2: 'This Decree shall take effect immediately'; approved January 26, 1986 (the 'Done' line). Publication date not found: no E-Library or Lawphil line gives one, so approval is used.",
       "sha256": "24a290c7bcf2c122502320f3a6601725d46f60ab12fc8ac6a8944d7d9fc74a84"
     },
     {
@@ -1293,7 +1293,7 @@
       "kind": "EO",
       "number": "47",
       "approved": "1986-09-10",
-      "effective": "1986-09-10",
+      "effective": "1986-10-13",
       "changes": [
         {
           "article": "213",
@@ -1313,7 +1313,7 @@
         }
       ],
       "source": "https://lawphil.net/executive/execord/eo1986/eo_47_1986.html",
-      "evidence": "Lawphil page; found by the lead list. Sec. 1: 'Article 213, 214, 215, and 216 of the Labor Code, as amended, are hereby amended to read as follows'. Sec. 3: 'This Executive Order shall take effect immediately': September 10, 1986. It takes effect on approval, so no publication date was needed.",
+      "evidence": "Lawphil page; found by the lead list. Sec. 1: 'Article 213, 214, 215, and 216 of the Labor Code, as amended, are hereby amended to read as follows'. Sec. 3: 'This Executive Order shall take effect immediately'. Published in 82 OG No. 41, 4822 (October 13, 1986) (Supreme Court E-Library line, saved as sc-elibrary-eo47.html), so 'immediately' is read from publication, as for the other executive orders of the repo (RPC EO 62, EO 187, EO 191), and effective October 13, 1986; the order was signed September 10, 1986. lexifina counts from signing.",
       "sha256": "ed631332c64892b9c42b553da3b98f808541362f0cd0e0316426b71939e9f40b"
     },
     {
@@ -1383,7 +1383,7 @@
       "kind": "EO",
       "number": "179",
       "approved": "1987-06-01",
-      "effective": "1987-06-01",
+      "effective": "1987-06-08",
       "changes": [
         {
           "article": "167",
@@ -1399,7 +1399,7 @@
         }
       ],
       "source": "https://lawphil.net/executive/execord/eo1987/eo_179_1987.html",
-      "evidence": "Lawphil page; found because the Lawphil PD 442 page cites it in its notes ('Section 2, Executive Order No. 179'). Sec. 1 amends paragraph (w) of Art. 167, Sec. 2 Art. 191, Sec. 3 paragraph (d) of Art. 194. Sec. 6: 'This Executive Order shall take effect immediately': June 1, 1987. It takes effect on approval, so no publication date was needed.",
+      "evidence": "Lawphil page; found because the Lawphil PD 442 page cites it in its notes ('Section 2, Executive Order No. 179'). Sec. 1 amends paragraph (w) of Art. 167, Sec. 2 Art. 191, Sec. 3 paragraph (d) of Art. 194. Sec. 6: 'This Executive Order shall take effect immediately'. Done June 1, 1987 (the Lawphil page; the E-Library heading prints June 07, 1987). Published in 83 OG No. 23, 2707 (June 8, 1987) (Supreme Court E-Library line, saved as sc-elibrary-eo179.html), so 'immediately' is read from publication, after the ruling in Tanada v. Tuvera (1986-12-29), and effective June 8, 1987. lexifina has no row for the 1987 order.",
       "sha256": "728c7093027fff8f16becb0f7ab2c4e47a3152508ed079d8ddfa4ad72f635173"
     },
     {
@@ -1408,7 +1408,7 @@
       "kind": "EO",
       "number": "252",
       "approved": "1987-07-25",
-      "effective": "1987-07-25",
+      "effective": "1987-08-03",
       "changes": [
         {
           "article": "213",
@@ -1424,7 +1424,7 @@
         }
       ],
       "source": "https://lawphil.net/executive/execord/eo1987/eo_252_1987.html",
-      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code'. Sec. 1: 'Articles 213, 214 and 215 of Presidential Decree No. 442, as amended, are hereby further amended to read as follows'. Sec. 4: 'This Executive Order shall take effect immediately': July 25, 1987. It takes effect on approval, so no publication date was needed.",
+      "evidence": "Lawphil page; found by the Lawphil index search for 'Labor Code'. Sec. 1: 'Articles 213, 214 and 215 of Presidential Decree No. 442, as amended, are hereby further amended to read as follows'. Sec. 4: 'This Executive Order shall take effect immediately'; signed July 25, 1987. Published in 83 OG No. 31, 3528-56 Supp. (August 3, 1987) (Supreme Court E-Library line, saved as sc-elibrary-eo252.html), so 'immediately' is read from publication and effective August 3, 1987 (lexifina agrees).",
       "sha256": "f463334976cb475579d24ad69b922e8e46b6dd6c10e4adc9c202866ce96ecd46"
     },
     {

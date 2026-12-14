@@ -1,6 +1,6 @@
 # Outcome: labor-survey
 
-`data/labor/amendments.json` lists 41 laws that changed the text of the Labor Code (PD 442) and 381 changes: 340 amend, 24 insert, 17 repeal, on 212 article ids. The laws are 18 RAs, 15 PDs, 4 BPs and 4 EOs, sorted by effective date (1974-11-01 to 2019-10-01). Every law's Lawphil or E-Library page is saved under `data/labor/sources/` with its SHA-256 in `SHA256SUMS`; `survey.py labor verify` passes (with a throwaway `instrument.json`, see Gotchas). The 23 `sc-elibrary-*.html` pages carry the publication lines used for the dates. PD 442 itself is not saved here.
+`data/labor/amendments.json` lists 41 laws that changed the text of the Labor Code (PD 442) and 381 changes: 340 amend, 24 insert, 17 repeal, on 212 article ids. The laws are 18 RAs, 15 PDs, 4 BPs and 4 EOs, sorted by effective date (1974-11-01 to 2019-10-01). Every law's Lawphil or E-Library page is saved under `data/labor/sources/` with its SHA-256 in `SHA256SUMS`; `survey.py labor verify` passes (with a throwaway `instrument.json`, see Gotchas). The 26 `sc-elibrary-*.html` pages carry the publication lines used for the dates. PD 442 itself is not saved here.
 
 ## The list
 
@@ -57,12 +57,20 @@ Leads confirmed as entries: all others on the brief's list. PD 1920 and PD 1921 
 
 ## Dates that differ from lexifina
 
-`in_force_days` in `data/lexifina/laws.csv` is the effective date. Same dates for 29 of 41. No lexifina row: PD 1368, PD 1921, PD 2018, EO 47, EO 111, EO 179, EO 252, RA 8558. Different:
-- RA 6727: ours 1989-06-30, lexifina 1989-07-04. The E-Library line lists one newspaper (Globe, 1989-06-15) and the Official Gazette of 1989-06-19, which gives 07-04. The Act's own implementing rules (on the Lawphil page) say two newspapers published it on 1989-06-15 and that it takes effect on 1989-07-01. We count fifteen days from 06-15. Three readings: 06-30, 07-01, 07-04.
-- RA 10361: ours 2013-02-09 (Star and Bulletin on 2013-01-25), lexifina 2013-04-30 (Official Gazette, 04-15).
-- RA 10395: ours 2013-04-11 (Star and Malaya on 03-27), lexifina 2013-06-11.
-- RA 10396: ours 2013-04-06 (Star and Malaya on 03-22), lexifina 2013-06-11.
-In these three the clause allows two newspapers and the E-Library line names two on one date, as in the family survey's RA 9858.
+`in_force_days` in `data/lexifina/laws.csv` is the effective date. `data/dates-check.json` explains every difference (the keys of executive orders carry the year, `eo-47-1986`). 31 of 41 dates match or are explained. Entries added there: 2 ours-wrong (fixed), 1 reading for EO 47, 1 reading for RA 6727, 3 theirs-wrong, 5 missing.
+
+Dates fixed in `data/labor/amendments.json` after the first commit (the executive orders "take effect immediately" are read from publication, as for RPC EO 62, EO 187, EO 191 and EO 200):
+- EO 47: 1986-09-10 became 1986-10-13 (82 OG No. 41, 4822, October 13, 1986). Lexifina still counts from signing, so it stays a reading entry.
+- EO 252: 1987-07-25 became 1987-08-03 (83 OG No. 31, 3528-56 Supp., August 3, 1987). Now matches lexifina.
+- EO 179: 1987-06-01 became 1987-06-08 (83 OG No. 23, 2707, June 8, 1987). Lexifina has no row, so it is a `missing` entry and not a `fixed` one (the contract test allows `fixed` only for a date that matches or is a reading). Its E-Library heading prints June 07, 1987, the Lawphil page says "Done ... 1st day of June"; the approved date stays 1987-06-01.
+- The pages `sc-elibrary-eo47.html`, `sc-elibrary-eo179.html`, `sc-elibrary-eo252.html` were added.
+
+EO 47 and EO 111 were not flagged at first because my first comparison keyed them as `eo-47` instead of `eo-47-1986`; lexifina has rows for both. EO 111 matches (1987-03-03).
+
+Explained differences:
+- RA 6727 (reading): ours 1989-06-30, lexifina 1989-07-04. The E-Library line lists one newspaper (Globe, 1989-06-15) and the Official Gazette of 1989-06-19, which gives 07-04. The Act's implementing rules (on the Lawphil page) say two newspapers published it on 1989-06-15 and that it takes effect on 1989-07-01. We count fifteen days from 06-15. Three readings: 06-30, 07-01, 07-04.
+- RA 10361, RA 10395, RA 10396 (theirs-wrong): the clause allows two newspapers and the E-Library line names two on one date (2013-01-25, 03-27, 03-22). Lexifina counts from the Official Gazette (2013-04-30, 06-11, 06-11), as for the family survey's RA 9858.
+- Missing rows: PD 1368, PD 1921, PD 2018 (publication date not found, approval used), EO 179, RA 8558.
 - RA 10151: same date as lexifina (2011-08-16, from the Official Gazette). The clause names two national newspapers only and the line lists one (Manila Bulletin, 2011-06-27), so counting from it gives 2011-07-12. Same reading as the family survey's RA 10572 but the opposite choice; the Official Gazette is the first proof of complete publication.
 - BP 130: approved date. Lawphil says 1981-08-14; E-Library and lexifina say 1981-08-21. 08-21 kept; effective on approval.
 - PD 850: Lawphil heading 1975-12-16, "Done" line says the 6th of December. 12-16 kept (lexifina).
@@ -78,7 +86,7 @@ In these three the clause allows two newspapers and the E-Library line names two
 5. RA 6727 Art. 125 (Freedom to bargain): the Lawphil notes cite RA 6727, but Sec. 3 names Arts. 99, 120 to 124, 126 and 127 and prints no Art. 125. Not listed.
 6. RA 6727's Arts. 120 to 127 are "incorporated"; listed as amend because the Code already had wage articles there. If they were new, they are inserts.
 7. PD 1412 Art. 41: printed, not named in the clause. Listed.
-8. RA 6727, RA 10361 dates: see above.
+8. RA 6727 date: see above. PD 2018 has no publication date; if one is found, move its date.
 
 ## Gotchas
 

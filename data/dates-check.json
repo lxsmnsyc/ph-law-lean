@@ -186,6 +186,28 @@
       "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/1485",
       "publication": "S. No. 1500 / 86 OG No. 52, 9864 (Dec. 24, 1990) ; Malaya 10/28/90 ; Journal 10/26/90 ; 1 VLD 359 2d",
       "evidence": "Two newspapers needed; Journal 1990-10-26 and Malaya 1990-10-28 complete the publication on 1990-10-28. Legaldex (secondary) says both on 1990-10-26; the E-Library line does not"
+    },
+    {
+      "instrument": "labor",
+      "law": "eo47",
+      "kind": "ours-wrong",
+      "old": "1986-09-10",
+      "new": "1986-10-13",
+      "theirs": "1986-09-10",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/5/8510",
+      "publication": "82 OG No. 41, 4822 (October 13, 1986)",
+      "evidence": "Clause: 'shall take effect immediately'. Read from publication, the Official Gazette issue of 1986-10-13, as for RPC EO 62 and the other executive orders of the repo. The order was signed 1986-09-10."
+    },
+    {
+      "instrument": "labor",
+      "law": "eo252",
+      "kind": "ours-wrong",
+      "old": "1987-07-25",
+      "new": "1987-08-03",
+      "theirs": "1987-08-03",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/5/7576",
+      "publication": "83 OG No. 31, 3528-56 Supp. (August 3, 1987)",
+      "evidence": "Clause: 'shall take effect immediately', signed 1987-07-25. Read from publication, the Official Gazette issue of 1987-08-03, as for EO 187, EO 191 and EO 200."
     }
   ],
   "differences": [
@@ -574,6 +596,110 @@
       "theirs": "",
       "key": "ra-8177",
       "evidence": "laws.csv has no row `ra-8177`. Our date rests on the law's own clause, recorded in the `evidence` of its entry in data/rpc/amendments.json."
+    },
+    {
+      "instrument": "labor",
+      "law": "eo47",
+      "kind": "reading",
+      "ours": "1986-10-13",
+      "theirs": "1986-09-10",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/5/8510",
+      "clause": "This Executive Order shall take effect immediately.",
+      "publication": "82 OG No. 41, 4822 (October 13, 1986)",
+      "evidence": "Signed 1986-09-10, before the Tanada v. Tuvera ruling cited in lexifina's README; the E-Library line gives the Official Gazette issue of 1986-10-13 (lexifina's own published column agrees).",
+      "ours_reading": "\"immediately\" runs from publication, the Official Gazette issue of 1986-10-13, as for RPC EO 62",
+      "theirs_reading": "\"immediately\" runs from signing, 1986-09-10, because the order was signed before 1986-12-29"
+    },
+    {
+      "instrument": "labor",
+      "law": "ra6727",
+      "kind": "reading",
+      "ours": "1989-06-30",
+      "theirs": "1989-07-04",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/6255",
+      "clause": "take effect fifteen (15) days after its complete publication in the Official Gazette or in at least two (2) national newspapers of general circulation, whichever comes earlier.",
+      "publication": "S. No. 1084 H. No. 23227 / 85 OG No. 25, 3956-1 (June 19, 1989) ; Globe 6/15/89 ; Impl. Rules 7/14/89 ; Star 7/13/89",
+      "evidence": "The clause allows two newspapers or the Official Gazette, whichever is earlier. The E-Library line lists one newspaper (Globe, 1989-06-15) and the Official Gazette of 1989-06-19. The Act's implementing rules (Rule I Sec. 2, printed on the Lawphil page) say it was published in two newspapers on 1989-06-15 and takes effect on 1989-07-01.",
+      "ours_reading": "counts fifteen days from the newspaper publication of 1989-06-15 (1989-06-30), the way every fifteen-day law in the repo is counted; the rules' own date is 1989-07-01",
+      "theirs_reading": "counts fifteen days from the Official Gazette issue of 1989-06-19 (1989-07-04), although its own published column says 1989-06-15"
+    },
+    {
+      "instrument": "labor",
+      "law": "ra10361",
+      "kind": "theirs-wrong",
+      "ours": "2013-02-09",
+      "theirs": "2013-04-30",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/51514",
+      "clause": "take effect fifteen (15) days after its complete publication in the Official Gazette or in at least two (2) national newspapers of general circulation.",
+      "publication": "109 OG No. 15, 2592 (April 15, 2013); Philippine Star; Manila Bulletin, January 25, 2013",
+      "evidence": "The clause allows two newspapers. The E-Library line names two newspapers on 2013-01-25, so the clause was met that day and the Act took effect 2013-02-09. Lexifina counts from the Official Gazette issue of 2013-04-15 (2013-04-30) although its own `published` column says 2013-01-25."
+    },
+    {
+      "instrument": "labor",
+      "law": "ra10395",
+      "kind": "theirs-wrong",
+      "ours": "2013-04-11",
+      "theirs": "2013-06-11",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/53630",
+      "clause": "take effect fifteen (15) days after its complete publication in the Official Gazette or in at least two (2) newspapers of national circulation.",
+      "publication": "H. No. 6685; 109 OG No. 21, 3723 (May 27, 2013); Philippine Star; Malaya, March 27, 2013",
+      "evidence": "The clause allows two newspapers. The E-Library line names two newspapers on 2013-03-27, so the clause was met that day and the Act took effect 2013-04-11. Lexifina counts from the Official Gazette issue of 2013-05-27 (2013-06-11) although its own `published` column says 2013-03-27."
+    },
+    {
+      "instrument": "labor",
+      "law": "ra10396",
+      "kind": "theirs-wrong",
+      "ours": "2013-04-06",
+      "theirs": "2013-06-11",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/53640",
+      "clause": "take effect fifteen (15) days after its complete publication in the Official Gazette or in at least two (2) newspapers of national circulation.",
+      "publication": "H. No. 6686; 109 OG No. 21, 3724 (May 27, 2013); Philippine Star; Malaya, March 22, 2013",
+      "evidence": "The clause allows two newspapers. The E-Library line names two newspapers on 2013-03-22, so the clause was met that day and the Act took effect 2013-04-06. Lexifina counts from the Official Gazette issue of 2013-05-27 (2013-06-11) although its own `published` column says 2013-03-22."
+    },
+    {
+      "instrument": "labor",
+      "law": "pd1368",
+      "kind": "missing",
+      "ours": "1978-05-01",
+      "theirs": "",
+      "key": "pd-1368",
+      "evidence": "laws.csv has no row `pd-1368`. Our date rests on the decree's own clause, 'shall take effect on May 1st, 1978', recorded in the `evidence` of its entry in data/labor/amendments.json."
+    },
+    {
+      "instrument": "labor",
+      "law": "pd1921",
+      "kind": "missing",
+      "ours": "1984-06-01",
+      "theirs": "",
+      "key": "pd-1921",
+      "evidence": "laws.csv has no row `pd-1921`. Our date rests on the decree's own clause (Sec. 7, 'shall take effect June 1, 1984'), recorded in the `evidence` of its entry in data/labor/amendments.json."
+    },
+    {
+      "instrument": "labor",
+      "law": "pd2018",
+      "kind": "missing",
+      "ours": "1986-01-26",
+      "theirs": "",
+      "key": "pd-2018",
+      "evidence": "laws.csv has no row `pd-2018`. The decree takes effect immediately and no publication date was found on Lawphil or the E-Library, so approval is used; see the `evidence` of its entry in data/labor/amendments.json."
+    },
+    {
+      "instrument": "labor",
+      "law": "eo179",
+      "kind": "missing",
+      "ours": "1987-06-08",
+      "theirs": "",
+      "key": "eo-179-1987",
+      "evidence": "laws.csv has no row `eo-179-1987` (its `eo-179-2003` is another order). Our date was moved from the signing date (1987-06-01) to the Official Gazette issue of 1987-06-08 (83 OG No. 23, 2707), because the order takes effect immediately and is read from publication; see the `evidence` of its entry in data/labor/amendments.json."
+    },
+    {
+      "instrument": "labor",
+      "law": "ra8558",
+      "kind": "missing",
+      "ours": "1998-03-22",
+      "theirs": "",
+      "key": "ra-8558",
+      "evidence": "laws.csv has no row `ra-8558`. Our date counts fifteen days from the Malaya and Manila Times issues of 1998-03-07, from the E-Library line; see the `evidence` of its entry in data/labor/amendments.json."
     }
   ],
   "checks": [
