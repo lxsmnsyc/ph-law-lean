@@ -76,3 +76,4 @@ Done nodes whose folders were removed. Their full text is in git history.
 - labor-survey: List every law that changed the Labor Code text (done, 410313 tokens, milestone labor)
 - labor-refs: Labor Code references, fossils and reading findings (done, 410703 tokens, milestone labor)
 - labor-typos: Labor Code typo findings (done, 367866 tokens, milestone labor)
+- labor-edit-slips: Correct the misprints carried in Labor Code edit files (done, 123539 tokens, milestone labor)
