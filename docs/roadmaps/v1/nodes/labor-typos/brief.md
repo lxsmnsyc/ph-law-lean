@@ -1,7 +1,8 @@
 ---
 id: labor-typos
 title: Labor Code typo findings
-status: active
+status: done
+spent: 367866
 priority: could
 type: feature
 milestone: labor
