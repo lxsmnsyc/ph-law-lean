@@ -1,4 +1,5 @@
 import PhLaw.Nirc
+import PhLaw.Kernel.Search
 
 /-!
 # NIRC references, fossils and reading findings
@@ -200,7 +201,14 @@ def present (r : Ref) : Bool :=
 shift works on a short number and not on the whole text. A quote of at most 40 bytes. -/
 def containsWindowed (q t : Text) : Bool :=
   (List.range (t.len / 512 + 1)).any fun k =>
-    contains q ⟨512 + q.len, (t.val >>> (8 * 512 * k)) % (1 <<< (8 * (512 + q.len)))⟩
+    containsRec q ⟨512 + q.len, (t.val >>> (8 * 512 * k)) % (1 <<< (8 * (512 + q.len)))⟩
+
+/-- `containsWindowed` searches with `containsRec`, the cheap form of `contains`; this says it is
+the same search. -/
+theorem containsWindowed_eq (q t : Text) : containsWindowed q t =
+    (List.range (t.len / 512 + 1)).any fun k =>
+      contains q ⟨512 + q.len, (t.val >>> (8 * 512 * k)) % (1 <<< (8 * (512 + q.len)))⟩ := by
+  simp only [containsWindowed, containsRec_eq]
 
 /-- The text has a paragraph whose label is `lab` of length `len` at the start of
 a line, in the same case. -/
@@ -450,6 +458,104 @@ theorem allRefs_ok : nirc.articles.flatMap refsTagged = allRefs := by
 def report : Nat × Nat × List (String × Nat × Nat × Nat × Nat) :=
   reportOf (nirc.articles.flatMap refsTagged)
 
+/-- `reportOf` over a list, from any starting value: the counts add and the flagged lists join. -/
+private theorem reportFold (refs : List (String × Ref)) (acc : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) :
+    refs.foldl (fun (acc : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) p =>
+    (acc.1 + 1, acc.2.1 + (if p.2.n == 291 || p.2.n == 292 then 1 else 0),
+      acc.2.2 ++ (if classify p.2 == 4 then [] else [(p.1, classify p.2, p.2.n, p.2.sfx, p.2.lab)])))
+    acc =
+    (acc.1 + (reportOf refs).1, acc.2.1 + (reportOf refs).2.1, acc.2.2 ++ (reportOf refs).2.2) := by
+  induction refs generalizing acc with
+  | nil => simp [reportOf]
+  | cons p refs ih =>
+    have h3 := ih ((0 : Nat) + 1, 0 + (if p.2.n == 291 || p.2.n == 292 then 1 else 0),
+      [] ++ (if classify p.2 == 4 then [] else
+        [(p.1, classify p.2, p.2.n, p.2.sfx, p.2.lab)]))
+    have h4 : reportOf (p :: refs) = _ := h3
+    simp only [List.foldl_cons]
+    rw [ih, h4]
+    simp [Nat.add_assoc, List.append_assoc]
+
+private theorem reportOf_append (xs ys : List (String × Ref)) :
+    reportOf (xs ++ ys) = ((reportOf xs).1 + (reportOf ys).1,
+      (reportOf xs).2.1 + (reportOf ys).2.1, (reportOf xs).2.2 ++ (reportOf ys).2.2) := by
+  unfold reportOf
+  rw [List.foldl_append, reportFold]
+  exact rfl
+
+set_option synthInstance.maxSize 4096 in
+set_option synthInstance.maxHeartbeats 200000 in
+private theorem rep0 : reportOf refs0 = ((13, 0, [("22", 3, 2, 0, 0), ("22", 3, 2, 0, 68)]) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+
+set_option synthInstance.maxSize 4096 in
+set_option synthInstance.maxHeartbeats 200000 in
+private theorem rep1 : reportOf refs1 = ((39, 0, [("24", 1, 6, 0, 69)]) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+
+set_option synthInstance.maxSize 4096 in
+set_option synthInstance.maxHeartbeats 200000 in
+private theorem rep2 : reportOf refs2 = ((4, 0, []) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+
+set_option synthInstance.maxSize 4096 in
+set_option synthInstance.maxHeartbeats 200000 in
+private theorem rep3 : reportOf refs3 = ((14, 0, []) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+
+set_option synthInstance.maxSize 4096 in
+set_option synthInstance.maxHeartbeats 200000 in
+private theorem rep4 : reportOf refs4 = ((20, 0, [("51", 3, 3, 0, 71)]) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+
+set_option synthInstance.maxSize 4096 in
+set_option synthInstance.maxHeartbeats 200000 in
+private theorem rep5 : reportOf refs5 = ((28, 0, [("79", 3, 49, 0, 0)]) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+
+set_option synthInstance.maxSize 4096 in
+set_option synthInstance.maxHeartbeats 200000 in
+private theorem rep6 : reportOf refs6 = ((14, 0, [("100", 1, 24, 0, 68)]) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+
+set_option synthInstance.maxSize 4096 in
+set_option synthInstance.maxHeartbeats 200000 in
+private theorem rep7 : reportOf refs7 = ((32, 0, []) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+
+set_option synthInstance.maxSize 4096 in
+set_option synthInstance.maxHeartbeats 200000 in
+private theorem rep8 : reportOf refs8 = ((20, 0, [("127", 1, 24, 0, 67)]) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+
+set_option synthInstance.maxSize 4096 in
+set_option synthInstance.maxHeartbeats 200000 in
+private theorem rep9 : reportOf refs9 = ((9, 0, [("146", 3, 12, 0, 0)]) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+
+set_option synthInstance.maxSize 4096 in
+set_option synthInstance.maxHeartbeats 200000 in
+private theorem rep10 : reportOf refs10 = ((12, 0, [("150-B", 1, 130, 0, 99), ("151-A", 3, 5, 0, 0)]) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+
+set_option synthInstance.maxSize 4096 in
+set_option synthInstance.maxHeartbeats 200000 in
+private theorem rep11 : reportOf refs11 = ((12, 0, [("151-B", 1, 34, 0, 76), ("196", 1, 6, 0, 69)]) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+
+set_option synthInstance.maxSize 4096 in
+set_option synthInstance.maxHeartbeats 200000 in
+private theorem rep12 : reportOf refs12 = ((10, 0, []) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+
+set_option synthInstance.maxSize 4096 in
+set_option synthInstance.maxHeartbeats 200000 in
+private theorem rep13 : reportOf refs13 = ((20, 0, [("237-A", 1, 21, 0, 66)]) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+
+set_option synthInstance.maxSize 4096 in
+set_option synthInstance.maxHeartbeats 200000 in
+private theorem rep14 : reportOf refs14 = ((20, 0, [("265-A", 3, 1401, 0, 0), ("270", 3, 26, 0, 0), ("283", 3, 150, 0, 0), ("284", 3, 21, 0, 0), ("286", 3, 418, 0, 0),
+    ("287-A", 3, 5, 0, 0), ("287-A", 3, 8, 0, 0), ("288", 3, 3, 0, 0), ("288", 3, 8, 0, 0)]) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+
+set_option synthInstance.maxSize 4096 in
+set_option synthInstance.maxHeartbeats 200000 in
+private theorem rep15 : reportOf refs15 = ((9, 0, [("289", 3, 3, 0, 0), ("289", 3, 3, 0, 0), ("289", 3, 3, 0, 0)]) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+
+set_option synthInstance.maxSize 4096 in
+set_option synthInstance.maxHeartbeats 200000 in
+private theorem rep16 : reportOf refs16 = ((25, 0, [("295", 1, 109, 0, 85), ("297-A", 3, 9, 0, 0)]) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+
+set_option synthInstance.maxSize 4096 in
+set_option synthInstance.maxHeartbeats 200000 in
+private theorem rep17 : reportOf refs17 = ((9, 0, [("305", 3, 3, 0, 0)]) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+
 set_option synthInstance.maxSize 4096 in
 set_option synthInstance.maxHeartbeats 200000 in
 /-- The scan finds 310 references in the 339 sections and flags 28. Class 3 entries
@@ -461,7 +567,9 @@ theorem report_table : reportOf allRefs = ((310, 0, [("22", 3, 2, 0, 0), ("22", 
     ("265-A", 3, 1401, 0, 0), ("270", 3, 26, 0, 0), ("283", 3, 150, 0, 0), ("284", 3, 21, 0, 0),
     ("286", 3, 418, 0, 0), ("287-A", 3, 5, 0, 0), ("287-A", 3, 8, 0, 0), ("288", 3, 3, 0, 0), ("288", 3, 8, 0, 0),
     ("289", 3, 3, 0, 0), ("289", 3, 3, 0, 0), ("289", 3, 3, 0, 0), ("295", 1, 109, 0, 85), ("297-A", 3, 9, 0, 0),
-    ("305", 3, 3, 0, 0)]) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by decide +kernel
+    ("305", 3, 3, 0, 0)]) : Nat × Nat × List (String × Nat × Nat × Nat × Nat)) := by
+  simp only [allRefs, reportOf_append, rep0, rep1, rep2, rep3, rep4, rep5, rep6, rep7, rep8, rep9, rep10, rep11, rep12, rep13, rep14, rep15, rep16, rep17]
+  rfl
 
 theorem report_eq : report = ((310, 0, [("22", 3, 2, 0, 0), ("22", 3, 2, 0, 68), ("24", 1, 6, 0, 69), ("51", 3, 3, 0, 71), ("79", 3, 49, 0, 0),
     ("100", 1, 24, 0, 68), ("127", 1, 24, 0, 67), ("146", 3, 12, 0, 0), ("150-B", 1, 130, 0, 99),
