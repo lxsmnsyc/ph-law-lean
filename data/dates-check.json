@@ -795,6 +795,28 @@
       "clause": "This Decree shall take effect upon approval.",
       "publication": "E-Library heading: June 15, 1979; Lawphil page: \"Done in the City of Manila, this 2nd day of March\" 1979",
       "evidence": "Sec. 8 makes the Decree take effect on approval. The Lawphil page (data/pd1612/sources/pd1612.html) and the E-Library page both end the Decree with \"Done in the City of Manila, this 2nd day of March, in the year of Our Lord, nineteen hundred and seventy-nine\", so approval is 1979-03-02. Lexifina's date, 1979-06-15, is the day the implementing rules take effect, which the E-Library heading also shows; the rules are not the law."
+    },
+    {
+      "instrument": "lgc",
+      "law": "ra10742",
+      "kind": "reading",
+      "ours": "2016-02-04",
+      "theirs": "2016-03-15",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/66304",
+      "clause": "This Act shall take effect fifteen (15) days after the completion of its publication in the Official Gazette or in any two (2) newspapers of general circulation.",
+      "publication": "S. No. 2401 H. No. 6043; Manila Bulletin and Philippine Star (January 20, 2016); 112 OG No. 9, 1018 (February 29, 2016)",
+      "evidence": "The clause accepts the Official Gazette or two newspapers. The E-Library line lists two newspapers, the Manila Bulletin and the Philippine Star, on 2016-01-20 (data/lgc/sources/sc-elibrary-ra10742.html), so publication was complete that day and the Act took effect on 2016-02-04. The Official Gazette printed it on 2016-02-29.",
+      "ours_reading": "counts fifteen days from the two newspapers on 2016-01-20 (2016-02-04)",
+      "theirs_reading": "counts fifteen days from the Official Gazette issue of 2016-02-29 (2016-03-15)"
+    },
+    {
+      "instrument": "lgc",
+      "law": "ra11683",
+      "kind": "missing",
+      "ours": "2022-04-10",
+      "theirs": "",
+      "key": "ra-11683",
+      "evidence": "laws.csv has no row `ra-11683`. Our date is the day the Act lapsed into law, 2022-04-10, because no publication date was found: the Lawphil and E-Library pages (data/lgc/sources/ra11683.html, sc-elibrary-ra11683.html) carry no publication line. Sec. 5 takes effect fifteen days after complete publication in the Official Gazette or two newspapers, so the true date is later."
     }
   ],
   "checks": [

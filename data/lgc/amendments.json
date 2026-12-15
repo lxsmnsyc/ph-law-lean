@@ -1,0 +1,304 @@
+{
+  "laws": [
+    {
+      "id": "ra7808",
+      "title": "Resetting the Sangguniang Kabataan elections to the first Monday of May 1996: amends Sec. 532(a) of RA 7160",
+      "kind": "RA",
+      "number": "7808",
+      "approved": "1994-09-02",
+      "effective": "1994-09-03",
+      "changes": [
+        {
+          "article": "532",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1994/ra_7808_1994.html",
+      "sha256": "9934f1bd652eeb6d53b94056e624e514258f0e3f03dc664018c8fd4d3a004d50",
+      "evidence": "Lawphil page (data/lgc/sources/ra7808.html): Sec. 1 \"Section 532 (a) of Republic Act No. 7160 ... is hereby amended to read as follows\"; Sec. 3 takes effect \"immediately after its publications in at least two (2) national newspapers\". E-Library line (data/lgc/sources/sc-elibrary-ra7808.html): Journal 9/3/94 and Malaya 9/3/94; the effective date is the publication day, 1994-09-03. Lexifina has the same date."
+    },
+    {
+      "id": "ra8185",
+      "title": "Amends Sec. 324(d) of RA 7160 (calamity fund)",
+      "kind": "RA",
+      "number": "8185",
+      "approved": "1996-06-11",
+      "effective": "1996-07-05",
+      "changes": [
+        {
+          "article": "324",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1996/ra_8185_1996.html",
+      "sha256": "5394a4a53a2e98a2a4ee559c945ee0a358d3070abe9d5861d4e9b8b10babd665",
+      "evidence": "Lawphil page (data/lgc/sources/ra8185.html): Sec. 1 \"Section 324 (d) of Republic Act No. 7160 is hereby amended\"; only paragraph (d) is restated. Sec. 4 takes effect fifteen (15) days after publication in at least two newspapers. E-Library line (data/lgc/sources/sc-elibrary-ra8185.html): Malaya 6/20/96 and Times 6/20/96; 1996-06-20 plus fifteen days is 1996-07-05. Lexifina has the same date."
+    },
+    {
+      "id": "ra8553",
+      "title": "Amends Sec. 41(b) of RA 7160 (members of the sanggunian, ex officio members)",
+      "kind": "RA",
+      "number": "8553",
+      "approved": "1998-02-25",
+      "effective": "1998-03-07",
+      "changes": [
+        {
+          "article": "41",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1998/ra_8553_1998.html",
+      "sha256": "1b9433a79cf9dabd622293ce5596f71e60ab8163e4eae9cfb385cec7e07beda3",
+      "evidence": "Lawphil page (data/lgc/sources/ra8553.html): Sec. 1 \"Sec. 41(b) of Republic Act No. 7160 ... is hereby amended\"; only paragraph (b) is restated. Sec. 5 takes effect \"upon publication in at least two (2) newspapers of national circulation\". E-Library line (data/lgc/sources/sc-elibrary-ra8553.html): Malaya 3/7/98 and Mla. Times 3/7/98; effective 1998-03-07. Lexifina has the same date. The Lawphil page of RA 7160 also notes \"Section 41(b) Amended by RA 8553\". Its note on Sec. 43 names RA 8553 too, but RA 8553 does not touch Sec. 43; Sec. 43 is amended by RA 8524. The Lawphil index lists a different law (RA 8554, a school conversion) under this title; the saved page of RA 8553 is the right one."
+    },
+    {
+      "id": "ra8524",
+      "title": "Changes the term of barangay officials and SK members to five years: amends Sec. 43 of RA 7160",
+      "kind": "RA",
+      "number": "8524",
+      "approved": "1998-02-14",
+      "effective": "1998-03-10",
+      "changes": [
+        {
+          "article": "43",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1998/ra_8524_1998.html",
+      "sha256": "a82532d11f1662d2c56ac0e0983b95f74f1d4ec45150476922095ca8e7e43d02",
+      "evidence": "Lawphil page (data/lgc/sources/ra8524.html): Sec. 1 \"Sec. 43 of Republic Act No. 7160 ... is hereby amended to read as follows\". Sec. 4 takes effect after fifteen (15) days from publication in at least two newspapers. E-Library line (data/lgc/sources/sc-elibrary-ra8524.html): Times 2/23/98 and Malaya 2/23/98; 1998-02-23 plus fifteen days is 1998-03-10. Lexifina has the same date."
+    },
+    {
+      "id": "ra9009",
+      "title": "Amends Sec. 450 of RA 7160 (income requirement for a component city)",
+      "kind": "RA",
+      "number": "9009",
+      "approved": "2001-02-24",
+      "effective": "2001-06-30",
+      "changes": [
+        {
+          "article": "450",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2001/ra_9009_2001.html",
+      "sha256": "1ee2866b4ca1bfda4cadae62d0d4a6e94b1e7fd410db4c067fe84aa79e574f11",
+      "evidence": "Lawphil page (data/lgc/sources/ra9009.html): Sec. 1 \"Section 450 of Republic Act No. 7160 ... is hereby amended to read as follows\"; Sec. 3 \"shall take effect on June 30, 2001 following its complete publication in at least two (2) national newspapers\". E-Library line (data/lgc/sources/sc-elibrary-ra9009.html): Malaya 3/2/01 and 97 OG No. 22 (May 28, 2001), both before June 30, so the fixed date applies. Lexifina has the same date."
+    },
+    {
+      "id": "ra9164",
+      "title": "Synchronized barangay and SK elections: amends Secs. 424 and 428 of RA 7160",
+      "kind": "RA",
+      "number": "9164",
+      "approved": "2002-03-19",
+      "effective": "2002-04-02",
+      "changes": [
+        {
+          "article": "424",
+          "action": "amend"
+        },
+        {
+          "article": "428",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2002/ra_9164_2002.html",
+      "sha256": "d48804ffaf6357da4b6d5dd447b595d61c4e11cf69772787e954de3c7d524835",
+      "evidence": "Lawphil page (data/lgc/sources/ra9164.html): Sec. 6 \"Section 424 of Republic Act No. 7160 ... is hereby amended\"; Sec. 7 \"Section 428 of Republic Act No. 7160 ... is hereby amended\". Secs. 1, 2, 4 and 5 (election date, three-year term, assumption of office, hold-over) name no section of RA 7160 and are not entries. Sec. 13 takes effect seven (7) days after complete publication in two newspapers. E-Library line (data/lgc/sources/sc-elibrary-ra9164.html): Times & Standard 3/26/02; 2002-03-26 plus seven days is 2002-04-02. Lexifina has the same date."
+    },
+    {
+      "id": "ra9244",
+      "title": "Eliminates the preparatory recall assembly: amends Secs. 70 and 71 of RA 7160",
+      "kind": "RA",
+      "number": "9244",
+      "approved": "2004-02-19",
+      "effective": "2004-03-16",
+      "changes": [
+        {
+          "article": "70",
+          "action": "amend"
+        },
+        {
+          "article": "71",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2004/ra_9244_2004.html",
+      "sha256": "c9053473231a8c526567e31c96d27f92c6e4590848ec3bca18aae26af690bcf2",
+      "evidence": "Lawphil page (data/lgc/sources/ra9244.html): Sec. 1 \"Section 70 ... of Republic Acts No. 7160 ... is hereby amended\"; Sec. 2 \"Section 71 ... is hereby amended\". Sec. 5 takes effect fifteen (15) days after publication in the Official Gazette or in at least two national newspapers. E-Library line (data/lgc/sources/sc-elibrary-ra9244.html): Times 3/1/04 and Tribune 3/1/04; 2004-03-01 plus fifteen days is 2004-03-16 (the Official Gazette issue of May 17, 2004 is later). Lexifina has the same date."
+    },
+    {
+      "id": "ra9640",
+      "title": "Amends Sec. 140(a) of RA 7160 (amusement tax)",
+      "kind": "RA",
+      "number": "9640",
+      "approved": "2009-05-21",
+      "effective": "2009-08-25",
+      "changes": [
+        {
+          "article": "140",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2009/ra_9640_2009.html",
+      "sha256": "82e91e78a4f7c13454210172b18951fa2dfd790dda9264e4312bc705003c80a5",
+      "evidence": "Lawphil page (data/lgc/sources/ra9640.html): Sec. 1 \"Section 140 of Republic Act No. 7160 ... is hereby amended to read as follows\"; the amended text restates all of Sec. 140 although the title names paragraph (a). The effectivity section is numbered 5 on the page and takes effect fifteen (15) days after complete publication in the Official Gazette or in at least two national newspapers. E-Library line (data/lgc/sources/sc-elibrary-ra9640.html): 105 OG No. 32, 4851 (August 10, 2009); Manila Times, July 22, 2009. One newspaper does not meet \"two\", so the date counts from the Official Gazette: 2009-08-10 plus fifteen days is 2009-08-25. Lexifina has the same date."
+    },
+    {
+      "id": "ra10742",
+      "title": "Sangguniang Kabataan Reform Act of 2015: repeals Sec. 329 and Secs. 423 to 439 of RA 7160",
+      "kind": "RA",
+      "number": "10742",
+      "approved": "2016-01-15",
+      "effective": "2016-02-04",
+      "changes": [
+        {
+          "article": "329",
+          "action": "repeal"
+        },
+        {
+          "article": "423",
+          "action": "repeal"
+        },
+        {
+          "article": "424",
+          "action": "repeal"
+        },
+        {
+          "article": "425",
+          "action": "repeal"
+        },
+        {
+          "article": "426",
+          "action": "repeal"
+        },
+        {
+          "article": "427",
+          "action": "repeal"
+        },
+        {
+          "article": "428",
+          "action": "repeal"
+        },
+        {
+          "article": "429",
+          "action": "repeal"
+        },
+        {
+          "article": "430",
+          "action": "repeal"
+        },
+        {
+          "article": "431",
+          "action": "repeal"
+        },
+        {
+          "article": "432",
+          "action": "repeal"
+        },
+        {
+          "article": "433",
+          "action": "repeal"
+        },
+        {
+          "article": "434",
+          "action": "repeal"
+        },
+        {
+          "article": "435",
+          "action": "repeal"
+        },
+        {
+          "article": "436",
+          "action": "repeal"
+        },
+        {
+          "article": "437",
+          "action": "repeal"
+        },
+        {
+          "article": "438",
+          "action": "repeal"
+        },
+        {
+          "article": "439",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2016/ra_10742_2016.html",
+      "sha256": "a59a3609446c1590a46e32b1fd581052e9c16f235ce9b862ce8d61fc39a34923",
+      "evidence": "Lawphil page (data/lgc/sources/ra10742.html): Sec. 36 \"Sections 329, 423-439 of Republic Act No. 7160 ... are hereby repealed\", naming the sections as its own item; Sec. 37 takes effect fifteen (15) days after publication in the Official Gazette or in any two newspapers. E-Library line (data/lgc/sources/sc-elibrary-ra10742.html): Manila Bulletin and Philippine Star (January 20, 2016); 112 OG No. 9, 1018 (February 29, 2016). Two newspapers on 2016-01-20 meet the clause, so 2016-01-20 plus fifteen days is 2016-02-04. Lexifina counts from the Official Gazette (2016-03-15); see data/dates-check.json."
+    },
+    {
+      "id": "ra11535",
+      "title": "Cooperatives development officer made mandatory: amends Secs. 443, 454, 463 and 487 of RA 7160",
+      "kind": "RA",
+      "number": "11535",
+      "approved": "2021-04-09",
+      "effective": "2021-05-11",
+      "changes": [
+        {
+          "article": "443",
+          "action": "amend"
+        },
+        {
+          "article": "454",
+          "action": "amend"
+        },
+        {
+          "article": "463",
+          "action": "amend"
+        },
+        {
+          "article": "487",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2021/ra_11535_2021.html",
+      "sha256": "72715c5c3f8d6f1f876da64631d9443b973f2264f6ae30e872f44931f74ff906",
+      "evidence": "Lawphil page (data/lgc/sources/ra11535.html): Secs. 1 to 4 each say \"Section 443 / 454 / 463 / 487 ... of Republic Act No. 7160, is hereby amended\". Sec. 6 takes effect fifteen (15) days after publication in the Official Gazette or in a newspaper of general circulation. E-Library line (data/lgc/sources/sc-elibrary-ra11535.html): 117 OG No. 17, 4810 (April 26, 2021); 2021-04-26 plus fifteen days is 2021-05-11. Lexifina has the same date."
+    },
+    {
+      "id": "ra11683",
+      "title": "Amends Sec. 450 of RA 7160, as amended by RA 9009 (conversion into a component city)",
+      "kind": "RA",
+      "number": "11683",
+      "approved": "2022-04-10",
+      "effective": "2022-04-10",
+      "changes": [
+        {
+          "article": "450",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2022/ra_11683_2022.html",
+      "sha256": "804806f45d73e75a947727b77afda311b3e5eb6499b9555a61a12df2346f2aa4",
+      "evidence": "Lawphil page (data/lgc/sources/ra11683.html) and E-Library page (data/lgc/sources/sc-elibrary-ra11683.html): Sec. 1 \"Section 450 of the Republic Act No. 7160 ... as amended by Republic Act No. 9009, is hereby further amended\". Sec. 5 takes effect fifteen (15) days after complete publication in the Official Gazette or in at least two newspapers of general circulation. Publication date not found: neither saved page has a publication line, and lexifina has no row. The date is the day the Act lapsed into law, 2022-04-10 (\"Lapsed into law on APR 10 2022 without the signature of the President\"); the true date is later."
+    },
+    {
+      "id": "ra12001",
+      "title": "Real Property Valuation and Assessment Reform Act: repeals Secs. 199(e), (g), (o), 212 and 219 of RA 7160",
+      "kind": "RA",
+      "number": "12001",
+      "approved": "2024-06-13",
+      "effective": "2024-07-05",
+      "changes": [
+        {
+          "article": "199",
+          "action": "amend"
+        },
+        {
+          "article": "212",
+          "action": "repeal"
+        },
+        {
+          "article": "219",
+          "action": "repeal"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2024/ra_12001_2024.html",
+      "sha256": "7c362adc6e91a2c5bf058f7382bd0a4dae57477c6fb06c13c9dc05b55096f52c",
+      "evidence": "Lawphil page (data/lgc/sources/ra12001.html): Sec. 38 \"The following provisions are hereby repealed: (a) Sections 199 (e), (g), and (o), 212, and 219 of RA No. 7160\". Sec. 199 loses three paragraphs only, so it is recorded as amend, not repeal; Secs. 212 and 219 are repealed whole. The same section amends Secs. 19, 135(a), 138, 201, 218, 220 and 472(b)(8) only \"insofar as they are inconsistent\", which is implied and not listed. Sec. 39 takes effect fifteen (15) days after publication in the Official Gazette or in a newspaper of general circulation. E-Library line (data/lgc/sources/sc-elibrary-ra12001.html): Manila Bulletin, June 20, 2024 p.4; 120 OG No. 26, 6193 (June 24, 2024). One newspaper of general circulation meets the clause, so 2024-06-20 plus fifteen days is 2024-07-05. Lexifina has the same date."
+    }
+  ]
+}

@@ -1,0 +1,609 @@
+ 
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-US">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>REPUBLIC ACT NO. 11535 - AN ACT MAKING THE POSITION OF A COOPERATIVES DEVELOPMENT OFFICER MANDATORY IN THE MUNICIPAL, CITY AND PROVINCIAL LEVELS, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 7160, OTHERWISE KNOWN AS THE "LOCAL GOVERNMENT CODE OF 1991", AS AMENDED - Supreme Court E-Library</title>
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/style.css" type="text/css" media="screen" />
+    <link rel="alternate" type="application/rss+xml" title="RSS Feed" href="feed/" />
+    <link rel="pingback" href="xmlrpc.php" />
+    <link rel="shortcut icon" href="https://elibrary.judiciary.gov.ph/assets/images/favicon.ico"/>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/jquery.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/superfish.min.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/supersubs.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/cookies.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/fontResizer.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/theme.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/section_menu.js"></script>
+
+    <!-- START DataTable -->
+
+        <!-- START LOAD SCRIPTS -->
+        
+        <!-- ✅ load jQuery ✅ -->
+        <!-- <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/jquery-3.7.1.min.js"></script> -->
+        <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/DataTables/datatables.css" type="text/css" media="screen" />
+        <!-- ✅ load DataTables ✅ -->
+        <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/DataTables/datatables.js"></script>
+
+        <!-- END LOAD SCRIPTS -->
+    
+        <!-- START RA -->
+        <script>
+            jQuery( function ($) {
+                $('#ra').DataTable({
+                    // Options go here
+                    "processing": true,
+                    //"stateSave": true,
+                    "serverSide": true,
+                    "order":[],
+                    "pagingType": "full_numbers",
+                    "ajax": {
+                        url: "https://elibrary.judiciary.gov.ph/republic_acts/fetch_ra",
+                        type: "POST",
+                        data:{  'csrf_test_name' : '7754c12b4cf0ee8390e0e0cc37b8a6a9' },
+                    },
+                    "columnDefs":[{
+                        "targets":[0, 2],
+                        "orderable":false,
+                        /*'targets': [2,],    // this will invoke the below function on all cells
+                        'createdCell': function(td, cellData, rowData, row, col) {
+                            // this will give each cell an ID
+                            $(td).attr('id', 'cms_default_document_title');
+                        },*/
+                    },],
+                });
+            });
+        </script>
+        <!-- END RA -->
+
+             <!-- START PHILREP -->
+        <script>
+            jQuery( function ($) {
+                $('#volumes').DataTable({
+                    "pagingType": "full_numbers",
+                    "order":[[0], "desc"],
+                    "columnDefs":[
+                        {
+							//Targets column 2 (Files column) and prevents from being
+							//orderable
+                            "targets":[2],
+                            "orderable":false,
+                        },
+                        {
+                            // Target column 1 and tells DataTables to order column 1
+							//using data from Column0
+                            "targets": [1],
+                            "orderData": [0],
+                        },
+						
+						{
+							//Hides column 0 and prevents it from being searchable.
+							target: [0],
+							visible: false,
+							searchable: false,
+						},
+                    ],
+                });
+            });
+        </script>
+
+        <!-- START CASE INDEX -->
+        <script>
+            jQuery( function ($) {
+                $('#caseindex').DataTable({
+                    "pagingType": "full_numbers",
+                    "order":[],
+                    "columnDefs":[{
+                        "targets":[0,1],
+                        "orderable":false,
+                    },],
+                });
+            });
+        </script>
+        <!-- END CASEINDEX -->
+
+        <!-- START LAWYERS LIST -->
+        <script>
+            jQuery( function ($) {
+                $('#lawlist').DataTable({
+                    // INITIALIZATION OPTIONS GO HERE.
+                    "processing": true,
+                    //"stateSave": true,
+                    "serverSide": true,
+                    // ORDERING IS ENABLED BUT THERE IS NO DEFAULT ORDER.
+                    "order":[],
+                    "pagingType": "full_numbers",
+                    "ajax": {
+                        url: "https://elibrary.judiciary.gov.ph/lawyers_list/fetch_lawlist",
+                        type: "POST",
+                        data:{  'csrf_test_name' : '7754c12b4cf0ee8390e0e0cc37b8a6a9' },
+                    },
+                    "columnDefs":[{
+                        // "targets" ARE THE TABLE COLUMNS THAT ARE TO BE INITIALIZED.
+                        // STARTING WITH 0 AS THE FIRST COLUMN. HERE, TARGETED COLUMNS ARE
+                        // 2, 3, 4.
+                        "targets":[2, 3, 4],
+                        // TARGETED COLUMNS ARE NOT ORDERABLE.
+                        "orderable":false,
+                        /*'targets': [2,],    // this will invoke the below function on all cells
+                        'createdCell': function(td, cellData, rowData, row, col) {
+                            // this will give each cell an ID
+                            $(td).attr('id', 'cms_default_document_title');
+                        },*/
+                    },],
+                });
+            });
+        </script>
+        <!-- END LAWYERS LIST -->
+
+        <!-- START DataTables STYLES -->
+    
+        <!-- START REPUBLIC ACTS STYLES-->
+        <style>
+            table#ra {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+            td#cms_default_document_title {
+                text-align: justify;
+            }
+        
+            td#cms_default_document_title:after {
+                content: "";
+                display: inline-block;
+                width: 100%;
+            }
+        </style>
+        <!-- END REPUBLIC ACTS START STYLES -->
+
+        <!-- START PHILREP STYLES -->
+        <style>
+            table#volumes {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+        </style>
+        <!-- END PHILREP STYLES -->
+
+        <!-- START CASEINDEX STYLES -->
+        <style>
+            table#caseindex {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+        </style>
+        <!-- END CASEINDEX STYLES -->
+
+        <!-- START LAWYERS LIST STYLES -->
+        <style>
+            table#lawlist {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.2em;
+            }
+            
+        </style>
+        <!-- END LAWYERS LIST STYLES -->
+
+        <!-- END DataTables STYLES -->
+    
+    <!-- END DataTable -->
+
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/mystyle.css" type="text/css" media="screen" />
+
+    
+    
+    <!-- remove 04.29.19 for console search-->
+    <!-- <meta name='robots' content='noindex,nofollow' /> -->
+
+    <link rel='stylesheet' id='wp_sidebarlogin_css_styles-css'  href='https://elibrary.judiciary.gov.ph/assets/css/style_login.css?ver=3.3.1' type='text/css' media='all' />
+
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/all.css">
+    <!-- jquery confirm -->
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/jquery-confirm.min.css">
+    <!-- jconfirm modal custom theme -->
+    <style>
+        .jconfirm.jconfirm-custom .jconfirm-bg{
+            background-color: rgba(13,0,45,0.95);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box{
+            color: #ccc;
+            text-align: center;
+            background-color: transparent;
+        }
+
+        /* Exclamation animation start */
+        .jconfirm.jconfirm-custom.jconfirm-open .jconfirm-box .jconfirm-title-c .jconfirm-icon-c {
+            -webkit-transform: scale(1);
+            transform: scale(1);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box div.jconfirm-title-c .jconfirm-icon-c {
+            -webkit-transition: -webkit-transform .5s;
+            transition: -webkit-transform .5s;
+            transition: transform .5s;
+            transition: transform .5s,-webkit-transform .5s;
+            -webkit-transform: scale(0);
+            transform: scale(0);
+            display: block;
+            margin-right: 0;
+            margin-left: 0;
+            margin-bottom: 10px;
+            font-size: 69px;
+            color: #ccc;
+        }
+        /* Exclamation animation end */
+
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-buttons button{
+            font-size: 16px;
+            border-radius: 2px;
+            background: rgb(13,0,45);
+            text-shadow: none;
+            border: none;
+            color: #ccc;
+            padding: 10px;
+            min-width: 100px;
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-buttons button:hover{
+            background: #ccc;
+            color: rgb(13,0,45);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-title-c{
+            font-family: Tahoma, Verdana, serif;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-content{
+            font-family: Tahoma, Verdana, serif;
+            text-align: justify;
+            font-size: 18px;
+        }
+        /* Targets content list item */
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-content li{
+            margin: 20px;
+        }
+        .jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-content-pane{
+        }
+    </style>
+
+<!-- FOR DTSEARCH -->
+<!-- START -->
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_help.html">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_pdfhelp.pdf">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_WebSearchForm.css">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_SearchResults.css">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_Utilities.js">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_SearchResults.js">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_WebSearchForm.js">
+<!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <!-- <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/searchforms/custom.css"> -->
+
+    <style type='text/css'>
+        body{
+            /*background-image:url(searchforms/images/bg-blue.jpg);*/
+            /*background-size: 100% auto;*/
+            background-position:center top;
+            background-color: #193C74;
+            background-repeat:no-repeat;
+            background-position:fixed;
+            /*font-family: "Trebuchet MS";*/
+            font-size:10px;
+            /*color:#FFFFFF;*/
+            margin:0px 0px 0px 0px;
+        }
+        .forms{
+            font-size:10px;
+            border:1px solid #000000;
+        }
+        #cont_left{
+            width: 250px;
+            height: 400px;
+            background-color: #fff;
+            margin-left: 3%;
+            margin-top: 12%;
+            position: relative;
+        }
+        #cont_main{
+            width: 900px;
+            height: 400px;
+            background-color: #fff;
+            top:153px;
+            left: 300px;
+            position: absolute;
+        }
+        table{
+            position: relative;
+            top: 3px;
+        }
+        #copyright{
+            position: fixed;
+            bottom:-1%;
+            right: 1%;
+            z-index: -10;
+        }
+        #bared{
+            position: fixed;
+            bottom:0px;
+            right: 0px;
+            z-index: -9;
+            background-color: #000;
+            width: 2000px;
+            height: 20px;
+            padding-bottom: 2px;
+            padding-right: 2px;
+        }
+        iframe{
+            display:block;
+        }
+        /*change font size from 60px to 40px*/
+        div#blog-line h1 a {font-family: Georgia, serif; font-size:40px;  color:#fff;} 
+
+        /*change font size from 40px to 14px, letter spacing from -2px to 1px*/
+        div#blog-line h1 {font:14px Arial, serif; padding:20px 0; margin:0; color:#fff; letter-spacing:1px;}
+    </style>
+    <script>
+        // this deletes the cookie when called
+        function Delete_Cookie( name, path, domain ) {
+        if ( Get_Cookie( name ) ) document.cookie = name + "=" +
+        ( ( path ) ? ";path=" + path : "") +
+        ( ( domain ) ? ";domain=" + domain : "" ) +
+        ";expires=Thu, 01-Jan-1970 00:00:01 GMT";
+        }
+    </script>
+<!-- FOR DTSEARCH -->
+<!-- END -->
+<script>
+
+</script>
+
+</head>
+<!-- <body onLoad="Delete_Cookie( name, path, domain )"> -->
+<body>
+
+<div id="outline">
+<div id="blog-line">
+    <!-- blog title and tag line -->
+    <h1><a href="https://elibrary.judiciary.gov.ph/">Supreme Court E-Library</a> <br /> Information At Your Fingertips</h1> 
+</div>
+
+<!-- page navigation -->
+<div id="nav" class="clearfix">
+    <ul class="sf-menu">
+        <!--Comment out to remove Home in the header
+        <li class="page_item "><a href="http://10.10.100.51">Home</a></li>-->
+        <li class="page_item page-item-11 current_page_item"><a href="https://elibrary.judiciary.gov.ph/">HOME</a></li>
+        <!-- <li class=""><a href="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/2023 Bar Passers.pdf">2023 Bar Passers</a></li> -->
+        <!-- <li class="page_item page-item-92"><a href="https://elibrary.judiciary.gov.ph/secquestion/secquestion_main">REGISTER HERE</a></li> -->
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/philippinereports">PHILIPPINE REPORTS E-BOOKS</a>
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/republic_acts">REPUBLIC ACTS</a>
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/chiefjusticelist/">CHIEF JUSTICES</a> 
+   <!-- <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/scjmain">JUDICIARY MEMORABILIA HALL</a> -->
+            <ul class="children">
+				 <!--<li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/incumbentjusticelist/">Incumbent Justices</a></li>-->
+				 <!--<li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/chiefjusticelist/">Chief Justices</a></li>-->
+                <!-- <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/associatejusticelist">Associate Justices</a></li> -->
+            </ul> 
+        </li>
+        <li class="page_item page-item-94"><a href="https://elibrary.judiciary.gov.ph/advisory/newsandadvisories/">NEWS & ADVISORIES</a></li>
+        <!--<li class="page_item page-item-544"><a href="links/">Links</a></li>-->
+        <li class="page_item page-item-546"><a href="https://elibrary.judiciary.gov.ph/sitemap/sitemap_main">SITE MAP</a></li>
+        <!--<li class="page_item page-item-548"><a href="feedback/">Feedback</a></li>-->
+        <li class="page_item page-item-84"><a href="https://elibrary.judiciary.gov.ph/aboutus/aboutus_main">ABOUT US</a>
+            <ul class='children'>
+                <li class="page_item page-item-86"><a href="https://elibrary.judiciary.gov.ph/aboutus/scelibrary">The Supreme Court E-Library</a></li>
+            <!-- <li class="page_item page-item-88"><a href="https://elibrary.judiciary.gov.ph/aboutus/elib_history">History of the E-Library</a></li> -->
+                <li class="page_item page-item-90"><a href="https://elibrary.judiciary.gov.ph/aboutus/elibrary_team">The E-Library Development Team</a></li>
+            </ul>
+        </li>
+        <!-- <li class="page_item page-item-548"><a href="https://elibrary.judiciary.gov.ph/contactus/contactus_main">CONTACT US</a></li> -->
+         
+    </ul>
+    <ul id="mail_rss">
+    <!--<li><a href="feed/">RSS</a></li>-->
+    </ul>           
+    <!-- ending header template -->
+</div>
+
+<div id="content" class="clearfix">
+<div id="right">
+<!-- FOR Toggle posts-->
+<p id="toggle-all"><a href="#" id="toggle" class="hide-all">Toggle posts</a></p>
+<!-- For FONT-SIZE changer  -->
+<p id="font-resize">
+<a id="default" href="#">A </a><a id="larger" href="#">A+ </a><a id="largest" href="#">A++</a>
+</p>
+<!-- widget -->
+
+<!---02/28/2022--->
+<!-- Search button only appears when not in the search page. -->
+<div id="wp_sidebarlogin-3" class="widget">
+    <p>
+        <!-- <STRONG>TO START</STRONG> click <STRONG>E-Library Search</STRONG>. -->
+        <center>
+            <b>CLICK THE IMAGE TO SEARCH</b>
+            <a href="https://elibrary.judiciary.gov.ph/search" target="_self">
+                <img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/search_button.png"  alt="Elibrary Search"  title="E-Library Search" />
+            </a>
+        </center>
+  </p>
+</div>
+
+<!-- For Advisory
+<div id="container_faq">
+
+    <table border='0'>
+    <tr valign='center'>
+        <td>ADVISORY:</td>
+    </tr>
+    <tr valign='center'>
+        <td><div align='justify'>The Supreme Court E-Library will undergo a system
+		maintenance on March 28-31, 2024 and will be inaccessible during this period.<br><br>
+		Thank you for your understanding!<br><br></div></td>
+		
+    </tr>   
+</table>
+</div>
+<br>
+-->
+
+
+<div id="container_faq">
+    <center>
+        <!--[<A HREF="https://elibrary.judiciary.gov.ph/secquestion/secquestion_main"><b>REGISTER</b></A>]  | [<A HREF="https://elibrary.judiciary.gov.ph/aboutus/faq"><b>FAQs</b></A>]
+        <b>CONTACT US</b><br>
+        <STRONG>(02)8524-2706</STRONG>-->
+    </center>
+    <table border='0'>
+    <tr valign='center'>
+        <td>CONTACT:</td>
+    </tr>
+    <tr valign='center'>
+        <td>Supreme Court of the Philippines <br>
+		    Library Services,<br> 
+			Padre Faura, Ermita, Manila, Philippines 1000</td>
+    </tr>
+    <tr valign='center'>
+        <td>(632) 8524-2706</td>
+    </tr>
+    <tr valign='center'>
+        <td>libraryservices.sc@judiciary.gov.ph<br></td>
+    </tr>
+</table>
+</div>
+
+<br>
+<div id="container_seal">
+
+<center><a href="https://npcregistration.privacy.gov.ph/certificate/organizationRegistration/64a7c5e47c2074390ec3ccb5" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/CORSeal.jpg"/></a></center>
+   
+</div>
+
+<div class="widget_quick">
+    
+<img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/header.png"/></a>
+    
+<a href="http://sc.judiciary.gov.ph/" title="Supreme Court of the Philippines" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/sc.png"  alt="Supreme Court of the Philippines"  title="Supreme Court of the Philippines" /></a>
+
+<a href="http://ca.judiciary.gov.ph/" title="Cour of Appeals" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/ca.png"  alt="Cour of Appeals"  title="Cour of Appeals" /></a>
+
+<a href="http://sb.judiciary.gov.ph/" title="Sandiganbayan" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/sb.png"  alt="Sandiganbayan"  title="Sandiganbayan" /></a>
+
+<a href="http://cta.judiciary.gov.ph/" title="Court of Tax Appeals" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/cta.png"  alt="Court of Tax Appeals"  title="Court of Tax Appeals" /></a></li>
+
+<a href="http://jbc.judiciary.gov.ph/" title="Judicial and Bar Council" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/jbc.png"  alt="Judicial and Bar Council"  title="Judicial and Bar Council" /></a>
+
+<a href="http://oca.judiciary.gov.ph/" title="Office of the Court Administrator" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/oca.png"  alt="Office of the Court Administrator"  title="Office of the Court Administrator" /></a>
+
+<a href="http://philja.judiciary.gov.ph/" title="Philippine Judicial Academy" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/philja.png"  alt="Philippine Judicial Academy"  title="Philippine Judicial Academy" /></a>
+
+<!--
+<a href="http://pmc.judiciary.gov.ph/" title="Philippine Meditation Center" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/pmc.png"  alt="Philippine Meditation Center"  title="Philippine Meditation Center" /></a>
+-->
+
+</div>
+
+<div id="linkcat-5" class="widget"><h4>Foreign Supreme Courts</h4>
+    <ul class='xoxo blogroll'>
+<li><a href="http://www.scourt.go.kr" target="_blank">Korea, South</a></li>
+<li><a href="http://www.kehakiman.gov.my/jugdment/fc/latest.shtml" target="_blank">Malaysia</a></li>
+<li><a href="http://www.supcourt.gov.sg/" target="_blank">Singapore</a></li>
+<li><a href="http://www.supremecourtus.gov/" target="_blank">United States of America</a></li>
+
+    </ul>
+</div>
+</div>
+<div id="left">
+<div class="single_content">
+<br>    
+<div align='right'><img src='https://elibrary.judiciary.gov.ph/assets/images/printer.png'>&nbsp;&nbsp;<a href='https://elibrary.judiciary.gov.ph/thebookshelf/showdocsfriendly/2/92966' target='_blank'>View printer friendly version</a></div>
+<br>
+   
+				117 OG No. 17, 4810 (April 26, 2021)
+				<BR><BR>
+				<CENTER>				
+				<H2 style='background-color:#cccccc;padding-top:10px;padding-bottom:10px;'>
+				[ REPUBLIC ACT NO. 11535, April 09, 2021 ]</H2>
+				<H3>AN ACT MAKING THE POSITION OF A COOPERATIVES DEVELOPMENT OFFICER MANDATORY IN THE MUNICIPAL, CITY AND PROVINCIAL LEVELS, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 7160, OTHERWISE KNOWN AS THE "LOCAL GOVERNMENT CODE OF 1991", AS AMENDED</H3>
+				</CENTER>
+				<BR><BR><div align="justify"><i>B</i><font color="#000000"><span lang="en-US"><i>e it enacted by the Senate and House of Representatives of the Philippines in Congress assembled:</i></span></font><font color="#000000"><br></font></div><div align="justify"><font color="#000000"><br></font></div><div align="justify"><font color="#000000">S<span lang="en-US">ECTION 1. Section 443, Book III, Title Two, Chapter 2 of Republic Act No. 7160, is hereby amended to read as follows:</span></font><font color="#000000"><br></font></div><div align="justify"><font color="#000000"><br></font></div><div align="justify"><font color="#000000">"SEC. 443. <em>Officials of the Municipal Government. - </em>(a) There shall be in each municipality a municipal mayor, a municipal vice-mayor, sangguniang bayan members, a secretary to the sangguniang bayan, a municipal treasurer, a municipal assessor, a municipal accountant, a municipal budget officer, a municipal planning and development coordinator, a municipal engineer/building official, a municipal health officer, and a municipal civil registrar. A municipal Cooperatives Development Officer (CDO) shall also be appointed: <em>Provided, </em>That the municipality has the option to appoint a full fledged CDO or merge such position to an existing position or official in a related office, unit or departments in the municipal government: <em>Provided, further, </em>That if the municipality shall appoint a full fledged CDO, the municipality has the option to set the rank, remuneration and other emoluments of the municipal CDO subject to existing laws, rules and regulations.</font><font color="#000000"><br></font></div><div align="justify"><font color="#000000"><br></font></div><div align="justify"><font color="#000000">"(b) x x x</font><font color="#000000"><br></font></div><div align="justify"><font color="#000000"><br></font></div><div align="justify"><font color="#000000">"(c) x x x</font><font color="#000000"><br></font></div><div align="justify"><font color="#000000"><br></font></div><div align="justify"><font color="#000000">"(d) x x x </font><font color="#000000"><br></font></div><div align="justify"><font color="#000000"><br></font></div><div align="justify"><font color="#000000">"(e) x x x."</font><font color="#000000"><br></font></div><div align="justify"><font color="#000000"><br></font></div><div align="justify"><font color="#000000">SEC. 2. Section 454, Book III, Title Three, Chapter 2 of Republic Act No. 7160, is hereby amended to read as follows:</font><font color="#000000"><br></font></div><div align="justify"><font color="#000000"><br></font></div><div align="justify"><font color="#000000">"SEC, 454. <em>Officials of the City Government. - </em>(a) There shall be in each city a mayor, a vice-mayor, sangguniang panlungsod members, a secretary to the sangguniang panlungsod, a city treasurer, a city assessor, a city accountant, a city budget officer, a city planning and development coordinator, a city engineer, a city health officer, a city civil registrar, a city administrator, a city legal officer, a city veterinarian, a city social welfare and development officer, and a city general services officer. A city CDO shall also be appointed: <em>Provided, </em>That the city has the option to appoint a full fledged CDO or merge such position to an existing position or official in a related office, unit or department in the city government: <em>Provided, further, </em>That if the city shall appoint a full fledged CDO, the city has the option to set the rank, remuneration and other emoluments of the city CDO subject to existing laws, rules and regulations.</font><font color="#000000"><br></font></div><div align="justify"><font color="#000000"><br></font></div><div align="justify"><font color="#000000">"(b) In addition thereto, the city mayor may appoint a city architect, a city information officer, a city agriculturist, a city population officer, and a city environment and natural resources officer.</font><font color="#000000"><br></font></div><div align="justify"><font color="#000000"><br></font></div><div align="justify"><font color="#000000">"x x x</font><font color="#000000"><br></font></div><div align="justify"><font color="#000000"><br></font></div><div align="justify"><font color="#000000">"(c) x x x</font><font color="#000000"><br></font></div><div align="justify"><font color="#000000"><br></font></div><div align="justify"><font color="#000000">"(d) x x x</font><font color="#000000"><br></font></div><div align="justify"><font color="#000000"><br></font></div><div align="justify"><font color="#000000">"(e) x x x."</font><br><p style="margin-bottom: 0cm"><font color="#000000">SEC. 3. Section 463, Book III, Title Four, Chapter 2 of Republic Act No. 7160, is hereby amended to read as follows:</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"SEC. 463. <em>Officials of the Provincial Government. - </em>(a) There shall be in each province a governor, a vice-governor, members of the sangguniang panlalawigan, a secretary of the sangguniang panlalawigan, a provincial treasurer, a provincial assessor, a provincial accountant. a provincial engineer, a provincial budget officer, a provincial planning and development coordinator, a provincial legal officer, a provincial administrator, a provincial health officer, a provincial social welfare and development officer, a provincial general services officer, a provincial agriculturist, and a provincial veterinarian. Al provincial CDO shall also be appointed: <em>Provided, </em>That the province, in the appointment of a full fledged CDO, shall set the rank, remuneration and other emoluments of the provincial CDO subject to existing laws, rules and regulations.</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"(b) In addition thereto, the governor may appoint a provincial population officer, a provincial natural resources and environment officer, a provincial architect, and a provincial information officer.</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"x x x</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"(c) x x x</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"(d) x x x</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"(e) x x x."</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">SEC. 4. Section 487, of Book III, Title Five, Article Seventeen of Republic Act No. 7160, is hereby amended and shall now read as follows:</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm" align="center"><font color="#000000">ARTICLE XVII</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm" align="center"><font color="#000000">THE COOPERATIVES DEVELOPMENT OFFICER</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"SEC. 487. <em>Qualifications, Powers and Duties. - </em>(a) No person shall be appointed cooperatives development officer unless one is a citizen of the Philippines, preferable a resident of the local government unit concerned, of good moral character, a holder of a college degree preferably in cooperatives, business administration with special training in cooperatives or any related course from a recognized college or university, and a first grade civil service eligible or its equivalent. He must have experience in cooperatives organizations and management or other comparable experience of at least five (5) years in the case of provincial or city cooperatives development officer, and three (3) years in the case of municipal cooperatives development officer.</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"The position of the cooperatives development officer is mandatory for the municipal, city and provincial governments as specified under Sections 443, 454 and 463 of this Code.</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"(b) The cooperatives development officer shall take charge of the office for the development of cooperatives registered with the Cooperative Development Authority, and shall:</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"(1) Formulate measures for the consideration of the sanggunian, and provide technical assistance and support to the governor or mayor, as the case may be, in carrying out measures to ensure the delivery of basic services and provision of facilities through the organizing, promotion and development of cooperatives, and in providing access to such services and facilities;</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"(2) Develop plans and strategies in consultation with the cooperative sector and, upon approval thereof by the governor or mayor, as the case may be, implement the same, particularly those which have to do with the integration of cooperatives values, principles and practices in programs and projects which the governor or mayor is empowered to implement and which the sanggunian is empowered to provide under this Code;</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"(3) In addition to the foregoing duties and functions, the cooperatives development officer shall:</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"(i) Take the lead in identifying groups, sectors or communities that can be organized into cooperatives with the objective that the cooperatives to be organized shall be vehicles in poverty reduction, job creation and socioeconomic development of the municipality, city or province;</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"(ii) In collaboration with the Cooperative Development Authority (CDA), provide assistance to prospective cooperatives in the conduct of the required pre-registration seminar and/or pre-membership education seminar and in the preparation of required documents for registration;</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"(iii) In partnership with the CDA, Department of Trade and Industry, other government agencies, cooperative unions and federations, the academe, and other private organizations, provide technical and other forms of assistance to duly registered cooperatives to enhance their viability as an economic enterprise and social organization including, but not limited to, training and education, business management, finance and financial management;</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"(iv) Assist cooperatives in establishing linkages with government agencies, cooperative unions and federations, the academe and nongovernment organizations involved in the promotion and integration of the concept of cooperatives in the livelihood of the people and other community activities;</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"(4) Assist cooperatives in the development and implementation of risk management plans and business continuity plans and management as a response to anticipated or unexpected man-made and natural calamities and disasters, to aid in their survival and, if necessary subsequent rehabilitation;</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"(5) x x x</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">"(c) x x x."</font><font color="#000000"><br></font></p><p style="margin-bottom: 0cm"><font color="#000000">SEC. 5. <em>Repealing Clause. - </em></font><font color="#000000">All laws, decrees, executive orders, rules and regulations, issuance or parts thereof inconsistent with this Act are hereby repealed or amended accordingly. </font><font color="#000000"><span lang="en-US"><br></span></font></p><p style="margin-bottom: 0cm"><font color="#000000"><span lang="en-US">SEC. 6. <em>Effectivity. -</em> This Act shall take effect fifteen (15) days after its publication in the <em>Official Gazette </em>or in a newspaper of general circulation.</span></font><br></p><p style="margin-bottom: 0cm">Approved,<br></p><br>&nbsp;&nbsp;&nbsp; <br>&nbsp; <br><table  ="" style="margin-bottom: 0cm" width="100%" border="0"><tbody><tr><td width="50%"><div align="center">(SGD.) <strong>LORD ALLAN JAY Q. VELASCO </strong><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em>Speaker of the House of Representatives </em></div></td><td width="50%"><div align="center">(SGD.) <strong>VICENTE C. SOTTO III </strong><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em>President of the Senate </em></div></td></tr></tbody></table><font color="#000000"><span lang="en-US"><br></span></font></div><div align="justify"><font color="#000000"><span lang="en-US"><br></span></font></div><div align="justify"><font color="#000000"><span lang="en-US"><br></span></font></div><div align="justify"><font color="#000000"><span lang="en-US"><br></span></font></div><div align="justify"><font color="#000000"><span lang="en-US">This Act which is a consolidation of Senate Bill No. 1855 and House Bill No. 5925 was passed by the Senate of the Philippines and the House of Representatives on February 16, 2021 and February 17, 2021, respectively. </span></font><br>&nbsp; <br><table  ="" width="100%" border="0"><tbody><tr><td width="50%"><div align="center"><br>(SGD.) <strong>MARK LLANDRO L. MENDOZA </strong><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em>Secretary General<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </em><em>House of Representatives</em></div></td><td width="50%"><div align="center"><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <p>(SGD.) <strong>MYRA MARIE D. VILLARICA </strong><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em>Secretary of the Senate </em><em></em></p><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </div></td></tr></tbody></table><br><p style="margin-bottom: 0cm">Approved: APR 09 2021 </p></div><div align="justify"><br></div><div align="justify"><br><p align="center">(SGD.) <strong>RODRIGO ROA DUTERTE</strong><br>&nbsp;&nbsp;&nbsp; <em>President of the Philippines&nbsp;&nbsp;&nbsp;</em></p><br><p style="margin-bottom: 0cm">&nbsp;</p><br><p style="margin-bottom: 0cm">&nbsp;</p><br><p style="margin-left: 0.1cm; margin-top: 0.02cm; margin-bottom: 0cm; background: #ffffff" lang="en-US"> </p><br><p style="margin-bottom: 0cm">&nbsp;</p><br><br></div>
+				  
+
+
+  
+</div>
+</div>
+</div>
+<!-- footer template -->
+<div id="appendix" class="clearfix">
+<div class="app_widget">
+<!-- sidebar_bottom_left -->
+</div>
+
+<!-- Comment out to remove Find Widget in sidebar bottom left-->
+<!--
+<div class="widget">
+<h4>Find it!</h4>
+-->
+
+<div id="credits"><center>&copy; Supreme Court E-Library 2019<br />
+This website was designed and developed, and is maintained, by the E-Library Technical Staff in collaboration with the Management Information Systems Office.</center></div>
+</div>
+
+</div>
+
+<!-- <script src="https://elibrary.judiciary.gov.ph/assets/js/jquery-3.3.1.js"></script> -->
+<!-- <script src="https://elibrary.judiciary.gov.ph/assets/js/jquery-confirm.min.js"></script> -->
+
+<!-- <script>
+var jq = jQuery.noConflict();
+    // Checks if first time to visit the site and displays a popup if it is.
+    if(sessionStorage.getItem('firstVisit')){
+        sessionStorage.setItem('firstVisit','1');
+    }else{
+        sessionStorage.setItem('firstVisit','0');
+    }
+    jq(document).ready(function(){
+        if(sessionStorage.getItem('firstVisit') === "0")
+        {
+            jq.alert({
+                icon: 'fas fa-exclamation-triangle',
+                title: 'NOTICE',
+                animation: 'scale',
+                closeAnimation: 'zoom',
+                animationBounce: 2.5,
+                animationSpeed: 500,
+                buttons:{
+                    gotIt: {
+                        text: '<b>Click Here!</b>',
+                    }
+                },
+                boxWidth: '40%',
+                useBootstrap: false,
+                content: ''+
+                '<ol>'+
+                '<li><i>(05-02-2019)</i> Registration for a new E-library account is currently unavailable. However, existing accounts may still be used and accessed. We apologize for any inconvenience.</li>'+						
+                '</ol>',
+                theme: 'custom',
+            });
+        }
+    });
+</script>-->
+
+</body>
+</html>

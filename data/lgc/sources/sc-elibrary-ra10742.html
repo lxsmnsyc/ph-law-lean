@@ -1,0 +1,609 @@
+ 
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-US">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>REPUBLIC ACT NO. 10742 - AN ACT ESTABLISHING REFORMS IN THE SANGGUNIANG KABATAAN CREATING ENABLING MECHANISMS FOR MEANINGFUL YOUTH PARTICIPATION IN NATION-BUILDING, AND FOR OTHER PURPOSES - Supreme Court E-Library</title>
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/style.css" type="text/css" media="screen" />
+    <link rel="alternate" type="application/rss+xml" title="RSS Feed" href="feed/" />
+    <link rel="pingback" href="xmlrpc.php" />
+    <link rel="shortcut icon" href="https://elibrary.judiciary.gov.ph/assets/images/favicon.ico"/>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/jquery.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/superfish.min.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/supersubs.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/cookies.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/fontResizer.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/theme.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/section_menu.js"></script>
+
+    <!-- START DataTable -->
+
+        <!-- START LOAD SCRIPTS -->
+        
+        <!-- ✅ load jQuery ✅ -->
+        <!-- <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/jquery-3.7.1.min.js"></script> -->
+        <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/DataTables/datatables.css" type="text/css" media="screen" />
+        <!-- ✅ load DataTables ✅ -->
+        <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/DataTables/datatables.js"></script>
+
+        <!-- END LOAD SCRIPTS -->
+    
+        <!-- START RA -->
+        <script>
+            jQuery( function ($) {
+                $('#ra').DataTable({
+                    // Options go here
+                    "processing": true,
+                    //"stateSave": true,
+                    "serverSide": true,
+                    "order":[],
+                    "pagingType": "full_numbers",
+                    "ajax": {
+                        url: "https://elibrary.judiciary.gov.ph/republic_acts/fetch_ra",
+                        type: "POST",
+                        data:{  'csrf_test_name' : 'a180cc54305b4372c43ef0613343997b' },
+                    },
+                    "columnDefs":[{
+                        "targets":[0, 2],
+                        "orderable":false,
+                        /*'targets': [2,],    // this will invoke the below function on all cells
+                        'createdCell': function(td, cellData, rowData, row, col) {
+                            // this will give each cell an ID
+                            $(td).attr('id', 'cms_default_document_title');
+                        },*/
+                    },],
+                });
+            });
+        </script>
+        <!-- END RA -->
+
+             <!-- START PHILREP -->
+        <script>
+            jQuery( function ($) {
+                $('#volumes').DataTable({
+                    "pagingType": "full_numbers",
+                    "order":[[0], "desc"],
+                    "columnDefs":[
+                        {
+							//Targets column 2 (Files column) and prevents from being
+							//orderable
+                            "targets":[2],
+                            "orderable":false,
+                        },
+                        {
+                            // Target column 1 and tells DataTables to order column 1
+							//using data from Column0
+                            "targets": [1],
+                            "orderData": [0],
+                        },
+						
+						{
+							//Hides column 0 and prevents it from being searchable.
+							target: [0],
+							visible: false,
+							searchable: false,
+						},
+                    ],
+                });
+            });
+        </script>
+
+        <!-- START CASE INDEX -->
+        <script>
+            jQuery( function ($) {
+                $('#caseindex').DataTable({
+                    "pagingType": "full_numbers",
+                    "order":[],
+                    "columnDefs":[{
+                        "targets":[0,1],
+                        "orderable":false,
+                    },],
+                });
+            });
+        </script>
+        <!-- END CASEINDEX -->
+
+        <!-- START LAWYERS LIST -->
+        <script>
+            jQuery( function ($) {
+                $('#lawlist').DataTable({
+                    // INITIALIZATION OPTIONS GO HERE.
+                    "processing": true,
+                    //"stateSave": true,
+                    "serverSide": true,
+                    // ORDERING IS ENABLED BUT THERE IS NO DEFAULT ORDER.
+                    "order":[],
+                    "pagingType": "full_numbers",
+                    "ajax": {
+                        url: "https://elibrary.judiciary.gov.ph/lawyers_list/fetch_lawlist",
+                        type: "POST",
+                        data:{  'csrf_test_name' : 'a180cc54305b4372c43ef0613343997b' },
+                    },
+                    "columnDefs":[{
+                        // "targets" ARE THE TABLE COLUMNS THAT ARE TO BE INITIALIZED.
+                        // STARTING WITH 0 AS THE FIRST COLUMN. HERE, TARGETED COLUMNS ARE
+                        // 2, 3, 4.
+                        "targets":[2, 3, 4],
+                        // TARGETED COLUMNS ARE NOT ORDERABLE.
+                        "orderable":false,
+                        /*'targets': [2,],    // this will invoke the below function on all cells
+                        'createdCell': function(td, cellData, rowData, row, col) {
+                            // this will give each cell an ID
+                            $(td).attr('id', 'cms_default_document_title');
+                        },*/
+                    },],
+                });
+            });
+        </script>
+        <!-- END LAWYERS LIST -->
+
+        <!-- START DataTables STYLES -->
+    
+        <!-- START REPUBLIC ACTS STYLES-->
+        <style>
+            table#ra {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+            td#cms_default_document_title {
+                text-align: justify;
+            }
+        
+            td#cms_default_document_title:after {
+                content: "";
+                display: inline-block;
+                width: 100%;
+            }
+        </style>
+        <!-- END REPUBLIC ACTS START STYLES -->
+
+        <!-- START PHILREP STYLES -->
+        <style>
+            table#volumes {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+        </style>
+        <!-- END PHILREP STYLES -->
+
+        <!-- START CASEINDEX STYLES -->
+        <style>
+            table#caseindex {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+        </style>
+        <!-- END CASEINDEX STYLES -->
+
+        <!-- START LAWYERS LIST STYLES -->
+        <style>
+            table#lawlist {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.2em;
+            }
+            
+        </style>
+        <!-- END LAWYERS LIST STYLES -->
+
+        <!-- END DataTables STYLES -->
+    
+    <!-- END DataTable -->
+
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/mystyle.css" type="text/css" media="screen" />
+
+    
+    
+    <!-- remove 04.29.19 for console search-->
+    <!-- <meta name='robots' content='noindex,nofollow' /> -->
+
+    <link rel='stylesheet' id='wp_sidebarlogin_css_styles-css'  href='https://elibrary.judiciary.gov.ph/assets/css/style_login.css?ver=3.3.1' type='text/css' media='all' />
+
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/all.css">
+    <!-- jquery confirm -->
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/jquery-confirm.min.css">
+    <!-- jconfirm modal custom theme -->
+    <style>
+        .jconfirm.jconfirm-custom .jconfirm-bg{
+            background-color: rgba(13,0,45,0.95);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box{
+            color: #ccc;
+            text-align: center;
+            background-color: transparent;
+        }
+
+        /* Exclamation animation start */
+        .jconfirm.jconfirm-custom.jconfirm-open .jconfirm-box .jconfirm-title-c .jconfirm-icon-c {
+            -webkit-transform: scale(1);
+            transform: scale(1);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box div.jconfirm-title-c .jconfirm-icon-c {
+            -webkit-transition: -webkit-transform .5s;
+            transition: -webkit-transform .5s;
+            transition: transform .5s;
+            transition: transform .5s,-webkit-transform .5s;
+            -webkit-transform: scale(0);
+            transform: scale(0);
+            display: block;
+            margin-right: 0;
+            margin-left: 0;
+            margin-bottom: 10px;
+            font-size: 69px;
+            color: #ccc;
+        }
+        /* Exclamation animation end */
+
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-buttons button{
+            font-size: 16px;
+            border-radius: 2px;
+            background: rgb(13,0,45);
+            text-shadow: none;
+            border: none;
+            color: #ccc;
+            padding: 10px;
+            min-width: 100px;
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-buttons button:hover{
+            background: #ccc;
+            color: rgb(13,0,45);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-title-c{
+            font-family: Tahoma, Verdana, serif;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-content{
+            font-family: Tahoma, Verdana, serif;
+            text-align: justify;
+            font-size: 18px;
+        }
+        /* Targets content list item */
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-content li{
+            margin: 20px;
+        }
+        .jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-content-pane{
+        }
+    </style>
+
+<!-- FOR DTSEARCH -->
+<!-- START -->
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_help.html">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_pdfhelp.pdf">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_WebSearchForm.css">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_SearchResults.css">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_Utilities.js">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_SearchResults.js">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_WebSearchForm.js">
+<!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <!-- <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/searchforms/custom.css"> -->
+
+    <style type='text/css'>
+        body{
+            /*background-image:url(searchforms/images/bg-blue.jpg);*/
+            /*background-size: 100% auto;*/
+            background-position:center top;
+            background-color: #193C74;
+            background-repeat:no-repeat;
+            background-position:fixed;
+            /*font-family: "Trebuchet MS";*/
+            font-size:10px;
+            /*color:#FFFFFF;*/
+            margin:0px 0px 0px 0px;
+        }
+        .forms{
+            font-size:10px;
+            border:1px solid #000000;
+        }
+        #cont_left{
+            width: 250px;
+            height: 400px;
+            background-color: #fff;
+            margin-left: 3%;
+            margin-top: 12%;
+            position: relative;
+        }
+        #cont_main{
+            width: 900px;
+            height: 400px;
+            background-color: #fff;
+            top:153px;
+            left: 300px;
+            position: absolute;
+        }
+        table{
+            position: relative;
+            top: 3px;
+        }
+        #copyright{
+            position: fixed;
+            bottom:-1%;
+            right: 1%;
+            z-index: -10;
+        }
+        #bared{
+            position: fixed;
+            bottom:0px;
+            right: 0px;
+            z-index: -9;
+            background-color: #000;
+            width: 2000px;
+            height: 20px;
+            padding-bottom: 2px;
+            padding-right: 2px;
+        }
+        iframe{
+            display:block;
+        }
+        /*change font size from 60px to 40px*/
+        div#blog-line h1 a {font-family: Georgia, serif; font-size:40px;  color:#fff;} 
+
+        /*change font size from 40px to 14px, letter spacing from -2px to 1px*/
+        div#blog-line h1 {font:14px Arial, serif; padding:20px 0; margin:0; color:#fff; letter-spacing:1px;}
+    </style>
+    <script>
+        // this deletes the cookie when called
+        function Delete_Cookie( name, path, domain ) {
+        if ( Get_Cookie( name ) ) document.cookie = name + "=" +
+        ( ( path ) ? ";path=" + path : "") +
+        ( ( domain ) ? ";domain=" + domain : "" ) +
+        ";expires=Thu, 01-Jan-1970 00:00:01 GMT";
+        }
+    </script>
+<!-- FOR DTSEARCH -->
+<!-- END -->
+<script>
+
+</script>
+
+</head>
+<!-- <body onLoad="Delete_Cookie( name, path, domain )"> -->
+<body>
+
+<div id="outline">
+<div id="blog-line">
+    <!-- blog title and tag line -->
+    <h1><a href="https://elibrary.judiciary.gov.ph/">Supreme Court E-Library</a> <br /> Information At Your Fingertips</h1> 
+</div>
+
+<!-- page navigation -->
+<div id="nav" class="clearfix">
+    <ul class="sf-menu">
+        <!--Comment out to remove Home in the header
+        <li class="page_item "><a href="http://10.10.100.51">Home</a></li>-->
+        <li class="page_item page-item-11 current_page_item"><a href="https://elibrary.judiciary.gov.ph/">HOME</a></li>
+        <!-- <li class=""><a href="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/2023 Bar Passers.pdf">2023 Bar Passers</a></li> -->
+        <!-- <li class="page_item page-item-92"><a href="https://elibrary.judiciary.gov.ph/secquestion/secquestion_main">REGISTER HERE</a></li> -->
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/philippinereports">PHILIPPINE REPORTS E-BOOKS</a>
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/republic_acts">REPUBLIC ACTS</a>
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/chiefjusticelist/">CHIEF JUSTICES</a> 
+   <!-- <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/scjmain">JUDICIARY MEMORABILIA HALL</a> -->
+            <ul class="children">
+				 <!--<li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/incumbentjusticelist/">Incumbent Justices</a></li>-->
+				 <!--<li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/chiefjusticelist/">Chief Justices</a></li>-->
+                <!-- <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/associatejusticelist">Associate Justices</a></li> -->
+            </ul> 
+        </li>
+        <li class="page_item page-item-94"><a href="https://elibrary.judiciary.gov.ph/advisory/newsandadvisories/">NEWS & ADVISORIES</a></li>
+        <!--<li class="page_item page-item-544"><a href="links/">Links</a></li>-->
+        <li class="page_item page-item-546"><a href="https://elibrary.judiciary.gov.ph/sitemap/sitemap_main">SITE MAP</a></li>
+        <!--<li class="page_item page-item-548"><a href="feedback/">Feedback</a></li>-->
+        <li class="page_item page-item-84"><a href="https://elibrary.judiciary.gov.ph/aboutus/aboutus_main">ABOUT US</a>
+            <ul class='children'>
+                <li class="page_item page-item-86"><a href="https://elibrary.judiciary.gov.ph/aboutus/scelibrary">The Supreme Court E-Library</a></li>
+            <!-- <li class="page_item page-item-88"><a href="https://elibrary.judiciary.gov.ph/aboutus/elib_history">History of the E-Library</a></li> -->
+                <li class="page_item page-item-90"><a href="https://elibrary.judiciary.gov.ph/aboutus/elibrary_team">The E-Library Development Team</a></li>
+            </ul>
+        </li>
+        <!-- <li class="page_item page-item-548"><a href="https://elibrary.judiciary.gov.ph/contactus/contactus_main">CONTACT US</a></li> -->
+         
+    </ul>
+    <ul id="mail_rss">
+    <!--<li><a href="feed/">RSS</a></li>-->
+    </ul>           
+    <!-- ending header template -->
+</div>
+
+<div id="content" class="clearfix">
+<div id="right">
+<!-- FOR Toggle posts-->
+<p id="toggle-all"><a href="#" id="toggle" class="hide-all">Toggle posts</a></p>
+<!-- For FONT-SIZE changer  -->
+<p id="font-resize">
+<a id="default" href="#">A </a><a id="larger" href="#">A+ </a><a id="largest" href="#">A++</a>
+</p>
+<!-- widget -->
+
+<!---02/28/2022--->
+<!-- Search button only appears when not in the search page. -->
+<div id="wp_sidebarlogin-3" class="widget">
+    <p>
+        <!-- <STRONG>TO START</STRONG> click <STRONG>E-Library Search</STRONG>. -->
+        <center>
+            <b>CLICK THE IMAGE TO SEARCH</b>
+            <a href="https://elibrary.judiciary.gov.ph/search" target="_self">
+                <img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/search_button.png"  alt="Elibrary Search"  title="E-Library Search" />
+            </a>
+        </center>
+  </p>
+</div>
+
+<!-- For Advisory
+<div id="container_faq">
+
+    <table border='0'>
+    <tr valign='center'>
+        <td>ADVISORY:</td>
+    </tr>
+    <tr valign='center'>
+        <td><div align='justify'>The Supreme Court E-Library will undergo a system
+		maintenance on March 28-31, 2024 and will be inaccessible during this period.<br><br>
+		Thank you for your understanding!<br><br></div></td>
+		
+    </tr>   
+</table>
+</div>
+<br>
+-->
+
+
+<div id="container_faq">
+    <center>
+        <!--[<A HREF="https://elibrary.judiciary.gov.ph/secquestion/secquestion_main"><b>REGISTER</b></A>]  | [<A HREF="https://elibrary.judiciary.gov.ph/aboutus/faq"><b>FAQs</b></A>]
+        <b>CONTACT US</b><br>
+        <STRONG>(02)8524-2706</STRONG>-->
+    </center>
+    <table border='0'>
+    <tr valign='center'>
+        <td>CONTACT:</td>
+    </tr>
+    <tr valign='center'>
+        <td>Supreme Court of the Philippines <br>
+		    Library Services,<br> 
+			Padre Faura, Ermita, Manila, Philippines 1000</td>
+    </tr>
+    <tr valign='center'>
+        <td>(632) 8524-2706</td>
+    </tr>
+    <tr valign='center'>
+        <td>libraryservices.sc@judiciary.gov.ph<br></td>
+    </tr>
+</table>
+</div>
+
+<br>
+<div id="container_seal">
+
+<center><a href="https://npcregistration.privacy.gov.ph/certificate/organizationRegistration/64a7c5e47c2074390ec3ccb5" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/CORSeal.jpg"/></a></center>
+   
+</div>
+
+<div class="widget_quick">
+    
+<img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/header.png"/></a>
+    
+<a href="http://sc.judiciary.gov.ph/" title="Supreme Court of the Philippines" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/sc.png"  alt="Supreme Court of the Philippines"  title="Supreme Court of the Philippines" /></a>
+
+<a href="http://ca.judiciary.gov.ph/" title="Cour of Appeals" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/ca.png"  alt="Cour of Appeals"  title="Cour of Appeals" /></a>
+
+<a href="http://sb.judiciary.gov.ph/" title="Sandiganbayan" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/sb.png"  alt="Sandiganbayan"  title="Sandiganbayan" /></a>
+
+<a href="http://cta.judiciary.gov.ph/" title="Court of Tax Appeals" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/cta.png"  alt="Court of Tax Appeals"  title="Court of Tax Appeals" /></a></li>
+
+<a href="http://jbc.judiciary.gov.ph/" title="Judicial and Bar Council" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/jbc.png"  alt="Judicial and Bar Council"  title="Judicial and Bar Council" /></a>
+
+<a href="http://oca.judiciary.gov.ph/" title="Office of the Court Administrator" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/oca.png"  alt="Office of the Court Administrator"  title="Office of the Court Administrator" /></a>
+
+<a href="http://philja.judiciary.gov.ph/" title="Philippine Judicial Academy" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/philja.png"  alt="Philippine Judicial Academy"  title="Philippine Judicial Academy" /></a>
+
+<!--
+<a href="http://pmc.judiciary.gov.ph/" title="Philippine Meditation Center" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/pmc.png"  alt="Philippine Meditation Center"  title="Philippine Meditation Center" /></a>
+-->
+
+</div>
+
+<div id="linkcat-5" class="widget"><h4>Foreign Supreme Courts</h4>
+    <ul class='xoxo blogroll'>
+<li><a href="http://www.scourt.go.kr" target="_blank">Korea, South</a></li>
+<li><a href="http://www.kehakiman.gov.my/jugdment/fc/latest.shtml" target="_blank">Malaysia</a></li>
+<li><a href="http://www.supcourt.gov.sg/" target="_blank">Singapore</a></li>
+<li><a href="http://www.supremecourtus.gov/" target="_blank">United States of America</a></li>
+
+    </ul>
+</div>
+</div>
+<div id="left">
+<div class="single_content">
+<br>    
+<div align='right'><img src='https://elibrary.judiciary.gov.ph/assets/images/printer.png'>&nbsp;&nbsp;<a href='https://elibrary.judiciary.gov.ph/thebookshelf/showdocsfriendly/2/66304' target='_blank'>View printer friendly version</a></div>
+<br>
+   
+				S. No. 2401 H. No. 6043 ; Manila Bulletin and Philippine Star (January 20, 2016); 112 OG No. 9, 1018 (February 29, 2016)
+				<BR><BR>
+				<CENTER>				
+				<H2 style='background-color:#cccccc;padding-top:10px;padding-bottom:10px;'>
+				[ REPUBLIC ACT NO. 10742, January 15, 2016 ]</H2>
+				<H3>AN ACT ESTABLISHING REFORMS IN THE SANGGUNIANG KABATAAN CREATING ENABLING MECHANISMS FOR MEANINGFUL YOUTH PARTICIPATION IN NATION-BUILDING, AND FOR OTHER PURPOSES</H3>
+				</CENTER>
+				<BR><BR><div align="JUSTIFY"><i>Be it enacted by the Senate and House of Representatives of the Philippines in Congress assembled:</i><br><br><center>CHAPTER I<br><br>INTRODUCTORY PROVISIONS<br></center><br>SECTION 1. <i>Title.</i> – This Act shall be known as the “Sangguniang Kabataan Reform Act of 2015”.<br><br>SEC. 2. <i>Declaration of State Policies and Objectives.</i> – The State recognizes the vital role of the youth in nation-building .and thus, promotes and protects their physical, moral, spiritual, intellectual and social well-being, inculcates in them patriotism, nationalism and other desirable values, and encourages their involvement in public and civic affairs.<br><br>Towards this end, the State shall establish adequate, effective, responsive and enabling mechanisms and support systems that will ensure the meaningful participation of the youth in local governance and ^Ln nation-building.<br><br>SEC. 3. <i>Definition of Terms.</i> – For purposes of this Act, the following terms are hereby defined:<br><br>(a) <i>Commission</i> shall refer to the National Youth Commission created under Republic Act No. 8044;<br><br>(b) <i>Local Chief Executive</i> shall refer to the provincial governor, city and municipal mayor;<br><br>(c) Local Government Operations Officer shall refer to the duly designated head of the office of the Department of the Interior and Local Government (DILG) stationed in the concerned local government unit;<br><br>(d) <i>Local Sanggunian</i> shall refer to the sangguniang panlalawigan, sangguniang panlungsod and sangguniang bayan;<br><br>(e) <i>Youth Affairs Provincial Officer</i> shall refer to the person duly appointed or designated by the Commission to serve as its agent in the province with the tasks provided for in this Act or as the Commission may deem necessary;<br><br>(f) <i>Youth </i>shall refer to those persons whose ages range from fifteen (15) to thirty (30) years old as defined in Republic Act No. 8044;<br><br>(g) <i>Youth Organizations</i> shall refer to those organizations whose membership/ composition are the youth; and<br><br>(h) <i>Youth-Serving Organizations</i> shall refer to those registered organizations whose principal programs, projects and activities are youth-oriented and youth-related.<br><br><center>CHAPTER II<br><br>THE KATIPUNAN NG KABATAAN AND THE<br>SANGGUNIANG KABATAAN<br></center><br>SEC. 4. <i>Katipunan ng Kabataan.</i> – There shall be in every barangay a Katipunan ng Kabataan to be composed of all citizens of the Philippines residing in the barangay for at least six (6) months, who are at least fifteen (15) but not more than thirty (30) years of age, and who are duly registered in the list of the Commission on Elections (COMELEC) and/or the records of the Sangguniang Kabataan secretary.<br><br>SEC. 5. <i>Powers and Functions of the Katipunan ng Kabataan.</i> – The Katipunan ng Kabatan shall:<br><br>(a) Elect the Sangguniang Kabataan chairperson and members; and<br><br>(b) Serve as the highest policy-making body to decide on matters affecting the youth in the barangay. As such, the Sangguniang Kabataan shall consult and secure the concurrence of the Katipunan ng Kabataan in the formulation of all its, programs, plans and activities.<br><br>SEC. 6. <i>Meetings of the Katipunan ng Kabataan.</i> – The Katipunan ng Kabataan shall meet at least once every six (6) months, or at the call of the chairperson of the Sangguniang Kabataan or upon written petition of at least one-twentieth (1/20) of its members, to decide on important issues affecting the youth of the barangay.<br><br>SEC. 7. <i>Creation and Election of the Sangguniang Kabataan. </i>– There shall be in every barangay a Sangguniang Kabataan to be composed of a chairperson and seven (7) members who shall be elected by the registered voters of the Katipunan ng Kabataan. The Sangguniang Kabataan chairperson/shall, with the concurrence of the majority of the Sangguniang Kabataan members, appoint from among the members of the Katipunan ng Kabataan, a secretary and a treasurer.<br><br>SEC. 8. <i>Powers and Functions of the Sangguniang Kabataan.</i> – The Sangguniang Kabataan shall:<br><br>(a) In consultation and with the concurrence of the Katipunan ng Kabataan, and within three (3) months from assumption to office, formulate a three (3)-year rolling plan, which shall be known as the Comprehensive Barangay Youth Development Plan, which shall serve as basis in the preparation of the Annual Barangay Youth Investment Program. This plan shall be aligned with the Philippine Youth Development Plan (PYDP) and other Local Youth Development Plans in every level, municipal, city and provincial as is relevant;<br><br>(b) Approve the annual budget which is the annual slice of the Annual Barangay Youth Investment Program before the start of the succeeding fiscal year and, if the Sangguniang Kabataan funds allow, a supplemental budget. Any changes in the annual budget shall be in accordance with existing applicable budget rules and procedures;<br><br>(c) Promulgate resolutions necessary to carry out the objectives of the youth in the barangay in accordance with the Comprehensive Barangay Youth Development Plan and the applicable provisions of this Act;<br><br>(d) Initiate and implement, in coordination with any national government agency and/or any private or nongovernment institution, programs and projects designed to promote general welfare, development and empowerment of the youth;<br><br>(e) Hold fund-raising activities which are in line with the Comprehensive Barangay Youth Development Plan, the proceeds of which shall be tax-exempt and shall accrue to the general fund of the Sangguniang Kabataan: <i>Provided, however,</i> That in the appropriation thereof, the specific purpose for which such activity has been held shall be first satisfied: <i>Provided, further,</i> That any appropriation thereof shall be in accordance with existing applicable budget, accounting and auditing rules and regulations;<br><br>(f) Create regular and special committees and such other bodies whose chairpersons and members of which shall come from among the members of the Sangguniang Kabataan or from among the members of the Katipunan ng Kabataan, as it may deem necessary to effectively carry out its programs and activities;<br><br>(g) Submit the annual and end-of-term program accomplishments and financial reports to the Sangguniang Barangay and present the same during the Katipunan ng Kabataan assembly, copy furnished the Office of the Local Government Operations Officer and Local Youth Development Council (LYDC), all in accordance with the prescribed form by the DILG and the Commission;<br><br>(h) Partner with the LYDC in planning and executing projects and programs of specific advocacies like good governance, climate change adaptation, disaster risk reduction and resiliency, youth employment and livelihood, health and anti-drug abuse, gender sensitivity, and sports development;<br><br>(i) Adopt and implement a policy on full public disclosure of all its transactions and documents involving public interest; and<br><br>(j) Exercise such other powers and perform such other functions as may be prescribed by law or ordinance, or delegated by the Sangguniang Barangay or the Commission.<br><br>SEC. 9. <i>Meetings of the Sangguniang Kabataan.</i> – (a) The Sangguniang Kabataan shall meet regularly once a month on the date, time and place to be fixed by the said sanggunian. Special meetings may be called by the chairperson or any four (4) of its members by giving written notice of the date, time, place and agenda of the meeting, which can be sent either through personal delivery, registered mail, fax or email, to all members, and must be received at least one (1) day in advance. The Sangguniang Barangay and the Municipal or City Youth Development Council shall be furnished with notices of regular and special meetings and the minutes of the meetings thereafter.<br><br>(b) A majority of the members including the chairperson shall constitute a quorum.<br><br>SEC. 10. <i>Qualifications.</i> – An official of the Sangguniang Kabataan, either elective or appointee, must be a citizen of the Philippines, a qualified voter of the Katipunan ng Kabataan, a resident of the barangay for not less than one (1) year immediately preceding the day of the elections, at least eighteen (18) years but not more than twenty-four (24) years of age on the day of the elections, able to read and write Filipino, English, or the local dialect, must not be related within the second civil degree of consanguinity or affinity to any incumbent elected national official or to any incumbent elected regional, provincial, city, municipal, or barangay official, in the locality where he or she seeks to be elected, and must not have been convicted by final judgment of any crime involving moral turpitude.<br><br>SEC. 11. <i>Term of Office. </i>– (a) The chairperson and members of the Sangguniang Kabataan shall hold office for a fixed term of three (3) years unless sooner removed for cause, permanently incapacitated, have died or resigned from office.<br><br>(b) The Sangguniang Kabataan secretary and treasurer shall be coterminous with the appointing authority unless sooner removed for cause, found to have failed from the discharge of his or her duties, or has committed abuse of authority as stipulated in existing laws pertaining to the conduct of public officials, through a majority vote of all the members of the Katipunan ng Kabataan in a regular or special assembly called for the purpose.<br><br>(c) A Sangguniang Kabataan official who, during his or her term of office, shall have passed the age of twenty-four (24) years shall be allowed to serve the remaining portion of the term for which he or she was elected.<br><br>SEC. 12. <i>Sangguniang Kabataan Chairperson. </i>– The chairperson of the Sangguniang Kabataan shall automatically serve as an <i>ex officio</i> member of the Sangguniang Barangay upon assumption to office. As such, he or she shall exercise the same powers, discharge the same duties and functions, and enjoy the same privileges as the regular Sangguniang Barangay members; and shall be the chairperson of the Committee on Youth and Sports Development. He or she shall be entitled to a pro-rata honoraria for every session of the Sangguniang Barangay he or she has attended.<br><br>SEC. 13. <i>Powers and Functions of the Sangguniang Kabataan Chairperson</i>. – The Sangguniang Kabataan chairperson shall exercise such powers and discharge such duties as follows:<br><br>(a) Call and preside over all meetings of the Sangguniang Kabataan, and vote in case of a tie, and assemblies of the Katipunan ng Kabataan except when one. (1) of the agenda to be discussed in such assembly involves the disciplinary action against the Sangguniang Kabataan chairperson, in which case, the highest ranking Sangguniang Kabataan member shall preside;<br><br>(b) Take the lead in the formulation of the Comprehensive Barangay Youth Development Plan and in the preparation and implementation of the Annual Barangay Youth Investment Program;<br><br>(c) Ensure the implementation of policies, programs and projects as contained in the Annual Barangay Youth Investment Programs, in coordination with the Sangguniang Barangay and the Municipal or City Youth Development Council;<br><br>(d) Sign all required documents and warrants drawn from the Sangguniang Kabataan funds for all expenditures in the implementation of the Comprehensive Barangay Youth Development Plan and Annual Barangay Youth Investment Program;<br><br>(e) Exercise general supervision over the affairs and activities of the Sangguniang Kabataan and the Katipunan ng Kabataan as well as the official conduct of its members;<br><br>(f) With the concurrence of the Sangguniang Kabataan, appoint from among the members of the Katipunan ng Kabataan a secretary and a treasurer;<br><br>(g) Coordinate with the Sangguniang Barangay and other youth organizations within his or her barangay on youth-related programs and projects that they wish to initiate and implement; and<br><br>(h) Exercise such other powers and perform such other duties and functions as may be prescribed by law or ordinance.<br><br>SEC. 14. <i>Sangguniang Kabataan Secretary.</i> – The Sangguniang Kabataan secretary shall:<br><br>(a) Keep all the records of the Katipunan ng Kabataan, including the list of its qualified members, youth policies, studies, research and registry of youth and youth-serving organizations in the barangay, if any;<br><br>(b) Prepare and keep all the minutes of all assemblies of the Katipunan ng Kabataan and of all the meetings of the Sangguniang Kabataan;<br><br>(c) Cause the posting, in the barangay bulletin board and in at least three (3) conspicuous places within the jurisdiction of the barangay, and if possible including the use of traditional and nontraditional media, and make available for any person with legal purpose, all resolutions approved by the Sangguniang Kabataan, the annual and end-of-term reports of the programs and projects implemented by the Sangguniang Kabataan, the Comprehensive Barangay Youth Development Plan and Annual Barangay Youth Investment Program and the dissemination of the same to concerned offices, institutions and individuals; and<br><br>(d) Perform such other duties and discharge such other functions as the Sangguniang Kabataan chairperson may prescribe or direct.<br><br>SEC. 15. <i>Sangguniang Kabataan Treasurer.</i> – The Sangguniang Kabataan treasurer shall:<br><br>(a) Take custody of all Sangguniang Kabataan property and funds;<br><br>(b) Collect and receive contributions, monies, materials, and all other resources intended for the Sangguniang Kabataan and the Katipunan ng Kabataan;<br><br>(c) Serve as cosignatory in all withdrawals from the Sangguniang Kabataan funds and disburse funds in accordance with the approved annual budget and supplemental budget, as the case may be, of the Sangguniang Kabataan,<br><br>(d) Certify to the availability of the Sangguniang Kabataan funds whenever necessary;<br><br>(e) Submit to the Sangguniang Kabataan and to the Sangguniang Barangay certified and detailed statements of actual income and expenditures at the end of every quarter and the posting of the same in the barangay bulletin board and in at least three (3) conspicuous places within the jurisdiction of the barangay, and if possible including the use of traditional and nontraditional media;<br><br>(f) Render report during the regular Katipunan ng Kabataan assembly on the financial status of the Sangguniang Kabataan; and<br><br>(g) Perform such other duties and discharge such other functions as the Sangguniang Kabataan chairperson may prescribe or direct.<br><br>SEC. 16. <i>Privileges of Sangguniang Kabataan Officials.</i> – (a) All Sangguniang Kabataan officials in good standing, whether elected or appointed, shall, during their incumbency:<br><br>(1) Be exempt from payment of tuition and matriculation fees while enrolled in any public tertiary school including state colleges and universities and those locally funded public educational institutions within or nearest their area of jurisdiction. The National Government, through the DILG, shall reimburse said college or university the amount of the tuition and matriculation fees;<br><br>(2) Be exempt from taking the National Service Training Program-Civic Welfare Training Service (NSTP-CWTS) subjects. In lieu thereof, concerned Sangguniang Kabataan officials shall submit written reports, preferably with photographs, or other documentations of their participation in the implementation of programs, projects and activities as outlined in the Comprehensive Barangay Investment Program. Absence of such reports and documentations or a finding to the contrary upon verification of submitted reports, will disqualify the concerned Sangguniang Kabataan officials from this privilege. The Commission on Higher Education (CHED) and the Commission shall jointly promulgate the guidelines for the implementation of this provision;<br><br>(3) Be excused from attending their regular classes, if they are currently enrolled in any school, while attending then- regular or special Sangguniang Kabataan meetings, and the Sangguniang Barangay sessions, in case of the Sangguniang Kabataan chairperson. A certification of attendance shall be issued by the Sangguniang Kabataan secretary, attested by the Sangguniang Kabataan chairperson and duly noted by the Punong Barangay and shall be submitted to the concerned faculty member and the dean of the educational institution as proof of attendance. In the case of the Sangguniang Kabataan secretary, the Sangguniang Kabataan chairperson shall issue the certification duly noted by the Punong Barangay. In the case of the Sangguniang Kabataan chairperson, the barangay secretary shall issue the certification of attendance duly noted by the Punong Barangay. Any person who shall falsely certify as to the attendance of any Sangguniang Kabataan official shall be criminally and administratively liable;<br><br>(4) Be provided by the National Government with Philippine Health Insurance Corporation (Philhealth) coverage; and<br><br>(5) Be entitled to receive actual travelling reimbursements as may be authorized by law, and subject to the availability of funds: <i>Provided,</i> That, such travel is directly related to the performance of their functions as Sangguniang Kabataan officials and is supported by duly approved travel order by the Punong Barangay in the case of the Sangguniang Kabataan chairperson, or by the Sangguniang Kabataan chairperson in the case of the other Sangguniang Kabataan officials.<br><br>(6) The Sangguniang Kabataan chairperson shall have the same privileges enjoyed by other Sangguniang Barangay officials under this Act subject to such requirements and limitations provided herein.<br><br>SEC. 17. <i>Persons in Authority</i> – For purposes of the Revised Penal Code, the Sangguniang Kabataan chairperson and members in each barangay shall be deemed as persons in authority in their jurisdictions.<br><br>SEC. 18. <i>Suspension and Removal from Office.</i> – Any elected official of the Sangguniang Kabataan may, after due process, be suspended for not more than six (6) months or removed from office by majority vote of all members of the Sangguniang Bayan or Sangguniang Panlungsod which has jurisdiction in the barangay of the concerned Sangguniang Kabataan official which shall be final and executory, on any of the following grounds:<br><br>(a) Absence from the regular meeting of the Sangguniang Kabataan without valid cause for two (2) consecutive times or accumulated absences of four (4) within a period of twelve (12) months;<br><br>(b) Failure to convene the regular assembly of the Katipunan ng Kabataan for two (2) consecutive times;<br><br>(c) Failure to convene the regular Sangguniang Kabataan meetings for three (3) consecutive months in the case of the Sangguniang Kabataan chairperson;<br><br>(d) Failure to formulate the Comprehensive Barangay Youth Development Plan and the Annual Barangay Youth Investment Program, or approve the annual budget within the prescribed period of time without justifiable reason;<br><br>(e) Failure to implement programs and projects outlined in the Annual Barangay Youth Investment Program without justifiable reason;<br><br>(f) Four (4) consecutive absences during the regular Sangguniang Barangay sessions without valid cause in the case of the Sangguniang Kabataan chairperson;<br><br>(g) Conviction by final judgment of a crime involving moral turpitude; and violation of existing laws against graft and corruption and other civil service laws, rules and regulations; and<br><br>(h) Failure in the discharge of his or her duty or has committed abuse of authority.<br><br>SEC. 19. <i>Succession and Filling up of Vacancies.</i> – (a) In case a Sangguniang Kabataan chairperson refuses to assume office, fails to qualify, voluntarily resigns, dies, is permanently incapacitated, is removed from office, the Sangguniang Kabataan member who obtained the highest number of votes in the election immediately preceding shall assume the office of the chairperson for the unexpired portion of his or her term. In case said member refuses to assume the position or fails to qualify, the Sangguniang Kabataan member obtaining the next highest number of votes shall assume the position of the chairperson for the unexpired portion of the term.<br><br>(b) After the vacancy shall have been filled, the Sangguniang Kabataan chairperson shall, within thirty (30) days, call for a special Katipunan ng Kabataan assembly to elect a Sangguniang Kabataan member to complete the membership of said sanggunian: <i>Provided,</i> That, such special assembly is coordinated with the Office of the Local Government Operations Officer and the COMELEC of the municipality or city where the concerned barangay belongs Such Sangguniang Kabataan member shall hold office for the unexpired portion of the term of the vacant seat. For this purpose, any citizen of the Philippines residing in the said barangay for at least six (6) months who attains the age of fifteen (15) years old at the time of the special election and who registers as member of the Katipunan ng Kabataan before the Sangguniang Kabataan secretary shall be entitled to vote in the said special election.<br><br>(c) All other vacancies in the office of the Sangguniang Kabataan shall be filled in accordance with the immediately preceding provision.<br><br>(d) In case of suspension of the Sangguniang Kabataan chairperson, the successor, as determined in subsection (a) of this section, shall assume the position during the period of such suspension.<br><br>SEC. 20. <i>Sangguniang Kabataan Funds.</i> – The Sangguniang Kabataan funds shall be governed by the following provisions:<br><br>(a) All the income of the barangay derived from whatever source shall accrue to its general fund and shall, at the option of the barangay concerned, be kept as trust fund in the custody of the city or municipal treasurer or be deposited in „ hank n refer ably government-owned, situated in or nearest to its area of jurisdiction. Such funds shall be disbursed in accordance with the provisions of this Act. Ten percent (10%) of the general fund of the barangay shall be set aside for the Sangguniang Kabataap. The Sangguniang Barangay shall appropriate the Sangguniang Kabataan funds in lump-sum which shall be disbursed solely for youth development and empowerment purposes;<br><br>(b) The Sangguniang Kabataan shall have financial independence in its operations, disbursements and encashment of their fund, income and expenditures. As such, the Sangguniang Kabataan funds shall be deposited in the name of the Sangguniang Kabataan of the concerned barangay in a government-owned bank situated in or nearest to its area of jurisdiction with the Sangguniang Kabataan chairperson and the Sangguniang Kabataan treasurer as the official signatories;<br><br>(c) All Sangguniang Kabataan funds shall be allocated in an annual budget, and if the funds allow, in a supplemental budget in accordance with the adopted Annual Barangay Investment Program. Both the Comprehensive Barangay Youth Development Plan and Annual Barangay Investment Program shall give priority to programs, projects and activities that will promote and ensure the equitable access to quality education, environmental protection, climate change adaptation, disaster risk reduction and resiliency, youth employment and livelihood, health and anti-drug abuse, gender sensitivity, sports development, and capability building which emphasizes leadership training; and<br><br>(d) The Sangguniang Bayan or Sangguniang Panlungsod shall, within sixty (60) days upon receipt hereof, review the annual budget and supplements1 budget of the Sangguniang Kabataan on their compliance in the immediately preceding provision and other existing laws, rules and regulations. Noncompliance shall render said budgets inoperative either in whole or in part. Failure on the part of the sanggunian to complete the review within the prescribed period shall render the said annual budget deemed approved.<br><br>All Sangguniang Kabataan funds derived from any source shall be stated in its financial records which shall be kept by the Sangguniang Kabataan treasurer, copy furnished the sangguniang barangay, in simplified manner as may be prescribed by the Commission on Audit (COA). All Sangguniang Kabataan funds shall be subject to all existing accounting and auditing laws, rules and regulations.<br><br>SEC. 21. <i>Pederasyon ng Sangguniang Kabataan.</i> – (a) There shall be an organization of the Pederasyon ng mga Sangguniang Kabataan to be known as follows:<br><br>(1) In municipalities, Pambayang Pederasyon ng mga Sangguniang Kabataan which shall be composed of the Sangguniang Kabataan chairpersons of barangays in the municipality;<br><br>(2) In cities, the Panlungsod na Pederasyon ng mga Sangguniang Kabataan which shall be composed of the Sangguniang Kabataan chairpersons of barangays in the city; and<br><br>(3) In provinces, Panlalawigang Pederasyon ng mga Sangguniang Kabataan which shall be composed of the convenors of the Pambayan and Panlungsod na Pederasyon ng mga Sangguniang Kabataan.<br><br>(b) The Pederasyon ng njiga Sangguniang Kabataan shall, at all levels, elect from among themselves a president, a vice president, a1 treasurer, a secretary and such other officers as they may deem necessary. The concerned Local Government Operations Officer, in coordination with the election officer, shall facilitate the conduct of the elections which shall be held within fifteen (15) days from the Sangguniang Kabataan elections in case of the Pambayan and Panlungsod na Pederasyon, and within thirty (30) days in case of the Panlalawigang Pederasyon.<br><br>(c) The manner of election, suspension and removal of the officers of the Pederasyon at all levels and the term of office of the other officers of the Pederasyon shall be governed by the guidelines to be jointly issued by the DILG, the COMELEC and the Commission within sixty (60) days upon the effectivity of this Act.<br><br>SEC. 22. <i>Membership in the Sanggunian and Local Special Bodies.</i> – (a) The duly elected president of the Pederasyon ng Sangguniang Kabataan, at all levels, shall serve as ex officio member of the Sangguniang Bayan, Sangguniang Panlungsod and Sangguniang Panlalawigan, respectively;<br><br>(b) He or she shall be the chairperson of the Committee on Youth and Sports Development in the said Sanggunian, and a regular member of the Committees on Education, Environment, Employment and Livelihood, Health and Anti-Drug Abuse, and Gender and Development,<br><br>(c) He or she shall serve as <i>ex officio</i> member of Local School Board, Local Council for the Protection of Children Local Development Council, Local Health Board Local Tourism Council and Local Peace and Order Council, and<br><br>(d) He or she shall convene the LYDC every three (3) months to conduct consultations with youth organizations.<br><br><center>CHAPTER III<br><br>THE LOCAL YOUTH DEVELOPMENT COUNCIL (LYDC)<br></center><br>SEC. 23. <i>Creation.</i> – To ensure wide and multi-sectoral youth participation in local governance, there shall be in every province, city and municipality a Local Youth Development Council (LYDC) “which shall be called, Provincial Youth Development Council, City Youth Development Council and Municipal Youth Development Council, respectively. The LYDC shall be composed of representatives of youth and youth-serving organizations in the provincial, city, and municipal level. The LYDC shall assist the planning and execution of projects and programs of the Sangguniang Kabataan, and the Pederasyons in all levels.<br><br>SEC. 24. <i>Local Youth Development Council Funds.</i> – The LYDC shall be funded by their respective Sangguniang Bayan, Sangguniang Panlungsod and Sangguniang Panlalawigan.<br><br><center>CHAPTER IV<br><br>THE LOCAL YOUTH DEVELOPMENT OFFICE<br></center><br>SEC. 25. <i>Creation.</i> – There shall be in every province, city and municipality a Youth Development Office which shall be headed by a youth development officer with the rank of at least division chief. Such may be put under the Office of the Local Chief Executive, the Office of the Planning and Development, the Office of the Social Welfare, or in any other office deemed appropriate by the local government unit. If the funds of the local government unit are sufficient, it can be a separate department with divisions and units for policy and planning, administration and finance, and programs and operations. In the event when the local government unit has exceeded the prescribed personal services limitations, the local chief executive may designate existing personnel whom he or she deems fit to serve this purpose until such time that the local government unit can already create this office.<br><br>SEC. 26. <i>Funding.</i> – The local government unit shall incorporate in its annual budget such amount as may be necessary for the operation and effective functioning of the Local Youth Development Office.<br><br><center>CHAPTER V<br><br>CAPABILITY-BUILDING AND ORIENTATION TOWARDS<br>NATION-BUILDING AND EMPOWERMENT<br><br></center> SEC. 27. <i>Mandatory and Continuing Training Programs.</i> – For the purpose of emphasizing the role of the youth in nation-building and molding them to become better citizens with the values of patriotism, nationalism and honor as a Filipino, any Sangguniang Kabataan official, whether elected or appointed, or any member of the LYDC must undergo the mandatory training programs before he or she can assume office. During their incumbency, they must attend the continuing training programs to be undertaken by the Commission in coordination with the DILG. Deliberate failure to attend the said training programs shall constitute sufficient ground to disqualify said Sangguniang Kabataan official or LYDC member or subject them to disciplinary actions.<br><br>SEC. 28. <i>Components of the Mandatory Training Programs.</i> – The Commission and the DILG with the assistance of the Development Academy of the Philippines (DAP), the Local Government Academy (LGA), the University of the’ Philippines-National College of Public Administration and Governance (UP-NCPAG), and in consultation with youth stakeholders shall jointly design and implement the mandatory and continuing training programs. The mandatory training programs1 must include among others, the following components: (a)(1) The Philippine .cultural history, political systems ethics and ideologies; (2) The Filipino as a nation builder (3) The Filipino youth and its role in nation-building; and (b) capability building on leadership, program and project development and sustainability, financial management, and accountability and transparency.<br><br>SEC. 29. <i>Training Fund</i> – A training fund with an initial amount of fifty million pesos (P50,000,000.00) is hereby established and appropriated from any available source to be managed by the Commission. Thereafter, such amount needed for this purpose shall be included in the Annual General Appropriations Act.<br><br><center>CHAPTER VI<br><br>LINGGO NG KABATAAN<br></center><br>SEC. 30. <i>Observance of Linggo ng Kabataan.</i> –<br><br>(a) Every barangay, municipality, city and province shall conduct an annual activity to be known as the Linggo ng Kabataan on the week where the 12th of August falls to coincide with the International Youth Day. The Sangguniang Kabataan, in the case of barangay, and the respective LYDC in cooperation with the Pederasyon ng mga Sangguniang Kabataan, in the case of municipality, city and province, shall take the lead in this observance.<br><br>(b) The observance of the Linggo ng Kabataan shall include the election of the counterparts of all local elective and appointive officials, as well as heads of national offices or agencies stationed or assigned in the territorial jurisdiction of the local government unit, among in-school and community youth residing in the local government concerned from ages thirteen (13) to seventeen (17). During said week, they shall hold office as boy and girl officials and shall perform such duties and conduct such activities as may be provided in the ordinance enacted pursuant to this Chapter.<br><br><center>CHAPTER VII<br><br>REGISTRATION, ELECTION AND<br>ASSUMPTION OF OFFICE<br><br></center> SEC. 31. <i>Registration.</i> – For purposes of the next regular Sangguniang Kabataan election under this Act, the COMELEC shall set a special registration of the Katipunan ng Kabataan which shall in no case be less than one (1) month and shall include Saturdays and Sundays. Subsequent registration of the Katipunan ng Kabataan shall be governed by Republic Act No. 8189 including the system of continuing registration.<br><br>SEC. 32. <i>Date of Election.</i> – The Sangguniang Kabataan elections shall be synchronized with the barangay elections and subsequently every three (3) years thereafter.<br><br><center>CHAPTER VIII<br><br>FINAL PROVISIONS<br></center><br>SEC. 33. <i>Appropriations.</i> – The amount necessary to implement the provisions of this Act shall be included in the Annual General Appropriations Act.<br><br>SEC. 34. <i>Implementing Rules and Regulations (IRR).</i> – The Commission, the DILG, the COMELEC, the Department of Budget and Management, the CHED, the Department of Education, and the COA, in consultation with the local government leagues, and various youth organizations and youth-serving organizations shall be tasked to come up, within sixty (60) days upon approval of this Act, with the IRR needed for the implementation of this Act.<br><br>SEC. 35. <i>Separability Clause.</i> – If, for any reason or reasons, any part or provision of this Act shall be declared unconstitutional or invalid, other parts or provisions not affected thereby shall continue to be in full force and effect.<br><br>SEC. 36. <i>Repealing Clause. </i>– Sections 329, 423-439 of Republic Act No. 7160, also known as “The Local Government Code of 1991”; Section 10(O) of Republic Act No. 8044, otherwise known as “Youth In Nation-Building Act”; Sections 1 and 2 of Republic Act No. 9340, entitled “An Act Amending Republic Act No. 9164, Resetting the Baranagay and Sangguniang Kabataan Elections, and for Other Purposed”; all other laws, presidential decrees, executive orders letters of instruction, rules and regulations or portions thereof which are inconsistent with this Act are hereby repealed or modified accordingly.<br><br>SEC. 37. <i>Effectivity Clause.</i> – This Act shall take effect fifteen (15) days after the completion of its publication in the <i>Official Gazette</i> or in any two (2) newspapers of general circulation.<br><br>Approved,<br><br><table  ="" width="100%" cellspacing="0" cellpadding="2" border="0"> <tbody><tr valign="top"> <td width="50%" align="center">(Sgd.) <b>FELICIANO BELMONTE JR.</b><br><i> Speaker of the House<br> of Representatives</i></td> <td width="50%" align="center">(Sgd.)<b> FRANKLIN M. DRILON</b><br><i>President of the Senate</i></td> </tr> </tbody></table><br>This Act which is a consolidation of Senate Bill No. 2401 and House Bill No. 6043 was finally passed by the Senate and the House of Representatives on November 4, 2015 and November 11, 2015, respectively.<br><br><table  ="" width="100%" cellspacing="0" cellpadding="2" border="0"> <tbody><tr valign="top"> <td width="50%" align="center">(Sgd.) <b>MARILYN B. BARUA-YAP</b><br>&nbsp; <i>Secretary General<br>House of Representatives</i></td> <td width="50%" align="center">(Sgd.) <b>OSCAR G. YABES</b><br><i>Secretary of the Senate</i></td> </tr> </tbody></table><br>Approved: JAN 15 2016<br><br><center>(Sgd.)<b> BENIGNO S. AQUINO III</b><br><i>President of the Philippines</i></center> </div>
+				  
+
+
+  
+</div>
+</div>
+</div>
+<!-- footer template -->
+<div id="appendix" class="clearfix">
+<div class="app_widget">
+<!-- sidebar_bottom_left -->
+</div>
+
+<!-- Comment out to remove Find Widget in sidebar bottom left-->
+<!--
+<div class="widget">
+<h4>Find it!</h4>
+-->
+
+<div id="credits"><center>&copy; Supreme Court E-Library 2019<br />
+This website was designed and developed, and is maintained, by the E-Library Technical Staff in collaboration with the Management Information Systems Office.</center></div>
+</div>
+
+</div>
+
+<!-- <script src="https://elibrary.judiciary.gov.ph/assets/js/jquery-3.3.1.js"></script> -->
+<!-- <script src="https://elibrary.judiciary.gov.ph/assets/js/jquery-confirm.min.js"></script> -->
+
+<!-- <script>
+var jq = jQuery.noConflict();
+    // Checks if first time to visit the site and displays a popup if it is.
+    if(sessionStorage.getItem('firstVisit')){
+        sessionStorage.setItem('firstVisit','1');
+    }else{
+        sessionStorage.setItem('firstVisit','0');
+    }
+    jq(document).ready(function(){
+        if(sessionStorage.getItem('firstVisit') === "0")
+        {
+            jq.alert({
+                icon: 'fas fa-exclamation-triangle',
+                title: 'NOTICE',
+                animation: 'scale',
+                closeAnimation: 'zoom',
+                animationBounce: 2.5,
+                animationSpeed: 500,
+                buttons:{
+                    gotIt: {
+                        text: '<b>Click Here!</b>',
+                    }
+                },
+                boxWidth: '40%',
+                useBootstrap: false,
+                content: ''+
+                '<ol>'+
+                '<li><i>(05-02-2019)</i> Registration for a new E-library account is currently unavailable. However, existing accounts may still be used and accessed. We apologize for any inconvenience.</li>'+						
+                '</ol>',
+                theme: 'custom',
+            });
+        }
+    });
+</script>-->
+
+</body>
+</html>
