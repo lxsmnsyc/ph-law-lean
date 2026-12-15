@@ -1,7 +1,8 @@
 ---
 id: spl-penalties
 title: Special penal law penalties as Lean data, against the RPC scale and the ISL
-status: active
+status: done
+spent: 429894
 priority: should
 type: feature
 milestone: special-penal
