@@ -1316,6 +1316,7 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Findings.SplPenalties.ra9346_prohibits
 #print axioms PhLaw.Findings.SplPenalties.ra9346_in_lieu
 #print axioms PhLaw.Findings.SplPenalties.ra9165_sec29_death
+#print axioms PhLaw.Findings.SplPenalties.ra9165_sec98_minor
 #print axioms PhLaw.Findings.SplPenalties.ra9165_sec4_life_to_death
 #print axioms PhLaw.Findings.SplPenalties.bp22_one_year_excluded
 #print axioms PhLaw.Findings.SplPenalties.bp22_one_year

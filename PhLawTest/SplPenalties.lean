@@ -16,10 +16,10 @@ example : islRange .specialLaw (.years (days 6 1 0) (days 15 0 0))
 example : barredByRa9346 (.rpc (.indivPair .reclusionPerpetua .death)) = true := by decide
 
 -- Clauses per law.
-example : Ra9165.clauses.length = 36 ∧ Ra10175.clauses.length = 14 ∧ Bp22.clauses.length = 2 ∧
+example : Ra9165.clauses.length = 38 ∧ Ra10175.clauses.length = 14 ∧ Bp22.clauses.length = 2 ∧
     Ra3019.clauses.length = 2 ∧ Pd1612.clauses.length = 7 ∧ Ra9262.clauses.length = 13 := by
   decide +kernel
-example : clauses.length = 74 := by decide +kernel
+example : clauses.length = 76 := by decide +kernel
 example : (clauses.filter (·.law == "pd1612")).length = 7 := by decide +kernel
 
 -- One degree higher (Art. 71 scale 1), the inverse of `lowerDegree`.

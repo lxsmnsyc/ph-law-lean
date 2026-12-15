@@ -47,7 +47,9 @@ cite c32_sec37 : ra9165.sec37 at 2026-01-01 says "shall suffer the penalty of im
 cite c33_sec72 : ra9165.sec72 at 2026-01-01 says "The penalty of imprisonment ranging from six (6) months and one (1) day to six (6) years and a fine ranging from One thousand pesos (P1,000.00) to Six thousand pesos (P6,000.00)"
 cite c34_sec91 : ra9165.sec91 at 2026-01-01 says "shall be punished with imprisonment of not less than twelve (12) years and one (1) day to twenty (20) years and a fine of not less than Five hundred thousand pesos (P500,000.00)"
 cite c35_sec91 : ra9165.sec91 at 2026-01-01 says "shall be penalized with imprisonment of not less than two (2) months and one (1) day but not more than six (6) years and a fine of not less than Ten thousand pesos (P10,000.00) but not more than Fifty thousand pesos (P50,000.00)"
-cite c36_sec92 : ra9165.sec92 at 2026-01-01 says "shall suffer the penalty of imprisonment ranging from twelve (12) years and one (1) day to twenty (20) years"
+cite c36_sec91 : ra9165.sec91 at 2026-01-01 says "Provided further, That his/her immediate superior shall be penalized with imprisonment of not less than two (2) months and one (1) day but not more than six (6) years and a fine of not less than Ten thousand pesos (P10,000.00) but not more than Fifty thousand pesos (P50,000.00)"
+cite c37_sec92 : ra9165.sec92 at 2026-01-01 says "shall suffer the penalty of imprisonment ranging from twelve (12) years and one (1) day to twenty (20) years"
+cite c38_sec98 : ra9165.sec98 at 2026-01-01 says "Where the offender is a minor, the penalty for acts punishable by life imprisonment to death provided herein shall be reclusion perpetua to death."
 
 /-- The penalty clauses of RA 9165, as the text stands today. -/
 def clauses : List Clause := [
@@ -156,8 +158,14 @@ def clauses : List Clause := [
   clause "ra9165" "91" "Immediate superior who does not exert reasonable effort to present the witness"
     (some (.years (days 0 2 1) (days 6 0 0)))
     (some (.pesos 10000 50000)) .and,
+  clause "ra9165" "91" "Immediate superior who fails to notify the court of the transfer or re-assignment of the witness"
+    (some (.years (days 0 2 1) (days 6 0 0)))
+    (some (.pesos 10000 50000)) .and,
   clause "ra9165" "92" "Delay and bungling in the prosecution of drug cases"
     (some (.years (days 12 0 1) (days 20 0 0)))
+    (none) .and,
+  clause "ra9165" "98" "Minor offender of an act punishable by life imprisonment to death"
+    (some (.rpc (.indivPair .reclusionPerpetua .death)))
     (none) .and]
 
 end PhLaw.Spl.Ra9165

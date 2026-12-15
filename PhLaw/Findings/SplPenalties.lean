@@ -33,16 +33,21 @@ def having (cs : List Clause) (f : Term → Bool) : List Clause := cs.filter fun
 cite ra9346_prohibits : ra9346.sec1 says "The imposition of the penalty of death is hereby prohibited."
 cite ra9346_in_lieu : ra9346.sec2 says "(b) the penalty of life imprisonment, when the law violated does not make use of the nomenclature of the penalties of the Revised Penal Code."
 cite ra9165_sec29_death : ra9165.sec29 at 2026-01-01 says "shall suffer the penalty of death"
+cite ra9165_sec98_minor : ra9165.sec98 at 2026-01-01 says "Where the offender is a minor, the penalty for acts punishable by life imprisonment to death provided herein shall be reclusion perpetua to death."
 cite ra9165_sec4_life_to_death : ra9165.sec4 at 2026-01-01 says "The penalty of life imprisonment to death and a fine ranging from Five hundred thousand pesos (P500,000.00) to Ten million pesos (P10,000,000.00)"
 
-/-- Ten clauses of RA 9165 include death, in Secs. 4, 5, 6 (twice), 8, 11, 16, 19, 27 and 29; the other
-five laws have none, and none of RA 9165's clauses with death is a pair of penalties of the Code. -/
+/-- Eleven clauses of RA 9165 include death, in Secs. 4, 5, 6 (twice), 8, 11, 16, 19, 27, 29 and 98; the
+other five laws have none. Sec. 98 (a minor offender) is the only clause of RA 9165 in the Code's names,
+the pair "reclusion perpetua to death". -/
 theorem ra9165_death_clauses :
     ((having Ra9165.clauses barredByRa9346).map (·.«section»)
-      = ["4", "5", "6", "6", "8", "11", "16", "19", "27", "29"]) ∧
+      = ["4", "5", "6", "6", "8", "11", "16", "19", "27", "29", "98"]) ∧
     (having (Ra10175.clauses ++ Bp22.clauses ++ Ra3019.clauses ++ Pd1612.clauses ++ Ra9262.clauses)
       barredByRa9346 = []) ∧
-    (Ra9165.clauses.all fun c => c.prison.all fun t => match t with | .rpc _ => false | _ => true) := by
+    ((having Ra9165.clauses fun t => match t with | .rpc _ => true | _ => false)
+      = (Ra9165.clauses.filter fun c => c.«section» == "98")) ∧
+    ((Ra9165.clauses.filter fun c => c.«section» == "98").map (·.prison)
+      = [some (.rpc (.indivPair .reclusionPerpetua .death))]) := by
   decide +kernel
 
 /-- Sec. 29 prescribes death and nothing else, and Sec. 6's proximate-cause clause death and a fine. The
@@ -94,13 +99,17 @@ def rpcTerms (cs : List Clause) : List Term :=
 
 /-- Twenty-one clauses write their penalty in the Code's names: six of RA 10175, seven of PD 1612
 and eight of RA 9262. Under the two rules the minimum range is not the same for any of them, and the
-maximum range is not the same for seventeen. -/
+maximum range is not the same for seventeen. The twenty-second, RA 9165 Sec. 98 (reclusion perpetua to
+death), is left out: it includes death, and neither rule gives it a range. -/
 theorem rules_differ :
-    (rpcTerms clauses).length = 21 ∧
-    (rpcTerms clauses).all (fun t =>
+    (rpcTerms (Ra10175.clauses ++ Pd1612.clauses ++ Ra9262.clauses)).length = 21 ∧
+    (rpcTerms (Ra10175.clauses ++ Pd1612.clauses ++ Ra9262.clauses)).all (fun t =>
       (islRange .rpcLaw t).map (·.1) != (islRange .specialLaw t).map (·.1)) ∧
-    ((rpcTerms clauses).filter fun t =>
-      (islRange .rpcLaw t).map (·.2) != (islRange .specialLaw t).map (·.2)).length = 17 := by
+    ((rpcTerms (Ra10175.clauses ++ Pd1612.clauses ++ Ra9262.clauses)).filter fun t =>
+      (islRange .rpcLaw t).map (·.2) != (islRange .specialLaw t).map (·.2)).length = 17 ∧
+    (rpcTerms Ra9165.clauses).length = 1 ∧
+    islRange .rpcLaw (.rpc (.indivPair .reclusionPerpetua .death)) = none ∧
+    islRange .specialLaw (.rpc (.indivPair .reclusionPerpetua .death)) = none := by
   decide +kernel
 
 /-- Prision mayor (RA 9262 Sec. 6(e)): under the rule for the Code the minimum is from 6 months and
@@ -146,16 +155,16 @@ theorem ra9165_reclusion_temporal_span :
 
 /-! ## 5. PD 1612's value brackets are the Code's before RA 10951 -/
 
-cite art309_old_1 : rpc.art309 at 2017-09-15 says "if the value of the thing stolen is more than 12,000 pesos but does not exceed 22,000 pesos"
+cite art309_old_1 : rpc.art309 at 2017-09-15 says "The penalty of prision mayor in its minimum and medium periods, if the value of the thing stolen is more than 12,000 pesos but does not exceed 22,000 pesos"
 cite art309_old_2 : rpc.art309 at 2017-09-15 says "The penalty of prision correccional in its medium and maximum periods, if the value of the thing stolen is more than 6,000 pesos but does not exceed 12,000 pesos"
-cite art309_old_3 : rpc.art309 at 2017-09-15 says "if the value of the property stolen is more than 200 pesos but does not exceed 6,000 pesos"
-cite art309_old_4 : rpc.art309 at 2017-09-15 says "if the value of the property stolen is over 50 pesos but does not exceed 200 pesos"
+cite art309_old_3 : rpc.art309 at 2017-09-15 says "The penalty of prision correccional in its minimum and medium periods, if the value of the property stolen is more than 200 pesos but does not exceed 6,000 pesos"
+cite art309_old_4 : rpc.art309 at 2017-09-15 says "Arresto mayor in its medium period to prision correccional in its minimum period, if the value of the property stolen is over 50 pesos but does not exceed 200 pesos"
 cite art309_old_5 : rpc.art309 at 2017-09-15 says "Arresto mayor to its full extent, if such value is over 5 pesos but does not exceed 50 pesos"
 cite art309_old_6 : rpc.art309 at 2017-09-15 says "Arresto mayor in its minimum and medium periods, if such value does not exceed 5 pesos"
-cite art309_new_1 : rpc.art309 at 2026-01-01 says "if the value of the thing stolen is more than One million two hundred thousand pesos (₱1,200,000) but does not exceed Two million two hundred thousand pesos (₱2,200,000)"
-cite art309_new_2 : rpc.art309 at 2026-01-01 says "if the value of the thing stolen is more than Six hundred thousand pesos (₱600,000) but does not exceed One million two hundred thousand pesos (₱1,200,000)"
-cite art309_new_3 : rpc.art309 at 2026-01-01 says "if the value of the property stolen is more than Twenty thousand pesos (₱20,000) but does not exceed Six hundred thousand pesos (₱600,000)"
-cite art309_new_4 : rpc.art309 at 2026-01-01 says "if the value of the property stolen is over Five thousand pesos (₱5,000) but does not exceed Twenty thousand pesos (₱20,000)"
+cite art309_new_1 : rpc.art309 at 2026-01-01 says "The penalty of prisión mayor in its minimum and medium periods, if the value of the thing stolen is more than One million two hundred thousand pesos (₱1,200,000) but does not exceed Two million two hundred thousand pesos (₱2,200,000)"
+cite art309_new_2 : rpc.art309 at 2026-01-01 says "The penalty of prisión correccional in its medium and maximum periods, if the value of the thing stolen is more than Six hundred thousand pesos (₱600,000) but does not exceed One million two hundred thousand pesos (₱1,200,000)"
+cite art309_new_3 : rpc.art309 at 2026-01-01 says "The penalty of prisión correccional in its minimum and medium periods, if the value of the property stolen is more than Twenty thousand pesos (₱20,000) but does not exceed Six hundred thousand pesos (₱600,000)"
+cite art309_new_4 : rpc.art309 at 2026-01-01 says "Arresto mayor in its medium period to prisión correccional in its minimum period, if the value of the property stolen is over Five thousand pesos (₱5,000) but does not exceed Twenty thousand pesos (₱20,000)"
 cite art309_new_5 : rpc.art309 at 2026-01-01 says "Arresto mayor to its full extent, if such value is over Five hundred pesos (₱500) but does not exceed Five thousand pesos (₱5,000)"
 cite art309_new_6 : rpc.art309 at 2026-01-01 says "Arresto mayor in its minimum and medium periods, if such value does not exceed Five hundred pesos (₱500)"
 cite art309_new_step : rpc.art309 at 2026-01-01 says "and one (1) year for each additional One million pesos (₱1,000,000), but the total of the penalty which may be imposed shall not exceed twenty (20) years"
@@ -273,15 +282,17 @@ theorem sec8_critical_is_one_higher :
     ((Ra10175.clauses.drop 4).head?.map (·.prison) = some (some (.rpc (.div .prisionMayor)))) := by
   decide +kernel
 
-/-- Sec. 6 reaches "special laws" too, but a degree is a step of the Code's scale. Of the six laws, RA 9165,
-BP 22 and RA 3019 write every penalty in years, in life imprisonment or in death, so the model has no
-degree above any of their clauses. PD 1612, RA 9262 and RA 10175 write theirs in the Code's names, and
+/-- Sec. 6 reaches "special laws" too, but a degree is a step of the Code's scale. Of the six laws, BP 22
+and RA 3019 write every penalty in years, and RA 9165 does so but for Sec. 98 (the minor's reclusion
+perpetua to death, which has no degree above it), so the model has no degree above any of their
+clauses. PD 1612, RA 9262 and RA 10175 write theirs in the Code's names, and
 one degree up is computed for four of the seven clauses of PD 1612: those of a whole penalty or of two
 or three of its periods, as in Art. 61. The others (a part of one period, or none) lower or raise to no
 one penalty of the model. -/
 theorem sec6_degrees_only_for_names :
-    ((Ra9165.clauses ++ Bp22.clauses ++ Ra3019.clauses).all fun c =>
+    ((Ra9165.clauses.filter fun c => c.«section» != "98") ++ Bp22.clauses ++ Ra3019.clauses).all (fun c =>
         c.prison.all fun t => match t with | .rpc _ => false | _ => true) ∧
+    higherDegree (.indivPair .reclusionPerpetua .death) = none ∧
     ((having Pd1612.clauses fun t => match t with | .rpc p => (higherDegree p).isSome | _ => false).length = 4)
     ∧ higherDegree (.div .arrestoMayor) = some (.div .prisionCorreccional) := by
   decide +kernel

@@ -8,12 +8,13 @@
       ],
       "category": "fossil",
       "proof": "lean",
-      "statement": "Ten penalty clauses of RA 9165 as it stands today include death: eight say 'life imprisonment to death' (Secs. 4, 5, 6, 8, 11, 16, 19 and 27), Sec. 6 adds 'the penalty of death and a fine ranging from One million (P1,000,000.00) to Fifteen million pesos' where a dangerous drug is the proximate cause of death in a den, and Sec. 29 says 'shall suffer the penalty of death' for planting evidence. RA 9346 Sec. 1 says 'The imposition of the penalty of death is hereby prohibited' and repeals or amends every law 'insofar as they impose the death penalty'; Sec. 2 puts reclusion perpetua in its place for a law that uses the Code's names and 'life imprisonment' for one that does not. RA 9165 has no amendment to these words. In the eight 'life imprisonment to death' clauses the lower end, life imprisonment, is not barred; Secs. 6 (proximate cause) and 29 prescribe death with no lesser penalty in their words. The other five laws have no clause with death, and none of RA 9165's clauses uses the Code's names. The model's `barredByRa9346` is true of a term with death ('death', 'life imprisonment to death', a pair of penalties of the Code that ends in death) and false of life imprisonment and of 'twenty years and one day to life imprisonment'.",
+      "statement": "Eleven penalty clauses of RA 9165 as it stands today include death: eight say 'life imprisonment to death' (Secs. 4, 5, 6, 8, 11, 16, 19 and 27), Sec. 6 adds 'the penalty of death and a fine ranging from One million (P1,000,000.00) to Fifteen million pesos' where a dangerous drug is the proximate cause of death in a den, Sec. 29 says 'shall suffer the penalty of death' for planting evidence, and Sec. 98 gives a minor offender of an act punishable by life imprisonment to death 'reclusion perpetua to death', a pair of penalties of the Code that ends in death. RA 9346 Sec. 1 says 'The imposition of the penalty of death is hereby prohibited' and repeals or amends every law 'insofar as they impose the death penalty'; Sec. 2 puts reclusion perpetua in its place for a law that uses the Code's names and 'life imprisonment' for one that does not. RA 9165 has no amendment to these words. In the eight 'life imprisonment to death' clauses the lower end, life imprisonment, is not barred, and in Sec. 98 the lower end, reclusion perpetua, is not barred; Secs. 6 (proximate cause) and 29 prescribe death with no lesser penalty in their words. The other five laws have no clause with death. Sec. 98 is the only clause of RA 9165 in the Code's names. The model's `barredByRa9346` is true of a term with death ('death', 'life imprisonment to death', a pair of penalties of the Code that ends in death) and false of life imprisonment and of 'twenty years and one day to life imprisonment'.",
       "articles": [
         "ra9165.sec4",
         "ra9165.sec29",
         "ra9346.sec1",
-        "ra9346.sec2"
+        "ra9346.sec2",
+        "ra9165.sec98"
       ],
       "names": [
         "PhLaw.Findings.SplPenalties.ra9165_death_clauses",
@@ -22,6 +23,7 @@
         "PhLaw.Findings.SplPenalties.ra9346_prohibits",
         "PhLaw.Findings.SplPenalties.ra9346_in_lieu",
         "PhLaw.Findings.SplPenalties.ra9165_sec29_death",
+        "PhLaw.Findings.SplPenalties.ra9165_sec98_minor",
         "PhLaw.Findings.SplPenalties.ra9165_sec4_life_to_death"
       ],
       "file": "PhLaw/Findings/SplPenalties.lean",
@@ -39,6 +41,11 @@
           "article": "ra9165.sec4",
           "at": "2026-01-01",
           "text": "The penalty of life imprisonment to death and a fine ranging from Five hundred thousand pesos (P500,000.00) to Ten million pesos (P10,000,000.00)"
+        },
+        {
+          "article": "ra9165.sec98",
+          "at": "2026-01-01",
+          "text": "Where the offender is a minor, the penalty for acts punishable by life imprisonment to death provided herein shall be reclusion perpetua to death."
         }
       ]
     },
@@ -84,7 +91,7 @@
       ],
       "category": "model",
       "proof": "lean",
-      "statement": "Act No. 4103 Sec. 1 has one rule for an offense 'punished by the Revised Penal Code' (the maximum from the Code's rules, the minimum within the range of the penalty next lower) and one for an offense 'punished by any other law' (the maximum not above the law's maximum, the minimum not below its minimum). Twenty-one clauses of RA 10175 (6), PD 1612 (7) and RA 9262 (8) write the penalty in the Code's names, so both rules can be read onto them. Which governs is a question of reading; this finding does not decide it. For every one of the 21 the two rules leave a different range for the minimum term, and for 17 a different range for the maximum. For prision mayor (RA 9262 Sec. 6(e)) the Code's rule gives a minimum from 6 months and 1 day to 6 years and a maximum from 8 years and 1 day to 10 years; the other rule gives 6 years and 1 day to 12 years for both. For prision correccional in its medium and maximum periods (PD 1612 Sec. 3(b)) the minimum runs from 4 months and 1 day to 2 years and 4 months under the Code's rule and from 2 years, 4 months and 1 day to 6 years under the other. A term written in years has no range under the Code's rule. The model is `PhLaw.Spl.islRange` and uses `PhLaw.Isl.minRange` and `maxRange` with no circumstances for the Code's rule.",
+      "statement": "Act No. 4103 Sec. 1 has one rule for an offense 'punished by the Revised Penal Code' (the maximum from the Code's rules, the minimum within the range of the penalty next lower) and one for an offense 'punished by any other law' (the maximum not above the law's maximum, the minimum not below its minimum). Twenty-one clauses of RA 10175 (6), PD 1612 (7) and RA 9262 (8) write the penalty in the Code's names, so both rules can be read onto them. Which governs is a question of reading; this finding does not decide it. For every one of the 21 the two rules leave a different range for the minimum term, and for 17 a different range for the maximum. For prision mayor (RA 9262 Sec. 6(e)) the Code's rule gives a minimum from 6 months and 1 day to 6 years and a maximum from 8 years and 1 day to 10 years; the other rule gives 6 years and 1 day to 12 years for both. For prision correccional in its medium and maximum periods (PD 1612 Sec. 3(b)) the minimum runs from 4 months and 1 day to 2 years and 4 months under the Code's rule and from 2 years, 4 months and 1 day to 6 years under the other. A term written in years has no range under the Code's rule. RA 9165 Sec. 98 ('reclusion perpetua to death' for a minor) is also in the Code's names, but it includes death and neither rule gives it a range, so it is not one of the 21. The model is `PhLaw.Spl.islRange` and uses `PhLaw.Isl.minRange` and `maxRange` with no circumstances for the Code's rule.",
       "articles": [
         "act4103.sec1",
         "ra9262.sec6",
@@ -197,12 +204,12 @@
         {
           "article": "rpc.art309",
           "at": "2017-09-15",
-          "text": "if the value of the thing stolen is more than 12,000 pesos but does not exceed 22,000 pesos"
+          "text": "The penalty of prision mayor in its minimum and medium periods, if the value of the thing stolen is more than 12,000 pesos but does not exceed 22,000 pesos"
         },
         {
           "article": "rpc.art309",
           "at": "2026-01-01",
-          "text": "if the value of the property stolen is more than Twenty thousand pesos (₱20,000) but does not exceed Six hundred thousand pesos (₱600,000)"
+          "text": "The penalty of prisión correccional in its minimum and medium periods, if the value of the property stolen is more than Twenty thousand pesos (₱20,000) but does not exceed Six hundred thousand pesos (₱600,000)"
         }
       ]
     },
@@ -246,7 +253,7 @@
       ],
       "category": "model",
       "proof": "lean",
-      "statement": "RA 10175 Sec. 6 raises the penalty of any crime of the Code 'and special laws' done through information and communications technologies 'one (1) degree higher'. A degree is a step of the Code's scale. One degree above prision mayor, the penalty Sec. 8 gives offenses against the confidentiality, integrity and availability of computer data and systems, is reclusion temporal, the penalty Sec. 8 gives the same offenses when committed against critical infrastructure; above reclusion temporal is reclusion perpetua, above that death, and above death nothing. RA 9165, BP 22 and RA 3019 write every penalty in years, life imprisonment or death, so the model has no degree above any of their clauses: Sec. 6 says what it adds for a special law of the Code's names (PD 1612, RA 9262) and nothing for these three. Of PD 1612's seven clauses the model gives a degree higher for four, those of a whole penalty or two or three of its periods.",
+      "statement": "RA 10175 Sec. 6 raises the penalty of any crime of the Code 'and special laws' done through information and communications technologies 'one (1) degree higher'. A degree is a step of the Code's scale. One degree above prision mayor, the penalty Sec. 8 gives offenses against the confidentiality, integrity and availability of computer data and systems, is reclusion temporal, the penalty Sec. 8 gives the same offenses when committed against critical infrastructure; above reclusion temporal is reclusion perpetua, above that death, and above death nothing. BP 22 and RA 3019 write every penalty in years, and RA 9165 writes its penalties in years, life imprisonment or death but for Sec. 98 (reclusion perpetua to death, with nothing above it on the scale). The model computes a degree only on the Code's scale, so it has no degree above any clause of these three laws, though Sec. 6 in its words reaches 'special laws'. Of PD 1612's seven clauses the model gives a degree higher for four: a whole penalty, or two periods of one penalty or of two (3(a) first clause, 3(b), 3(c), 3(d)).",
       "articles": [
         "ra10175.sec6",
         "ra10175.sec8"

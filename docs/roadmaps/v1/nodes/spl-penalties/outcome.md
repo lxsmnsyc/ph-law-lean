@@ -1,6 +1,6 @@
 # Outcome: spl-penalties
 
-The penalty clauses of the six special penal laws are Lean data (`PhLaw.Spl.clauses`, 74 clauses), each with a `cite` of the words that fix it, and 12 findings in `data/findings/spl-penalties.json` (proofs in `PhLaw/Findings/SplPenalties.lean`) set them against the Code's penalty scale, Act No. 4103 and RA 9346. Tests: `PhLawTest/SplPenalties.lean`.
+The penalty clauses of the six special penal laws are Lean data (`PhLaw.Spl.clauses`, 76 clauses), each with a `cite` of the words that fix it, and 12 findings in `data/findings/spl-penalties.json` (proofs in `PhLaw/Findings/SplPenalties.lean`) set them against the Code's penalty scale, Act No. 4103 and RA 9346. Tests: `PhLawTest/SplPenalties.lean`.
 
 ## Modules
 
@@ -12,7 +12,7 @@ The penalty clauses of the six special penal laws are Lean data (`PhLaw.Spl.clau
 
 | law | clauses | sections |
 |---|---|---|
-| ra9165 | 36 | 4 (3), 5 (3), 6 (4), 7, 8 (3), 9, 10 (2), 11 (4), 12, 15, 16 (2), 17, 18, 19, 27, 29, 32, 37, 72, 91 (2), 92 |
+| ra9165 | 38 | 4 (3), 5 (3), 6 (4), 7, 8 (3), 9, 10 (2), 11 (4), 12, 15, 16 (2), 17, 18, 19, 27, 29, 32, 37, 72, 91 (3), 92, 98 |
 | ra10175 | 14 | 4 (3, the degree provisos), 6, 8 (7), 9 (2), 20 |
 | bp22 | 2 | 1 (both paragraphs) |
 | ra3019 | 2 | 9(a), 9(b) |
@@ -32,9 +32,9 @@ Written in `contracts/spl-penalty-model.change-request.md`; the contract is not 
 
 ## Findings added (`spl-penalties-` prefix)
 
-- `ra9165-death` (fossil): ten RA 9165 clauses include death (eight "life imprisonment to death", Sec. 6 proximate cause, Sec. 29), barred by RA 9346.
+- `ra9165-death` (fossil): eleven RA 9165 clauses include death (eight "life imprisonment to death", Sec. 6 proximate cause, Sec. 29, and Sec. 98's "reclusion perpetua to death" for a minor), barred by RA 9346.
 - `bp22-one-year` (model): BP 22's maximum of one year is Sec. 2's limit; the Act does not apply. Compared with the other laws.
-- `isl-two-rules` (model): the two rules of Sec. 1 give different minimum ranges for all 21 clauses written in the Code's names, and different maximum ranges for 17. Both given, none chosen.
+- `isl-two-rules` (model): the two rules of Sec. 1 give different minimum ranges for all 21 clauses written in the Code's names (RA 10175, PD 1612, RA 9262; RA 9165 Sec. 98 gets no range under either rule), and different maximum ranges for 17. Both given, none chosen.
 - `ra9165-reclusion-temporal-years` (model): 16 RA 9165 clauses write the span of reclusion temporal in years.
 - `pd1612-brackets` (fossil): PD 1612's brackets are Art. 309's before RA 10951; the Code's are 100 times larger since 2017-09-16. Penalties differ in 3(a), 3(e), 3(f); 50,000 pesos is in the top bracket of PD 1612 and the third of the Code.
 - `ra9262-attempt-floor` (model): "two degrees lower ... not lower than arresto mayor" gives arresto mayor for all three injuries; the floor decides two of them. "Prison mayor" is read as prision mayor.
@@ -47,7 +47,7 @@ Written in `contracts/spl-penalty-model.change-request.md`; the contract is not 
 
 ## Checks and memory
 
-Peak RSS from `/usr/bin/time -l lake build <module>`: `Spl.Model` 655 MB, the six law modules 667 to 675 MB, `Spl.Clauses` 304 MB, `Findings.SplPenalties` 894 MB, `PhLawTest.SplPenalties` 685 MB. Nothing was split. All the theorems use `decide +kernel` on lists of at most 74 clauses.
+Peak RSS from `/usr/bin/time -l lake build <module>`: `Spl.Model` 655 MB, the six law modules 667 to 675 MB, `Spl.Clauses` 304 MB, `Findings.SplPenalties` 894 MB, `PhLawTest.SplPenalties` 685 MB. Nothing was split. All the theorems use `decide +kernel` on lists of at most 76 clauses.
 
 ## Gotchas
 
