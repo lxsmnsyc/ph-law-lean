@@ -23,6 +23,7 @@ EXPECTED = {
     "ra9244": {"70": "amend", "71": "amend"},
     "ra9640": {"140": "amend"},
     "ra10742": {"329": "repeal", **{str(n): "repeal" for n in range(423, 440)}},
+    "ra11032": {"152": "amend"},
     "ra11535": {"443": "amend", "454": "amend", "463": "amend", "487": "amend"},
     "ra11683": {"450": "amend"},
     "ra12001": {"199": "amend", "212": "repeal", "219": "repeal"},
@@ -30,7 +31,7 @@ EXPECTED = {
 # Pages saved to back a left-out decision (outcome.md says why each law is not listed).
 LEFT_OUT = {
     "ra9340", "ra10632", "ra10656", "ra10923", "ra10952", "ra11462", "ra11935",  # amend RA 9164 only
-    "ra10156", "ra11292", "ra11768", "ra7643", "ra12232", "ra12326", "ra8295",
+    "ra10156", "ra11292", "ra11768", "ra7643", "ra12232", "ra12326", "ra8295", "ra11054",
 }
 
 
@@ -106,6 +107,8 @@ def test_effectivity_lines():
     assert "Times 3/1/04" in page_text("sc-elibrary-ra9244")
     assert "105 OG No. 32, 4851 (August 10, 2009)" in page_text("sc-elibrary-ra9640")
     assert "Manila Bulletin and Philippine Star (January 20, 2016)" in page_text("sc-elibrary-ra10742")
+    assert "114 OG No. 24, 4161 (June 11, 2018)" in page_text("sc-elibrary-ra11032")
+    assert "specifically Article IV, Section 152(c) is hereby amended accordingly" in page_text("ra11032")
     assert "117 OG No. 17, 4810 (April 26, 2021)" in page_text("sc-elibrary-ra11535")
     assert "Manila Bulletin, June 20, 2024" in page_text("sc-elibrary-ra12001")
     assert "Lapsed into law on APR 10 2022" in page_text("ra11683")
@@ -122,6 +125,7 @@ def test_left_out_pages():
     assert "Section 1 of Republic Act No. 9164, as amended, is hereby further amended" in page_text("ra11935")
     assert "particularly pertinent provisions of Republic Act Nos. 7160 and 7166" in page_text("ra8295")
     assert "Section 1. Term of Office." in page_text("ra12232")
+    assert "Section 25, 129, 289, 290, 297, and 442 of Republic Act No. 7160" in page_text("ra11054")
 
 
 def test_sums_match_pages():

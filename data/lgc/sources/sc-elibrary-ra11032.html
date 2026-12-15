@@ -1,0 +1,609 @@
+ 
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-US">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>REPUBLIC ACT NO. 11032 - AN ACT PROMOTING EASE OF DOING BUSINESS AND EFFICIENT DELI VERY OF GOVERNMENT SERVICES, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 9485, OTHERWISE KNOWN AS THE ANTI-RED TAPE ACT OF 2007, AND FOR OTHER PURPOSES - Supreme Court E-Library</title>
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/style.css" type="text/css" media="screen" />
+    <link rel="alternate" type="application/rss+xml" title="RSS Feed" href="feed/" />
+    <link rel="pingback" href="xmlrpc.php" />
+    <link rel="shortcut icon" href="https://elibrary.judiciary.gov.ph/assets/images/favicon.ico"/>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/jquery.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/superfish.min.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/supersubs.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/cookies.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/fontResizer.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/theme.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/section_menu.js"></script>
+
+    <!-- START DataTable -->
+
+        <!-- START LOAD SCRIPTS -->
+        
+        <!-- ✅ load jQuery ✅ -->
+        <!-- <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/jquery-3.7.1.min.js"></script> -->
+        <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/DataTables/datatables.css" type="text/css" media="screen" />
+        <!-- ✅ load DataTables ✅ -->
+        <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/DataTables/datatables.js"></script>
+
+        <!-- END LOAD SCRIPTS -->
+    
+        <!-- START RA -->
+        <script>
+            jQuery( function ($) {
+                $('#ra').DataTable({
+                    // Options go here
+                    "processing": true,
+                    //"stateSave": true,
+                    "serverSide": true,
+                    "order":[],
+                    "pagingType": "full_numbers",
+                    "ajax": {
+                        url: "https://elibrary.judiciary.gov.ph/republic_acts/fetch_ra",
+                        type: "POST",
+                        data:{  'csrf_test_name' : '898b39331eb18ec39b5da5851823f425' },
+                    },
+                    "columnDefs":[{
+                        "targets":[0, 2],
+                        "orderable":false,
+                        /*'targets': [2,],    // this will invoke the below function on all cells
+                        'createdCell': function(td, cellData, rowData, row, col) {
+                            // this will give each cell an ID
+                            $(td).attr('id', 'cms_default_document_title');
+                        },*/
+                    },],
+                });
+            });
+        </script>
+        <!-- END RA -->
+
+             <!-- START PHILREP -->
+        <script>
+            jQuery( function ($) {
+                $('#volumes').DataTable({
+                    "pagingType": "full_numbers",
+                    "order":[[0], "desc"],
+                    "columnDefs":[
+                        {
+							//Targets column 2 (Files column) and prevents from being
+							//orderable
+                            "targets":[2],
+                            "orderable":false,
+                        },
+                        {
+                            // Target column 1 and tells DataTables to order column 1
+							//using data from Column0
+                            "targets": [1],
+                            "orderData": [0],
+                        },
+						
+						{
+							//Hides column 0 and prevents it from being searchable.
+							target: [0],
+							visible: false,
+							searchable: false,
+						},
+                    ],
+                });
+            });
+        </script>
+
+        <!-- START CASE INDEX -->
+        <script>
+            jQuery( function ($) {
+                $('#caseindex').DataTable({
+                    "pagingType": "full_numbers",
+                    "order":[],
+                    "columnDefs":[{
+                        "targets":[0,1],
+                        "orderable":false,
+                    },],
+                });
+            });
+        </script>
+        <!-- END CASEINDEX -->
+
+        <!-- START LAWYERS LIST -->
+        <script>
+            jQuery( function ($) {
+                $('#lawlist').DataTable({
+                    // INITIALIZATION OPTIONS GO HERE.
+                    "processing": true,
+                    //"stateSave": true,
+                    "serverSide": true,
+                    // ORDERING IS ENABLED BUT THERE IS NO DEFAULT ORDER.
+                    "order":[],
+                    "pagingType": "full_numbers",
+                    "ajax": {
+                        url: "https://elibrary.judiciary.gov.ph/lawyers_list/fetch_lawlist",
+                        type: "POST",
+                        data:{  'csrf_test_name' : '898b39331eb18ec39b5da5851823f425' },
+                    },
+                    "columnDefs":[{
+                        // "targets" ARE THE TABLE COLUMNS THAT ARE TO BE INITIALIZED.
+                        // STARTING WITH 0 AS THE FIRST COLUMN. HERE, TARGETED COLUMNS ARE
+                        // 2, 3, 4.
+                        "targets":[2, 3, 4],
+                        // TARGETED COLUMNS ARE NOT ORDERABLE.
+                        "orderable":false,
+                        /*'targets': [2,],    // this will invoke the below function on all cells
+                        'createdCell': function(td, cellData, rowData, row, col) {
+                            // this will give each cell an ID
+                            $(td).attr('id', 'cms_default_document_title');
+                        },*/
+                    },],
+                });
+            });
+        </script>
+        <!-- END LAWYERS LIST -->
+
+        <!-- START DataTables STYLES -->
+    
+        <!-- START REPUBLIC ACTS STYLES-->
+        <style>
+            table#ra {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+            td#cms_default_document_title {
+                text-align: justify;
+            }
+        
+            td#cms_default_document_title:after {
+                content: "";
+                display: inline-block;
+                width: 100%;
+            }
+        </style>
+        <!-- END REPUBLIC ACTS START STYLES -->
+
+        <!-- START PHILREP STYLES -->
+        <style>
+            table#volumes {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+        </style>
+        <!-- END PHILREP STYLES -->
+
+        <!-- START CASEINDEX STYLES -->
+        <style>
+            table#caseindex {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+        </style>
+        <!-- END CASEINDEX STYLES -->
+
+        <!-- START LAWYERS LIST STYLES -->
+        <style>
+            table#lawlist {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.2em;
+            }
+            
+        </style>
+        <!-- END LAWYERS LIST STYLES -->
+
+        <!-- END DataTables STYLES -->
+    
+    <!-- END DataTable -->
+
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/mystyle.css" type="text/css" media="screen" />
+
+    
+    
+    <!-- remove 04.29.19 for console search-->
+    <!-- <meta name='robots' content='noindex,nofollow' /> -->
+
+    <link rel='stylesheet' id='wp_sidebarlogin_css_styles-css'  href='https://elibrary.judiciary.gov.ph/assets/css/style_login.css?ver=3.3.1' type='text/css' media='all' />
+
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/all.css">
+    <!-- jquery confirm -->
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/jquery-confirm.min.css">
+    <!-- jconfirm modal custom theme -->
+    <style>
+        .jconfirm.jconfirm-custom .jconfirm-bg{
+            background-color: rgba(13,0,45,0.95);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box{
+            color: #ccc;
+            text-align: center;
+            background-color: transparent;
+        }
+
+        /* Exclamation animation start */
+        .jconfirm.jconfirm-custom.jconfirm-open .jconfirm-box .jconfirm-title-c .jconfirm-icon-c {
+            -webkit-transform: scale(1);
+            transform: scale(1);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box div.jconfirm-title-c .jconfirm-icon-c {
+            -webkit-transition: -webkit-transform .5s;
+            transition: -webkit-transform .5s;
+            transition: transform .5s;
+            transition: transform .5s,-webkit-transform .5s;
+            -webkit-transform: scale(0);
+            transform: scale(0);
+            display: block;
+            margin-right: 0;
+            margin-left: 0;
+            margin-bottom: 10px;
+            font-size: 69px;
+            color: #ccc;
+        }
+        /* Exclamation animation end */
+
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-buttons button{
+            font-size: 16px;
+            border-radius: 2px;
+            background: rgb(13,0,45);
+            text-shadow: none;
+            border: none;
+            color: #ccc;
+            padding: 10px;
+            min-width: 100px;
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-buttons button:hover{
+            background: #ccc;
+            color: rgb(13,0,45);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-title-c{
+            font-family: Tahoma, Verdana, serif;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-content{
+            font-family: Tahoma, Verdana, serif;
+            text-align: justify;
+            font-size: 18px;
+        }
+        /* Targets content list item */
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-content li{
+            margin: 20px;
+        }
+        .jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-content-pane{
+        }
+    </style>
+
+<!-- FOR DTSEARCH -->
+<!-- START -->
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_help.html">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_pdfhelp.pdf">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_WebSearchForm.css">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_SearchResults.css">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_Utilities.js">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_SearchResults.js">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_WebSearchForm.js">
+<!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <!-- <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/searchforms/custom.css"> -->
+
+    <style type='text/css'>
+        body{
+            /*background-image:url(searchforms/images/bg-blue.jpg);*/
+            /*background-size: 100% auto;*/
+            background-position:center top;
+            background-color: #193C74;
+            background-repeat:no-repeat;
+            background-position:fixed;
+            /*font-family: "Trebuchet MS";*/
+            font-size:10px;
+            /*color:#FFFFFF;*/
+            margin:0px 0px 0px 0px;
+        }
+        .forms{
+            font-size:10px;
+            border:1px solid #000000;
+        }
+        #cont_left{
+            width: 250px;
+            height: 400px;
+            background-color: #fff;
+            margin-left: 3%;
+            margin-top: 12%;
+            position: relative;
+        }
+        #cont_main{
+            width: 900px;
+            height: 400px;
+            background-color: #fff;
+            top:153px;
+            left: 300px;
+            position: absolute;
+        }
+        table{
+            position: relative;
+            top: 3px;
+        }
+        #copyright{
+            position: fixed;
+            bottom:-1%;
+            right: 1%;
+            z-index: -10;
+        }
+        #bared{
+            position: fixed;
+            bottom:0px;
+            right: 0px;
+            z-index: -9;
+            background-color: #000;
+            width: 2000px;
+            height: 20px;
+            padding-bottom: 2px;
+            padding-right: 2px;
+        }
+        iframe{
+            display:block;
+        }
+        /*change font size from 60px to 40px*/
+        div#blog-line h1 a {font-family: Georgia, serif; font-size:40px;  color:#fff;} 
+
+        /*change font size from 40px to 14px, letter spacing from -2px to 1px*/
+        div#blog-line h1 {font:14px Arial, serif; padding:20px 0; margin:0; color:#fff; letter-spacing:1px;}
+    </style>
+    <script>
+        // this deletes the cookie when called
+        function Delete_Cookie( name, path, domain ) {
+        if ( Get_Cookie( name ) ) document.cookie = name + "=" +
+        ( ( path ) ? ";path=" + path : "") +
+        ( ( domain ) ? ";domain=" + domain : "" ) +
+        ";expires=Thu, 01-Jan-1970 00:00:01 GMT";
+        }
+    </script>
+<!-- FOR DTSEARCH -->
+<!-- END -->
+<script>
+
+</script>
+
+</head>
+<!-- <body onLoad="Delete_Cookie( name, path, domain )"> -->
+<body>
+
+<div id="outline">
+<div id="blog-line">
+    <!-- blog title and tag line -->
+    <h1><a href="https://elibrary.judiciary.gov.ph/">Supreme Court E-Library</a> <br /> Information At Your Fingertips</h1> 
+</div>
+
+<!-- page navigation -->
+<div id="nav" class="clearfix">
+    <ul class="sf-menu">
+        <!--Comment out to remove Home in the header
+        <li class="page_item "><a href="http://10.10.100.51">Home</a></li>-->
+        <li class="page_item page-item-11 current_page_item"><a href="https://elibrary.judiciary.gov.ph/">HOME</a></li>
+        <!-- <li class=""><a href="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/2023 Bar Passers.pdf">2023 Bar Passers</a></li> -->
+        <!-- <li class="page_item page-item-92"><a href="https://elibrary.judiciary.gov.ph/secquestion/secquestion_main">REGISTER HERE</a></li> -->
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/philippinereports">PHILIPPINE REPORTS E-BOOKS</a>
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/republic_acts">REPUBLIC ACTS</a>
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/chiefjusticelist/">CHIEF JUSTICES</a> 
+   <!-- <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/scjmain">JUDICIARY MEMORABILIA HALL</a> -->
+            <ul class="children">
+				 <!--<li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/incumbentjusticelist/">Incumbent Justices</a></li>-->
+				 <!--<li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/chiefjusticelist/">Chief Justices</a></li>-->
+                <!-- <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/associatejusticelist">Associate Justices</a></li> -->
+            </ul> 
+        </li>
+        <li class="page_item page-item-94"><a href="https://elibrary.judiciary.gov.ph/advisory/newsandadvisories/">NEWS & ADVISORIES</a></li>
+        <!--<li class="page_item page-item-544"><a href="links/">Links</a></li>-->
+        <li class="page_item page-item-546"><a href="https://elibrary.judiciary.gov.ph/sitemap/sitemap_main">SITE MAP</a></li>
+        <!--<li class="page_item page-item-548"><a href="feedback/">Feedback</a></li>-->
+        <li class="page_item page-item-84"><a href="https://elibrary.judiciary.gov.ph/aboutus/aboutus_main">ABOUT US</a>
+            <ul class='children'>
+                <li class="page_item page-item-86"><a href="https://elibrary.judiciary.gov.ph/aboutus/scelibrary">The Supreme Court E-Library</a></li>
+            <!-- <li class="page_item page-item-88"><a href="https://elibrary.judiciary.gov.ph/aboutus/elib_history">History of the E-Library</a></li> -->
+                <li class="page_item page-item-90"><a href="https://elibrary.judiciary.gov.ph/aboutus/elibrary_team">The E-Library Development Team</a></li>
+            </ul>
+        </li>
+        <!-- <li class="page_item page-item-548"><a href="https://elibrary.judiciary.gov.ph/contactus/contactus_main">CONTACT US</a></li> -->
+         
+    </ul>
+    <ul id="mail_rss">
+    <!--<li><a href="feed/">RSS</a></li>-->
+    </ul>           
+    <!-- ending header template -->
+</div>
+
+<div id="content" class="clearfix">
+<div id="right">
+<!-- FOR Toggle posts-->
+<p id="toggle-all"><a href="#" id="toggle" class="hide-all">Toggle posts</a></p>
+<!-- For FONT-SIZE changer  -->
+<p id="font-resize">
+<a id="default" href="#">A </a><a id="larger" href="#">A+ </a><a id="largest" href="#">A++</a>
+</p>
+<!-- widget -->
+
+<!---02/28/2022--->
+<!-- Search button only appears when not in the search page. -->
+<div id="wp_sidebarlogin-3" class="widget">
+    <p>
+        <!-- <STRONG>TO START</STRONG> click <STRONG>E-Library Search</STRONG>. -->
+        <center>
+            <b>CLICK THE IMAGE TO SEARCH</b>
+            <a href="https://elibrary.judiciary.gov.ph/search" target="_self">
+                <img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/search_button.png"  alt="Elibrary Search"  title="E-Library Search" />
+            </a>
+        </center>
+  </p>
+</div>
+
+<!-- For Advisory
+<div id="container_faq">
+
+    <table border='0'>
+    <tr valign='center'>
+        <td>ADVISORY:</td>
+    </tr>
+    <tr valign='center'>
+        <td><div align='justify'>The Supreme Court E-Library will undergo a system
+		maintenance on March 28-31, 2024 and will be inaccessible during this period.<br><br>
+		Thank you for your understanding!<br><br></div></td>
+		
+    </tr>   
+</table>
+</div>
+<br>
+-->
+
+
+<div id="container_faq">
+    <center>
+        <!--[<A HREF="https://elibrary.judiciary.gov.ph/secquestion/secquestion_main"><b>REGISTER</b></A>]  | [<A HREF="https://elibrary.judiciary.gov.ph/aboutus/faq"><b>FAQs</b></A>]
+        <b>CONTACT US</b><br>
+        <STRONG>(02)8524-2706</STRONG>-->
+    </center>
+    <table border='0'>
+    <tr valign='center'>
+        <td>CONTACT:</td>
+    </tr>
+    <tr valign='center'>
+        <td>Supreme Court of the Philippines <br>
+		    Library Services,<br> 
+			Padre Faura, Ermita, Manila, Philippines 1000</td>
+    </tr>
+    <tr valign='center'>
+        <td>(632) 8524-2706</td>
+    </tr>
+    <tr valign='center'>
+        <td>libraryservices.sc@judiciary.gov.ph<br></td>
+    </tr>
+</table>
+</div>
+
+<br>
+<div id="container_seal">
+
+<center><a href="https://npcregistration.privacy.gov.ph/certificate/organizationRegistration/64a7c5e47c2074390ec3ccb5" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/CORSeal.jpg"/></a></center>
+   
+</div>
+
+<div class="widget_quick">
+    
+<img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/header.png"/></a>
+    
+<a href="http://sc.judiciary.gov.ph/" title="Supreme Court of the Philippines" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/sc.png"  alt="Supreme Court of the Philippines"  title="Supreme Court of the Philippines" /></a>
+
+<a href="http://ca.judiciary.gov.ph/" title="Cour of Appeals" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/ca.png"  alt="Cour of Appeals"  title="Cour of Appeals" /></a>
+
+<a href="http://sb.judiciary.gov.ph/" title="Sandiganbayan" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/sb.png"  alt="Sandiganbayan"  title="Sandiganbayan" /></a>
+
+<a href="http://cta.judiciary.gov.ph/" title="Court of Tax Appeals" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/cta.png"  alt="Court of Tax Appeals"  title="Court of Tax Appeals" /></a></li>
+
+<a href="http://jbc.judiciary.gov.ph/" title="Judicial and Bar Council" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/jbc.png"  alt="Judicial and Bar Council"  title="Judicial and Bar Council" /></a>
+
+<a href="http://oca.judiciary.gov.ph/" title="Office of the Court Administrator" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/oca.png"  alt="Office of the Court Administrator"  title="Office of the Court Administrator" /></a>
+
+<a href="http://philja.judiciary.gov.ph/" title="Philippine Judicial Academy" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/philja.png"  alt="Philippine Judicial Academy"  title="Philippine Judicial Academy" /></a>
+
+<!--
+<a href="http://pmc.judiciary.gov.ph/" title="Philippine Meditation Center" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/pmc.png"  alt="Philippine Meditation Center"  title="Philippine Meditation Center" /></a>
+-->
+
+</div>
+
+<div id="linkcat-5" class="widget"><h4>Foreign Supreme Courts</h4>
+    <ul class='xoxo blogroll'>
+<li><a href="http://www.scourt.go.kr" target="_blank">Korea, South</a></li>
+<li><a href="http://www.kehakiman.gov.my/jugdment/fc/latest.shtml" target="_blank">Malaysia</a></li>
+<li><a href="http://www.supcourt.gov.sg/" target="_blank">Singapore</a></li>
+<li><a href="http://www.supremecourtus.gov/" target="_blank">United States of America</a></li>
+
+    </ul>
+</div>
+</div>
+<div id="left">
+<div class="single_content">
+<br>    
+<div align='right'><img src='https://elibrary.judiciary.gov.ph/assets/images/printer.png'>&nbsp;&nbsp;<a href='https://elibrary.judiciary.gov.ph/thebookshelf/showdocsfriendly/2/83125' target='_blank'>View printer friendly version</a></div>
+<br>
+   
+				114 OG No. 24, 4161 (June 11, 2018)
+				<BR><BR>
+				<CENTER>				
+				<H2 style='background-color:#cccccc;padding-top:10px;padding-bottom:10px;'>
+				[ REPUBLIC ACT NO. 11032, May 28, 2018 ]</H2>
+				<H3>AN ACT PROMOTING EASE OF DOING BUSINESS AND EFFICIENT DELI VERY OF GOVERNMENT SERVICES, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 9485, OTHERWISE KNOWN AS THE ANTI-RED TAPE ACT OF 2007, AND FOR OTHER PURPOSES</H3>
+				</CENTER>
+				<BR><BR><div align="justify"><em>Be it enacted by the Senate and House of Representatives of the </em><em> Philippines in Congress assembled;</em><br><p> SECTION 1. Section 1. Republic Act No. 9485, otherwise known as the "Anti-Red Tape Act of 2007", <em>in </em>hereby amended to read as follows:</p><blockquote><p> "SECTION 1. <em>Short Title. - </em>This Act shall be known as the Ease of Doing Business and Efficient Government Service Delivery Act of 2018.''</p></blockquote><p> SEC. 2. Section 2 of the same Act is hereby amended to read as follows:</p><blockquote><p> "SEC 2. <em>Declaration of Policy. </em>It is hereby declared the policy of the State to promote integrity, accountability, proper management of public affairs and public property as well as to establish effective practices, aimed at efficient turnaround of the delivery of government services and the prevention of graft and corruption in government. Towards this end. the State shall maintain honesty and responsibility among its public officials and employees, and shall take appropriate measures to promote transparency in each agency with regard to the manner of transacting with the public, which shall encompass a program for the adoption of simplified requirements and procedures that, will reduce red tape and expedite business and nonbusiness related transactions in government."</p></blockquote><p> SEC. 3. Section 3 of the same Act is hereby amended to read as follows:</p><blockquote><p> "SEC. 3.<em> Coverage. </em>- This Act shall apply to all government offices and agencies including local government units (LGUs), government-owned or -controlled corporations and other government instrumentalities, whether located in the Philippines or abroad, that provide services covering business and nonbusiness related transactions as defined in this Act."</p></blockquote><p> SEC. 4. Section 4 of the same Act is hereby amended to read as follows:</p><blockquote><p> "SEC. 4. <em>Definition of Terms. </em>As used in this Act, the following terms are defined as follows:</p><p> “(a) <em> Action </em> refers to the written approval or disapproval made by a government office or agency on the application or request submitted by an applicant or requesting party for processing:</p><p> “(b) <em>Business One Stop Shop (BOSS) - </em>a single common site or location, or a single online website or portal designated for the Business Permit and Licensing System (BPLS) of an LGU to receive and process applications, receive payments, and issue approved licenses, clearances, permits, or authorizations:</p><p> "(c) <em>Business-related transactions - </em>a set of regulatory requirements that a business entity must comply with to engage, operate or continue to operate a business, such as, but not limited to, collection or preparation of a number of documents, submission to national and local government authorities, approval of application submitted., and receipt of a formal certificate or certificates, permits, licenses which include primary and secondary, clearances and such similar authorization or documents which confer eligibility to operate or continue to operate as a legitimate business;</p><p> "(d) <em>Complex transactions </em>- applications or requests submitted by applicants or requesting parties of a government office which necessitate evaluation in the resolution of complicated issues by an officer or employee of said government office, such transactions to be determined by the office concerned:</p><p> "(e) <em>Fixer </em>- any individual whether or not officially involved in the operation of a government office or agency who has access to people working therein, and whether or not in collusion with them, facilitates speedy completion of transactions for pecuniary gain or any other advantage or consideration;</p><p> "(f) <em>Government service </em>- the process or transaction between applicants or requesting parties and government offices or agencies involving applications tor any privilege, right, reward, license, clearance, permit or authorization, concession, or for any modification, renewal or extension of the enumerated applications or requests which are acted upon in the ordinary course of business of the agency or office concerned;</p><p> "(g) <em>Highly technical application </em>- an application which requires the use of technical knowledge, specialized skills and/or training in the processing and/or evaluation thereof;</p><p><em> "</em>(h)<em> Nonbusiness transactions </em> - all other government transactions not falling under Section 4 (c) of this Act:</p><p> "(i) <em>Officer or employee </em>a person employed in a government office or agency required to perform specific duties and responsibilities related to the application or request submitted by an applicant or requesting party for processing;</p><p> "(j) <em>Processing time </em>- the time consumed by an LGU or national government agency (NGA) from the receipt of an application or request with complete requirements, accompanying documents and payment of fees to the issuance of certification or such similar documents approving or disapproving an application or request;</p><p> "(k)<em> Red tape </em> - any regulation, rule, or administrative procedure or system that is ineffective or detrimental in achieving its intended objectives and, as a result, produces slow, suboptimal. and undesirable social outcomes;</p><p> "(1) <em> Regulation </em> - any legal instrument that gives effect to a government policy intervention and includes licensing, imposing information obligation, . compliance to standards or payment of any form of fee, levy, charge or any other statutory and regulatory requirements necessary to carry out activity; and</p><p>"(m) <em>Simple transactions - </em>applications or requests submitted by applicants or requesting parties of a government office or agency which only require ministerial actions on the part of the public officer or employee, or that which present only inconsequential issues for the resolution by an officer or employee of said government office.”<br></p></blockquote><p> SEC. 5. Section 5 of the same Act is hereby amended to read as follows;</p><blockquote><p> "SEC. 5. <em>Reengineering of Systems and </em><em> Procedures. </em> - All offices and agencies which provide government services are hereby mandated to regularly undertake cost compliance analysis, time and motion studies, undergo evaluation and improvement of their transaction systems and procedures and reengineer the same if deemed necessary to reduce bureaucratic red tape and processing time.</p><p> "The Anti-Red Tape Authority, created in this Act, shall coordinate with all government offices covered under Section 3 of this Art in the review of existing laws, executive issuances and local ordinances, and recommend the repeal of the same if deemed outdated, redundant, and adds undue regulatory burden to the transacting public.</p><p> "All proposed regulations of government agencies under Section 8 of this Act shall undergo regulatory impact assessment to establish if the proposed regulation does not add undue regulatory burden and cost to these agencies and the applicants or requesting parties: <em>Provided, </em>That when necessary, any proposed regulation may undergo pilot implementation to assess regulatory impact.</p><p> "'Upon effectivity of this Act, all LGUs and NGAs are directed to initiate review of existing policies and operations and commence with the reengineering of their systems and procedures in compliance with the provisions of this Act, pending the approval of the implementing: rules and regulations (IRR) thereof,"</p></blockquote><p> SEC. 6. Section 6 of the same Act is hereby amended to read as follows:</p><blockquote><p> "SEC. 6. <em>Citizen's Charter. - </em>All government agencies including departments, bureaus, offices, instrumentalities, or government-owned and/or -controlled corporations, or LGUs shall set up their respective most current, and updated service standards to be known as the Citizen's Charter in the form of information billboards which shall be posted at the main entrance of offices or at the most conspicuous place, in their respective websites and in the form of published materials written either in English, Filipino, or in the local dialect, that detail;</p></blockquote><blockquote><p> "(a) A comprehensive and uniform checklist of requirements for each type of application or request;</p><p> “(b) The procedure to obtain a particular service;</p><p> "(c) The person/8 responsible for each step:</p><p> “(d) The maximum time to conclude the process; <br></p><p> “(e) The document/s to be presented by the applicant or requesting party, if necessary;</p><p> "(f) The amount of fees, if necessary; and <br><br>"(g) The procedure for filing complaints."</p></blockquote><p> SEC. 7. A new Section 7 is hereby inserted after Section 6 of the same Act to read as follows:</p><blockquote><p> “SEC. 7. Zero-Contract Policy.- Except during the preliminary assessment of the request and evaluation of sufficiency of submitted requirements, no government officer or employee shall have any contact, in any manner, unless strictly necessary with any applicant or requesting party concerning an application or request. Once the Department of Information and Communications Technology (DICT) has completed a web-based software enabled business registration system that is acceptable to the public as mandated under Section 26 of this Act, all transactions shall be coursed through such system. All government agencies including LGUs shall adopt a zero-contact policy.”</p></blockquote><p> SEC. 8. Section 7 of' the same Art us hereby renumbered as Section 8 to read as follows:</p><blockquote><p> "SEC. 8. <em>Accountability of Heads of Offices and </em><em> Agencies, </em> The head of the office or agency shall be primarily responsible for the implementation of this Act and shall be held accountable to the public in rendering fast efficient, convenient and reliable service. All transactions and processes are deemed to have been made with the permission or clearance from the highest authority having jurisdiction over the government office or agency concerned."</p></blockquote><p> SEC. 9. Section 8 of the same Act is hereby amended and renumbered as Section 9 to read as follows;</p><blockquote><p> "SEC. 9. <em>Accessing Government Services.-</em> The following shall be adopted by all government offices and agencies:</p><p> "(a) Acceptance of Applications or Requests. -</p><p> "(1) All officers or employees shall accept written applications, requests, and/or documents being submitted by applicants or requesting parties of the offices or agencies.</p><p>"(2) The receiving officer or employee shall perform a preliminary assessment of the application or request submitted with its supporting documents to ensure a more expeditious action on the application or request. The receiving officer or employee shall immediately inform the applicant or requesting party of any deficiency in the accompanying requirements, which shall be limited to those enumerated in the Citizen's Charter. </p><p> "(3) The receiving officer or employee shall assign a unique identification number to an application or request, which shall be the identifying number for all subsequent transactions between the government and the applicant or requesting party regarding such specific application or request.</p><p> "(4) The receiving officer or employee shall issue an acknowledgement receipt containing the seal of the agency, the name of the responsible officer or employee, his/her unit and designation, and the date and tune of receipt of such application or request.</p><p> "(b) Action of Office. – </p><p> “(1) All applications or requests submitted shall be acted upon by the assigned officer or employee within the prescribed processing time stated in the Citizen’s Charter which shall not be longer than three (3) working days in the case of simple transactions and seven (7) working days in the case of complex transactions from the date the request and/or complete application or request was received;</p><p> "For applications or requests involving activities which pose danger to public health, public safety, public morals, public policy, and highly technical application, (he prescribed processing time shall in no case be longer than twenty (20) working days or as determined by the government agency or instrumentality concerned, whichever is shorter.</p><p> "The maximum time prescribed above may be extended only once for the same number of days, which shall be indicated in the Citizen's Charter. Prior to the lapse of the processing time, the office or agency concerned shall notify the applicant or requesting party in writing of the reason for the extension and final date of release of the government service/a requested. Such written notification shall be signed by the applicant or requesting party to serve as proof of notice.&nbsp; </p><p> "If the application or request for license, clearance, permit, certification or authorization shall require the approval of the local <em>Sangguniang Bayan, </em><em> Sanggunuing Panlungsod, </em> or the <em>Sangguniang </em><em> Panlalawigan </em> as the ease may be the <em>Sanggunian </em> concerned shall foe given a period of forty-five (45) working days to act on the application or request, which can be extended for another twenty (20) working days. If the local <em>Sanggiunian </em>concerned has denied the application or request, the reason for the denial, as well as the remedial measures that may be taken by the applicant shall be. cited by the concerned <em>Sanggunian.</em></p><p> "In cases where the cause of delay is due to <em> force majeure </em> or natural or man-made disasters, which result to damage or destruction of documents, and/or system failure of the computerized or automatic processing, the prescribed processing times mandated in this Act shall be suspended and appropriate adjustments shall be made.</p><p> ''(2) No application or request shall be returned to the applicant or requesting party without appropriate action. In case an application or request is disapproved, the officer or employee who rendered the decision shall send a formal notice to the applicant or requesting party within the prescribed processing time, stating therein the reason for the disapproval. A finding by a competent authority of</p><p> A violation of any or other laws by the applicant or requesting party shall constitute a valid ground for the disapproval of the application or request, without prejudice to other grounds provided in this Act or other pertinent laws. </p><p> “(c) Denial of application or Request for Accesss to Government Service.-Any denial of application request for access to government service shall be fully explained in writing, stating the name of the person making the denial and the grounds upon which such denial is based. Any denial of application or request is deemed to have been made with the permission or clearance from the highest authority having jurisdiction over the government office or agency concerned. </p><p> "(d) Limitation of Signatories. - The number of signatories in any document shall be limited to a maximum of three (3) signatures which shall represent; officers directly supervising the office or agency concerned: <em>Provided, </em>That in case the authorized signatory is on official business or official leave, an alternate shall be designated as signatory. Electronic signatures or pre-signed license, clearance, permit, certification or authorization with adequate security and control mechanism may be used.</p><p> “(e) Electronic Versions of Licenses, Clearances, Permits, Certifications or Authorizations.- All government agencies covered under Section 3 of this Act shall, when applicable, develop electronics versions of licenses, clearances, permits, certifications or authorizations with the same level of authority as that of the signed hard copy, which may be printed by the applicants or requesting parties in the convenience of their offices.</p><p> "(f) Adoption of Working Schedules to Serve Applicants or Requesting Parties. - Heads of offices and agencies which render government services shall adopt appropriate working schedules; to ensure that all applicants or requesting parties who are within their premises prior to the end of official working hours are attended to and served even during lunch break and after regular working hours.&nbsp; </p><p> "(g) Identification Card. - All employees transacting with, the public shall be provided with an official identification card which shall be visibly worn during office hours.</p><p> " (h) Establishment of Public Assistance/ Complaints Desk. - Each office or agency .shall establish a public assistance/complaints desk in all their offices."</p></blockquote><p> SEC. 10. Section 9 of the same Art is hereby amended and renumbered as Section 10 to read <em>m </em>follows:</p><blockquote><p> "SEC, 10. <em>Automatic Approval or Automatic </em><em> Extension of License, Clearance, Permit, Certification </em><em> or Authorization. </em> If a government, office or agency fails to approve or disapprove an original application or request for issuance of license, clearance, permit, certification or authorization within the prescribed processing time, said application or request shall be deemed approved: <em>Provided, </em>That all required documents have been submitted and all required fees and charges have been paid. The acknowledgement receipt together with the official receipt for payment of all required fees issued to the applicant or requesting party shall be enough proof or has the same force and effect of a license, clearance, permit, certification or authorization under this automatic approval mechanism.</p><p> “If a government office or agency fails to act on an application or request for renewal of a license, clearance, permit, certification or authorrzation subject for renewal within thy prescribed processing tune, said license, clearance, permit, certification or authorization shall automatically be extended: <em>Provided, </em>That the Authority, in coordination with the Civil Service Commission (CSC), Department of Trade and Industry (DTI). Securities and Exchange Commission (SEC), Department of the Interior and Local Government (DILG) and other agencies which shall formulate the IRR of this Act, shall provide a listing of simple, complex, highly technical applications, and activities which pose danger to public health, public safety, public morals or to public policy."</p></blockquote><p> SEC. 11. New sections to be numbered as Sections 11, 12 , 13, 14, 15. 16, .17, 18 and 19 are hereby inserted after Section 9 of the same Act, to read as follows:</p><blockquote><p> "SEC. 11. <em>Streamlined Procedures for the </em><em> Issuance of Local Business Licenses. Clearances, </em><em> Permits, Certifications or Authorizations. </em> - The LGUs are mandated to implement the following revised guidelines in the issuance of business licenses, clearances, permits, certifications or authorizations:</p><p> "(a) A<strong></strong> single or unified business application form shall be used in processing new applications for business permits and business renewals which consolidates all the information of the applicant or requesting party by various local government departments, such as, but. not limited to, the local taxes and clearances, building clearance, sanitary permit, zoning clearance, and other specific LGU requirements, as the case may be. including the fire clearance from the Bureau of Fire Protection (BFP). The unified form shall be made available online using technology-neutral platforms such as, but not limited to. the central business portal or the city/ municipality's website and various channels for dissemination. Hard copies of the unified forms shall likewise be made available at all times in designated areas of the concerned office and/or agency.</p><p> "(b) A one-stop business facilitation service. hereinafter referred to as the business one stop shop. (BOSS) for the city/municipality's business permitting and licensing system to receive and process manual and/or electronic submission of application for license-, clearance, permit, certification or authorization shall be established within the cities/municipalities' <em>Negosyo Center </em>as provided for under Republic Act No. 10644, otherwise known as the "'Go Negosyo Act". There shall be a queuing mechanism in the BOSS to better manage the flow of applications among the LGUs ’ departments receiving and processing applications. LGUs shall implement colocation of the offices of the treasury, business permits and Licensing office, zoning office, including the BPP, and other relevant city/municipality offices/ departments, among others, engaged in starting a business, dealing with construction permits.</p><p> "(c) Cities/Municipalities are mandated to automate their business permitting and licensing' system or set up an electronic BOSS within a period of three (3) years upon the effectivity of this Act for a more efficient business registration processes, Cities/Municipalities with electronic BOSS shall develop electronic versions of licenses, clearances, permits, certifications or authorizations with the same level of authority, which may be printed by businesses in the convenience of their offices. The DICT shall make available to LGUs the software for the computerization of the business permit and licensing system. The DICT, DTI, and DILG, shall provide technical assistance in the planning and implementation of a computerized or software-enabled business permitting and licensing system.</p><p> "(d) To lessen the transaction requirements, other local clearances such as, but not limited to, sanitary permits, environmental and agricultural clearances shall be issued together with the business permit.</p><p> "(e) Business permits shall be valid for a period of one (l) year. The city/municipality may have the option to renew business permits within the first month of the year or on the anniversary date <em>of </em>the issuance of the business permit.</p><p> "(f) Barangay clearances and permits related to doing business shall be applied, issued, and collected at the city/municipality in accordance with the prescribed processing time of this Act: <em>Provided, </em> That the share in the collections shall he remitted to the respective barangays.</p><p> "The pertinent provisions of Republic Act No. 7160, otherwise known as "The Local Government Code of 1991", specifically Article IV, Section 152(c) is hereby amended accordingly."</p><p> "SEC. 12. <em>Streamlined Procedures for Securing </em><em> Fire Safety Evaluation Clearance (FSEC), Fire </em><em> Safety Inspection Certificate (FSIC), and </em><em> Certification of Fire Incidents for Fire Insurance. -</em> For the issuance of FSEC, FSIC, and certification of fire incidents, the following shall be adopted to make business permitting more efficient:</p><p> “(a) Issuance of FSEC and FSIC shall in no ease be longer than seven (7) working days:</p><p> "(b) For new business permit application, the FSIC already issued during the occupancy permit, stage shall be sufficient as basis for the issuance of the FSIC for a business entity as a requirement for the business permit;</p><p> "(c) For renewal of business permit, the BFP shall, within three (3) working days from application, present the FSIC to the city/municipality, either thru the copy of the FSIC or the negative/positive list<em>: Provided</em>, That the business entity shall inform the BFP and submit the necessary documentary requirements if renovations, modifications .or any form of alterations are made to the original building structure thirty (30) working days before the expiration of the business permit:</p><p> "(d) If the BFP fails to furnish the city/ municipality with an FSIC or to inform the same through the negative/positive list within three (3) working days from the application of business renewal, the business entity shall be deemed to have a temporary valid FSIC and, therefore, shall serve as the basis for the automatic renewal of the business permit:</p><p> “(e) Issuance of the certification of fire incident for fire insurance purposes shall in no case be longer than twenty (20) working days, and may be extended only once for another twenty (20) working days;</p><p> "(f) The BFP or any of its officials or employees shall not sell, offer to sell, or recommend specific brands of fire extinguishers and other fire safety equipment to any applicant or requesting party or business entity. Any violation thereof shall be punishable by imprisonment of one (1) year to six (6) years and a penalty of not less than Five hundred thousand pesos (P500.000.00). but not mare than Two million pesos (P2.000,000.00):</p><p> "(g) The BFP shall colocate with the BOSS or in an appropriate area designated by the city/municipality within its premises to assess and collect the fire safety inspection fees;</p><p> "(h) The BFP may enter into agreements with cities/municipalities, allowing the latter to be deputized as assessors and/or collecting agents for the fire safety inspection fees: and</p><p> ''(i) The BFP shall develop and adopt an online-or electronic mechanism in assessing fees, collecting/accepting payments and sharing/exchange of other relevant data on business permit processing.</p><p> "The pertinent provisions of Republic Act No. 9514. otherwise known as the "Revised Fire Code of the Philippines of 2008", are hereby amended accordingly."</p><p> “SEC. 13. <em>Central Business Portal (CBP). - </em>To eliminate bureaucratic red tape, avert graft and corrupt practices and to promote transparency and sustain ease of doing business, the DICT shall be primarily responsible in establishing, operating and maintaining a CBP or other similar technology, as the D1CT may prescribe.</p><p> "The CBP shall serve as a central system to receive applications and capture application data involving business-related transactions, including primary and secondary licenses, and business clearances, permits, certifications or authorizations issued by the LGUs: <em>Provided, </em>That the CBP may also provide links to the online registration or application systems established by NGAs.</p><p> "The DICT, upon consultation with the National Privacy Commission (NPC), NGAs and LGUs shall issue rules and guidelines on the following: (a) the establishment, operation and maintenance of the CBP; and (b) the use of electronic signatures.</p><p> "The DICT is hereby mandated to implement: an Interconnectivitv Infrastructure Development Program for interconnectivity between and among NGAs and LGUs.</p><p> "The DICT. in coordination with other concerned NGAs and LGUs, shall also conduct. information dissemination campaigns aimed towards raising public awareness on the existence of the CBP and the improved access to and effective utilization of the program.''</p><p> "SEC. 14. <em>Philippine Business Databank (PBD). </em> — Within a period of one (1) year from the effeetivsty of this Act. the DICT, in coordination with the concerned agencies, shall establish, manage and. maintain a PBD which shall provide the concerned NGAs and LGUs access to data and information of registered business entities for purposes of verifying the validity, existence of and other relevant information pertaining to business entities. All concerned NGAs and LGUs shall either link their own database with the system or periodically submit to the system updates relevant to the information registered with them.</p><p> "The DICT. in consultation with the DTI. SEC. Cooperative Development Authority (CDAs NPC, DILG. LGUs, and other concerned agencies, shall issue the IRR on the development, management, operation and maintenance of the PBD within three (3) months from the effectivity of this Act.</p><p> "Documents already submitted by an applicant or requesting party to an agency which has access to the PBD shall no longer be required by other NUAs and LG Us having the same access. Documents or information shall be crosschecked and retrieved in the PBD.</p><p> "At the local government level, the city or municipal business process and licensing office shall not require the same documents already provided by an applicant or requesting party to the local government departments in connection with other business-related licenses, clearances, permits, certifications or authorizations such as, but not limited to, tax clearance, occupancy permit and barangay clearance,"</p><p> "SEC. 15. <em>In-terconnectiviiy Infrastructure </em><em> Development, </em> In order to expedite the processing of licenses, clearances, permits, certifications or authorizations, the Authority, together with the DICT, shall develop a fast and reliable interconnectivity infrastructure. In relation to this, the processing and approval of licenses, clearances, permits, certifications or authorizations for the installation and operation of tele-communication, broadcast towers, facilities, equipment and service shall be:</p><p> "'(a) a total of seven (7) working days for those issued by the barangay:</p><p> "(b) a total of seven (7) working days for those issued by LGUs; and</p><p> "(c) seven (7) working days for those issued by NGAs, '</p><p> “If the granting authority fails to approve or disapprove an application for a license, clearance, permit, certification or authorization within the prescribed processing time, said application deemed approved: Provided, That when the appropriate local legislative body is necessary, a non extendible period of twenty (20) working days is hereby prescribed. </p><p> "For homeowners and other community clearances, the officers of the homeowners association shall be given ten (10) working days to refer the application to the members of the association pursuant to Section 10(k) of Republic Act No. 9901. otherwise known as the "Magna Carta for Homeowners and Homeowners Associations'": <em> Provided, </em> That a nonextendible period of thirty (30) working days is granted the homeowners association to give its consent or disapproval: <em>Provided, further, </em>That in case of disapproval, the granting authority shall notify the applicant or requesting party within the prescribed period of the reason/s for disapproval as well as remedial measures-" that may be taken by the applicant or requesting party.</p><p> “Within three- (3) months upon the approval of the IRR of this Art, the Authority, in coordination with the DICT. shall review and recommend the repeal of outdated, redundant and unnecessary licenses, clearances, permits, certifications or authorizations being required by NGAs, LGUs, and private entities.”</p><p> “SEC. 16. <em>Anti-Red Tape Unit in the Civil </em><em> Service Communion (CSC). - </em> The CSC shall maintain an ants-red tape unit in its central and all its regional offices, utilize Report Card Survey findings for purposive- and integrated government- wide human resource systems and programs toward efficient delivery of government service as contemplated in this Act: and receive, review, hear, and decide on complaints on erring government employees and officials and noncompliance with the provisions of this Act."</p><p> "SEC. 17. <em>Anti-Red Tape Authority. - </em>To ensure the attainment of the objectives of this Act. there is hereby created the Ants-Red Tape Authority, herein referred to as the Authority, which shall be organized within six (6) months after the effectivity of this Act. The Authority shall he attached to the Office of the President.</p><p> "The Authority shall have the following powers and functions:</p><p> "(a) Implement and oversee a national policy on anti-red tape and ease of doing business:</p><p><em> "</em>(b)&nbsp; Implement various ease of doing business and anti-red tape reform initiatives aimed at improving the ranking of the Philippines;</p><p> "(c) Monitor and evaluate the compliance of agencies covered under Section 3 of tins Act, and issue notice of warning to erring and/or noncomplying government employees or officials;</p><p> "(d) Initiate investigation, <em>motu proprio </em>or upon receipt of a complaint, refer the same to the appropriate agency, or file cases for violations of this</p><p> "(e) Assist complainants in filing necessary ease with the CSC, the Ombudsman and other appropriate courts, as the case may be:</p><p> "(f) Recommend policies, processes and systems to improve regulatory management to increase the productivity, efficiency, and effectiveness of business permitting and licensing agencies:</p><p> "(g) Review proposed major regulations of government agencies, using submitted regulatory impact assessments, subject to proportionality rules to be determined by the Authority;</p><p> "(h) Conduct regulatory management training programs to capacitate NGAs and LGUs to comply with sound regulatory management practices;</p><p> "(i) Prepare, in consultation with the appropriate agencies, regulatory management manuals for all government agencies and/or instrumentalities and LGUs:</p><p> "(j) Provide technical assistance and advisory opinions in the review of proposed national or local legislation, regulations or procedures;</p><p> "(k) Ensure the dissemination of and public access to information on regulatory management system and changes in laws and regulations relevant to the public by establishing the Philippine Business Regulations Information System:</p><p> "(l) Enlist the assistance of the CSC, DTI and other government agencies in the implementation of its powers and functions provided for in this Act; and</p><p> ''(m) Perform such acts as may be necessary to attain the objectives of this Act."</p><p> ''SEC. 18. <em>Composition of the Authority. - </em>The Authority shall be headed by a Director General to be appointed by the President of the Philippines upon effectivity of this Act. and such appointment shall be coterminous with the tenure of the President of the Philippines. The Director General shall enjoy the benefits, privileges, and emoluments equivalent to the rank of Secretary.</p><p> "The Director General shall oversee the day-to-day operations of the Authority. He/She shall be assisted by three (3) Deputy Directors General each for legal, operations, and administration and finance: <em>Provided, </em>That they are career officials as defined in existing laws, rules and regulations. The Deputy Directors General shall enjoy the benefits, privileges, and emoluments equivalent to the rank of Undersecretary and shall likewise be appointed by the President, of the Philippines.</p><p> "The Director General of the Authority, in consultation with the CSC, DTI and the Department. of Budget .and Management (DBM), shall determine the organizational structures including regional or field offices, qualification standards, staffing pattern and compensation of the newly created Authority in accordance with existing laws, rules and regulations:<em> </em><em>Provided, </em> That in the absence of regional or field offices, the Authority may deputize the regional personnel of the DTI to perform its powers and functions."</p><p> "SEC. 19. <em>Ease of Doing Business and Anti-Red </em><em> Tape Advisory Council. </em> - There is hereby created an Ease of Doing Business and Anti-Red Tape Advisory Council, herein referred to as the Council. It shall be composed of the Secretary of the DTI as Chairperson, the Director General of the Authority as Vice-Chairperson, the Secretaries of the DICT. DILG and Department of Finance (DOF), and two (2) representatives from- the private sector as members. The department secretaries may designate their representatives, who shall sit in a permanent capacity, with no less than Undersecretary in rank, and their acts shall be considered the acts of their principals. The private sector representatives shall be appointed by the President of the Philippines for a term of three (3) years, and may be reappointed only once, from the nominees submitted by reputable business groups or associations.</p><p> "The Council shall be the policy and advisory- body to the Authority. 'The Council shall formulate policies and programs that will continuously enhance and improve the country's competitiveness and ease of doing business. Towards this end, the Council shall have the following powers and functions:</p><p> "(a) Plan, draft and propose a national policy on ease of doing business and anti-red tape;</p><p> "(b) Recommend policies, processes and systems to improve regulatory management to increase the productivity, efficiency, and effectiveness of permitting and licensing agencies; <br></p><p> "(c) Design and identify systems that will continuously enhance and improve the delivery of services in government and ease of doing business in the country:</p><p> "(d) Authorize the creation or appointment of specific working groups or task forces in aid of the implementation of this Act;</p><p> "(e) Propose- legislation, amendments or modifications to Philippine laws related to anti-red tape and ease of doing business;</p><p> "(f) Periodically review and assess the country's competitiveness performance, challenges, and issues:</p><p> "(g) Provide technical assistance and advisory opinions in the review of proposed national or local legislation, regulations, or procedures;</p><p> "(h) Recommend to the Authority the issuance of the appropriate measures to promote transparency and efficiency in business practices and delivery of services in government; and</p><p> “(i) Perform such other functions as may be necessary or as may be directed by the President of the Philippines for the successful implementation to attain the objectives of this Act.</p><p> "The Authority shall serve as Secretariat to the Council to be headed by its Deputy Director General for operations.</p><p> "The National Competitiveness Council (NCC), created under Executive Order No. 44, Series of 2011, shall be renamed and reorganized as the Council. The pertinent provisions under the following presidential order: Executive Order No. 571, Executive Order No. 4-1, and Administrative Order No. 38 are hereby repealed accordingly."</p></blockquote><p> SEC. 12. Section 10 of the same Act is hereby amended and renumbered as Section 20 to read as follows:</p><blockquote><p> "SEC. 20. <em>Report Card Survey. - </em>All offices and agencies providing government services shall be subjected to a Report Card Survey to be initiated by the Authority, in coordination with the CSC, and the Philippine Statistics Authority (PSA), which shall be used to obtain feedback on how provisions in the Citizen's Charter and the provisions of this Act are being followed and how the agency is performing.</p><p> "The Report Card Survey .shall also be used to obtain information and/or estimates of hidden costs incurred by applicants <em>or </em>requesting parties to access government services' which may include, but is not limited to, bribes and payment to fixers. The result of the survey shall also become basis for the grant, of awards, recognition and/or incentives for excellent delivery of services in all government agencies.</p><p> "A feedback mechanism shall be established in all agencies covered by this Act and the results thereof shall he incorporated in their annual report"</p></blockquote><p> SEC. 13. Sections 11 and 12 of the same Act are hereby deleted, and replaced with new sections to be numbered as Sections 21 and 22, to read as<i><em> </em></i>follows:</p><blockquote><p> "SEC 21. <em>Violations und Persons Liable.-</em> Any person who performs or cause the performance of the following acts shall be liable:</p><p> "(a) Refusal to accept application or request with complete requirements being submitted by an applicant or requesting party without due cause:</p><p> "(b) Imposition of additional requirements other than those listed in the Citizen's Charter;</p><p> "(c) Imposition of additional costs not reflected in the Citizen's Charter;</p><p> "(d) Failure to give the applicant or requesting party a written notice on the disapproval of an application or request;</p><p> “(e) Failure to render government services within the prescribed processing time <em>on </em>any application or request without due cause;</p><p> “(f) Failure to attend to applicants or requesting parties who are within the premises of the office or agency concerned prior to the end of official working hours and during lunch break; and</p><p> "(g) Failure or refusal to issue official receipts:</p><p> "(h) Fixing and/or collusion with fixers' in consideration of economic and/or other gain or advantage."</p><p> "SEC. 22. <em>Penalties and Liabilities. </em>Any violations of the preceding actions will warrant the following penalties and liabilities.</p><p> “(a) First Offense: Administrative liability with six (6) months suspension: <em>Provided, however, </em>That in the case of fixing and/or collusion with fixers under Section 21(h), the penalty and liability under Section 22(b) of this Act shall apply.</p><p> "(b) Second Offense: Administrative liability and criminal liability of dismissal from the service, perpetual disqualification from holding public office and forfeiture of retirement, benefits and imprisonment of one (1) year to six (6) years with a fine of not less than Five hundred thousand pesos (P500.000.00), but not more than Two million pesos (P2,000,000.00).</p><p> "Criminal liability shall also be incurred through the commission of bribery, extortion, or when the violation was done deliberately and maliciously to solicit favor in cash or in kind. In such cases, the pertinent provisions of the Revised Penal Code and other special laws shall apply."</p></blockquote><p> SEC. 14. Section 13 of the same Act is hereby renumbered as Section 23 to read as follows:</p><blockquote><p> "SEC, 23. <em>Civil and Criminal Liability, Not </em><em> Barred. </em> - The finding of administrative liability under this Act shall not be a bar to the filing of criminal, civil or other related charges under existing laws arising from the same act or omission as herein enumerated."</p></blockquote><p> SEC. 15. Section 1.4 of the same Act is hereby amended and renumbered as Section 24 to read as follows:</p><blockquote><p> ''SEC. 24. <em>Administrative Jurisdiction. </em>- The administrative jurisdiction on any violation of the provisions of this Act shall be vested in either the CSC, or the Office of the Ombudsman as determined by appropriate laws and issuances,"</p></blockquote><p> SEC. 16, Section 15 of the same Act is hereby renumbered as Section 25, and all succeeding sections of the same Act are hereby deleted.</p><blockquote><p> "SEC. 25. <em>Immunity; Discharge of Co-Respondent / </em><em>Accused to be a Witness. </em><em> ...... </em> Any public official or employee or any person having been charged with another offense under this Act and who voluntarily gives information pertaining to an investigation or who willingly testifies therefore, shall be exempt from prosecution in the ease/s where his/her information and testimony are given. The discharge may be granted and directed by the investigating body or court upon the application or petition of any of the respondent/accused-informant and before the termination of the investigation.: <em>Provided, </em>That;</p><p> "(a) There is absolute necessity for the testimony of the respondent/accused-informant whose discharge is requested:</p><p> "(b) There is no other direct evidence available for the proper prosecution of the offense committed. except the testimony of said respondent/accused- informant;</p><p> "(c) The testimony of said respondent/accused- informant can be substantially corroborated m its material points;</p><p> "(d) The respondent/accused-informant has not been previously convicted of a crime involving moral turpitude; and</p><p> “(e) Said respondent/accused-informant does not appear to be the most guilty.</p><p> "Evidence adduced in support of the discharge shall automatically form part of the records of the investigation. Should the investigating body or court; deny the motion or request for discharge as a witness, his/her sworn statement shall be inadmissible as evidence/</p></blockquote><p> SEC. 17. New sections to be numbered as Sections 26. 11, 28, 29, 30, 31, 32 and 33 are hereby inserted after Section 15 of the same Act to read as follows:</p><blockquote><p> ''SEC. 26. <em>Transition from Manual </em>to <em>Soflware-</em><em> Enabled Business-Related Transactions. - </em> The DICT, in coordination with other concerned agencies, shall within three (3) years after the effectivity of this Act, automate business-related transactions by developing the necessary software and technology- neutral platforms and secure infrastructure that is web-based and accessible to the public. The DICT shall ensure that all municipalities and provinces classified as third (3rd), fourth (4 th). fifth (5 th) and sixth (6 th) class are provided with appropriate equipment and connectivity, information and communications technology platform, training and capability building to ensure the LGUs compliance with this Act."</p><p> "'SEC. 27. <em>Transitory Provisions. </em>-</p><p> "(a) The Director General of the Authority, in consultation with the DTI, shall determine the organizational structure and personnel complement of the Authority. To ensure continued implementation of ease of doing business and anti-red, tape reforms, the teams or units involved in regulatory improvement and/or ease of doing business-related programs of the DTI-Competitiveness Bureau shall serve as temporary secretariat of the Authority until such time that its organizational structure and personnel complement have been determined and filled up: <em>Provided, </em>That the staff of the DTJ- Competitiveness Bureau shall have the option to be absorbed or transferred laterally to the Authority without diminution of their rank, position, salaries and other emoluments once the staffing pattern and plantilla position of the Authority has been approved.</p><p> “(b) All regulatory management programs and anti-red tape initiatives across government agencies eha.il be gathered by the Authority. The DTI. CDA, NCC, DOF, Development Academy of the Philippines (DAP), and National Economic and Development; Authority (NEDA) shall submit to the Authority a report on the status of their respective projects related to regulatory management.</p><p> “(c) The Authority, in coordination with CSC and the Council, shall conduct an information dissemination campaign in all NGAs and LGUs to inform them of this Act amending Republic Act No. 9485, otherwise known as the Anti-Red Tape Act of 2007."</p><p> "SEC. 28. <em>Congressional Oversight Committee. </em><em> - </em> To monitor the implementation of this Act, there shall be created a Congressional Oversight Committee on Ease of Doing Business (COC-EODB), to be composed of five (5) members from the Senate, which shall include the Chairpersons of the Senate Committees on Trade and Commerce and Entrepreneurship, Civil Service, Government Reorganization and Professional Regulation, and Economic Affairs: and five (5) members from the House of Representatives which shall include the Chairpersons of the House Committees on Trade and Industry, Civil Service and Professional Regulation, Government Reorganization, and Economic Affairs. The COC-EODB shall be jointly chaired by the Chairpersons of the Senate Committee on Trade and Commerce and Entrepreneurship and the House of Representatives Committee on Trade and Industry: <em>Provided, </em>That the oversight committee shall cease to exist after five (5) years upon the effectivity of this Act.</p><p><strong> </strong>" The Secretariat of the COC-EODB shall be drawn from the existing personnel of the Senate and House of Representatives committees comprising the COC-EODB."</p><p> "SEC. 29. <em>Appropriations. </em>- The amount necessary to carry out the provisions of this Act shall be charged against the current year's appropriations of the concerned agencies. In addition, the amount of Three hundred million pesos (P300 , 000,000.00) as initial funding for the Authority to be charged against the unexpended Contingency Fund of the Office of the President is hereby appropriated. Thereafter, the amount needed for the implementation of this Act shall be included in the annual General Appropriations Act."' </p><p> "SEC. 30. <em>Implementing Rules and Regulations. </em><em> - </em> The Authority with the CSC and DTI, and in coordination with the DICT, DOF, DILG. NEDA, PSA, CDA. SEC, the Office of the Ombudsman. Housing and Land Use Regulatory Board (HLURB) and the Union of Local Authorities of the Philippines (ULAP). shall promulgate the necessary rules and regulations within ninety (90) working days from the effectivity of this Act."<br><br>“SEC. 31. Separability Clause- If any provision of this Act shall be declared invalid or unconstitutional, such declaration shall not affect the validity of the remaining provisions of this Act.”</p><p> "'SEC. 32. <em>Repealing Clause. </em>- All provisions of laws, presidential decrees, letters of instruction and other presidential issuances which are incompatible or inconsistent with the provisions of this Act are hereby deemed amended or repealed accordingly.”</p><p> "SEC, 33. <em>Effectivity. - </em>This Act shall take effect within fifteen (15) days following its publication in the <em>Official Gazette </em>or in two (2) national newspapers of general circulation."</p></blockquote><p> SEC. 18. <em>Effectivity. </em>- This Act snail take effect fifteen (15) days after its publication in the <em>Official Gazette </em>or in two (2) newspapers of general circulation.</p><p>Approved,</p><br><table  ="" width="100%" border="0"><tbody><tr valign="top"><td width="50%"><div align="center">(SGD.) P<strong>ANTALEON D. ALVAREZ</strong><br>Speaker of the House of Representatives</div></td><td width="50%"><div align="center">(SGD.) <strong>AQUILINO "KOKO" PIMENTEL III</strong><br>President of the Senate</div></td></tr></tbody></table><br>This Act which is a consolidation of Senate Bill No. 1311 and House Bill No. 6579 was finally passed by the Senate and the House of representatives on february 21, 2018 and February 27, 2018, respectively.<br><br><table  ="" width="100%" border="0"><tbody><tr valign="top"><td width="50%"><div align="center">(SGD.) <strong>CESAR STRAIT PAREJA</strong><br>Secretary General<br>House of Representatives</div></td><td width="50%"><div align="center">(SGD.) <strong>LUTGARDO B. BARBO</strong><br>Secretary of the Senate</div></td></tr></tbody></table><br><p>Approved: MAY 28 2018</p><br><p align="center">(SGD.) <strong>RODRIGO ROA DUTERTE</strong><br>&nbsp; President of the Philippines<br>&nbsp;</p><br><br></div>
+				  
+
+
+  
+</div>
+</div>
+</div>
+<!-- footer template -->
+<div id="appendix" class="clearfix">
+<div class="app_widget">
+<!-- sidebar_bottom_left -->
+</div>
+
+<!-- Comment out to remove Find Widget in sidebar bottom left-->
+<!--
+<div class="widget">
+<h4>Find it!</h4>
+-->
+
+<div id="credits"><center>&copy; Supreme Court E-Library 2019<br />
+This website was designed and developed, and is maintained, by the E-Library Technical Staff in collaboration with the Management Information Systems Office.</center></div>
+</div>
+
+</div>
+
+<!-- <script src="https://elibrary.judiciary.gov.ph/assets/js/jquery-3.3.1.js"></script> -->
+<!-- <script src="https://elibrary.judiciary.gov.ph/assets/js/jquery-confirm.min.js"></script> -->
+
+<!-- <script>
+var jq = jQuery.noConflict();
+    // Checks if first time to visit the site and displays a popup if it is.
+    if(sessionStorage.getItem('firstVisit')){
+        sessionStorage.setItem('firstVisit','1');
+    }else{
+        sessionStorage.setItem('firstVisit','0');
+    }
+    jq(document).ready(function(){
+        if(sessionStorage.getItem('firstVisit') === "0")
+        {
+            jq.alert({
+                icon: 'fas fa-exclamation-triangle',
+                title: 'NOTICE',
+                animation: 'scale',
+                closeAnimation: 'zoom',
+                animationBounce: 2.5,
+                animationSpeed: 500,
+                buttons:{
+                    gotIt: {
+                        text: '<b>Click Here!</b>',
+                    }
+                },
+                boxWidth: '40%',
+                useBootstrap: false,
+                content: ''+
+                '<ol>'+
+                '<li><i>(05-02-2019)</i> Registration for a new E-library account is currently unavailable. However, existing accounts may still be used and accessed. We apologize for any inconvenience.</li>'+						
+                '</ol>',
+                theme: 'custom',
+            });
+        }
+    });
+</script>-->
+
+</body>
+</html>

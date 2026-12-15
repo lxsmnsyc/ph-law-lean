@@ -230,6 +230,23 @@
       "evidence": "Lawphil page (data/lgc/sources/ra10742.html): Sec. 36 \"Sections 329, 423-439 of Republic Act No. 7160 ... are hereby repealed\", naming the sections as its own item; Sec. 37 takes effect fifteen (15) days after publication in the Official Gazette or in any two newspapers. E-Library line (data/lgc/sources/sc-elibrary-ra10742.html): Manila Bulletin and Philippine Star (January 20, 2016); 112 OG No. 9, 1018 (February 29, 2016). Two newspapers on 2016-01-20 meet the clause, so 2016-01-20 plus fifteen days is 2016-02-04. Lexifina counts from the Official Gazette (2016-03-15); see data/dates-check.json."
     },
     {
+      "id": "ra11032",
+      "title": "Ease of Doing Business and Efficient Government Service Delivery Act of 2018: amends Sec. 152(c) of RA 7160 (barangay clearances)",
+      "kind": "RA",
+      "number": "11032",
+      "approved": "2018-05-28",
+      "effective": "2018-06-26",
+      "changes": [
+        {
+          "article": "152",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2018/ra_11032_2018.html",
+      "sha256": "7e9f7669b34c352835de8cfc38d0abc93527d88de6fb023c42a41eafdd3dcd0a",
+      "evidence": "Lawphil page (data/lgc/sources/ra11032.html): Sec. 11, which inserts new Secs. 11 to 19 into RA 9485, has the quoted new Sec. 11 (streamlined business permits) followed by \"The pertinent provisions of Republic Act No. 7160, otherwise known as \"The Local Government Code of 1991\", specifically Article IV, Section 152(c) is hereby amended accordingly.\" The title names no section of RA 7160 and the Act does not restate Sec. 152(c); the clause names the section and carries no \"insofar as inconsistent\" limit, so it is listed as an express amend (new Sec. 11(f) of RA 9485: barangay clearances are applied for, issued and collected at the city or municipality, with the barangay share remitted). Sec. 18 takes effect fifteen (15) days after publication in the Official Gazette or in two (2) newspapers of general circulation. E-Library line (data/lgc/sources/sc-elibrary-ra11032.html): 114 OG No. 24, 4161 (June 11, 2018); 2018-06-11 plus fifteen days is 2018-06-26. Lexifina has the same date. The general repealing clause (quoted Sec. 32 of RA 9485) is inconsistency-based and not an entry."
+    },
+    {
       "id": "ra11535",
       "title": "Cooperatives development officer made mandatory: amends Secs. 443, 454, 463 and 487 of RA 7160",
       "kind": "RA",

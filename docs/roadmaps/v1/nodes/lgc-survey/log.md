@@ -6,3 +6,4 @@
 - The Lawphil index lists RA 8554 (a school conversion) under the Sec. 41(B) title. The real law is RA 8553. The RA 8554 page was fetched, read and deleted.
 - Read and rejected: RA 10121, RA 11201, RA 9003 (no clause amends or repeals RA 7160; pages deleted). RA 7325, RA 9047, RA 9264, RA 10755 (charters and other laws, no RA 7160 section; pages deleted).
 - RA 12001 was found only by reading its repealing clause (title names no Code section). RA 11683 has no publication line on any page; its date is the approval day, flagged.
+- Review pass: read RA 11032, 11054, 12066, 11976, 11534, 10963, 12009, 11713. RA 11032 added (Sec. 152(c) named in an amendatory sentence). RA 11054 left out (inconsistency-limited). Searched for RA 11683 publication (E-Library, Chan Robles, Lawyerly, LawPlayer, jur.ph, news): none found; date kept at approval and flagged.
