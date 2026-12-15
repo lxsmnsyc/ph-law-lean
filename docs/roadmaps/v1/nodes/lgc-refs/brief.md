@@ -1,7 +1,8 @@
 ---
 id: lgc-refs
 title: Local Government Code references, fossils and typo findings
-status: active
+status: done
+spent: 230329
 priority: should
 type: feature
 milestone: local-gov
