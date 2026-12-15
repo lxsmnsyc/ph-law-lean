@@ -81,3 +81,7 @@ Done nodes whose folders were removed. Their full text is in git history.
 - labor-pay: Labor standards pay rules as Lean functions (done, 200953 tokens, milestone labor)
 - labor-renumber: Map the Labor Code's 2015 renumbering (done, 155279 tokens, milestone labor)
 - special-penal-laws: Special penal laws (dropped, split into spl-survey, spl-text, spl-refs, spl-penalties, milestone special-penal, 2026-12-15)
+- spl-penalties: Special penal law penalties as Lean data, against the RPC scale and the ISL (done, 429894 tokens, milestone special-penal)
+- spl-refs: Special penal law references, fossils and typo findings (done, 417264 tokens, milestone special-penal)
+- spl-survey: List every law that changed the six special penal laws (done, 211175 tokens, milestone special-penal)
+- spl-text: The six special penal laws as instruments with history (done, 421297 tokens, milestone special-penal)
