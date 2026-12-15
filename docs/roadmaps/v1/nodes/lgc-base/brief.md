@@ -1,7 +1,8 @@
 ---
 id: lgc-base
 title: Parse the 1991 Local Government Code text
-status: active
+status: done
+spent: 400934
 priority: should
 type: feature
 milestone: local-gov

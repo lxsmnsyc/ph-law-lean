@@ -54,6 +54,7 @@ Add the Code to the reference and numbering checks, and record findings about it
 - Follow `labor-refs`, `labor-typos` and `spl-refs` as built (outcomes archived or under `nodes/`). Use `PhLaw/Kernel/Ref.lean`, `PhLaw/Kernel/Numbering.lean`, `tools/gen_refs.py`, `tools/gen_numbering.py`.
 - References: sections of the Code, NIRC sections (Book II's local taxes name the NIRC), Constitution articles (Art. X), and repealed laws such as BP 337 (the 1983 Local Government Code) and PD 231 (the Local Tax Code), which Sec. 534 repealed. A reference by a law in force to a repealed law is a fossil finding.
 - Typos: correct in `data/lgc/corrections.json` only with two other copies of the same sentence; otherwise a finding naming the copies. Cite only saved copies.
+- Leads from `lgc-base`'s review: Sec. 143's figures differ between copies (E-Library "302.00", Lawphil "202.00"; Lawphil "19,000.00" and "6,000,000.00" where E-Library and Chan Robles print "19,800.00" and "6,500,000.00"); Sec. 472 "Title Two under Book II"; the E-Library page carries later amendments and edited wording in Secs. 468 to 490 (record which copy is consolidated).
 - No case law. Lean findings are theorems or `cite`s; Read findings quote text a `cite` checks.
 
 ## Acceptance

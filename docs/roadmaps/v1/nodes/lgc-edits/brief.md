@@ -1,7 +1,7 @@
 ---
 id: lgc-edits
 title: Local Government Code edits and the replayed history
-status: todo
+status: active
 priority: should
 type: feature
 milestone: local-gov
@@ -48,6 +48,7 @@ Write the edits of every law in `data/lgc/amendments.json`, replay them, and gen
   - RA 11032 (Ease of Doing Business) says "Section 152(c) is hereby amended accordingly" without restating the text. There is no new text to replay, and writing one would invent it. Remove the `ra11032` entry from `data/lgc/amendments.json` and its expectations from `tests/test_lgc_survey.py`, keep its saved pages, and say so in `outcome.md`; `lgc-tax` records it as a finding.
   - RA 11054 (Bangsamoro Organic Law) amends Secs. 25, 129, 289, 290, 297 and 442 only where inconsistent: implied, left out, as the survey did.
   - RA 11683's effective date is its approval date (no publication found); keep the `missing` dates-check entry.
+- From `lgc-base`: `gen_lean.py lgc --check` needs the edits. Remove the TEMPORARY test `test_base_lean_modules_are_the_generated_base_text` in `tests/test_lgc_base.py` and the `lgc` skip in `tests/test_instrument.py` (both marked). Check RA 8553's Sec. 41(b) edit against the Act's own wording.
 - Fix the amendment list where reading the laws shows an error (a missed section, a wrong action), and say so in `outcome.md`.
 - Keep every module near 1 GB peak RSS; the `Edits` module may need splitting (see how `PhLaw/Labor/` and `tools/gen_lean.py` chunk edits).
 
