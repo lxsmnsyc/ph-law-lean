@@ -39,6 +39,7 @@ Model the penalty clauses of the six special penal laws as Lean data, tied by `c
 - Two kinds of penalty clause: those written in RPC terms (PD 1612's *prisión mayor* and others, RA 10175 Sec. 6's "one degree higher", RA 9262's *prisión correccional* and others) and those written in years and pesos (RA 9165, BP 22, RA 3019). Model both; RPC terms map to `PhLaw.Penalty`.
 - Act No. 4103 Sec. 1 gives two rules: one for offenses under the RPC, one for offenses under special laws. Which rule applies to a special law that uses RPC penalty names is a reading question: model both and record a finding; do not use case law.
 - RA 10951 (2017) adjusted the RPC's peso amounts and value brackets. PD 1612 and others tie penalties to the value of property; findings compare those brackets with the RPC's after RA 10951.
+- Read the outcomes of `spl-text` and `spl-refs`. Lead from the spl-refs review: RA 11930 Sec. 44 also repealed RA 9775, yet RA 10175 Secs. 4(c)(2) and 8 still name RA 9775 for the penalty of child pornography: a penalty clause that points at a repealed law is a finding here.
 - RA 9346 bars death. RA 9165's death penalties are a finding through `PhLaw.ra9346`.
 
 ## Acceptance
