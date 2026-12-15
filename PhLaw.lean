@@ -139,6 +139,7 @@ import PhLaw.Findings.ReadingBook1
 import PhLaw.Findings.ReadingBook2a
 import PhLaw.Findings.ReadingBook2b
 import PhLaw.Findings.RefsCheck
+import PhLaw.Findings.SplPenalties
 import PhLaw.Findings.SplRefs
 import PhLaw.Findings.SplTypos
 import PhLaw.Isl
@@ -288,6 +289,15 @@ import PhLaw.Rpc.Book2.Title13
 import PhLaw.Rpc.Book2.Title14
 import PhLaw.Rpc.Book2.Title15
 import PhLaw.Rpc.Edits
+import PhLaw.Spl
+import PhLaw.Spl.Bp22
+import PhLaw.Spl.Clauses
+import PhLaw.Spl.Model
+import PhLaw.Spl.Pd1612
+import PhLaw.Spl.Ra10175
+import PhLaw.Spl.Ra3019
+import PhLaw.Spl.Ra9165
+import PhLaw.Spl.Ra9262
 import PhLaw.Statutes.Act4103
 import PhLaw.Statutes.Cites
 import PhLaw.Statutes.Ra9344

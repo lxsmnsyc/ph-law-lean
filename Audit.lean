@@ -139,6 +139,7 @@ import PhLaw.Findings.ReadingBook1
 import PhLaw.Findings.ReadingBook2a
 import PhLaw.Findings.ReadingBook2b
 import PhLaw.Findings.RefsCheck
+import PhLaw.Findings.SplPenalties
 import PhLaw.Findings.SplRefs
 import PhLaw.Findings.SplTypos
 import PhLaw.Isl
@@ -288,6 +289,15 @@ import PhLaw.Rpc.Book2.Title13
 import PhLaw.Rpc.Book2.Title14
 import PhLaw.Rpc.Book2.Title15
 import PhLaw.Rpc.Edits
+import PhLaw.Spl
+import PhLaw.Spl.Bp22
+import PhLaw.Spl.Clauses
+import PhLaw.Spl.Model
+import PhLaw.Spl.Pd1612
+import PhLaw.Spl.Ra10175
+import PhLaw.Spl.Ra3019
+import PhLaw.Spl.Ra9165
+import PhLaw.Spl.Ra9262
 import PhLaw.Statutes.Act4103
 import PhLaw.Statutes.Cites
 import PhLaw.Statutes.Ra9344
@@ -1300,6 +1310,68 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Findings.RefsCheck.art202_repealed
 #print axioms PhLaw.Findings.RefsCheck.art202_gone
 #print axioms PhLaw.refs.cross.ra9344_rpc_fail_sec58_202
+#print axioms PhLaw.Findings.SplPenalties.ra9165_death_clauses
+#print axioms PhLaw.Findings.SplPenalties.ra9165_death_alone
+#print axioms PhLaw.Findings.SplPenalties.barred_terms
+#print axioms PhLaw.Findings.SplPenalties.ra9346_prohibits
+#print axioms PhLaw.Findings.SplPenalties.ra9346_in_lieu
+#print axioms PhLaw.Findings.SplPenalties.ra9165_sec29_death
+#print axioms PhLaw.Findings.SplPenalties.ra9165_sec4_life_to_death
+#print axioms PhLaw.Findings.SplPenalties.bp22_one_year_excluded
+#print axioms PhLaw.Findings.SplPenalties.bp22_one_year
+#print axioms PhLaw.Findings.SplPenalties.rules_differ
+#print axioms PhLaw.Findings.SplPenalties.prision_mayor_two_ranges
+#print axioms PhLaw.Findings.SplPenalties.prision_correccional_periods
+#print axioms PhLaw.Findings.SplPenalties.years_no_rpc_range
+#print axioms PhLaw.Findings.SplPenalties.isl_sec1_rpc
+#print axioms PhLaw.Findings.SplPenalties.isl_sec1_other
+#print axioms PhLaw.Findings.SplPenalties.ra9262_prision_mayor
+#print axioms PhLaw.Findings.SplPenalties.pd1612_prision_correccional
+#print axioms PhLaw.Findings.SplPenalties.ra9165_reclusion_temporal_span
+#print axioms PhLaw.Findings.SplPenalties.ra9165_sec4_precursor
+#print axioms PhLaw.Findings.SplPenalties.brackets_hundredfold
+#print axioms PhLaw.Findings.SplPenalties.penalties_compared
+#print axioms PhLaw.Findings.SplPenalties.fifty_thousand_pesos
+#print axioms PhLaw.Findings.SplPenalties.fence_cap_is_reclusion_temporal
+#print axioms PhLaw.Findings.SplPenalties.art309_old_1
+#print axioms PhLaw.Findings.SplPenalties.art309_old_2
+#print axioms PhLaw.Findings.SplPenalties.art309_old_3
+#print axioms PhLaw.Findings.SplPenalties.art309_old_4
+#print axioms PhLaw.Findings.SplPenalties.art309_old_5
+#print axioms PhLaw.Findings.SplPenalties.art309_old_6
+#print axioms PhLaw.Findings.SplPenalties.art309_new_1
+#print axioms PhLaw.Findings.SplPenalties.art309_new_2
+#print axioms PhLaw.Findings.SplPenalties.art309_new_3
+#print axioms PhLaw.Findings.SplPenalties.art309_new_4
+#print axioms PhLaw.Findings.SplPenalties.art309_new_5
+#print axioms PhLaw.Findings.SplPenalties.art309_new_6
+#print axioms PhLaw.Findings.SplPenalties.art309_new_step
+#print axioms PhLaw.Findings.SplPenalties.pd1612_step
+#print axioms PhLaw.Findings.SplPenalties.pd1612_termed
+#print axioms PhLaw.Spl.Pd1612.c01_sec3
+#print axioms PhLaw.Spl.Pd1612.c02_sec3
+#print axioms PhLaw.Findings.SplPenalties.attempt_floor
+#print axioms PhLaw.Findings.SplPenalties.ra9262_prison_mayor_read
+#print axioms PhLaw.Findings.SplPenalties.ra9262_two_lower
+#print axioms PhLaw.Findings.SplPenalties.ra9262_prison_mayor
+#print axioms PhLaw.Findings.SplPenalties.sec8_critical_is_one_higher
+#print axioms PhLaw.Findings.SplPenalties.sec6_degrees_only_for_names
+#print axioms PhLaw.Findings.SplPenalties.ra10175_sec6_higher
+#print axioms PhLaw.Findings.SplPenalties.ra10175_sec8_critical
+#print axioms PhLaw.Findings.SplPenalties.child_pornography_only_relative
+#print axioms PhLaw.Findings.SplPenalties.sec4_names_ra9775
+#print axioms PhLaw.Findings.SplPenalties.sec8_names_ra9775
+#print axioms PhLaw.Findings.SplPenalties.sec8_one_higher_9775
+#print axioms PhLaw.Findings.SplPenalties.sec9_names_sec7_without_fines
+#print axioms PhLaw.Findings.SplPenalties.sec9_names_sec7
+#print axioms PhLaw.Findings.SplPenalties.sec7_has_no_fine
+#print axioms PhLaw.Findings.SplPenalties.ra3019_range
+#print axioms PhLaw.Findings.SplPenalties.ra3019_sec9a
+#print axioms PhLaw.Findings.SplPenalties.bp22_fine
+#print axioms PhLaw.Findings.SplPenalties.bp22_blank_fine
+#print axioms PhLaw.Spl.higherDegree_lower
+#print axioms PhLaw.Spl.islRange_special_within
+#print axioms PhLaw.Findings.SplPenalties.model_examples
 #print axioms PhLaw.refs.ra9165.live_ok
 #print axioms PhLaw.refs.ra9165.resolved_ok
 #print axioms PhLaw.refs.ra9165.resolved_real

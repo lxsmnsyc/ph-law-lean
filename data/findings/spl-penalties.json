@@ -1,0 +1,420 @@
+{
+  "findings": [
+    {
+      "id": "spl-penalties-ra9165-death",
+      "instrument": [
+        "ra9165",
+        "ra9346"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "Ten penalty clauses of RA 9165 as it stands today include death: eight say 'life imprisonment to death' (Secs. 4, 5, 6, 8, 11, 16, 19 and 27), Sec. 6 adds 'the penalty of death and a fine ranging from One million (P1,000,000.00) to Fifteen million pesos' where a dangerous drug is the proximate cause of death in a den, and Sec. 29 says 'shall suffer the penalty of death' for planting evidence. RA 9346 Sec. 1 says 'The imposition of the penalty of death is hereby prohibited' and repeals or amends every law 'insofar as they impose the death penalty'; Sec. 2 puts reclusion perpetua in its place for a law that uses the Code's names and 'life imprisonment' for one that does not. RA 9165 has no amendment to these words. In the eight 'life imprisonment to death' clauses the lower end, life imprisonment, is not barred; Secs. 6 (proximate cause) and 29 prescribe death with no lesser penalty in their words. The other five laws have no clause with death, and none of RA 9165's clauses uses the Code's names. The model's `barredByRa9346` is true of a term with death ('death', 'life imprisonment to death', a pair of penalties of the Code that ends in death) and false of life imprisonment and of 'twenty years and one day to life imprisonment'.",
+      "articles": [
+        "ra9165.sec4",
+        "ra9165.sec29",
+        "ra9346.sec1",
+        "ra9346.sec2"
+      ],
+      "names": [
+        "PhLaw.Findings.SplPenalties.ra9165_death_clauses",
+        "PhLaw.Findings.SplPenalties.ra9165_death_alone",
+        "PhLaw.Findings.SplPenalties.barred_terms",
+        "PhLaw.Findings.SplPenalties.ra9346_prohibits",
+        "PhLaw.Findings.SplPenalties.ra9346_in_lieu",
+        "PhLaw.Findings.SplPenalties.ra9165_sec29_death",
+        "PhLaw.Findings.SplPenalties.ra9165_sec4_life_to_death"
+      ],
+      "file": "PhLaw/Findings/SplPenalties.lean",
+      "quotes": [
+        {
+          "article": "ra9346.sec1",
+          "text": "The imposition of the penalty of death is hereby prohibited."
+        },
+        {
+          "article": "ra9165.sec29",
+          "at": "2026-01-01",
+          "text": "shall suffer the penalty of death"
+        },
+        {
+          "article": "ra9165.sec4",
+          "at": "2026-01-01",
+          "text": "The penalty of life imprisonment to death and a fine ranging from Five hundred thousand pesos (P500,000.00) to Ten million pesos (P10,000,000.00)"
+        }
+      ]
+    },
+    {
+      "id": "spl-penalties-bp22-one-year",
+      "instrument": [
+        "bp22",
+        "act4103"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "BP 22 Sec. 1 punishes with 'imprisonment of not less than thirty days but not more than one (1) year'. Act No. 4103 Sec. 2 says the Act does not apply 'to those whose maximum term of imprisonment does not exceed one year'. A maximum of exactly one year does not exceed one year, so both BP 22 clauses are excluded; a maximum one day longer would not be. The special-law rule of Sec. 1 would give the range 30 days to one year for both terms, but Sec. 2 takes the offense out first. Among the other laws, RA 3019 Sec. 9(b) (a maximum of one year and six months) is not excluded; RA 9262 Secs. 12 (six months), 21 (thirty days) and 44 (one year) are, with the three clauses of Sec. 6 that prescribe arresto mayor.",
+      "articles": [
+        "bp22.sec1",
+        "act4103.sec1",
+        "act4103.sec2"
+      ],
+      "names": [
+        "PhLaw.Findings.SplPenalties.bp22_one_year_excluded",
+        "PhLaw.Findings.SplPenalties.bp22_one_year",
+        "PhLaw.Isl.sec2_one_year"
+      ],
+      "file": "PhLaw/Findings/SplPenalties.lean",
+      "quotes": [
+        {
+          "article": "bp22.sec1",
+          "at": "2026-01-01",
+          "text": "imprisonment of not less than thirty days but not more than one (1) year"
+        },
+        {
+          "article": "act4103.sec2",
+          "text": "to those whose maximum term of imprisonment does not exceed one year"
+        }
+      ]
+    },
+    {
+      "id": "spl-penalties-isl-two-rules",
+      "instrument": [
+        "act4103",
+        "pd1612",
+        "ra9262",
+        "ra10175"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Act No. 4103 Sec. 1 has one rule for an offense 'punished by the Revised Penal Code' (the maximum from the Code's rules, the minimum within the range of the penalty next lower) and one for an offense 'punished by any other law' (the maximum not above the law's maximum, the minimum not below its minimum). Twenty-one clauses of RA 10175 (6), PD 1612 (7) and RA 9262 (8) write the penalty in the Code's names, so both rules can be read onto them. Which governs is a question of reading; this finding does not decide it. For every one of the 21 the two rules leave a different range for the minimum term, and for 17 a different range for the maximum. For prision mayor (RA 9262 Sec. 6(e)) the Code's rule gives a minimum from 6 months and 1 day to 6 years and a maximum from 8 years and 1 day to 10 years; the other rule gives 6 years and 1 day to 12 years for both. For prision correccional in its medium and maximum periods (PD 1612 Sec. 3(b)) the minimum runs from 4 months and 1 day to 2 years and 4 months under the Code's rule and from 2 years, 4 months and 1 day to 6 years under the other. A term written in years has no range under the Code's rule. The model is `PhLaw.Spl.islRange` and uses `PhLaw.Isl.minRange` and `maxRange` with no circumstances for the Code's rule.",
+      "articles": [
+        "act4103.sec1",
+        "ra9262.sec6",
+        "pd1612.sec3"
+      ],
+      "names": [
+        "PhLaw.Findings.SplPenalties.rules_differ",
+        "PhLaw.Findings.SplPenalties.prision_mayor_two_ranges",
+        "PhLaw.Findings.SplPenalties.prision_correccional_periods",
+        "PhLaw.Findings.SplPenalties.years_no_rpc_range",
+        "PhLaw.Findings.SplPenalties.isl_sec1_rpc",
+        "PhLaw.Findings.SplPenalties.isl_sec1_other",
+        "PhLaw.Findings.SplPenalties.ra9262_prision_mayor",
+        "PhLaw.Findings.SplPenalties.pd1612_prision_correccional"
+      ],
+      "file": "PhLaw/Findings/SplPenalties.lean",
+      "quotes": [
+        {
+          "article": "act4103.sec1",
+          "text": "in imposing a prison sentence for an offense punished by the Revised Penal Code, or its amendments"
+        },
+        {
+          "article": "act4103.sec1",
+          "text": "and if the offense is punished by any other law, the court shall sentence the accused to an indeterminate sentence, the maximum term of which shall not exceed the maximum fixed by said law and the minimum shall not be less than the minimum term prescribed by the same"
+        },
+        {
+          "article": "ra9262.sec6",
+          "at": "2026-01-01",
+          "text": "(e) Acts falling under Section 5(g) shall be punished by prision mayor"
+        }
+      ]
+    },
+    {
+      "id": "spl-penalties-ra9165-reclusion-temporal-years",
+      "instrument": [
+        "ra9165",
+        "rpc",
+        "act4103"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Sixteen clauses of RA 9165 prescribe imprisonment 'ranging from twelve (12) years and one (1) day to twenty (20) years' (or 'not less than twelve (12) years and one (1) day to twenty (20) years'), which is the span of reclusion temporal in Art. 27 of the Code, but the law does not use the name. Written in years the span gives, under the special-law rule, a minimum of 12 years and 1 day or more and a maximum of 20 years at most. Read as reclusion temporal under the Code's rule, the minimum could be as low as 6 years and 1 day (the range of prision mayor). The same twelve-and-twenty years therefore give a different sentence depending on which of the two words the law used. The special-law ranges of the two forms are equal.",
+      "articles": [
+        "ra9165.sec4",
+        "rpc.art27",
+        "act4103.sec1"
+      ],
+      "names": [
+        "PhLaw.Findings.SplPenalties.ra9165_reclusion_temporal_span",
+        "PhLaw.Findings.SplPenalties.ra9165_sec4_precursor",
+        "PhLaw.Penalty.Cites.art27_reclusion_temporal"
+      ],
+      "file": "PhLaw/Findings/SplPenalties.lean",
+      "quotes": [
+        {
+          "article": "ra9165.sec4",
+          "at": "2026-01-01",
+          "text": "The penalty of imprisonment ranging from twelve (12) years and one (1) day to twenty (20) years and a fine ranging from One hundred thousand pesos (P100,000.00) to Five hundred thousand pesos (P500,000.00) shall be imposed upon any person, who, unless authorized by law, shall import any controlled precursor"
+        },
+        {
+          "article": "rpc.art27",
+          "at": "2026-01-01",
+          "text": "The penalty of reclusion temporal shall be from twelve years and one day to twenty years."
+        }
+      ]
+    },
+    {
+      "id": "spl-penalties-pd1612-brackets",
+      "instrument": [
+        "pd1612",
+        "rpc"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "PD 1612 Sec. 3 grades the penalty of a fence by the value of the property: more than 12,000 up to 22,000 pesos, more than 6,000 up to 12,000, more than 200 up to 6,000, over 50 up to 200, over 5 up to 50, and not over 5, with a year added for each further 10,000 pesos above 22,000 up to a total of twenty years. These are the brackets of Art. 309 of the Revised Penal Code (theft) as it stood until RA 10951 took effect on 2017-09-16. RA 10951 multiplied each bracket of Art. 309 by one hundred (1,200,000 up to 2,200,000, then 600,000, 20,000, 5,000, 500, and a year for each further 1,000,000 pesos); PD 1612 was not changed. Three brackets name the same penalties in PD 1612 and in the Code of before 2017 (3(b), 3(c), 3(d)); 3(a) gives prision mayor in all its periods where the Code gave the minimum and medium, and 3(e) and 3(f) give arresto mayor in its medium and in its minimum period where the Code gave the full extent and the minimum and medium. The cap of twenty years is the top of reclusion temporal, and PD 1612 says the penalty over 22,000 pesos 'shall be termed reclusion temporal'. Today a fence of property worth 50,000 pesos is in PD 1612's top bracket, whose penalty is the maximum period of prision mayor (10 years and 1 day to 12 years, with a year added for each further 10,000 pesos above 22,000); a thief of the same property is in the Code's third bracket, prision correccional in its minimum and medium periods (6 months and 1 day to 4 years and 2 months). This finding compares text and does not say the difference is wrong.",
+      "articles": [
+        "pd1612.sec3",
+        "rpc.art309"
+      ],
+      "names": [
+        "PhLaw.Findings.SplPenalties.brackets_hundredfold",
+        "PhLaw.Findings.SplPenalties.penalties_compared",
+        "PhLaw.Findings.SplPenalties.fifty_thousand_pesos",
+        "PhLaw.Findings.SplPenalties.fence_cap_is_reclusion_temporal",
+        "PhLaw.Findings.SplPenalties.art309_old_1",
+        "PhLaw.Findings.SplPenalties.art309_old_2",
+        "PhLaw.Findings.SplPenalties.art309_old_3",
+        "PhLaw.Findings.SplPenalties.art309_old_4",
+        "PhLaw.Findings.SplPenalties.art309_old_5",
+        "PhLaw.Findings.SplPenalties.art309_old_6",
+        "PhLaw.Findings.SplPenalties.art309_new_1",
+        "PhLaw.Findings.SplPenalties.art309_new_2",
+        "PhLaw.Findings.SplPenalties.art309_new_3",
+        "PhLaw.Findings.SplPenalties.art309_new_4",
+        "PhLaw.Findings.SplPenalties.art309_new_5",
+        "PhLaw.Findings.SplPenalties.art309_new_6",
+        "PhLaw.Findings.SplPenalties.art309_new_step",
+        "PhLaw.Findings.SplPenalties.pd1612_step",
+        "PhLaw.Findings.SplPenalties.pd1612_termed",
+        "PhLaw.Spl.Pd1612.c01_sec3",
+        "PhLaw.Spl.Pd1612.c02_sec3"
+      ],
+      "file": "PhLaw/Findings/SplPenalties.lean",
+      "quotes": [
+        {
+          "article": "pd1612.sec3",
+          "at": "2026-01-01",
+          "text": "a) The penalty of prision mayor, if the value of the property involved is more than 12,000 pesos but not exceeding 22,000 pesos"
+        },
+        {
+          "article": "rpc.art309",
+          "at": "2017-09-15",
+          "text": "if the value of the thing stolen is more than 12,000 pesos but does not exceed 22,000 pesos"
+        },
+        {
+          "article": "rpc.art309",
+          "at": "2026-01-01",
+          "text": "if the value of the property stolen is more than Twenty thousand pesos (₱20,000) but does not exceed Six hundred thousand pesos (₱600,000)"
+        }
+      ]
+    },
+    {
+      "id": "spl-penalties-ra9262-attempt-floor",
+      "instrument": [
+        "ra9262",
+        "rpc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "RA 9262 Sec. 6 gives serious physical injuries 'the penalty of prison mayor', less serious ones prision correccional and slight ones arresto mayor, and an attempt 'imprisonment of two degrees lower than the prescribed penalty for the consummated crime ... but shall in no case be lower than arresto mayor'. 'Prison mayor' is not a name in Art. 25 (all three saved copies print it); the model reads it as prision mayor. On the scale of Art. 71 two degrees below prision mayor is arresto mayor, two below prision correccional is destierro and two below arresto mayor is arresto menor, both lighter than arresto mayor. The floor therefore decides two of the three attempts, and all three come out as arresto mayor.",
+      "articles": [
+        "ra9262.sec6"
+      ],
+      "names": [
+        "PhLaw.Findings.SplPenalties.attempt_floor",
+        "PhLaw.Findings.SplPenalties.ra9262_prison_mayor_read",
+        "PhLaw.Findings.SplPenalties.ra9262_two_lower",
+        "PhLaw.Findings.SplPenalties.ra9262_prison_mayor"
+      ],
+      "file": "PhLaw/Findings/SplPenalties.lean",
+      "quotes": [
+        {
+          "article": "ra9262.sec6",
+          "at": "2026-01-01",
+          "text": "those constituting serious physical injuries shall have the penalty of prison mayor"
+        },
+        {
+          "article": "ra9262.sec6",
+          "at": "2026-01-01",
+          "text": "shall be punished by imprisonment of two degrees lower than the prescribed penalty for the consummated crime as specified in the preceding paragraph but shall in no case be lower than arresto mayor"
+        }
+      ]
+    },
+    {
+      "id": "spl-penalties-ra10175-sec6-degrees",
+      "instrument": [
+        "ra10175",
+        "rpc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "RA 10175 Sec. 6 raises the penalty of any crime of the Code 'and special laws' done through information and communications technologies 'one (1) degree higher'. A degree is a step of the Code's scale. One degree above prision mayor, the penalty Sec. 8 gives offenses against the confidentiality, integrity and availability of computer data and systems, is reclusion temporal, the penalty Sec. 8 gives the same offenses when committed against critical infrastructure; above reclusion temporal is reclusion perpetua, above that death, and above death nothing. RA 9165, BP 22 and RA 3019 write every penalty in years, life imprisonment or death, so the model has no degree above any of their clauses: Sec. 6 says what it adds for a special law of the Code's names (PD 1612, RA 9262) and nothing for these three. Of PD 1612's seven clauses the model gives a degree higher for four, those of a whole penalty or two or three of its periods.",
+      "articles": [
+        "ra10175.sec6",
+        "ra10175.sec8"
+      ],
+      "names": [
+        "PhLaw.Findings.SplPenalties.sec8_critical_is_one_higher",
+        "PhLaw.Findings.SplPenalties.sec6_degrees_only_for_names",
+        "PhLaw.Findings.SplPenalties.ra10175_sec6_higher",
+        "PhLaw.Findings.SplPenalties.ra10175_sec8_critical"
+      ],
+      "file": "PhLaw/Findings/SplPenalties.lean",
+      "quotes": [
+        {
+          "article": "ra10175.sec6",
+          "at": "2026-01-01",
+          "text": "the penalty to be imposed shall be one (1) degree higher than that provided for by the Revised Penal Code, as amended, and special laws, as the case may be"
+        },
+        {
+          "article": "ra10175.sec8",
+          "at": "2026-01-01",
+          "text": "the penalty of reclusion temporal or a fine of at least Five hundred thousand pesos (PhP500,000.00) up to maximum amount commensurate to the damage incurred or both, shall be imposed"
+        }
+      ]
+    },
+    {
+      "id": "spl-penalties-ra10175-ra9775-repealed",
+      "instrument": [
+        "ra10175"
+      ],
+      "category": "fossil",
+      "proof": "lean",
+      "statement": "RA 10175 Sec. 4(c)(2) says the penalty for child pornography 'shall be (1) one degree higher than that provided for in Republic Act No. 9775', and Sec. 8 says the same ('shall be punished with the penalties as enumerated in Republic Act No. 9775 ...: Provided, That the penalty to be imposed shall be one (1) degree higher than that provided for in Republic Act No. 9775, if committed through a computer system'). Sec. 44 of RA 11930 says 'Republic Act No. 9775 and Section 4 (c) (1) of Republic Act No. 10175 ... are hereby repealed' (the saved page, `data/ra10175/amendments.json`). RA 11930 amended Sec. 4 of RA 10175 only to take out paragraph (c)(1); it left paragraph (c)(2) and Sec. 8. The two clauses of RA 10175 for child pornography prescribe only 'one degree higher', with no fine and no figure of their own; the penalty they raise was in a law that is gone. The penalty for the repealed paragraph (c)(1), cybersex, is still in Sec. 8 (see spl-refs-ra10175-sec8-names-repealed-4c1).",
+      "articles": [
+        "ra10175.sec4",
+        "ra10175.sec8"
+      ],
+      "names": [
+        "PhLaw.Findings.SplPenalties.child_pornography_only_relative",
+        "PhLaw.Findings.SplPenalties.sec4_names_ra9775",
+        "PhLaw.Findings.SplPenalties.sec8_names_ra9775",
+        "PhLaw.Findings.SplPenalties.sec8_one_higher_9775"
+      ],
+      "file": "PhLaw/Findings/SplPenalties.lean",
+      "quotes": [
+        {
+          "article": "ra10175.sec8",
+          "at": "2026-01-01",
+          "text": "shall be punished with the penalties as enumerated in Republic Act No. 9775"
+        },
+        {
+          "article": "ra10175.sec8",
+          "at": "2026-01-01",
+          "text": "Provided, That the penalty to be imposed shall be one (1) degree higher than that provided for in Republic Act No. 9775, if committed through a computer system"
+        }
+      ]
+    },
+    {
+      "id": "spl-penalties-ra10175-sec9-names-sec7",
+      "instrument": [
+        "ra10175"
+      ],
+      "category": "reference",
+      "proof": "lean",
+      "statement": "RA 10175 Sec. 9 makes a juridical person liable 'for a fine equivalent to at least double the fines imposable in Section 7 up to a maximum of Ten million pesos' (and, for lack of supervision, up to Five million pesos). Sec. 7, 'Liability under Other Laws', is one sentence that leaves liability under the Revised Penal Code and special laws untouched and imposes no fine. The fines of the Act are in Sec. 8, 'Penalties.'. The reference resolves (Sec. 7 has text) but names the wrong section for fines: the lower bound of Sec. 9's fine has nothing to double. The model gives the two fines of Sec. 9 as 0 up to the stated maximum.",
+      "articles": [
+        "ra10175.sec7",
+        "ra10175.sec8",
+        "ra10175.sec9"
+      ],
+      "names": [
+        "PhLaw.Findings.SplPenalties.sec9_names_sec7_without_fines",
+        "PhLaw.Findings.SplPenalties.sec9_names_sec7",
+        "PhLaw.Findings.SplPenalties.sec7_has_no_fine"
+      ],
+      "file": "PhLaw/Findings/SplPenalties.lean",
+      "quotes": [
+        {
+          "article": "ra10175.sec9",
+          "at": "2026-01-01",
+          "text": "the juridical person shall be held liable for a fine equivalent to at least double the fines imposable in Section 7 up to a maximum of Ten million pesos (PhP10,000,000.00)"
+        },
+        {
+          "article": "ra10175.sec7",
+          "at": "2026-01-01",
+          "text": "A prosecution under this Act shall be without prejudice to any liability for violation of any provision of the Revised Penal Code, as amended, or special laws."
+        }
+      ]
+    },
+    {
+      "id": "spl-penalties-ra3019-sec9a-range",
+      "instrument": [
+        "ra3019",
+        "rpc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "RA 3019 Sec. 9(a) punishes with 'imprisonment for not less than six years and one month nor more than fifteen years'. The lower end is six years and one month, 29 days after the first day of prision mayor (six years and one day, Art. 27), and the upper end is fifteen years, inside reclusion temporal. The range does not match a penalty of the Code, so only the rule of Act No. 4103 Sec. 1 for other laws gives it ranges: both terms within six years and one month to fifteen years.",
+      "articles": [
+        "ra3019.sec9",
+        "rpc.art27"
+      ],
+      "names": [
+        "PhLaw.Findings.SplPenalties.ra3019_range",
+        "PhLaw.Findings.SplPenalties.ra3019_sec9a"
+      ],
+      "file": "PhLaw/Findings/SplPenalties.lean",
+      "quotes": [
+        {
+          "article": "ra3019.sec9",
+          "at": "2026-01-01",
+          "text": "shall be punished with imprisonment for not less than six years and one month nor more than fifteen years"
+        }
+      ]
+    },
+    {
+      "id": "spl-penalties-bp22-fine-blank",
+      "instrument": [
+        "bp22"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "BP 22 Sec. 1 reads 'a fine of not less than but not more than double the amount of the check which fine shall in no case exceed Two Hundred Thousand Pesos': the words after 'not less than' are missing in both saved copies (E-Library and Lawphil). The model gives the fine a lower bound of 0 times the amount and an upper of 2 times, with the cap of 200,000 pesos, and joins imprisonment and fine as 'or both ... at the discretion of the court'. The second paragraph of Sec. 1 ('The same penalty shall be imposed') gives the second offense the same clause.",
+      "articles": [
+        "bp22.sec1"
+      ],
+      "names": [
+        "PhLaw.Findings.SplPenalties.bp22_fine",
+        "PhLaw.Findings.SplPenalties.bp22_blank_fine"
+      ],
+      "file": "PhLaw/Findings/SplPenalties.lean",
+      "quotes": [
+        {
+          "article": "bp22.sec1",
+          "at": "2026-01-01",
+          "text": "a fine of not less than but not more than double the amount of the check which fine shall in no case exceed Two Hundred Thousand Pesos"
+        }
+      ]
+    },
+    {
+      "id": "spl-penalties-model-theorems",
+      "instrument": [
+        "ra9165",
+        "ra10175",
+        "bp22",
+        "ra3019",
+        "pd1612",
+        "ra9262"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "The penalty model of the six special penal laws (`PhLaw.Spl`) is built as the contract `spl-penalty-model` says: `higherDegree` is the inverse of `lowerDegree` wherever it gives a penalty, `islRange` under the special-law rule keeps both terms inside the range the law fixes, and the clauses of BP 22, the example range of RA 3019 Sec. 9(a) and a pair of penalties of the Code that ends in death behave as the contract's examples show. The contract's `Term` was extended (a change request is in the node folder): life imprisonment to death, years up to life, a shift of degrees, and fines of 'at least' a figure or a multiple of an amount with a cap.",
+      "articles": [
+        "bp22.sec1",
+        "ra3019.sec9"
+      ],
+      "names": [
+        "PhLaw.Spl.higherDegree_lower",
+        "PhLaw.Spl.islRange_special_within",
+        "PhLaw.Findings.SplPenalties.model_examples"
+      ],
+      "file": "PhLaw/Findings/SplPenalties.lean",
+      "quotes": [
+        {
+          "article": "bp22.sec1",
+          "at": "2026-01-01",
+          "text": "imprisonment of not less than thirty days but not more than one (1) year"
+        }
+      ]
+    }
+  ]
+}
