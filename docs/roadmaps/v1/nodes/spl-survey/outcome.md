@@ -19,7 +19,8 @@ Dates count "fifteen days after publication" as publication date plus 15, as for
 
 - RA 9165: RA 10640 (approved 2014-07-15, effective 2014-08-07) amends Sec. 21.
 - RA 3019: RA 3047 (1961-06-17) amends Sec. 7; PD 677 (approved 1975-03-31, effective 1976-01-01) amends Sec. 7; PD 1288 (1978-01-24) amends Sec. 7; BP 195 (1982-03-16) amends Secs. 8, 9, 10, 11, 13; RA 10910 (approved 2016-07-21, effective 2016-08-16) amends Sec. 11.
-- RA 10175, BP 22, PD 1612, RA 9262: none (`{"laws": []}`). The Lawphil and E-Library pages carry no "as amended by" note, and `survey.py search` finds no law whose title names them. The search matches titles only, so an amending law with an unrelated title would be missed.
+- RA 10175: RA 11930 (approved 2022-07-30, effective 2022-08-23) repeals Sec. 4(c)(1), Cybersex (Sec. 44); recorded as `repeal` on article 4, which spl-text must apply to that paragraph only. Found at review: the title search missed it. Lexifina agrees on the date.
+- BP 22, PD 1612, RA 9262: none (`{"laws": []}`). The Lawphil and E-Library pages carry no "as amended by" note, and `survey.py search` finds no law whose title names them. The search matches titles only, so an amending law with an unrelated title would be missed.
 
 ## Left out
 
@@ -28,6 +29,9 @@ Dates count "fifteen days after publication" as publication date plus 15, as for
 - Court rulings on RA 10175 (and any on the other five): case law, not used.
 - Implementing rules (IRR of RA 9165, RA 10175, RA 9262, PD 1612): not laws.
 - RA 10175 text that modifies other laws (it modifies Sec. 33(a) of RA 8792): they change other laws, not these six.
+- RA 9346 (2006): Sec. 1 repeals or amends "all other laws ... insofar as they impose the death penalty" and Sec. 2 sets penalties "in lieu of" death. It names no section of RA 9165, so it is implied and not an entry. Page not saved.
+- RA 9165 Sec. 101 ("Republic Act No. 7659 is hereby amended accordingly") changes RA 7659, not RA 9165.
+- RA 10951 (2017) and RA 11648 (2022) were read and name none of the six laws.
 
 ## Dates-check entries added (`data/dates-check.json`)
 

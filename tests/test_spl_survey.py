@@ -19,7 +19,7 @@ LEFT_OUT = {"ra3019": {"pd77", "ra6713"}}
 EXPECTED = {
     "ra9165": {"ra10640": {"21"}},
     "ra3019": {"ra3047": {"7"}, "pd677": {"7"}, "pd1288": {"7"}, "bp195": {"8", "9", "10", "11", "13"}, "ra10910": {"11"}},
-    "ra10175": {}, "bp22": {}, "pd1612": {}, "ra9262": {},
+    "ra10175": {"ra11930": {"4"}}, "bp22": {}, "pd1612": {}, "ra9262": {},
 }
 
 
@@ -73,6 +73,10 @@ def test_saved_page_and_sections(inst, law):
     text = page_text(inst, law["id"])
     for change in law["changes"]:
         number = "(?:7|seven)" if change["article"] == "7" else change["article"]
+        if law["id"] == "ra11930":
+            # Sec. 44 repeals paragraph (c)(1) of Sec. 4 of RA 10175 and names no other section.
+            assert re.search(r"Section 4 \(c\) \(1\) of Republic Act No\. 10175, .{0,80}are hereby repealed", text), change
+            continue
         assert re.search(rf"Section {number} of Republic Act N(?:o\.|umbered) ?(?:3019|9165|Thirty)", text, re.I), change
 
 
@@ -104,6 +108,8 @@ def test_effectivity_clauses():
     assert "beginning with the statement of assets and liabilities for the calendar year 1977" in page_text("ra3019", "pd1288")
     assert "This Act shall take effect upon its approval" in page_text("ra3019", "bp195")
     assert "This Act shall take effect upon its approval" in page_text("ra3019", "ra3047")
+    assert re.search(r"take effect after fifteen \(15\) days following its complete publication in the\W*Official Gazette\W*or in a newspaper of general circulation", page_text("ra10175", "ra11930"))
+    assert "Daily Tribune, August 8, 2022" in page_text("ra10175", "sc-elibrary-ra11930")
 
 
 def test_left_out_pages_saved_and_not_listed():
