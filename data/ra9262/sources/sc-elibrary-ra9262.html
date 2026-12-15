@@ -1,0 +1,612 @@
+ 
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-US">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>REPUBLIC ACT NO. 9262 - AN ACT DEFINING VIOLENCE AGAINST WOMEN AND THEIR CHILDREN, PROVIDING FOR PROTECTIVE MEASURES FOR VICTIMS, PRESCRIBING PENALTIES THEREFORE, AND FOR OTHER PURPOSES - Supreme Court E-Library</title>
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/style.css" type="text/css" media="screen" />
+    <link rel="alternate" type="application/rss+xml" title="RSS Feed" href="feed/" />
+    <link rel="pingback" href="xmlrpc.php" />
+    <link rel="shortcut icon" href="https://elibrary.judiciary.gov.ph/assets/images/favicon.ico"/>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/jquery.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/superfish.min.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/supersubs.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/cookies.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/fontResizer.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/theme.js"></script>
+    <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/section_menu.js"></script>
+
+    <!-- START DataTable -->
+
+        <!-- START LOAD SCRIPTS -->
+        
+        <!-- ✅ load jQuery ✅ -->
+        <!-- <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/js/jquery-3.7.1.min.js"></script> -->
+        <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/DataTables/datatables.css" type="text/css" media="screen" />
+        <!-- ✅ load DataTables ✅ -->
+        <script type="text/javascript" src="https://elibrary.judiciary.gov.ph/assets/DataTables/datatables.js"></script>
+
+        <!-- END LOAD SCRIPTS -->
+    
+        <!-- START RA -->
+        <script>
+            jQuery( function ($) {
+                $('#ra').DataTable({
+                    // Options go here
+                    "processing": true,
+                    //"stateSave": true,
+                    "serverSide": true,
+                    "order":[],
+                    "pagingType": "full_numbers",
+                    "ajax": {
+                        url: "https://elibrary.judiciary.gov.ph/republic_acts/fetch_ra",
+                        type: "POST",
+                        data:{  'csrf_test_name' : 'c5499f38d13deb48f6a9000f11da89f0' },
+                    },
+                    "columnDefs":[{
+                        "targets":[0, 2],
+                        "orderable":false,
+                        /*'targets': [2,],    // this will invoke the below function on all cells
+                        'createdCell': function(td, cellData, rowData, row, col) {
+                            // this will give each cell an ID
+                            $(td).attr('id', 'cms_default_document_title');
+                        },*/
+                    },],
+                });
+            });
+        </script>
+        <!-- END RA -->
+
+             <!-- START PHILREP -->
+        <script>
+            jQuery( function ($) {
+                $('#volumes').DataTable({
+                    "pagingType": "full_numbers",
+                    "order":[[0], "desc"],
+                    "columnDefs":[
+                        {
+							//Targets column 2 (Files column) and prevents from being
+							//orderable
+                            "targets":[2],
+                            "orderable":false,
+                        },
+                        {
+                            // Target column 1 and tells DataTables to order column 1
+							//using data from Column0
+                            "targets": [1],
+                            "orderData": [0],
+                        },
+						
+						{
+							//Hides column 0 and prevents it from being searchable.
+							target: [0],
+							visible: false,
+							searchable: false,
+						},
+                    ],
+                });
+            });
+        </script>
+
+        <!-- START CASE INDEX -->
+        <script>
+            jQuery( function ($) {
+                $('#caseindex').DataTable({
+                    "pagingType": "full_numbers",
+                    "order":[],
+                    "columnDefs":[{
+                        "targets":[0,1],
+                        "orderable":false,
+                    },],
+                });
+            });
+        </script>
+        <!-- END CASEINDEX -->
+
+        <!-- START LAWYERS LIST -->
+        <script>
+            jQuery( function ($) {
+                $('#lawlist').DataTable({
+                    // INITIALIZATION OPTIONS GO HERE.
+                    "processing": true,
+                    //"stateSave": true,
+                    "serverSide": true,
+                    // ORDERING IS ENABLED BUT THERE IS NO DEFAULT ORDER.
+                    "order":[],
+                    "pagingType": "full_numbers",
+                    "ajax": {
+                        url: "https://elibrary.judiciary.gov.ph/lawyers_list/fetch_lawlist",
+                        type: "POST",
+                        data:{  'csrf_test_name' : 'c5499f38d13deb48f6a9000f11da89f0' },
+                    },
+                    "columnDefs":[{
+                        // "targets" ARE THE TABLE COLUMNS THAT ARE TO BE INITIALIZED.
+                        // STARTING WITH 0 AS THE FIRST COLUMN. HERE, TARGETED COLUMNS ARE
+                        // 2, 3, 4.
+                        "targets":[2, 3, 4],
+                        // TARGETED COLUMNS ARE NOT ORDERABLE.
+                        "orderable":false,
+                        /*'targets': [2,],    // this will invoke the below function on all cells
+                        'createdCell': function(td, cellData, rowData, row, col) {
+                            // this will give each cell an ID
+                            $(td).attr('id', 'cms_default_document_title');
+                        },*/
+                    },],
+                });
+            });
+        </script>
+        <!-- END LAWYERS LIST -->
+
+        <!-- START DataTables STYLES -->
+    
+        <!-- START REPUBLIC ACTS STYLES-->
+        <style>
+            table#ra {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+            td#cms_default_document_title {
+                text-align: justify;
+            }
+        
+            td#cms_default_document_title:after {
+                content: "";
+                display: inline-block;
+                width: 100%;
+            }
+        </style>
+        <!-- END REPUBLIC ACTS START STYLES -->
+
+        <!-- START PHILREP STYLES -->
+        <style>
+            table#volumes {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+        </style>
+        <!-- END PHILREP STYLES -->
+
+        <!-- START CASEINDEX STYLES -->
+        <style>
+            table#caseindex {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.25em;
+                font-weight: bold;
+            }
+        </style>
+        <!-- END CASEINDEX STYLES -->
+
+        <!-- START LAWYERS LIST STYLES -->
+        <style>
+            table#lawlist {
+                font-family: calibri, candara, segoe, segoe ui, optima, arial;
+                font-size: 1.2em;
+            }
+            
+        </style>
+        <!-- END LAWYERS LIST STYLES -->
+
+        <!-- END DataTables STYLES -->
+    
+    <!-- END DataTable -->
+
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/mystyle.css" type="text/css" media="screen" />
+
+    
+    
+    <!-- remove 04.29.19 for console search-->
+    <!-- <meta name='robots' content='noindex,nofollow' /> -->
+
+    <link rel='stylesheet' id='wp_sidebarlogin_css_styles-css'  href='https://elibrary.judiciary.gov.ph/assets/css/style_login.css?ver=3.3.1' type='text/css' media='all' />
+
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/all.css">
+    <!-- jquery confirm -->
+    <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/assets/css/jquery-confirm.min.css">
+    <!-- jconfirm modal custom theme -->
+    <style>
+        .jconfirm.jconfirm-custom .jconfirm-bg{
+            background-color: rgba(13,0,45,0.95);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box{
+            color: #ccc;
+            text-align: center;
+            background-color: transparent;
+        }
+
+        /* Exclamation animation start */
+        .jconfirm.jconfirm-custom.jconfirm-open .jconfirm-box .jconfirm-title-c .jconfirm-icon-c {
+            -webkit-transform: scale(1);
+            transform: scale(1);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box div.jconfirm-title-c .jconfirm-icon-c {
+            -webkit-transition: -webkit-transform .5s;
+            transition: -webkit-transform .5s;
+            transition: transform .5s;
+            transition: transform .5s,-webkit-transform .5s;
+            -webkit-transform: scale(0);
+            transform: scale(0);
+            display: block;
+            margin-right: 0;
+            margin-left: 0;
+            margin-bottom: 10px;
+            font-size: 69px;
+            color: #ccc;
+        }
+        /* Exclamation animation end */
+
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-buttons button{
+            font-size: 16px;
+            border-radius: 2px;
+            background: rgb(13,0,45);
+            text-shadow: none;
+            border: none;
+            color: #ccc;
+            padding: 10px;
+            min-width: 100px;
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-buttons button:hover{
+            background: #ccc;
+            color: rgb(13,0,45);
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-title-c{
+            font-family: Tahoma, Verdana, serif;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-content{
+            font-family: Tahoma, Verdana, serif;
+            text-align: justify;
+            font-size: 18px;
+        }
+        /* Targets content list item */
+        .jconfirm.jconfirm-custom .jconfirm-box .jconfirm-content li{
+            margin: 20px;
+        }
+        .jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-content-pane{
+        }
+    </style>
+
+<!-- FOR DTSEARCH -->
+<!-- START -->
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_help.html">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_pdfhelp.pdf">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_WebSearchForm.css">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_SearchResults.css">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_Utilities.js">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_SearchResults.js">
+    <META NAME="AddedReference" CONTENT="InsertedForFormBuilder" HREF="https://elibrary.judiciary.gov.ph/assets/searchform/dtSearch_WebSearchForm.js">
+<!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <!-- <link rel="stylesheet" href="https://elibrary.judiciary.gov.ph/searchforms/custom.css"> -->
+
+    <style type='text/css'>
+        body{
+            /*background-image:url(searchforms/images/bg-blue.jpg);*/
+            /*background-size: 100% auto;*/
+            background-position:center top;
+            background-color: #193C74;
+            background-repeat:no-repeat;
+            background-position:fixed;
+            /*font-family: "Trebuchet MS";*/
+            font-size:10px;
+            /*color:#FFFFFF;*/
+            margin:0px 0px 0px 0px;
+        }
+        .forms{
+            font-size:10px;
+            border:1px solid #000000;
+        }
+        #cont_left{
+            width: 250px;
+            height: 400px;
+            background-color: #fff;
+            margin-left: 3%;
+            margin-top: 12%;
+            position: relative;
+        }
+        #cont_main{
+            width: 900px;
+            height: 400px;
+            background-color: #fff;
+            top:153px;
+            left: 300px;
+            position: absolute;
+        }
+        table{
+            position: relative;
+            top: 3px;
+        }
+        #copyright{
+            position: fixed;
+            bottom:-1%;
+            right: 1%;
+            z-index: -10;
+        }
+        #bared{
+            position: fixed;
+            bottom:0px;
+            right: 0px;
+            z-index: -9;
+            background-color: #000;
+            width: 2000px;
+            height: 20px;
+            padding-bottom: 2px;
+            padding-right: 2px;
+        }
+        iframe{
+            display:block;
+        }
+        /*change font size from 60px to 40px*/
+        div#blog-line h1 a {font-family: Georgia, serif; font-size:40px;  color:#fff;} 
+
+        /*change font size from 40px to 14px, letter spacing from -2px to 1px*/
+        div#blog-line h1 {font:14px Arial, serif; padding:20px 0; margin:0; color:#fff; letter-spacing:1px;}
+    </style>
+    <script>
+        // this deletes the cookie when called
+        function Delete_Cookie( name, path, domain ) {
+        if ( Get_Cookie( name ) ) document.cookie = name + "=" +
+        ( ( path ) ? ";path=" + path : "") +
+        ( ( domain ) ? ";domain=" + domain : "" ) +
+        ";expires=Thu, 01-Jan-1970 00:00:01 GMT";
+        }
+    </script>
+<!-- FOR DTSEARCH -->
+<!-- END -->
+<script>
+
+</script>
+
+</head>
+<!-- <body onLoad="Delete_Cookie( name, path, domain )"> -->
+<body>
+
+<div id="outline">
+<div id="blog-line">
+    <!-- blog title and tag line -->
+    <h1><a href="https://elibrary.judiciary.gov.ph/">Supreme Court E-Library</a> <br /> Information At Your Fingertips</h1> 
+</div>
+
+<!-- page navigation -->
+<div id="nav" class="clearfix">
+    <ul class="sf-menu">
+        <!--Comment out to remove Home in the header
+        <li class="page_item "><a href="http://10.10.100.51">Home</a></li>-->
+        <li class="page_item page-item-11 current_page_item"><a href="https://elibrary.judiciary.gov.ph/">HOME</a></li>
+        <!-- <li class=""><a href="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/2023 Bar Passers.pdf">2023 Bar Passers</a></li> -->
+        <!-- <li class="page_item page-item-92"><a href="https://elibrary.judiciary.gov.ph/secquestion/secquestion_main">REGISTER HERE</a></li> -->
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/philippinereports">PHILIPPINE REPORTS E-BOOKS</a>
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/republic_acts">REPUBLIC ACTS</a>
+        <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/chiefjusticelist/">CHIEF JUSTICES</a> 
+   <!-- <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/scjmain">JUDICIARY MEMORABILIA HALL</a> -->
+            <ul class="children">
+				 <!--<li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/incumbentjusticelist/">Incumbent Justices</a></li>-->
+				 <!--<li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/chiefjusticelist/">Chief Justices</a></li>-->
+                <!-- <li class="page_item page-item-202"><a href="https://elibrary.judiciary.gov.ph/supremecourtjustices/associatejusticelist">Associate Justices</a></li> -->
+            </ul> 
+        </li>
+        <li class="page_item page-item-94"><a href="https://elibrary.judiciary.gov.ph/advisory/newsandadvisories/">NEWS & ADVISORIES</a></li>
+        <!--<li class="page_item page-item-544"><a href="links/">Links</a></li>-->
+        <li class="page_item page-item-546"><a href="https://elibrary.judiciary.gov.ph/sitemap/sitemap_main">SITE MAP</a></li>
+        <!--<li class="page_item page-item-548"><a href="feedback/">Feedback</a></li>-->
+        <li class="page_item page-item-84"><a href="https://elibrary.judiciary.gov.ph/aboutus/aboutus_main">ABOUT US</a>
+            <ul class='children'>
+                <li class="page_item page-item-86"><a href="https://elibrary.judiciary.gov.ph/aboutus/scelibrary">The Supreme Court E-Library</a></li>
+            <!-- <li class="page_item page-item-88"><a href="https://elibrary.judiciary.gov.ph/aboutus/elib_history">History of the E-Library</a></li> -->
+                <li class="page_item page-item-90"><a href="https://elibrary.judiciary.gov.ph/aboutus/elibrary_team">The E-Library Development Team</a></li>
+            </ul>
+        </li>
+        <!-- <li class="page_item page-item-548"><a href="https://elibrary.judiciary.gov.ph/contactus/contactus_main">CONTACT US</a></li> -->
+         
+    </ul>
+    <ul id="mail_rss">
+    <!--<li><a href="feed/">RSS</a></li>-->
+    </ul>           
+    <!-- ending header template -->
+</div>
+
+<div id="content" class="clearfix">
+<div id="right">
+<!-- FOR Toggle posts-->
+<p id="toggle-all"><a href="#" id="toggle" class="hide-all">Toggle posts</a></p>
+<!-- For FONT-SIZE changer  -->
+<p id="font-resize">
+<a id="default" href="#">A </a><a id="larger" href="#">A+ </a><a id="largest" href="#">A++</a>
+</p>
+<!-- widget -->
+
+<!---02/28/2022--->
+<!-- Search button only appears when not in the search page. -->
+<div id="wp_sidebarlogin-3" class="widget">
+    <p>
+        <!-- <STRONG>TO START</STRONG> click <STRONG>E-Library Search</STRONG>. -->
+        <center>
+            <b>CLICK THE IMAGE TO SEARCH</b>
+            <a href="https://elibrary.judiciary.gov.ph/search" target="_self">
+                <img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/search_button.png"  alt="Elibrary Search"  title="E-Library Search" />
+            </a>
+        </center>
+  </p>
+</div>
+
+<!-- For Advisory
+<div id="container_faq">
+
+    <table border='0'>
+    <tr valign='center'>
+        <td>ADVISORY:</td>
+    </tr>
+    <tr valign='center'>
+        <td><div align='justify'>The Supreme Court E-Library will undergo a system
+		maintenance on March 28-31, 2024 and will be inaccessible during this period.<br><br>
+		Thank you for your understanding!<br><br></div></td>
+		
+    </tr>   
+</table>
+</div>
+<br>
+-->
+
+
+<div id="container_faq">
+    <center>
+        <!--[<A HREF="https://elibrary.judiciary.gov.ph/secquestion/secquestion_main"><b>REGISTER</b></A>]  | [<A HREF="https://elibrary.judiciary.gov.ph/aboutus/faq"><b>FAQs</b></A>]
+        <b>CONTACT US</b><br>
+        <STRONG>(02)8524-2706</STRONG>-->
+    </center>
+    <table border='0'>
+    <tr valign='center'>
+        <td>CONTACT:</td>
+    </tr>
+    <tr valign='center'>
+        <td>Supreme Court of the Philippines <br>
+		    Library Services,<br> 
+			Padre Faura, Ermita, Manila, Philippines 1000</td>
+    </tr>
+    <tr valign='center'>
+        <td>(632) 8524-2706</td>
+    </tr>
+    <tr valign='center'>
+        <td>libraryservices.sc@judiciary.gov.ph<br></td>
+    </tr>
+</table>
+</div>
+
+<br>
+<div id="container_seal">
+
+<center><a href="https://npcregistration.privacy.gov.ph/certificate/organizationRegistration/64a7c5e47c2074390ec3ccb5" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia/CORSeal.jpg"/></a></center>
+   
+</div>
+
+<div class="widget_quick">
+    
+<img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/header.png"/></a>
+    
+<a href="http://sc.judiciary.gov.ph/" title="Supreme Court of the Philippines" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/sc.png"  alt="Supreme Court of the Philippines"  title="Supreme Court of the Philippines" /></a>
+
+<a href="http://ca.judiciary.gov.ph/" title="Cour of Appeals" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/ca.png"  alt="Cour of Appeals"  title="Cour of Appeals" /></a>
+
+<a href="http://sb.judiciary.gov.ph/" title="Sandiganbayan" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/sb.png"  alt="Sandiganbayan"  title="Sandiganbayan" /></a>
+
+<a href="http://cta.judiciary.gov.ph/" title="Court of Tax Appeals" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/cta.png"  alt="Court of Tax Appeals"  title="Court of Tax Appeals" /></a></li>
+
+<a href="http://jbc.judiciary.gov.ph/" title="Judicial and Bar Council" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/jbc.png"  alt="Judicial and Bar Council"  title="Judicial and Bar Council" /></a>
+
+<a href="http://oca.judiciary.gov.ph/" title="Office of the Court Administrator" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/oca.png"  alt="Office of the Court Administrator"  title="Office of the Court Administrator" /></a>
+
+<a href="http://philja.judiciary.gov.ph/" title="Philippine Judicial Academy" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/philja.png"  alt="Philippine Judicial Academy"  title="Philippine Judicial Academy" /></a>
+
+<!--
+<a href="http://pmc.judiciary.gov.ph/" title="Philippine Meditation Center" target="_blank"><img src="https://elibrary.judiciary.gov.ph/assets/images/memorabilia
+/quick_links/pmc.png"  alt="Philippine Meditation Center"  title="Philippine Meditation Center" /></a>
+-->
+
+</div>
+
+<div id="linkcat-5" class="widget"><h4>Foreign Supreme Courts</h4>
+    <ul class='xoxo blogroll'>
+<li><a href="http://www.scourt.go.kr" target="_blank">Korea, South</a></li>
+<li><a href="http://www.kehakiman.gov.my/jugdment/fc/latest.shtml" target="_blank">Malaysia</a></li>
+<li><a href="http://www.supcourt.gov.sg/" target="_blank">Singapore</a></li>
+<li><a href="http://www.supremecourtus.gov/" target="_blank">United States of America</a></li>
+
+    </ul>
+</div>
+</div>
+<div id="left">
+<div class="single_content">
+<br>    
+<div align='right'><img src='https://elibrary.judiciary.gov.ph/assets/images/printer.png'>&nbsp;&nbsp;<a href='https://elibrary.judiciary.gov.ph/thebookshelf/showdocsfriendly/2/22128' target='_blank'>View printer friendly version</a></div>
+<br>
+   
+				S. No. 2723 H. Nos. 5516 and 6054 / 100 OG No. 26, 4037 (June 28, 2004) ; Times 3/12/04 ; Today 3/12/04 ; 18 VLD 2d 287
+				<BR><BR>
+				<CENTER>				
+				<H2 style='background-color:#cccccc;padding-top:10px;padding-bottom:10px;'>
+				[ REPUBLIC ACT NO. 9262, March 08, 2004 ]</H2>
+				<H3>AN ACT DEFINING VIOLENCE AGAINST WOMEN AND THEIR CHILDREN, PROVIDING FOR PROTECTIVE MEASURES FOR VICTIMS, PRESCRIBING PENALTIES THEREFORE, AND FOR OTHER PURPOSES</H3>
+				</CENTER>
+				<BR><BR><div align="justify"><i>Be it enacted by the Senate and House of Representatives of the Philippines in Congress assembled:</i><br><br>SECTION 1. <i>Short Title.</i>— This Act shall be known as the "Anti-Violence Against Women and Their Children Act of 2004".<br><br>SEC. 2. <i>Declaration of Policy.</i>— It is hereby declared that the State values the dignity of women and children and guarantees full respect for human rights. The State also recognizes the need to protect the family and its members particularly women and children, from violence and threats to their personal safety and security.<br><br>Towards this end, the State shall exert efforts to address violence committed against women and children in keeping with the fundamental freedoms guaranteed under the Constitution and the Provisions of the Universal Declaration of Human Rights, the convention on the Elimination of all forms of discrimination Against Women, Convention on the Rights of the Child and other international human rights instruments of which the Philippines is a party.<br><br>SEC. 3. <i>Definition of Terms.</i>— As used in this Act,<br><ol type="a"><li><span style="font-style: italic;">"Violence against women and their children"</span> refers to any act or a series of acts committed by any person against a woman who is his wife, former wife, or against a woman with whom the person has or had a sexual or dating relationship, or with whom he has a common child, or against her child whether legitimate or illegitimate, within or without the family abode, which result in or is likely to result in physical, sexual, psychological harm or suffering, or economic abuse including threats of such acts, battery, assault, coercion, harrasment or arbitrary deprivation of liberty. It includes, but is not limited to, the following acts:<br><br><ol type="A"><li>"<i>Physical Violence</i>" refers to acts that include bodily or physical harm;<br></li><li>"<i>Sexual violence</i>" refers to an act which is sexual in nature, committed against a woman or her child. It includes, but is not limited to:<br><br><ol type="a"><li>rap, sexual harassment, acts of lasciviousness, treating a woman or her child as a sex object, making demeaning and sexually suggestive remarks, physically attacking the sexual parts of the victim’s body, forcing her/him to watch obscene publications and indecent shows or forcing the woman or her child to do indecent acts and/or make films thereof, forcing the wife and mistress/lover to live in the conjugal home or sleep together in the same room with the abuser;<br></li><li>acts causing or attempting to cause the victim to engage in any sexual activity by force, threat of force, physical or other harm or threat of physical or other harm or coercion;<br></li><li> Prostituting the woman or child.<br></li></ol><br></li><li>"<i>Psychological violence</i>" refers to acts or omissions causing or likely to cause mental or emotional suffering of the victim such as but not limited to intimidation, harassment, stalking, damage to property, public ridicule or humiliation, repeated verbal abuse and mental infidelity. It includes causing or allowing the victim to witness the physical, sexual or psychological abuse of a member of the family to which the victim belongs, or to witness pornography in any form or to witness abusive injury to pets or to unlawful or unwanted deprivation of the right to custody and/or visitation of common children.<br></li><li>"<i>Economic abuse</i>" refers to acts that make or attempt to make a woman financially dependent which includes, but is not limited to the following:<br><br><ol><li>withdrawal of financial support or preventing the victim from engaging in any legitimate profession, occupation, business or activity, except in cases wherein the other spouse/partner objects on valid, serious and moral grounds as defined in Article 73 of the Family Code;<br></li><li>deprivation or threat of deprivation of financial resources and the right to the use and enjoyment of the conjugal, community or property owned in common;<br></li><li>destroying household property;<br></li><li>controlling the victims’ own money or properties or solely controlling the conjugal money or properties.<br></li></ol></li></ol><br></li><li>"<i>Battery</i>" refers to an act of inflicting physical harm upon the woman or her child resulting to the physical and psychological or emotional distress.<br></li><li>"<i>Battered Woman Syndrome</i>" refers to a scientifically defined pattern of psychological and behavioral symptoms found in women living in battering relationships as a result of cumulative abuse.<br></li><li>"Stalking" refers to an intentional act committed by a person who, knowingly and without lawful justification follows the woman or her child or places the woman or her child under surveillance directly or indirectly or a combination thereof.<br></li><li>"<i>Dating relationship</i>" refers to a situation wherein the parties live as husband and wife without the benefit of marriage or are romantically involved over time and on a continuing basis during the course of the relationship. A casual acquaintance or ordinary socialization between two individuals in a business or social context is not a dating relationship.<br></li><li>"<i>Sexual relations</i>" refers to a single sexual act which may or may not result in the bearing of a common child.<br></li><li>"<i>Safe place or shelter</i>" refers to any home or institution maintained or managed by the Department of Social Welfare and Development (DSWD) or by any other agency or voluntary organization accredited by the DSWD for the purposes of this Act or any other suitable place the resident of which is willing temporarily to receive the victim.<br></li><li>"<i>Children</i>" refers to those below eighteen (18) years of age or older but are incapable of taking care of themselves as defined under Republic Act No. 7610. As used in this Act, it includes the biological children of the victim and other children under her care.</li></ol>SEC. 4. <i>Construction.</i>— This Act shall be liberally construed to promote the protection and safety of victims of violence against women and their children.<br><br>SEC. 5. <i>Acts of Violence Against Women and Their Children.</i>— The crime of violence against women and their children is committed through any of the following acts:<br><ol type="a"><li>Causing physical harm to the woman or her child;<br></li><li>Threatening to cause the woman or her child physical harm;<br></li><li>Attempting to cause the woman or her child physical harm;<br></li><li>Placing the woman or her child in fear of imminent physical harm;<br></li><li>Attempting to compel or compelling the woman or her child to engage in conduct which the woman or her child has the right to desist from or desist from conduct which the woman or her child has the right to engage in, or attempting to restrict or restricting the woman’s or her child’s freedom of movement or conduct by force or threat of force, physical or other harm or threat of physical or other harm, or intimidation directed against the woman or child. This shall include, but not limited to, the following acts committed with the purpose or effect of controlling or restricting the woman’s or her child’s movement or conduct:<br><br><ol><li>Threatening to deprive or actually depriving the woman or her child of custody to her/his family;<br></li><li>Depriving or threatening to deprive the woman or her children of financial support legally due her or her family, or deliberately providing the woman’s children insufficient financial support;<br></li><li>Depriving or threatening to deprive the woman or her child of a legal right;<br></li><li>Preventing the woman in engaging in any legitimate profession, occupation, business or activity or controlling the victim’s own mon4ey or properties, or solely controlling the conjugal or common money, or properties;<br></li></ol><br></li><li>Inflicting or threatening to inflict physical harm on oneself for the purpose of controlling her actions or decisions;<br></li><li>Causing or attempting to cause the woman or her child to engage in any sexual activity which does not constitute rape, by force or threat of force, physical harm, or through intimidation directed against the woman or her child or her/his immediate family;<br></li><li>Engaging in purposeful, knowing, or reckless conduct, personally or through another, that alarms or causes substantial emotional or psychological distress to the woman or her child. This shall include, but not be limited to, the following acts:<br><br><ol><li>Stalking or following the woman or her child in public or private places;<br></li><li>Peering in the window or lingering outside the residence of the woman or her child;<br></li><li>Entering or remaining in the dwelling or on the property of the woman or her child against her/his will;<br></li><li>Destroying the property and personal belongingness or inflicting harm to animals or pets of the woman or her child; and<br></li><li>Engaging in any form of harassment or violence;<br></li></ol><br></li><li>Causing mental or emotional anguish, public ridicule or humiliation to the woman or her child, including, but not limited to, repeated verbal and emotional abuse, and denial of financial support or custody of minor children of access to the woman’s child/children.</li></ol>SEC. 6. <i>Penalties.</i>— The crime of violence against women and their children, under Section 5 hereof shall be punished according to the following rules:<br><ol type="a"><li>Acts falling under Section 5(a) constituting attempted, frustrated or consummated parricide or murder or homicide shall be punished in accordance with the provisions of the Revised Penal Code. If these acts resulted in mutilation, it shall be punishable in accordance with the Revised Penal Code; those constituting serious physical injuries shall have the penalty of <i>prison mayor</i>; those constituting less serious physical injuries shall be punished by <i>prision correccional</i>; and those constituting slight physical injuries shall be punished by <i>arresto mayor</i>.<br><br>Acts falling under Section 5(b) shall be punished by imprisonment of two degrees lower than the prescribed penalty for the consummated crime as specified in the preceding paragraph but shall in no case be lower than <i>arresto mayor</i>.<br><br></li><li>Acts falling under Section 5(c) and 5(d) shall be punished by <i>arresto mayor</i>;<br></li><li>Acts falling under Section 5(e) shall be punished by <i>prision correccional</i>;<br></li><li>Acts falling under Section 5(f) shall be punished by <i>arresto mayor</i>;<br></li><li>Acts falling under Section 5(g) shall be punished by <i>prision mayor</i>;<br></li><li>Acts falling under Section 5(h) and Section 5(i) shall be punished by <i>prision mayor</i>.</li></ol>If the acts are committed while the woman or child is pregnant or committed in the presence of her child, the penalty to be applied shall be the maximum period of penalty prescribed in the section.<br><br>In addition to imprisonment, the perpetrator shall (a) pay a fine in the amount of not less than One hundred thousand pesos (P100,000.00) but not more than three hundred thousand pesos (300,000.00); (b) undergo mandatory psychological counseling or psychiatric treatment and shall report compliance to the court.<br><br>SEC. 7. <i>Venue.</i>— The Regional Trial Court designated as a Family Court shall have original and exclusive jurisdiction over cases of violence against women and their children under this law. In the absence of such court in the place where the offense was committed, the case shall be filed in the Regional Trial Court where the crime or any of its elements was committed at the option of the compliant.<br><br>SEC. 8. <i>Protection Orders.</i>— A protection order is an order issued under this act for the purpose of preventing further acts of violence against a woman or her child specified in Section 5 of this Act and granting other necessary relief. The relief granted under a protection order serve the purpose of safeguarding the victim from further harm, minimizing any disruption in the victim’s daily life, and facilitating the opportunity and ability of the victim to independently regain control over her life. The provisions of the protection order shall be enforced by law enforcement agencies. The protection orders that may be issued under this Act are the barangay protection order (BPO), temporary protection order (TPO) and permanent protection order (PPO). The protection orders that may be issued under this Act shall include any, some or all of the following reliefs:<br><ol type="a"><li>Prohibition of the respondent from threatening to commit or committing, personally or through another, any of the acts mentioned in Section 5 of this Act;<br></li><li>Prohibition of the respondent from harassing, annoying, telephoning, contacting or otherwise communicating with the petitioner, directly or indirectly;<br></li><li>Removal and exclusion of the respondent from the residence of the petitioner, regardless of ownership of the residence, either temporarily for the purpose of protecting the petitioner, or permanently where no property rights are violated, and if respondent must remove personal effects from the residence, the court shall direct a law enforcement agent to accompany the respondent has gathered his things and escort respondent from the residence;<br></li><li>Directing the respondent to stay away from petitioner and designated family or household member at a distance specified by the court, and to stay away from the residence, school, place of employment, or any specified place frequented by the petitioner and any designated family or household member;<br></li><li>Directing lawful possession and use by petitioner of an automobile and other essential personal effects, regardless of ownership, and directing the appropriate law enforcement officer to accompany the petitioner to the residence of the parties to ensure that the petitioner is safely restored to the possession of the automobile and other essential personal effects, or to supervise the petitioner’s or respondent’s removal of personal belongingness;<br></li><li>Granting a temporary or permanent custody of a child/children to the petitioner;<br><br>Directing the respondent to provide support to the woman and/or her child if entitled to legal support. Notwithstanding other laws to the contrary, the court shall order an appropriate percentage of the income or salary of the respondent to be withheld regularly by the respondent’s employer for the same to be automatically remitted directly to the woman. Failure to remit and/or withhold or any delay in the remittance of support to the woman and/or her child without justifiable cause shall render the respondent or his employer liable for indirect contempt of court;<br><br></li><li>Prohibition of the respondent from any use or possession of any firearm or deadly weapon and order him to surrender the same to the court for appropriate disposition by the court, including revocation of license and disqualification to apply for any license to use or possess a firearm. If the offender is a law enforcement agent, the court shall order the offender to surrender his firearm and shall direct the appropriate authority to investigate on the offender and take appropriate action on matter;<br></li><li>Restitution for actual damages caused by the violence inflicted, including, but not limited to, property damage, medical expenses, childcare expenses and loss of income;<br></li><li>Directing the DSWD or any appropriate agency to provide petitioner may need; and<br></li><li>Provision of such other forms of relief as the court deems necessary to protect and provide for the safety of the petitioner and any designated family or household member, provided petitioner and any designated family or household member consents to such relief.</li></ol>Any of the reliefs provided under this section shall be granted even in the absence of a decree of legal separation or annulment or declaration of absolute nullity of marriage.<br><br>The issuance of a BPO or the pendency of an application for BPO shall not preclude a petitioner from applying for, or the court from granting a TPO or PPO.<br><br>SEC. 9. <i>Who may file Petition for Protection Orders.</i> — A petition for protection order may be filed by any of the following:<br><ol type="a"><li>the offended party;<br></li><li>parents or guardians of the offended party;<br></li><li>ascendants, descendants or collateral relatives within the fourth civil degree of consanguinity or affinity;<br></li><li>officers or social workers of the DSWD or social workers of local government units (LGUs);<br></li><li>police officers, preferably those in charge of women and children’s desks;<br></li><li><i>Punong Barangay or Barangay Kagawad</i>;<br></li><li>lawyer, counselor, therapist or healthcare provider of the petitioner;<br></li><li>At least two (2) concerned responsible citizens of the city or municipality where the violence against women and their children occurred and who has personal knowledge of the offense committed.</li></ol>SEC. 10. <i>Where to Apply for a Protection Order.</i> — Applications for BPOs shall follow the rules on venue under Section 409 of the Local Government Code of 1991 and its implementing rules and regulations. An application for a TPO or PPO may be filed in the regional trial court, metropolitan trial court, municipal trial court, municipal circuit trial court with territorial jurisdiction over the place of residence of the petitioner: <i>Provided, however,</i> That if a family court exists in the place of residence of the petitioner, the application shall be filed with that court.<br><br>SEC. 11. <i>How to Apply for a Protection Order.</i> — The application for a protection order must be in writing, signed and verified under oath by the applicant. It may be filed as an independent action or as incidental relief in any civil or criminal case the subject matter or issues thereof partakes of a violence as described in this Act. A standard protection order application form, written in English with translation to the major local languages, shall be made available to facilitate applications for protections order, and shall contain, among other, the following information:<br><ol type="a"><li>names and addresses of petitioner and respondent;<br></li><li>description of relationships between petitioner and respondent;<br></li><li>a statement of the circumstances of the abuse;<br></li><li>description of the reliefs requested by petitioner as specified in Section 8 herein;<br></li><li>request for counsel and reasons for such;<br></li><li>request for waiver of application fees until hearing; and<br></li><li>an attestation that there is no pending application for a protection order in another court.</li></ol>If the applicants is not the victim, the application must be accompanied by an affidavit of the applicant attesting to (a) the circumstances of the abuse suffered by the victim and (b) the circumstances of consent given by the victim for the filling of the application. When disclosure of the address of the victim will pose danger to her life, it shall be so stated in the application. In such a case, the applicant shall attest that the victim is residing in the municipality or city over which court has territorial jurisdiction, and shall provide a mailing address for purpose of service processing.<br><br>An application for protection order filed with a court shall be considered an application for both a TPO and PPO.<br><br>Barangay officials and court personnel shall assist applicants in the preparation of the application. Law enforcement agents shall also extend assistance in the application for protection orders in cases brought to their attention.<br><br>SEC. 12. <i>Enforceability of Protection Orders.</i> — All TPOs and PPOs issued under this Act shall be enforceable anywhere in the Philippines and a violation thereof shall be punishable with a fine ranging from Five Thousand Pesos (P5,000.00) to Fifty Thousand Pesos (P50,000.00) and/or imprisonment of six (6) months.<br><br>SEC. 13. <i>Legal Representation of Petitioners for Protection Order.</i> — If the woman or her child requests in the applications for a protection order for the appointment of counsel because of lack of economic means to hire a <i>counsel de parte</i>, the court shall immediately direct the Public Attorney’s Office (PAO) to represent the petitioner in the hearing on the application. If the PAO determines that the applicant can afford to hire the services of a <i>counsel de parte</i>, it shall facilitate the legal representation of the petitioner by a <i>counsel de parte</i>. The lack of access to family or conjugal resources by the applicant, such as when the same are controlled by the perpetrator, shall qualify the petitioner to legal representation by the PAO.<br><br>However, a private counsel offering free legal service is not barred from representing the petitioner.<br><br>SEC. 14. <i>Barangay Protection Orders (BPOs); Who May Issue and How.</i> — Barangay Protection Orders (BPOs) refer to the protection order issued by the <i>Punong Barangay</i> ordering the perpetrator to desist from committing acts under Section 5 (a) and (b) of this Act. A Punong Barangay who receives applications for a BPO shall issue the protection order to the applicant on the date of filing after ex parte determination of the basis of the application. If the <i>Punong Barangay</i> is unavailable to act on the application for a BPO, the application shall be acted upon by any available <i>Barangay Kagawad</i>. If the BPO is issued by a <i>Barangay Kagawad</i> the order must be accompanied by an attestation by the <i>Barangay Kagawad</i> that the <i>Punong Barangay</i> was unavailable at the time for the issuance of the BPO. BPOs shall be effective for fifteen (15) days. Immediately after the issuance of an ex parte BPO, the <i>Punong Barangay</i> or <i>Barangay Kagawad</i> shall personally serve a copy of the same on the respondent, or direct any barangay official to effect is personal service.<br><br>The parties may be accompanied by a non-lawyer advocate in any proceeding before the <i>Punong Barangay</i>.<br><br>SEC. 15. <i>Temporary Protection Orders.</i> — Temporary Protection Orders (TPOs) refers to the protection order issued by the court on the date of filing of the application after <i>ex parte</i> determination that such order should be issued. A court may grant in a TPO any, some or all of the reliefs mentioned in this Act and shall be effective for thirty (30) days. The court shall schedule a hearing on the issuance of a PPO prior to or on the date of the expiration of the TPO. The court shall order the immediate personal service of the TPO on the respondent by the court sheriff who may obtain the assistance of law enforcement agents for the service. The TPO shall include notice of the date of the hearing on the merits of the issuance of a PPO.<br><br>SEC. 16. <i>Permanent Protection Orders.</i> — Permanent Protection Order (PPO) refers to protection order issued by the court after notice and hearing.<br><br>Respondents non-appearance despite proper notice, or his lack of a lawyer, or the non-availability of his lawyer shall not be a ground for rescheduling or postponing the hearing on the merits of the issuance of a PPO. If the respondents appears without counsel on the date of the hearing on the PPO, the court shall appoint a lawyer for the respondent and immediately proceed with the hearing. In case the respondent fails to appear despite proper notice, the court shall allow ex parte presentation of the evidence by the applicant and render judgment on the basis of the evidence presented. The court shall allow the introduction of any history of abusive conduct of a respondent even if the same was not directed against the applicant or the person for whom the applicant is made.<br><br>The court shall, to the extent possible, conduct the hearing on the merits of the issuance of a PPO in one (1) day. Where the court is unable to conduct the hearing within one (1) day and the TPO issued is due to expire, the court shall continuously extend or renew the TPO for a period of thirty (30) days at each particular time until final judgment is issued. The extended or renewed TPO may be modified<br><br>by the court as may be necessary or applicable to address the needs of the applicant.<br><br>The court may grant any, some or all of the reliefs specified in Section 8 hereof in a PPO. A PPO shall be effective until revoked by a court upon application of the person in whose favor the order was issued. The court shall ensure immediate personal service of the PPO on respondent.<br><br>The court shall not deny the issuance of protection order on the basis of the lapse of time between the act of violence and the filing of the application.<br><br>Regardless of the conviction or acquittal of the respondent, the Court must determine whether or not the PPO shall become final. Even in a dismissal, a PPO shall be granted as long as there is no clear showing that the act from which the order might arise did not exist.<br><br>SEC. 17. <i>Notice of Sanction in Protection Orders.</i> — The following statement must be printed in bold-faced type or in capital letters on the protection order issued by the Punong Barangay or court:<br><blockquote>"Violation of this order is punishable by law."<br></blockquote>SEC. 18. Mandatory Period For Acting on Applications For Protection Orders — Failure to act on an application for a protection order within the reglementary period specified in the previous section without justifiable cause shall render the official or judge administratively liable.<br><br>SEC. 19. <i>Legal Separation Cases.</i> — In cases of legal separation, where violence as specified in this Act is alleged, Article 58 of the Family Code shall not apply. The court shall proceed on the main case and other incidents of the case as soon as possible. The hearing on any application for a protection order filed by the petitioner must be conducted within the mandatory period specified in this Act.<br><br>SEC. 20. <i>Priority of Application for a Protection Order.</i> — Ex parte and adversarial hearings to determine the basis of applications for a protection order under this Act shall have priority over all other proceedings. Barangay officials and the courts shall schedule and conduct hearings on applications for a protection order under this Act above all other business and, if necessary, suspend other proceedings in order to hear applications for a protection order.<br><br>SEC. 21. <i>Violation of Protection Orders.</i> — A complaint for a violation of a BPO issued under this Act must be filed directly with any municipal trial court, metropolitan trial court, or municipal circuit trial court that has territorial jurisdiction over the barangay that issued the BPO. Violation of a BPO shall be punishable by imprisonment of thirty (30) days without prejudice to any other criminal or civil action that the offended party may file for any of the acts committed.<br><br>A judgement of violation of a BPO ma be appealed according to the Rules of Court. During trial and upon judgment, the trial court may <i>motu proprio</i> issue a protection order as it deems necessary without need of an application.<br><br>Violation of any provision of a TPO or PPO issued under this Act shall constitute contempt of court punishable under Rule 71 of the Rules of Court, without prejudice to any other criminal or civil action that the offended party may file for any of the acts committed.<br><br>SEC. 22. <i>Applicability of Protection Orders to Criminal Cases.</i> — The foregoing provisions on protection orders shall be applicable in impliedly instituted with the criminal actions involving violence against women and their children.<br><br>SEC. 23. <i>Bond to Keep the Peace.</i> — The Court may order any person against whom a protection order is issued to give a bond to keep the peace, to present two sufficient sureties who shall undertake that such person will not commit the violence sought to be prevented.<br><br>Should the respondent fail to give the bond as required, he shall be detained for a period which shall in no case exceed six (6) months, if he shall have been prosecuted for acts punishable under Section 5(a) to 5(f) and not exceeding thirty (30) days, if for acts punishable under Section 5(g) to 5(I).<br><br>The protection orders referred to in this section are the TPOs and the PPOs issued only by the courts.<br><br>SEC. 24. <i>Prescription Period.</i> — Acts falling under Sections 5(a) to 5(f) shall prescribe in twenty (20) years. Acts falling under Sections 5(g) to 5(I) shall prescribe in ten (10) years.<br><br>SEC. 25. <i>Public Crime.</i> — Violence against women and their children shall be considered a public offense which may be prosecuted upon the filing of a complaint by any citizen having personal knowledge of the circumstances involving the commission of the crime.<br><br>SEC. 26. <i>Battered Woman Syndrome as a Defense.</i> — Victim-survivors who are found by the courts to be suffering from battered woman syndrome do not incure any criminal and civil liability notwithstanding the absence of any of the elements for justifying circumstances of self-defense under the Revised Penal Code.<br><br>In the determination of the state of mind of the woman who was suffering from battered woman syndrome at the time of the commission of the crime, the courts shall be assisted by expert psychiatrists/ psychologists.<br><br>SEC. 27. <i>Prohibited Defense.</i> — Being under the influence of alcohol, any illicit drug, or any other mind-altering substance shall not be a defense under this Act.<br><br>SEC. 28. <i>Custody of children.</i> — The woman victim of violence shall be entitled to the custody and support of her child/children. Children below seven (7) years old older but with mental or physical disabilities shall automatically be given to the mother, with right to support, unless the court finds compelling reasons to order otherwise.<br><br>A victim who is suffering from battered woman syndrome shall not be disqualified from having custody of her children. In no case shall custody of minor children be given to the perpetrator of a woman who is suffering from Battered woman syndrome.<br><br>SEC. 29. <i>Duties of Prosecutors/Court Personnel.</i> — Prosecutors and court personnel should observe the following duties when dealing with victims under this Act:<br><ol type="a"><li>communicate with the victim in a language understood by the woman or her child; and<br></li><li>inform the victim of her/his rights including legal remedies available and procedure, and privileges for indigent litigants.</li></ol>SEC. 30. <i>Duties of Barangay Officials and Law Enforcers.</i> — Barangay officials and law enforcers shall have the following duties:<br><ol type="a"><li>respond immediately to a call for help or request for assistance or protection of the victim by entering the necessary whether or not a protection order has been issued and ensure the safety of the victim/s;<br></li><li>confiscate any deadly weapon in the possession of the perpetrator or within plain view;<br></li><li>transport or escort the victim/s to a safe place of their choice or to a clinic or hospital;<br></li><li>assist the victim in removing personal belongs from the house;<br></li><li>assist the barangay officials and other government officers and employees who respond to a call for help;<br></li><li>ensure the enforcement of the Protection Orders issued by the <i>Punong Barangay</i> or the courts;<br></li><li>arrest the suspected perpetrator wiithout a warrant when any of the acts of violence defined by this Act is occurring, or when he/she has personal knowledge that any act of abuse has just been committed, and there is imminent danger to the life or limb of the victim as defined in this Act; and<br></li><li>immediately report the call for assessment or assistance of the DSWD, social Welfare Department of LGUs or accredited non-government organizations (NGOs).</li></ol>Any barangay official or law enforcer who fails to report the incident shall be liable for a fine not exceeding Ten Thousand Pesos (P10,000.00) or whenever applicable criminal, civil or administrative liability.<br><br>SEC. 31. <i>Healthcare Provider Response to Abuse</i> — Any healthcare provider, including, but not limited to, an attending physician, nurse, clinician, barangay health worker, therapist or counselor who suspects abuse or has been informed by the victim of violence shall:<br><ol type="a"><li>properly document any of the victim’s physical, emotional or psychological injuries;<br></li><li>properly record any of victim’s suspicions, observations and circumstances of the examination or visit;<br></li><li>automatically provide the victim free of charge a medical certificate concerning the examination or visit;<br></li><li>safeguard the records and make them available to the victim upon request at actual cost; and<br></li><li>provide the victim immediate and adequate notice of rights and remedies provided under this Act, and services available to them.</li></ol>SEC. 32. <i>Duties of Other Government Agencies and LGUs</i> — Other government agencies and LGUs shall establish programs such as, but not limited to, education and information campaign and seminars or symposia on the nature, causes, incidence and consequences of such violence particularly towards educating the public on its social impacts.<br><br>It shall be the duty of the concerned government agencies and LGU’s to ensure the sustained education and training of their officers and personnel on the prevention of violence against women and their children under the Act.<br><br>SEC. 33. <i>Prohibited Acts.</i> — A <i>Punong Barangay, Barangay Kagawad</i> or the court hearing an application for a protection order shall not order, direct, force or in any way unduly influence he applicant for a protection order to compromise or abandon any of the reliefs sought in the application for protection under this Act. Section 7 of the Family Courts Act of 1997 and Sections 410, 411, 412 and 413 of the Local Government Code of 1991 shall not apply in proceedings where relief is sought under this Act.<br><br>Failure to comply with this Section shall render the official or judge administratively liable.<br><br>SEC 34. <i>Persons Intervening Exempt from Liability.</i> — In every case of violence against women and their children as herein defined, any person, private individual or police authority or barangay official who, acting in accordance with law, responds or intervenes without using violence or restraint greater than necessary to ensure the safety of the victim, shall not be liable for any criminal, civil or administrative liability resulting therefrom.<br><br>SEC. 35. <i>Rights of Victims.</i> — In addition to their rights under existing laws, victims of violence against women and their children shall have the following rights:<br><ol type="a"><li>to be treated with respect and dignity;<br></li><li>to avail of legal assistance form the PAO of the Department of Justice (DOJ) or any public legal assistance office;<br></li><li>To be entitled to support services form the DSWD and LGUs’<br></li><li>To be entitled to all legal remedies and support as provided for under the Family Code; and<br></li><li>To be informed of their rights and the services available to them including their right to apply for a protection order.</li></ol>SEC. 36. <i>Damages.</i> — Any victim of violence under this Act shall be entitled to actual, compensatory, moral and exemplary damages.<br><br>SEC. 37. <i>Hold Departure Order.</i> — The court shall expedite the process of issuance of a hold departure order in cases prosecuted under this Act.<br><br>SEC. 38. <i>Exemption from Payment of Docket Fee and Other Expenses.</i> — If the victim is an indigent or there is an immediate necessity due to imminent danger or threat of danger to act on an application for a protection order, the court shall accept the application without payment of the filing fee and other fees and of transcript of stenographic notes.<br><br>SEC. 39. <i>Inter-Agency Council on Violence Against Women and Their Children (IAC-VAWC).</i> — In pursuance of the abovementioned policy, there is hereby established an Inter-Agency Council on Violence Against Women and their children, hereinafter known as the Council, which shall be composed of the following agencies:<br><ol type="a"><li>Department of Social Welfare and Development (DSWD);<br></li><li>National Commission on the Role of Filipino Women (NCRFW);<br></li><li>Civil Service Commission (CSC);<br></li><li>Council for the Welfare of Children (CWC);<br></li><li>Department of Justice (DOJ);<br></li><li>Department of the Interior and Local Government (DILG);<br></li><li>Philippine National Police (PNP);<br></li><li>Department of Health (DOH);<br></li><li>Department of Education (DepEd);<br></li><li>Department of Labor and Employment (DOLE); and<br></li><li>National Bureau of Investigation (NBI).</li></ol>These agencies are tasked to formulate programs and projects to eliminate VAW based on their mandates as well as develop capability programs for their employees to become more sensitive to the needs of their clients. The Council will also serve as the monitoring body as regards to VAW initiatives.<br><br>The Council members may designate their duly authorized representative who shall have a rank not lower than an assistant secretary or its equivalent. These representatives shall attend Council meetings in their behalf, and shall receive emoluments as may be determined by the Council in accordance with existing budget and accounting rules and regulations.<br><br>SEC. 40. <i>Mandatory Programs and Services for Victims.</i> — The DSWD, and LGU’s shall provide the victims temporary shelters, provide counseling, psycho-social services and /or, recovery, rehabilitation programs and livelihood assistance.<br><br>The DOH shall provide medical assistance to victims.<br><br>SEC. 41. <i>Counseling and Treatment of Offenders.</i> — The DSWD shall provide rehabilitative counseling and treatment to perpetrators towards learning constructive ways of coping with anger and emotional outbursts and reforming their ways. When necessary, the offender shall be ordered by the Court to submit to psychiatric treatment or confinement.<br><br>SEC. 42. <i>Training of Persons Involved in Responding to Violence Against Women and their Children Cases.</i> — All agencies involved in responding to violence against women and their children cases shall be required to undergo education and training to acquaint them with:<br><ol type="a"><li>the nature, extend and causes of violence against women and their children;<br></li><li>the legal rights of, and remedies available to, victims of violence against women and their children;<br></li><li>the services and facilities available to victims or survivors;<br></li><li>the legal duties imposed on police officers to make arrest and to offer protection and assistance; and<br></li><li>techniques for handling incidents of violence against women and their children that minimize the likelihood of injury to the officer and promote the safety of the victim or survivor.</li></ol>The PNP, in coordination with LGU’s shall establish an education and training program for police officers and barangay officials to enable them to properly handle cases of violence against women and their children.<br><br>SEC. 43. <i>Entitled to Leave.</i> — Victims under this Act shall be entitled to take a paid leave of absence up to ten (10) days in addition to other paid leaves under the Labor Code and Civil Service Rules and Regulations, extendible when the necessity arises as specified in the protection order.<br><br>Any employer who shall prejudice the right of the person under this section shall be penalized in accordance with the provisions of the Labor Code and Civil Service Rules and Regulations. Likewise, an employer who shall prejudice any person for assisting a co-employee who is a victim under this Act shall likewise be liable for discrimination.<br><br>SEC. 44. <i>Confidentiality.</i> — All records pertaining to cases of violence against women and their children including those in the barangay shall be confidential and all public officers and employees and public or private clinics to hospitals shall respect the right to privacy of the victim. Whoever publishes or causes to be published, in any format, the name, address, telephone number, school, business address, employer, or other identifying information of a victim or an immediate family member, without the latter’s consent, shall be liable to the contempt power of the court.<br><br>Any person who violates this provision shall suffer the penalty of one (1) year imprisonment and a fine of not more than Five Hundred Thousand pesos (P500,000.00).<br><br>SEC. 45. <i>Funding.</i> — The amount necessary to implement the provisions of this Act shall be included in the annual General Appropriations Act (GAA).<br><br>The Gender and Development (GAD) Budget of the mandated agencies and LGU’s shall be used to implement services for victim of violence against women and their children.<br><br>SEC. 46. <i>Implementing Rules and Regulations.</i> — Within six (6) months from the approval of this Act, the DOJ, the NCRFW, the DSWD, the DILG, the DOH, and the PNP, and three (3) representatives from NGOs to be identified by the NCRFW, shall promulgate the Implementing Rules and Regulations (IRR) of this Act.<br><br>SEC. 47. <i>Suppletory Application.</i> — For purposes of this Act, the Revised Penal Code and other applicable laws, shall have suppletory application.<br><br>SEC. 48. <i>Separability Clause.</i> — If any section or provision of this Act is held unconstitutional or invalid, the other sections or provisions shall not be affected.<br><br>SEC. 49. <i>Repealing Clause.</i> — All laws, Presidential decrees, executive orders and rules and regulations, or parts thereof, inconsistent with the provisions of this Act are hereby repealed or modified accordingly.<br><br>SEC. 50. <i>Effectivity.</i> — This Act shall take effect fifteen (15) days from the date of its complete publication in at least two (2) newspapers of general circulation.<br><br>Approved,<br><br><table align="center" border="0" cellpadding="0" cellspacing="0" width="100%"><tbody><tr bgcolor="#ffffff" valign="top"><td style="text-align: center;" width="55%"><b>(Sgd.) FRANKLIN M. DRILON&nbsp; </b></td><td style="text-align: center;" width="45%"><b>(Sgd.) JOSE DE VENECIA JR.</b></td></tr><tr bgcolor="#ffffff"><td style="text-align: center;"><i>President of the Senate </i> </td><td style="text-align: center;"><i>Speaker of the House of Representatives</i></td></tr></tbody></table><br>This Act, which is a consolidation of Senate Bill No. 2723 and House
+Bill Nos. 5516 and 6054, was finally passed by the Senate and the House
+of Representatives on January 29, 2004 and February 2, 2004,
+respectively.<br><br><table align="center" border="0" cellpadding="0" cellspacing="0" width="100%"><tbody><tr bgcolor="#ffffff" valign="top"><td style="text-align: center;" width="50%"><b>(Sgd.) OSCAR G. YABES</b></td><td style="text-align: center;" width="50%"><b>(Sgd.) ROBERTO P. NAZARENO&nbsp; </b></td></tr><tr bgcolor="#ffffff" valign="top"><td style="text-align: center;"><i>Secretary of the Senate</i></td> <td style="text-align: center;"><i>Secretary General</i><i> House of Representatives</i></td></tr></tbody></table><br>Approved: MAR 08 2004<br><br><div style="text-align: center;"><b>(Sgd.) GLORIA MACAPAGAL - ARROYO</b><br><i>President of the Philippines</i></div></div>
+				  
+
+
+  
+</div>
+</div>
+</div>
+<!-- footer template -->
+<div id="appendix" class="clearfix">
+<div class="app_widget">
+<!-- sidebar_bottom_left -->
+</div>
+
+<!-- Comment out to remove Find Widget in sidebar bottom left-->
+<!--
+<div class="widget">
+<h4>Find it!</h4>
+-->
+
+<div id="credits"><center>&copy; Supreme Court E-Library 2019<br />
+This website was designed and developed, and is maintained, by the E-Library Technical Staff in collaboration with the Management Information Systems Office.</center></div>
+</div>
+
+</div>
+
+<!-- <script src="https://elibrary.judiciary.gov.ph/assets/js/jquery-3.3.1.js"></script> -->
+<!-- <script src="https://elibrary.judiciary.gov.ph/assets/js/jquery-confirm.min.js"></script> -->
+
+<!-- <script>
+var jq = jQuery.noConflict();
+    // Checks if first time to visit the site and displays a popup if it is.
+    if(sessionStorage.getItem('firstVisit')){
+        sessionStorage.setItem('firstVisit','1');
+    }else{
+        sessionStorage.setItem('firstVisit','0');
+    }
+    jq(document).ready(function(){
+        if(sessionStorage.getItem('firstVisit') === "0")
+        {
+            jq.alert({
+                icon: 'fas fa-exclamation-triangle',
+                title: 'NOTICE',
+                animation: 'scale',
+                closeAnimation: 'zoom',
+                animationBounce: 2.5,
+                animationSpeed: 500,
+                buttons:{
+                    gotIt: {
+                        text: '<b>Click Here!</b>',
+                    }
+                },
+                boxWidth: '40%',
+                useBootstrap: false,
+                content: ''+
+                '<ol>'+
+                '<li><i>(05-02-2019)</i> Registration for a new E-library account is currently unavailable. However, existing accounts may still be used and accessed. We apologize for any inconvenience.</li>'+						
+                '</ol>',
+                theme: 'custom',
+            });
+        }
+    });
+</script>-->
+
+</body>
+</html>

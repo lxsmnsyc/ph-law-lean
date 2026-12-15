@@ -731,6 +731,35 @@
       "clause": "This Act shall take effect fifteen (15) days after its complete publication in the Official Gazette or in a newspaper of general circulation.",
       "publication": "Manila Bulletin (May 9, 2016); 112 OG No. 24, 3683 (June 13, 2016)",
       "evidence": "The clause allows the Official Gazette or a newspaper. The E-Library line names the Manila Bulletin of 2016-05-09, so the clause was met that day and the Act took effect 2016-05-24. Lexifina counts from the Official Gazette issue of 2016-06-13 (2016-06-28)."
+    },
+    {
+      "instrument": "ra3019",
+      "law": "ra3047",
+      "kind": "theirs-wrong",
+      "ours": "1961-06-17",
+      "theirs": "1961-11-28",
+      "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/21303",
+      "clause": "This Act shall take effect upon its approval.",
+      "publication": "S. No. 683; 57 OG No. 46, 8276 (November 13, 1961)",
+      "evidence": "The clause makes the Act take effect on approval, June 17, 1961 (Lawphil page, data/ra3019/sources/ra3047.html). Lexifina counts fifteen days from the Official Gazette issue of 1961-11-13, which no clause of this Act asks for. Its own `enacted` column agrees with the approval date."
+    },
+    {
+      "instrument": "ra3019",
+      "law": "pd677",
+      "kind": "missing",
+      "ours": "1976-01-01",
+      "theirs": "",
+      "key": "pd-677",
+      "evidence": "laws.csv has no row `pd-677`. Our date rests on Sec. 2 of the decree (\"shall take effect beginning January, 1976, for the statement pertaining to the calendar year 1975\"), read as the first day of January 1976; the decree was signed 1975-03-31 (data/ra3019/sources/pd677.html)."
+    },
+    {
+      "instrument": "ra3019",
+      "law": "pd1288",
+      "kind": "missing",
+      "ours": "1978-01-24",
+      "theirs": "",
+      "key": "pd-1288",
+      "evidence": "laws.csv has no row `pd-1288`. Sec. 2 says the decree takes effect \"beginning with the statement of assets and liabilities for the calendar year 1977\" and names no day. Our date is the signing date, 1978-01-24, which is before the new filing day of April 15, 1978 that the decree sets (data/ra3019/sources/pd1288.html). No publication date was found."
     }
   ],
   "checks": [

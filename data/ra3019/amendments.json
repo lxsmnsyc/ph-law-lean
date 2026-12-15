@@ -1,0 +1,105 @@
+{
+  "laws": [
+    {
+      "id": "ra3047",
+      "title": "An Act to Amend Section Seven of Republic Act Numbered Thirty Hundred and Nineteen, Otherwise Known as the \"The Anti-Graft and Corrupt Practices Act\" so as to Exempt Classroom Teachers, Laborers, Casual and Temporary Employees, and Barrio Official from the Requirements Thereof",
+      "kind": "RA",
+      "number": "3047",
+      "approved": "1961-06-17",
+      "effective": "1961-06-17",
+      "changes": [
+        {
+          "article": "7",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra1961/ra_3047_1961.html",
+      "sha256": "87a989af4a70bb959e66a2e8e05154668c761b21a2c82241afafe2dbacf1c418",
+      "evidence": "Sec. 1 of the saved page (data/ra3019/sources/ra3047.html): \"Section seven of Republic Act Numbered Thirty hundred and nineteen is hereby amended to read as follows\". Sec. 2: \"This Act shall take effect upon its approval.\" Approved June 17, 1961; the E-Library line (57 OG No. 46, 8276, November 13, 1961) is the later publication and does not move the date. Lexifina counts from publication (see data/dates-check.json)."
+    },
+    {
+      "id": "pd677",
+      "title": "Amending Section 7 of Republic Act No. 3019, as Amended, Otherwise Known as the Anti-Graft and Corrupt Practices Act",
+      "kind": "PD",
+      "number": "677",
+      "approved": "1975-03-31",
+      "effective": "1976-01-01",
+      "changes": [
+        {
+          "article": "7",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1975/pd_677_1975.html",
+      "sha256": "59eee93a9075c8905910881ffd28982e685121f6bae502163bf50e85ad257738",
+      "evidence": "Sec. 1 of the saved page (data/ra3019/sources/pd677.html): \"Section 7 of Republic Act No. 3019, as amended, is further amended to read as follows\". Sec. 2: \"The provision of this Decree shall take effect beginning January, 1976, for the statement pertaining to the calendar year 1975.\" The clause gives a month and no day; the first day of January 1976 is used, and the decree was signed on 1975-03-31. Lexifina has no row for PD 677 (see data/dates-check.json)."
+    },
+    {
+      "id": "pd1288",
+      "title": "Amending Section 7 of Republic Act No. 3019, as Amended, Otherwise Known as the Anti-Graft and Corrupt Practices Act",
+      "kind": "PD",
+      "number": "1288",
+      "approved": "1978-01-24",
+      "effective": "1978-01-24",
+      "changes": [
+        {
+          "article": "7",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/presdecs/pd1978/pd_1288_1978.html",
+      "sha256": "2098516b90d7555103df97731b17fc4e90ac648734c9f1181bbdb1b189789b4a",
+      "evidence": "Sec. 1 of the saved page (data/ra3019/sources/pd1288.html): \"Section 7 of Republic Act No. 3019, as amended, is further amended to read as follows\". Sec. 2: \"shall take effect beginning with the statement of assets and liabilities for the calendar year 1977.\" The clause names no day; the decree is dated January 24, 1978, before the new filing day of April 15, 1978, so the signing date is used and the clause does not move it. Publication date not found. Lexifina has no row for PD 1288 (see data/dates-check.json)."
+    },
+    {
+      "id": "bp195",
+      "title": "An Act Amending Sections Eight, Nine, Ten, Eleven, and Thirteen of Republic Act Numbered Thirty Hundred and Nineteen, Otherwise Known as the Anti-Graft and Corrupt Practices Act",
+      "kind": "BP",
+      "number": "195",
+      "approved": "1982-03-16",
+      "effective": "1982-03-16",
+      "changes": [
+        {
+          "article": "8",
+          "action": "amend"
+        },
+        {
+          "article": "9",
+          "action": "amend"
+        },
+        {
+          "article": "10",
+          "action": "amend"
+        },
+        {
+          "article": "11",
+          "action": "amend"
+        },
+        {
+          "article": "13",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/bataspam/bp1982/bp_195_1982.html",
+      "sha256": "e96fd9a598e19b880719787f3ecb6244088d0ce40f4127d75536243ee36a1fa8",
+      "evidence": "Secs. 1 to 5 of the saved page (data/ra3019/sources/bp195.html) amend Sections 8, 9, 10, 11 and 13 of Republic Act No. 3019, each \"is hereby amended to read as follows\". Sec. 6: \"This Act shall take effect upon its approval.\" Approved March 16, 1982; the E-Library line (80 OG No. 12, 1739, March 19, 1984) is the later publication and does not move the date. Lexifina agrees."
+    },
+    {
+      "id": "ra10910",
+      "title": "An Act Increasing the Prescriptive Period for Violations of Republic Act No. 3019, Otherwise Known as the \"Anti-Graft and Corrupt Practices Act\", from Fifteen (15) Years to Twenty (20) Years, Amending Section 11 Thereof",
+      "kind": "RA",
+      "number": "10910",
+      "approved": "2016-07-21",
+      "effective": "2016-08-16",
+      "changes": [
+        {
+          "article": "11",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2016/ra_10910_2016.html",
+      "sha256": "dc3afb092c700d52f161e3591e16e8ab5519958b21c79bf9a48752aca6b1a073",
+      "evidence": "Sec. 1 of the saved page (data/ra3019/sources/ra10910.html): \"Section 11 of Republic Act No. 3019, as amended ... is hereby further amended to read as follows\". Sec. 4: \"take effect fifteen (15) days after its publication in at least two (2) newspapers of general circulation.\" The E-Library line (data/ra3019/sources/sc-elibrary-ra10910.html) lists Manila Bulletin and Philippine Star on August 01, 2016, so fifteen days later is 2016-08-16; the Official Gazette issue of 2016-08-22 is later. The Act lapsed into law on 2016-07-21. Lexifina agrees."
+    }
+  ]
+}

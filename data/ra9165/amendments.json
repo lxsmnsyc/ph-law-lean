@@ -1,0 +1,21 @@
+{
+  "laws": [
+    {
+      "id": "ra10640",
+      "title": "An Act to Further Strengthen the Anti-Drug Campaign of the Government, Amending for the Purpose Section 21 of Republic Act No. 9165, Otherwise Known as the \"Comprehensive Dangerous Drugs Act of 2002\"",
+      "kind": "RA",
+      "number": "10640",
+      "approved": "2014-07-15",
+      "effective": "2014-08-07",
+      "changes": [
+        {
+          "article": "21",
+          "action": "amend"
+        }
+      ],
+      "source": "https://lawphil.net/statutes/repacts/ra2014/ra_10640_2014.html",
+      "sha256": "96e71eaef3edaeb607bcd82ceb2396f9ec60ef83abcc3158ac8b1506222f844d",
+      "evidence": "Sec. 1 of the saved page (data/ra9165/sources/ra10640.html) reads \"Section 21 of Republic Act No. 9165 ... is hereby amended to read as follows\"; no other section is named. Sec. 3 of the page: \"take effect fifteen (15) days after its complete publication in at least two (2) newspapers of general circulation.\" The E-Library line (data/ra9165/sources/sc-elibrary-ra10640.html) lists Manila Bulletin and Philippine Star on July 23, 2014, so the clause was met that day and fifteen days later is 2014-08-07; the Official Gazette issue of 2014-09-01 is later. The Lawphil page prints \"Approved: JUL 15 2014\"; the E-Library heading says July 14, 2014. Lexifina agrees on the effective date."
+    }
+  ]
+}
