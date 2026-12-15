@@ -1,7 +1,7 @@
 ---
 id: lgc-survey
 title: List every law that changed the Local Government Code text
-status: todo
+status: active
 priority: should
 type: feature
 milestone: local-gov
