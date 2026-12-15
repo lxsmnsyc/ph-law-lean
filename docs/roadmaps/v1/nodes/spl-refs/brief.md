@@ -1,7 +1,8 @@
 ---
 id: spl-refs
 title: Special penal law references, fossils and typo findings
-status: active
+status: done
+spent: 417264
 priority: should
 type: feature
 milestone: special-penal
