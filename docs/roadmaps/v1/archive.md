@@ -85,3 +85,4 @@ Done nodes whose folders were removed. Their full text is in git history.
 - spl-refs: Special penal law references, fossils and typo findings (done, 417264 tokens, milestone special-penal)
 - spl-survey: List every law that changed the six special penal laws (done, 211175 tokens, milestone special-penal)
 - spl-text: The six special penal laws as instruments with history (done, 421297 tokens, milestone special-penal)
+- local-gov-code: Local Government Code (dropped, split into lgc-survey, lgc-base, lgc-edits, lgc-refs, lgc-tax, milestone local-gov, 2026-12-15)
