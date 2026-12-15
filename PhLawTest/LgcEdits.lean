@@ -43,7 +43,7 @@ cite recall_election_days : sec71 at 2004-03-16 says "which shall not be later t
 
 -- RA 9640 (2009-08-25): the amusement tax rate falls to ten percent.
 cite amusement_before : sec140 at 2009-08-24 says "not more than thirty percent (30%) of the gross receipts from admission fees"
-cite amusement_after : sec140 at 2009-08-25 says "not more than ten percent (10%) of the gross receipts from admission fees."
+cite amusement_after : sec140 at 2009-08-25 says "not more than ten percent (10%) of the gross receipts from the admissions fees"
 
 -- RA 10742 (2016-02-04): repeals Sec. 329 and Secs. 423 to 439.
 cite sk_budget_before : sec329 at 2016-02-03 says "sangguniang kabataan"

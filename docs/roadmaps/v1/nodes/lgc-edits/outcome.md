@@ -30,14 +30,13 @@ Only RA 11535 prints marks. `data/lgc/printed/ra11535.json` holds the four secti
 
 RA 7808, 8185 and 8553 restate part of a section without marks; the rest comes from before, and each edit has a `note`. RA 12001 prints no text for Sec. 199: the edit is the old text without (e), (g), (o), a `note` says so. The remaining letters are not changed.
 
-## Corrections (in the edit files)
+## Corrections
 
-A correction needs two other copies of the sentence. The E-Library copy of each amending law prints the whole law; a second copy is the same sentence in RA 7160 or an earlier law. The test checks both.
-- RA 9244 Sec. 70: "to the positive" to "to the position" (E-Library RA 9244; Sec. 70(d)(2) of RA 7160).
-- RA 9640 Sec. 140: "from the admissions fees" to "from admission fees." (this clause is the same as RA 7160 Sec. 140(a) apart from the rate); "devided" to "divided"; "paintings, and art" to "painting and art"; "interest and penalties" to "interests and penalties" (E-Library RA 9640; RA 7160 Sec. 140(b), (c), (d)).
-- RA 11683 Sec. 450: "of at least territory of at least one hundred" to "of at least one hundred" (RA 9009, Lawphil and E-Library, print the same sentence).
-
-Left as printed (one other copy or none): RA 11683 "not less than one by the PSA" (the population is missing; E-Library prints the same); RA 9244 "local government nits", "three (3) days form", "therefore" for "therefor"; RA 11535 "a provincial accountant. a provincial engineer", "Al provincial CDO" (Sec. 463), "preferable a resident" (Sec. 487). E-Library prints them too.
+None. A word is corrected only when two other copies of the same sentence print it. Each amending law has two copies, the Lawphil page (the text taken here) and the E-Library page, so only one other copy exists. The earlier version of a section (RA 7160 of 1991) and a different law (RA 9009 for RA 11683) are not copies. No edit file has `corrections`; every slip stays as Lawphil prints it, and `lgc-refs` records them as findings:
+- RA 9640 Sec. 140: "from the admissions fees" (no full stop), "devided", "paintings, and art", "interest and penalties". E-Library prints "admission fees.", "divided", "painting and art", "interests and penalties" (and "exempts" in (c)).
+- RA 9244 Sec. 70: "local government nits", "to the positive and thereafter", "three (3) days form the issuance", "publication a national newspaper" (no "in"), "justifications therefore". E-Library prints "units", "position", "from", "in a national newspaper", "therefor".
+- RA 11683 Sec. 450: "of at least territory of at least one hundred" (RA 9009 and its copies print "of at least one hundred", a different law) and "not less than one by the PSA" (population missing; E-Library prints both the same).
+- RA 11535: "a provincial accountant. a provincial engineer", "Al provincial CDO" (Sec. 463), "preferable a resident" (Sec. 487). E-Library prints them too.
 
 ## Amendment list
 

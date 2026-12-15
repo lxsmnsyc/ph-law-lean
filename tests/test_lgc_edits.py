@@ -21,18 +21,6 @@ BASE_DATE = "1992-01-01"
 LAST = "2024-07-05"
 MARK = re.compile(r"(?:^|\s)x x x(?=$|[\s.,;:)])")
 
-# For each correction: the saved pages that print the corrected words besides the page the law is corrected on.
-# A correction needs two other copies of the same sentence: the copy named by `source`, and one of these.
-SECOND_COPY = {
-    ("ra9244", "to the position and thereafter"): "ra7160",  # Sec. 70(d)(2) of the Code, same sentence
-    ("ra9640", "from admission fees."): "ra7160",  # Sec. 140(a), same clause
-    ("ra9640", "are divided between"): "ra7160",  # Sec. 140(b), same sentence
-    ("ra9640", "recitals, painting and art"): "ra7160",  # Sec. 140(c), same sentence
-    ("ra9640", "surcharges, interests and penalties"): "ra7160",  # Sec. 140(d), same sentence
-    ("ra11683", "of at least one hundred"): "sc-elibrary-ra9009",  # Sec. 450(i), as RA 9009 prints it
-}
-
-
 def words(text):
     return " ".join(re.findall(r"[a-z0-9]+", text.replace("\xac", "").lower()))
 
@@ -145,27 +133,25 @@ def test_replaced_text_is_printed_in_the_law(laws, versions):
             assert edit["text"].count('"') % 2 == 0, (law["id"], edit["article"])
 
 
-def test_corrections_have_two_other_copies():
-    seen = 0
+def test_no_edit_carries_a_correction():
+    """A word is corrected only when two other copies of the same sentence print it. Each amending law has the
+    Lawphil page and the E-Library page: one other copy, so every slip stays as printed."""
     for path in sorted((LGC / "edits").glob("*.json")):
-        data = load_json(path)
-        page = page_words(data["law"])
-        text_of = {e["article"]: e["text"] for e in data["edits"] if "text" in e}
-        for fix in data.get("corrections", []):
-            seen += 1
-            assert page.count(words(fix["from"])) == 1, fix
-            assert fix["to"] in text_of[fix["article"]] and fix["from"] not in text_of[fix["article"]]
-            assert words(fix["to"]) in page_words(fix["source"]), fix
-            assert words(fix["to"]) in page_words(SECOND_COPY[(data["law"], fix["to"])]), fix
-    assert seen == len(SECOND_COPY) == 6
+        assert "corrections" not in load_json(path), path.name
 
 
-def test_slips_without_two_copies_stay_as_printed(versions):
+def test_slips_stay_as_printed(versions):
     latest = {a["id"]: a for a in versions[-1]["articles"]}
     dated = by_date(versions)
     assert "not less than one by the PSA" in dated["2022-04-10"]["450"]["text"]
-    assert "local government nits" in dated["2004-03-16"]["70"]["text"]
-    assert "within three (3) days form the issuance" in dated["2004-03-16"]["70"]["text"]
+    assert "(i) a contiguous territory of at least territory of at least one hundred (100)" in dated["2022-04-10"]["450"]["text"]
+    sec70 = dated["2004-03-16"]["70"]["text"]
+    for slip in ("local government nits", "within three (3) days form the issuance", "cause its publication a national newspaper",
+                 "to the positive and thereafter", "reasons and justifications therefore."):
+        assert slip in sec70, slip
+    sec140 = dated["2009-08-25"]["140"]["text"]
+    for slip in ("from the admissions fees\n", "are devided between", "recitals, paintings, and art", "surcharges, interest and penalties"):
+        assert slip in sec140, slip
     assert "a provincial accountant. a provincial engineer" in latest["463"]["text"]
     assert "Al provincial CDO" in latest["463"]["text"]
     assert "preferable a resident" in latest["487"]["text"]
