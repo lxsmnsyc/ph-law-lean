@@ -77,3 +77,6 @@ Done nodes whose folders were removed. Their full text is in git history.
 - labor-refs: Labor Code references, fossils and reading findings (done, 410703 tokens, milestone labor)
 - labor-typos: Labor Code typo findings (done, 367866 tokens, milestone labor)
 - labor-edit-slips: Correct the misprints carried in Labor Code edit files (done, 123539 tokens, milestone labor)
+- labor-edits-b: Labor Code edits, 1986 to today, and the replayed history (done, 892866 tokens, milestone labor)
+- labor-pay: Labor standards pay rules as Lean functions (done, 200953 tokens, milestone labor)
+- labor-renumber: Map the Labor Code's 2015 renumbering (done, 155279 tokens, milestone labor)
