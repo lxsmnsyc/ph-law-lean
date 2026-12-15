@@ -1,0 +1,375 @@
+{
+  "findings": [
+    {
+      "id": "lgc-tax-sec152c-ra11032",
+      "instrument": [
+        "lgc"
+      ],
+      "category": "history",
+      "proof": "lean",
+      "statement": "RA 11032 Sec. 11 (the new Sec. 11 of RA 9485, as printed on the saved page data/lgc/sources/ra11032.html) ends: 'The pertinent provisions of Republic Act No. 7160, otherwise known as \"The Local Government Code of 1991\", specifically Article IV, Section 152(c) is hereby amended accordingly.' It restates no text for Sec. 152(c). Its new paragraph (f) says barangay clearances and permits related to doing business 'shall be applied, issued, and collected at the city/municipality in accordance with the prescribed processing time of this Act: Provided, That the share in the collections shall be remitted to the respective barangays'. The Code's Sec. 152(c) still says that no city or municipality may issue a license or permit before a clearance is obtained from the barangay, that the sangguniang barangay may impose a reasonable fee, and that the application is acted on within seven working days. That text is the same in 1992 and in 2024, and Sec. 152 has one version, so no amending law is applied to it. The model keeps no function for the clearance: Sec. 152(c) is a fee and a period, not a ceiling the model computes. The saved page is not a repo instrument, so this finding names its words and does not quote it.",
+      "articles": [
+        "lgc.sec152"
+      ],
+      "names": [
+        "PhLaw.Findings.LgcTax.sec152_one_version",
+        "PhLaw.Findings.LgcTax.clearance152c_1992",
+        "PhLaw.Findings.LgcTax.clearance152c_2024"
+      ],
+      "file": "PhLaw/Findings/LgcTax.lean",
+      "quotes": [
+        {
+          "article": "lgc.sec152",
+          "at": "1992-01-01",
+          "text": "(c) Barangay Clearance. - No city or municipality may issue any license or permit for any business or activity unless a clearance is first obtained from the barangay where such business or activity is located or conducted. For such clearance, the sangguniang barangay may impose a reasonable fee. The application for clearance shall be acted upon within seven (7) working days from the filing thereof."
+        },
+        {
+          "article": "lgc.sec152",
+          "at": "2024-07-05",
+          "text": "(c) Barangay Clearance. - No city or municipality may issue any license or permit for any business or activity unless a clearance is first obtained from the barangay where such business or activity is located or conducted. For such clearance, the sangguniang barangay may impose a reasonable fee. The application for clearance shall be acted upon within seven (7) working days from the filing thereof."
+        }
+      ]
+    },
+    {
+      "id": "lgc-tax-amusement-rate",
+      "instrument": [
+        "lgc"
+      ],
+      "category": "history",
+      "proof": "lean",
+      "statement": "Sec. 140(a) set the provincial amusement tax at not more than thirty percent (30%) of the gross receipts from admission fees in the text of 1992-01-01. RA 9640 amends it to ten percent (10%), in the version that takes effect on 2009-08-25, and today's text is the same. Sec. 140 has these two versions only. The model's `amusementCap` is today's 10% (100000 parts per million); the 1992 rate is a cited fact here, not a parameter. Sec. 151 does not raise the amusement tax for a city.",
+      "articles": [
+        "lgc.sec140"
+      ],
+      "names": [
+        "PhLaw.Findings.LgcTax.amusement_rate_cut",
+        "PhLaw.Findings.LgcTax.amusement140_1992",
+        "PhLaw.Findings.LgcTax.amusement140_2009",
+        "PhLaw.Findings.LgcTax.amusement140_2024"
+      ],
+      "file": "PhLaw/Findings/LgcTax.lean",
+      "quotes": [
+        {
+          "article": "lgc.sec140",
+          "at": "1992-01-01",
+          "text": "at a rate of not more than thirty percent (30%) of the gross receipts from admission fees"
+        },
+        {
+          "article": "lgc.sec140",
+          "at": "2009-08-25",
+          "text": "at a rate of not more than ten percent (10%) of the gross receipts from the admissions fees"
+        },
+        {
+          "article": "lgc.sec140",
+          "at": "2024-07-05",
+          "text": "at a rate of not more than ten percent (10%) of the gross receipts from the admissions fees"
+        }
+      ]
+    },
+    {
+      "id": "lgc-tax-ira-national-taxes",
+      "instrument": [
+        "lgc",
+        "const"
+      ],
+      "category": "contradiction",
+      "proof": "lean",
+      "statement": "Sec. 284 gives local government units a share 'in the national internal revenue taxes' (30%, 35%, then 40% by year of effectivity, and never under 30% of the collection of 'national internal revenue taxes' of the third fiscal year before). The Constitution, Art. X Sec. 6, gives a 'just share, as determined by law, in the national taxes which shall be automatically released to them'. The Code's base is the internal revenue taxes, a part of the national taxes; the Constitution's is all national taxes. The model follows the Code's printed text (`iraShare`) and takes no side on the larger base. No case law is used.",
+      "articles": [
+        "lgc.sec284",
+        "const.art10.sec6"
+      ],
+      "names": [
+        "PhLaw.Findings.LgcTax.ira_years",
+        "PhLaw.Findings.LgcTax.ira284_base",
+        "PhLaw.Findings.LgcTax.ira284_floor",
+        "PhLaw.Findings.LgcTax.const_share"
+      ],
+      "file": "PhLaw/Findings/LgcTax.lean",
+      "quotes": [
+        {
+          "article": "lgc.sec284",
+          "at": "2024-07-05",
+          "text": "Local government units shall have a share in the national internal revenue taxes based on the collection of the third fiscal year preceding the current fiscal year as follows:"
+        },
+        {
+          "article": "lgc.sec284",
+          "at": "2024-07-05",
+          "text": "but in no case shall the allotment be less than thirty percent (30%) of the collection of national internal revenue taxes"
+        },
+        {
+          "article": "const.art10.sec6",
+          "text": "Local government units shall have a just share, as determined by law, in the national taxes which shall be automatically released to them."
+        }
+      ]
+    },
+    {
+      "id": "lgc-tax-nirc-bar-133",
+      "instrument": [
+        "lgc",
+        "nirc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Sec. 133 bars local taxes on income except on banks and financial institutions (a), excise taxes on articles enumerated under the NIRC and taxes on petroleum products (h), and percentage or value-added tax on sales or similar transactions 'except as otherwise provided herein' (i). Sec. 143(h) lets a municipality tax 'any business subject to the excise, value-added or percentage tax under the National Internal Revenue Code' at up to 2% of its gross sales or receipts of the year before, and Sec. 143(f) taxes banks at 50% of 1% of gross receipts. The NIRC taxes the same bases: 3% of gross quarterly sales for a person exempt from VAT (Sec. 116), 12% of gross sales for VAT (Sec. 106), and 5% or 1% of a bank's gross receipts from lending, by maturity (Sec. 121). The Code does not say whether a Sec. 143 tax on gross sales is the 'percentage tax' that Sec. 133(i) bars. The model reads Sec. 143 as the exception that Sec. 133(i) allows ('except as otherwise provided herein') and returns the Sec. 143 ceiling. It does not subtract any NIRC tax. Sec. 143(h) prints a figure only for a business subject to a NIRC tax, so `businessCap .other` is `none` and `otherNircCap` gives the 2%. For any gross the local 2% is under the NIRC's 3% of Sec. 116 and a bank's local 0.5% is under the lowest NIRC rate of 1% (Sec. 121).",
+      "articles": [
+        "lgc.sec133",
+        "lgc.sec143",
+        "nirc.sec106",
+        "nirc.sec116",
+        "nirc.sec121"
+      ],
+      "names": [
+        "PhLaw.Findings.LgcTax.local_under_nirc",
+        "PhLaw.Findings.LgcTax.other_has_no_ceiling",
+        "PhLaw.Findings.LgcTax.bar133a",
+        "PhLaw.Findings.LgcTax.bar133h",
+        "PhLaw.Findings.LgcTax.bar133i",
+        "PhLaw.Findings.LgcTax.other143h_nirc",
+        "PhLaw.Findings.LgcTax.bank143f_again",
+        "PhLaw.Findings.LgcTax.nirc116",
+        "PhLaw.Findings.LgcTax.nirc106",
+        "PhLaw.Findings.LgcTax.nirc121",
+        "PhLaw.Findings.LgcTax.nirc121_5",
+        "PhLaw.Findings.LgcTax.nirc121_1"
+      ],
+      "file": "PhLaw/Findings/LgcTax.lean",
+      "quotes": [
+        {
+          "article": "lgc.sec133",
+          "at": "2024-07-05",
+          "text": "(a) Income tax, except when levied on banks and other financial institutions;"
+        },
+        {
+          "article": "lgc.sec133",
+          "at": "2024-07-05",
+          "text": "(h) Excise taxes on articles enumerated under the National Internal Revenue Code, as amended, and taxes, fees or charges on petroleum products;"
+        },
+        {
+          "article": "lgc.sec133",
+          "at": "2024-07-05",
+          "text": "(i) Percentage or value-added tax (VAT) on sales, barters or exchanges or similar transactions on goods or services except as otherwise provided herein;"
+        },
+        {
+          "article": "lgc.sec143",
+          "at": "2024-07-05",
+          "text": "Provided, That on any business subject to the excise, value-added or percentage tax under the National Internal Revenue Code, as amended, the rate of tax shall not exceed two percent (2%) of gross sales or receipts of the preceding calendar year."
+        },
+        {
+          "article": "lgc.sec143",
+          "at": "2024-07-05",
+          "text": "On banks and other financial institutions, at a rate not exceeding fifty percent (50%) of one percent (1%) on the gross receipts of the preceding calendar year"
+        },
+        {
+          "article": "nirc.sec116",
+          "at": "2026-04-09",
+          "text": "a tax equivalent to three percent (3%) of his gross quarterly sales"
+        },
+        {
+          "article": "nirc.sec106",
+          "at": "2026-04-09",
+          "text": "a value-added tax equivalent to twelve percent (12%) of the gross sales of the goods or properties sold, bartered or exchanged"
+        },
+        {
+          "article": "nirc.sec121",
+          "at": "2026-04-09",
+          "text": "There shall be collected a tax on gross receipts derived from sources within the Philippines by all banks and non-bank financial intermediaries"
+        },
+        {
+          "article": "nirc.sec121",
+          "at": "2026-04-09",
+          "text": "Maturity period is five years or less | 5%"
+        },
+        {
+          "article": "nirc.sec121",
+          "at": "2026-04-09",
+          "text": "Maturity period is more than five years | 1%"
+        }
+      ]
+    },
+    {
+      "id": "lgc-tax-city-rpt-151-233",
+      "instrument": [
+        "lgc"
+      ],
+      "category": "contradiction",
+      "proof": "lean",
+      "statement": "Sec. 151 says the rates of taxes that a city may levy may exceed the maximum rates for the province or municipality by not more than 50%. Sec. 233(a) caps a province's basic real property tax at 1% of assessed value, so Sec. 151 gives a city 1.5%. Sec. 233(b) caps a city's (and a Metropolitan Manila municipality's) at 2%. The two sections give 1.5% and 2% for the same tax. Sec. 151 begins 'Except as otherwise provided in this Code', which reads Sec. 233(b) as the special rule. The model follows Sec. 233: `rptCap .city = some 20000`, twice the province's, and keeps Sec. 151's rule in `cityRate`.",
+      "articles": [
+        "lgc.sec151",
+        "lgc.sec233"
+      ],
+      "names": [
+        "PhLaw.Findings.LgcTax.city_rpt_two_answers",
+        "PhLaw.Findings.LgcTax.city151_first",
+        "PhLaw.Findings.LgcTax.city151_rate",
+        "PhLaw.Findings.LgcTax.rpt233_prov",
+        "PhLaw.Findings.LgcTax.rpt233_city"
+      ],
+      "file": "PhLaw/Findings/LgcTax.lean",
+      "quotes": [
+        {
+          "article": "lgc.sec151",
+          "at": "2024-07-05",
+          "text": "Except as otherwise provided in this Code, the city, may levy the taxes, fees, and charges which the province or municipality may impose"
+        },
+        {
+          "article": "lgc.sec151",
+          "at": "2024-07-05",
+          "text": "The rates of taxes that the city may levy may exceed the maximum rates allowed for the province or municipality by not more than fifty percent (50%) except the rates of professional and amusement taxes."
+        },
+        {
+          "article": "lgc.sec233",
+          "at": "2024-07-05",
+          "text": "(a) In the case of a province, at the rate not exceeding one percent (1%) of the assessed value of real property; and"
+        },
+        {
+          "article": "lgc.sec233",
+          "at": "2024-07-05",
+          "text": "(b) In the case of a city or a municipality within the Metropolitan Manila Area, at the rate not exceeding two percent (2%) of the assessed value of real property."
+        }
+      ]
+    },
+    {
+      "id": "lgc-tax-retail-cliff",
+      "instrument": [
+        "lgc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Sec. 143(d) taxes a retailer at 2% of the gross sales of the year before when they are P400,000.00 or less, and at 1% when they are more than P400,000.00. The rate applies to the whole gross, so the ceiling for a municipality is P8,000.00 on P400,000.00 and P4,000.01 on P400,000.01, half as much for one centavo more. For a city the figures are P12,000.00 and P6,000.01. `businessCap_mono` therefore leaves retailers out.",
+      "articles": [
+        "lgc.sec143"
+      ],
+      "names": [
+        "PhLaw.Findings.LgcTax.retail_cliff",
+        "PhLaw.Findings.LgcTax.retail143d_rows"
+      ],
+      "file": "PhLaw/Findings/LgcTax.lean",
+      "quotes": [
+        {
+          "article": "lgc.sec143",
+          "at": "2024-07-05",
+          "text": "P400,000.00 or less | 2%\nmore than P400,000.00 | 1%"
+        }
+      ]
+    },
+    {
+      "id": "lgc-tax-contractor-cliff",
+      "instrument": [
+        "lgc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Sec. 143(e) prints P11,500.00 a year for contractors with gross receipts of P1,000,000.00 or more but less than P2,000,000.00, and 'at a rate not exceeding fifty percent (50%) of one percent (1%)' from P2,000,000.00. That rate on P2,000,000.00 is P10,000.00, so the ceiling falls by P1,500.00 at P2,000,000.00. (The same top rate on a wholesaler's P2,000,000.00 is P10,000.00, the row below it, so wholesalers and manufacturers do not drop.) `businessCap_mono` therefore leaves contractors out.",
+      "articles": [
+        "lgc.sec143"
+      ],
+      "names": [
+        "PhLaw.Findings.LgcTax.contractor_cliff",
+        "PhLaw.Findings.LgcTax.contr143e_prev",
+        "PhLaw.Findings.LgcTax.contr143e_top"
+      ],
+      "file": "PhLaw/Findings/LgcTax.lean",
+      "quotes": [
+        {
+          "article": "lgc.sec143",
+          "at": "2024-07-05",
+          "text": "1,000,000.00 or more but less than | 2,000,000.00 | 11,500.00"
+        },
+        {
+          "article": "lgc.sec143",
+          "at": "2024-07-05",
+          "text": "2,000,000.00 or more | at a rate not exceeding fifty percent (50%) of one percent (1%)"
+        }
+      ]
+    },
+    {
+      "id": "lgc-tax-retail-barangay-range",
+      "instrument": [
+        "lgc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Sec. 143(d)'s proviso gives barangays 'the exclusive power to levy taxes, as provided under Section 152' on gross sales or receipts of the year before of P50,000.00 or less in a city and P30,000.00 or less in a municipality. Sec. 152(a) lets a barangay tax stores or retailers with fixed business establishments in that range at not more than 1%. So a city or municipality has no ceiling on a retailer in that range, and `businessCap` returns `none` there, though Sec. 143(d) prints 2% for every gross up to P400,000.00. A municipality within Metropolitan Manila is read as a municipality, with the P30,000.00 figure. The two sections differ in who is taxed: Sec. 143(d) says retailers, Sec. 152(a) only those with fixed business establishments.",
+      "articles": [
+        "lgc.sec143",
+        "lgc.sec152"
+      ],
+      "names": [
+        "PhLaw.Findings.LgcTax.retail_barangay_range",
+        "PhLaw.Findings.LgcTax.brgy143d",
+        "PhLaw.Findings.LgcTax.brgy152a"
+      ],
+      "file": "PhLaw/Findings/LgcTax.lean",
+      "quotes": [
+        {
+          "article": "lgc.sec143",
+          "at": "2024-07-05",
+          "text": "Provided, however, That barangays shall have the exclusive power to levy taxes, as provided under Section 152 hereof, on gross sales or receipts of the preceding calendar year of Fifty thousand pesos (P50,000.00) or less, in the case of cities, and Thirty thousand pesos (P30,000.00) or less, in the case of municipalities."
+        },
+        {
+          "article": "lgc.sec152",
+          "at": "2024-07-05",
+          "text": "(a) Taxes - On stores or retailers with fixed business establishments with gross sales of receipts of the preceding calendar year of Fifty thousand pesos (P50,000.00) or less, in the case of cities and Thirty thousand pesos (P30,000.00) or less, in the case of municipalities, at a rate not exceeding one percent (1%) on such gross sales or receipts."
+        }
+      ]
+    },
+    {
+      "id": "lgc-tax-essential-which",
+      "instrument": [
+        "lgc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Sec. 143(c) lets a local government tax exporters and sellers of essential commodities at not more than one-half of the rates under subsections (a), (b) and (d), and does not say which of the three applies to a seller who is a manufacturer, a wholesaler or a retailer at once. On P100,000.00 of sales the three schedules give P2,200.00, P1,870.00 and P2,000.00. The model takes one-half of the most of the three, P1,100.00, so the figure is a ceiling whichever applies. It leaves out the barangay proviso of subsection (d) for this class.",
+      "articles": [
+        "lgc.sec143"
+      ],
+      "names": [
+        "PhLaw.Findings.LgcTax.essential_which",
+        "PhLaw.Findings.LgcTax.essential143c_text"
+      ],
+      "file": "PhLaw/Findings/LgcTax.lean",
+      "quotes": [
+        {
+          "article": "lgc.sec143",
+          "at": "2024-07-05",
+          "text": "On exporters, and on manufacturers, millers, producers, wholesalers, distributors, dealers or retailers of essential commodities enumerated hereunder at a rate not exceeding one-half (½) of the rates prescribed under subsection (a), (b) and (d) of this Section:"
+        }
+      ]
+    },
+    {
+      "id": "lgc-tax-mm-144-151",
+      "instrument": [
+        "lgc"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Sec. 144 lets a municipality within the Metropolitan Manila Area tax at rates that do not exceed by 50% the maximum rates of the preceding section, Sec. 143. Sec. 151 gives a city the same 50% over the rates of a province or municipality. For the Sec. 143 taxes a municipality within Metropolitan Manila has a city's ceiling, except for retailers, where the barangay range of Sec. 143(d) is the municipality's. Sec. 144 reaches Sec. 143 only; the model gives `mmMunicipality` no 50% over any other tax.",
+      "articles": [
+        "lgc.sec143",
+        "lgc.sec144",
+        "lgc.sec151"
+      ],
+      "names": [
+        "PhLaw.Findings.LgcTax.mm_is_city",
+        "PhLaw.Findings.LgcTax.mm144_text",
+        "PhLaw.Findings.LgcTax.city151_rate"
+      ],
+      "file": "PhLaw/Findings/LgcTax.lean",
+      "quotes": [
+        {
+          "article": "lgc.sec144",
+          "at": "2024-07-05",
+          "text": "The municipalities within the Metropolitan Manila Area may levy taxes at rates which shall not exceed by fifty percent (50%) the maximum rates prescribed in the preceding section."
+        },
+        {
+          "article": "lgc.sec151",
+          "at": "2024-07-05",
+          "text": "The rates of taxes that the city may levy may exceed the maximum rates allowed for the province or municipality by not more than fifty percent (50%) except the rates of professional and amusement taxes."
+        }
+      ]
+    }
+  ]
+}

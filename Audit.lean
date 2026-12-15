@@ -132,6 +132,7 @@ import PhLaw.Findings.LaborRefs
 import PhLaw.Findings.LaborRenumber
 import PhLaw.Findings.LaborTypos
 import PhLaw.Findings.LgcRefs
+import PhLaw.Findings.LgcTax
 import PhLaw.Findings.LgcTypos
 import PhLaw.Findings.NircHistory
 import PhLaw.Findings.NircRefs
@@ -182,6 +183,7 @@ import PhLaw.Lgc.Book03.Title0405
 import PhLaw.Lgc.Book03.Title06
 import PhLaw.Lgc.Book04
 import PhLaw.Lgc.Edits
+import PhLaw.Lgc.Tax
 import PhLaw.Nirc
 import PhLaw.Nirc.Edits
 import PhLaw.Nirc.IncomeTax
@@ -1083,6 +1085,46 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Findings.LgcRefs.rules_119
 #print axioms PhLaw.Findings.LgcRefs.civil_479
 #print axioms PhLaw.Findings.LgcRefs.const_43
+#print axioms PhLaw.Findings.LgcTax.sec152_one_version
+#print axioms PhLaw.Findings.LgcTax.clearance152c_1992
+#print axioms PhLaw.Findings.LgcTax.clearance152c_2024
+#print axioms PhLaw.Findings.LgcTax.amusement_rate_cut
+#print axioms PhLaw.Findings.LgcTax.amusement140_1992
+#print axioms PhLaw.Findings.LgcTax.amusement140_2009
+#print axioms PhLaw.Findings.LgcTax.amusement140_2024
+#print axioms PhLaw.Findings.LgcTax.ira_years
+#print axioms PhLaw.Findings.LgcTax.ira284_base
+#print axioms PhLaw.Findings.LgcTax.ira284_floor
+#print axioms PhLaw.Findings.LgcTax.const_share
+#print axioms PhLaw.Findings.LgcTax.local_under_nirc
+#print axioms PhLaw.Findings.LgcTax.other_has_no_ceiling
+#print axioms PhLaw.Findings.LgcTax.bar133a
+#print axioms PhLaw.Findings.LgcTax.bar133h
+#print axioms PhLaw.Findings.LgcTax.bar133i
+#print axioms PhLaw.Findings.LgcTax.other143h_nirc
+#print axioms PhLaw.Findings.LgcTax.bank143f_again
+#print axioms PhLaw.Findings.LgcTax.nirc116
+#print axioms PhLaw.Findings.LgcTax.nirc106
+#print axioms PhLaw.Findings.LgcTax.nirc121
+#print axioms PhLaw.Findings.LgcTax.nirc121_5
+#print axioms PhLaw.Findings.LgcTax.nirc121_1
+#print axioms PhLaw.Findings.LgcTax.city_rpt_two_answers
+#print axioms PhLaw.Findings.LgcTax.city151_first
+#print axioms PhLaw.Findings.LgcTax.city151_rate
+#print axioms PhLaw.Findings.LgcTax.rpt233_prov
+#print axioms PhLaw.Findings.LgcTax.rpt233_city
+#print axioms PhLaw.Findings.LgcTax.retail_cliff
+#print axioms PhLaw.Findings.LgcTax.retail143d_rows
+#print axioms PhLaw.Findings.LgcTax.contractor_cliff
+#print axioms PhLaw.Findings.LgcTax.contr143e_prev
+#print axioms PhLaw.Findings.LgcTax.contr143e_top
+#print axioms PhLaw.Findings.LgcTax.retail_barangay_range
+#print axioms PhLaw.Findings.LgcTax.brgy143d
+#print axioms PhLaw.Findings.LgcTax.brgy152a
+#print axioms PhLaw.Findings.LgcTax.essential_which
+#print axioms PhLaw.Findings.LgcTax.essential143c_text
+#print axioms PhLaw.Findings.LgcTax.mm_is_city
+#print axioms PhLaw.Findings.LgcTax.mm144_text
 #print axioms PhLaw.Findings.LgcTypos.fix_sec41
 #print axioms PhLaw.Findings.LgcTypos.fix_sec100
 #print axioms PhLaw.Findings.LgcTypos.fix_sec111
@@ -2021,3 +2063,54 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Labor.Pay.mayRetire_general
 #print axioms PhLaw.Labor.Pay.mayRetire_mining
 #print axioms PhLaw.Labor.Pay.mayRetire_jockey
+#print axioms PhLaw.Lgc.Tax.le_mul_ceilDiv
+#print axioms PhLaw.Lgc.Tax.ceilDiv_mono
+#print axioms PhLaw.Lgc.Tax.adjusted_le
+#print axioms PhLaw.Lgc.Tax.iraShare_floor
+#print axioms PhLaw.Lgc.Tax.rptCap_city_double
+#print axioms PhLaw.Lgc.Tax.cityRate_ge
+#print axioms PhLaw.Lgc.Tax.val_city_ge
+#print axioms PhLaw.Lgc.Tax.val_city_ge_half
+#print axioms PhLaw.Lgc.Tax.map_val_ge
+#print axioms PhLaw.Lgc.Tax.capCore_city_ge
+#print axioms PhLaw.Lgc.Tax.businessCap_city_ge
+#print axioms PhLaw.Lgc.Tax.businessCap_mm_city
+#print axioms PhLaw.Lgc.Tax.val_mono_g
+#print axioms PhLaw.Lgc.Tax.pick_mono
+#print axioms PhLaw.Lgc.Tax.map_pick_mono
+#print axioms PhLaw.Lgc.Tax.asc_mfr
+#print axioms PhLaw.Lgc.Tax.asc_whole
+#print axioms PhLaw.Lgc.Tax.capCore_mono
+#print axioms PhLaw.Lgc.Tax.businessCap_mono
+#print axioms PhLaw.Lgc.Tax.franchise137
+#print axioms PhLaw.Lgc.Tax.franchiseNew137
+#print axioms PhLaw.Lgc.Tax.professional139
+#print axioms PhLaw.Lgc.Tax.amusement140
+#print axioms PhLaw.Lgc.Tax.mfr143a
+#print axioms PhLaw.Lgc.Tax.mfrTop143a
+#print axioms PhLaw.Lgc.Tax.whole143b
+#print axioms PhLaw.Lgc.Tax.wholeTop143b
+#print axioms PhLaw.Lgc.Tax.contr143e
+#print axioms PhLaw.Lgc.Tax.contrTop143e
+#print axioms PhLaw.Lgc.Tax.retail143d
+#print axioms PhLaw.Lgc.Tax.bank143f
+#print axioms PhLaw.Lgc.Tax.peddler143g
+#print axioms PhLaw.Lgc.Tax.essential143c
+#print axioms PhLaw.Lgc.Tax.other143h
+#print axioms PhLaw.Lgc.Tax.schedule143
+#print axioms PhLaw.Lgc.Tax.municipality143
+#print axioms PhLaw.Lgc.Tax.mm144
+#print axioms PhLaw.Lgc.Tax.city151
+#print axioms PhLaw.Lgc.Tax.barangay143d
+#print axioms PhLaw.Lgc.Tax.adjust191
+#print axioms PhLaw.Lgc.Tax.rpt233a
+#print axioms PhLaw.Lgc.Tax.rpt233b
+#print axioms PhLaw.Lgc.Tax.sef235
+#print axioms PhLaw.Lgc.Tax.land218
+#print axioms PhLaw.Lgc.Tax.res218
+#print axioms PhLaw.Lgc.Tax.agr218
+#print axioms PhLaw.Lgc.Tax.com218
+#print axioms PhLaw.Lgc.Tax.tim218
+#print axioms PhLaw.Lgc.Tax.mach218
+#print axioms PhLaw.Lgc.Tax.ira284
+#print axioms PhLaw.Lgc.Tax.iraFloor284

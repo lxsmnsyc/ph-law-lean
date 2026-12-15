@@ -132,6 +132,7 @@ import PhLaw.Findings.LaborRefs
 import PhLaw.Findings.LaborRenumber
 import PhLaw.Findings.LaborTypos
 import PhLaw.Findings.LgcRefs
+import PhLaw.Findings.LgcTax
 import PhLaw.Findings.LgcTypos
 import PhLaw.Findings.NircHistory
 import PhLaw.Findings.NircRefs
@@ -182,6 +183,7 @@ import PhLaw.Lgc.Book03.Title0405
 import PhLaw.Lgc.Book03.Title06
 import PhLaw.Lgc.Book04
 import PhLaw.Lgc.Edits
+import PhLaw.Lgc.Tax
 import PhLaw.Nirc
 import PhLaw.Nirc.Edits
 import PhLaw.Nirc.IncomeTax

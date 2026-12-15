@@ -94,13 +94,19 @@ def renumbering_theorems() -> list[str]:
 
 
 def pay_theorems() -> list[str]:
-    """Every theorem in PhLaw/Labor/Pay.lean (the pay model), whether or not a finding names it."""
-    path = ROOT / "PhLaw" / "Labor" / "Pay.lean"
-    if not path.exists():
-        return []
-    text = path.read_text(encoding="utf-8")
-    space = re.search(r"^namespace (\S+)", text, re.M)
-    return [f"{space.group(1)}.{m}" for m in re.findall(r"^theorem ([\w']+)\b", text, re.M)] if space else []
+    """Every theorem and `cite` in the model modules (the pay model and the local tax model), whether or not a finding names it."""
+    names = []
+    for rel in (("Labor", "Pay.lean"), ("Lgc", "Tax.lean")):
+        path = ROOT / "PhLaw" / Path(*rel)
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8")
+        space = re.search(r"^namespace (\S+)", text, re.M)
+        if space:
+            names += [f"{space.group(1)}.{m}" for m in re.findall(r"^theorem ([\w']+)\b", text, re.M)]
+            if rel[0] == "Lgc":
+                names += [f"{space.group(1)}.{m}" for m in re.findall(r"^cite ([\w']+)\b", text, re.M)]
+    return names
 
 
 def numbering_theorems() -> list[str]:
