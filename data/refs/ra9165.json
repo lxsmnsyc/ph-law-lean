@@ -1,0 +1,579 @@
+{
+  "instrument": "ra9165",
+  "date": "2014-08-07",
+  "units": 102,
+  "units_with_text": 102,
+  "mentions": 46,
+  "refs": [
+    {
+      "source": "3",
+      "target_inst": "ra9165",
+      "target": "77",
+      "mentions": 1,
+      "quotes": [
+        "Section 77"
+      ],
+      "ok": true
+    },
+    {
+      "source": "3",
+      "target_inst": "ra9165",
+      "target": "75",
+      "mentions": 1,
+      "quotes": [
+        "Section 75"
+      ],
+      "ok": true
+    },
+    {
+      "source": "3",
+      "target_inst": "ra9165",
+      "target": "82",
+      "mentions": 1,
+      "quotes": [
+        "Section 82"
+      ],
+      "ok": true
+    },
+    {
+      "source": "11",
+      "target_inst": "ra9165",
+      "target": "93",
+      "mentions": 1,
+      "quotes": [
+        "Section 93"
+      ],
+      "ok": true
+    },
+    {
+      "source": "12",
+      "target_inst": "ra9165",
+      "target": "15",
+      "mentions": 1,
+      "quotes": [
+        "Section 15"
+      ],
+      "ok": true
+    },
+    {
+      "source": "13",
+      "target_inst": "ra9165",
+      "target": "11",
+      "mentions": 1,
+      "quotes": [
+        "Section 11"
+      ],
+      "ok": true
+    },
+    {
+      "source": "14",
+      "target_inst": "ra9165",
+      "target": "12",
+      "mentions": 1,
+      "quotes": [
+        "Section 12"
+      ],
+      "ok": true
+    },
+    {
+      "source": "15",
+      "target_inst": "ra9165",
+      "target": "11",
+      "mentions": 1,
+      "quotes": [
+        "Section 11"
+      ],
+      "ok": true
+    },
+    {
+      "source": "17",
+      "target_inst": "ra9165",
+      "target": "40",
+      "mentions": 1,
+      "quotes": [
+        "Section 40"
+      ],
+      "ok": true
+    },
+    {
+      "source": "20",
+      "target_inst": "ra9165",
+      "target": "21",
+      "mentions": 1,
+      "quotes": [
+        "Section 21"
+      ],
+      "ok": true
+    },
+    {
+      "source": "33",
+      "target_inst": "ra9165",
+      "target": "7",
+      "mentions": 1,
+      "quotes": [
+        "Sections 7, 11, 12, 14, 15, and 19"
+      ],
+      "ok": true
+    },
+    {
+      "source": "33",
+      "target_inst": "ra9165",
+      "target": "11",
+      "mentions": 1,
+      "quotes": [
+        "Sections 7, 11, 12, 14, 15, and 19"
+      ],
+      "ok": true
+    },
+    {
+      "source": "33",
+      "target_inst": "ra9165",
+      "target": "12",
+      "mentions": 1,
+      "quotes": [
+        "Sections 7, 11, 12, 14, 15, and 19"
+      ],
+      "ok": true
+    },
+    {
+      "source": "33",
+      "target_inst": "ra9165",
+      "target": "14",
+      "mentions": 1,
+      "quotes": [
+        "Sections 7, 11, 12, 14, 15, and 19"
+      ],
+      "ok": true
+    },
+    {
+      "source": "33",
+      "target_inst": "ra9165",
+      "target": "15",
+      "mentions": 1,
+      "quotes": [
+        "Sections 7, 11, 12, 14, 15, and 19"
+      ],
+      "ok": true
+    },
+    {
+      "source": "33",
+      "target_inst": "ra9165",
+      "target": "19",
+      "mentions": 1,
+      "quotes": [
+        "Sections 7, 11, 12, 14, 15, and 19"
+      ],
+      "ok": true
+    },
+    {
+      "source": "33",
+      "target_inst": "ra9165",
+      "target": "4",
+      "mentions": 1,
+      "quotes": [
+        "Sections 4, 5, 6, 8, 10, 13, and 16"
+      ],
+      "ok": true
+    },
+    {
+      "source": "33",
+      "target_inst": "ra9165",
+      "target": "5",
+      "mentions": 1,
+      "quotes": [
+        "Sections 4, 5, 6, 8, 10, 13, and 16"
+      ],
+      "ok": true
+    },
+    {
+      "source": "33",
+      "target_inst": "ra9165",
+      "target": "6",
+      "mentions": 1,
+      "quotes": [
+        "Sections 4, 5, 6, 8, 10, 13, and 16"
+      ],
+      "ok": true
+    },
+    {
+      "source": "33",
+      "target_inst": "ra9165",
+      "target": "8",
+      "mentions": 1,
+      "quotes": [
+        "Sections 4, 5, 6, 8, 10, 13, and 16"
+      ],
+      "ok": true
+    },
+    {
+      "source": "33",
+      "target_inst": "ra9165",
+      "target": "10",
+      "mentions": 1,
+      "quotes": [
+        "Sections 4, 5, 6, 8, 10, 13, and 16"
+      ],
+      "ok": true
+    },
+    {
+      "source": "33",
+      "target_inst": "ra9165",
+      "target": "13",
+      "mentions": 1,
+      "quotes": [
+        "Sections 4, 5, 6, 8, 10, 13, and 16"
+      ],
+      "ok": true
+    },
+    {
+      "source": "33",
+      "target_inst": "ra9165",
+      "target": "16",
+      "mentions": 1,
+      "quotes": [
+        "Sections 4, 5, 6, 8, 10, 13, and 16"
+      ],
+      "ok": true
+    },
+    {
+      "source": "34",
+      "target_inst": "ra9165",
+      "target": "33",
+      "mentions": 1,
+      "quotes": [
+        "Section 33"
+      ],
+      "ok": true
+    },
+    {
+      "source": "36",
+      "target_inst": "labor",
+      "target": "282",
+      "mentions": 1,
+      "quotes": [
+        "Article 282"
+      ],
+      "ok": true
+    },
+    {
+      "source": "36",
+      "target_inst": "ra9165",
+      "target": "15",
+      "mentions": 1,
+      "quotes": [
+        "Section 15"
+      ],
+      "ok": true
+    },
+    {
+      "source": "38",
+      "target_inst": "ra9165",
+      "target": "15",
+      "mentions": 1,
+      "quotes": [
+        "SEC. 15"
+      ],
+      "ok": true
+    },
+    {
+      "source": "49",
+      "target_inst": "ra9165",
+      "target": "47",
+      "mentions": 1,
+      "quotes": [
+        "Section 47"
+      ],
+      "ok": true
+    },
+    {
+      "source": "54",
+      "target_inst": "ra9165",
+      "target": "15",
+      "mentions": 1,
+      "quotes": [
+        "Section 15"
+      ],
+      "ok": true
+    },
+    {
+      "source": "55",
+      "target_inst": "ra9165",
+      "target": "15",
+      "mentions": 1,
+      "quotes": [
+        "Section 15"
+      ],
+      "ok": true
+    },
+    {
+      "source": "56",
+      "target_inst": "ra9165",
+      "target": "55",
+      "mentions": 1,
+      "quotes": [
+        "Section 55"
+      ],
+      "ok": true
+    },
+    {
+      "source": "57",
+      "target_inst": "ra9165",
+      "target": "55",
+      "mentions": 1,
+      "quotes": [
+        "Section 55"
+      ],
+      "ok": true
+    },
+    {
+      "source": "58",
+      "target_inst": "ra9165",
+      "target": "15",
+      "mentions": 1,
+      "quotes": [
+        "Section 15"
+      ],
+      "ok": true
+    },
+    {
+      "source": "59",
+      "target_inst": "ra9165",
+      "target": "15",
+      "mentions": 1,
+      "quotes": [
+        "Section 15"
+      ],
+      "ok": true
+    },
+    {
+      "source": "59",
+      "target_inst": "ra9165",
+      "target": "61",
+      "mentions": 1,
+      "quotes": [
+        "Section 61"
+      ],
+      "ok": true
+    },
+    {
+      "source": "62",
+      "target_inst": "ra9165",
+      "target": "15",
+      "mentions": 1,
+      "quotes": [
+        "Section 15"
+      ],
+      "ok": true
+    },
+    {
+      "source": "63",
+      "target_inst": "ra9165",
+      "target": "15",
+      "mentions": 2,
+      "quotes": [
+        "Section 15"
+      ],
+      "ok": true
+    },
+    {
+      "source": "64",
+      "target_inst": "ra9165",
+      "target": "15",
+      "mentions": 1,
+      "quotes": [
+        "Section 15"
+      ],
+      "ok": true
+    },
+    {
+      "source": "64",
+      "target_inst": "ra9165",
+      "target": "60",
+      "mentions": 1,
+      "quotes": [
+        "Section 60"
+      ],
+      "ok": true
+    },
+    {
+      "source": "66",
+      "target_inst": "ra9165",
+      "target": "11",
+      "mentions": 1,
+      "quotes": [
+        "Section 11"
+      ],
+      "ok": true
+    },
+    {
+      "source": "68",
+      "target_inst": "ra9165",
+      "target": "15",
+      "mentions": 1,
+      "quotes": [
+        "Section 15"
+      ],
+      "ok": true
+    },
+    {
+      "source": "70",
+      "target_inst": "ra9165",
+      "target": "15",
+      "mentions": 1,
+      "quotes": [
+        "Section 15"
+      ],
+      "ok": true
+    },
+    {
+      "source": "70",
+      "target_inst": "ra9165",
+      "target": "60",
+      "mentions": 1,
+      "quotes": [
+        "Sections 60 and 64"
+      ],
+      "ok": true
+    },
+    {
+      "source": "70",
+      "target_inst": "ra9165",
+      "target": "64",
+      "mentions": 1,
+      "quotes": [
+        "Sections 60 and 64"
+      ],
+      "ok": true
+    },
+    {
+      "source": "76",
+      "target_inst": "ra9165",
+      "target": "87",
+      "mentions": 1,
+      "quotes": [
+        "Section 87"
+      ],
+      "ok": true
+    }
+  ],
+  "other_law": [
+    {
+      "source": "33",
+      "quote": "Section 17",
+      "law": "Rule 119 of the Revised Rules of Criminal Procedure"
+    },
+    {
+      "source": "44",
+      "quote": "Section 5",
+      "law": "Rule 113 of the Rules of Court"
+    },
+    {
+      "source": "66",
+      "quote": "Article 192",
+      "law": "Presidential Decree No. 603"
+    }
+  ],
+  "out_of_scope": {
+    "relative": 39,
+    "words": 0,
+    "division": 0,
+    "unread": 0
+  },
+  "law_mentions": [
+    {
+      "source": "24",
+      "law": "pd968",
+      "quote": "Presidential Decree No. 968"
+    },
+    {
+      "source": "25",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    },
+    {
+      "source": "33",
+      "law": "ra6981",
+      "quote": "Republic Act No. 6981"
+    },
+    {
+      "source": "33",
+      "law": "rules",
+      "quote": "Revised Rules of Criminal Procedure"
+    },
+    {
+      "source": "36",
+      "law": "labor",
+      "quote": "Labor Code"
+    },
+    {
+      "source": "44",
+      "law": "rules",
+      "quote": "Rules of Court"
+    },
+    {
+      "source": "53",
+      "law": "civil",
+      "quote": "Civil Code"
+    },
+    {
+      "source": "55",
+      "law": "ra6425",
+      "quote": "Republic Act No. 6425"
+    },
+    {
+      "source": "55",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    },
+    {
+      "source": "66",
+      "law": "pd603",
+      "quote": "Presidential Decree No. 603"
+    },
+    {
+      "source": "66",
+      "law": "pd1179",
+      "quote": "Presidential Decree No. 1179"
+    },
+    {
+      "source": "66",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    },
+    {
+      "source": "83",
+      "law": "eo61",
+      "quote": "Executive Order No. 61"
+    },
+    {
+      "source": "84",
+      "law": "pd1619",
+      "quote": "Presidential Decree No. 1619"
+    },
+    {
+      "source": "92",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    },
+    {
+      "source": "98",
+      "law": "act3814",
+      "quote": "Act No. 3814"
+    },
+    {
+      "source": "98",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    },
+    {
+      "source": "100",
+      "law": "ra6425",
+      "quote": "Republic Act No. 6425"
+    },
+    {
+      "source": "101",
+      "law": "ra7659",
+      "quote": "Republic Act No. 7659"
+    }
+  ]
+}

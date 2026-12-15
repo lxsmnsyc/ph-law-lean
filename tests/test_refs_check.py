@@ -48,7 +48,10 @@ def test_generator_is_deterministic():
 
 
 def test_every_instrument_has_a_module_and_an_import():
-    assert set(gr.INSTRUMENTS) == {"rpc", "nirc", "civil", "family", "const", "ra9346", "ra9344", "act4103", "labor"}
+    assert set(gr.INSTRUMENTS) == {
+        "rpc", "nirc", "civil", "family", "const", "ra9346", "ra9344", "act4103", "labor",
+        "ra9165", "ra10175", "bp22", "ra3019", "pd1612", "ra9262",
+    }
     root = (ROOT / "PhLaw" / "Refs.lean").read_text(encoding="utf-8")
     for inst in gr.INSTRUMENTS:
         assert module(inst).exists()
@@ -297,10 +300,12 @@ def test_labor_references_that_name_the_wrong_subject_are_linked_to_findings():
         assert finding in ids, finding
 
 
-def test_no_other_instrument_names_an_article_of_the_labor_code():
+def test_one_instrument_names_an_article_of_the_labor_code():
+    """RA 9165 Sec. 36 names Art. 282; no other instrument cites an article of the Code by number."""
     for inst in gr.INSTRUMENTS:
         if inst != "labor":
-            assert [r for r in reader(inst)["refs"] if r["target_inst"] == "labor"] == [], inst
+            cited = [(r["source"], r["target"]) for r in reader(inst)["refs"] if r["target_inst"] == "labor"]
+            assert cited == ([("36", "282")] if inst == "ra9165" else []), inst
             assert not [o for o in reader(inst)["other_law"] if "abor" in o["law"] or "442" in o["law"]], inst
 
 
@@ -379,3 +384,106 @@ def test_lean_rejects_a_mutated_reference(tmp_path):
     mutant = text[: keys.start(1) + first.start()] + text[keys.start(1) + first.end() + 2:]
     assert mutant != text
     assert "live_ok" in lean_failures(mutant, tmp_path)
+
+
+# ---------------------------------------------------------------- the six special penal laws (node `spl-refs`)
+
+SPL = ["ra9165", "ra10175", "bp22", "ra3019", "pd1612", "ra9262"]
+# The reader's output per law: (pairs, mentions, other-law mentions, relative, words).
+SPL_COUNTS = {
+    "ra9165": (45, 46, 3, 39, 0),
+    "ra10175": (6, 13, 1, 2, 0),
+    "bp22": (0, 0, 0, 0, 0),
+    "ra3019": (6, 6, 0, 5, 2),
+    "pd1612": (0, 0, 0, 3, 0),
+    "ra9262": (9, 25, 3, 7, 0),
+}
+
+
+@pytest.mark.parametrize("inst", SPL)
+def test_spl_reader_counts_and_every_reference_resolves(inst):
+    data = reader(inst)
+    pairs, mentions, other, relative, words = SPL_COUNTS[inst]
+    assert (len(data["refs"]), data["mentions"], len(data["other_law"])) == (pairs, mentions, other)
+    assert (data["out_of_scope"]["relative"], data["out_of_scope"]["words"]) == (relative, words)
+    assert all(r["ok"] for r in data["refs"]) and data["units"] == data["units_with_text"]
+    # Targets are the ids of the law's own Sections ("77"), not "sec77".
+    assert all(re.fullmatch(r"\d+(-[A-Z])?", r["target"]) for r in data["refs"])
+    assert set(data) >= {"law_mentions"}
+
+
+def test_spl_cross_references():
+    cross = {(i, r["target_inst"], r["target"]) for i in SPL for r in reader(i)["refs"] if r["target_inst"] != i}
+    assert cross == {("ra9165", "labor", "282"), ("ra10175", "rpc", "355"), ("ra9262", "family", "73"), ("ra9262", "family", "58")}
+
+
+def test_a_section_of_a_rule_is_not_a_section_of_the_act():
+    text = "Notwithstanding the provisions of Section 17, Rule 119 of the Revised Rules of Criminal Procedure and Section 5, Rule 113 of the Rules of Court."
+    assert [m["kind"] for m in gr.mentions_in("ra9165", "33", text)] == ["other", "other"]
+    assert read("ra9165", "pursuant to Section 5 of this Act") == [("ref", "ra9165", "5")]
+    # A list of Sections of an Article is read as the Act's own Sections.
+    assert read("ra9165", "Sections 7, 11 and 12, Article II of this Act") == [("ref", "ra9165", n) for n in ("7", "11", "12")]
+
+
+def test_spl_law_mentions_name_the_laws_by_number_and_title():
+    found = lambda inst: {m["law"] for m in reader(inst)["law_mentions"]}
+    assert found("ra9165") >= {"ra6425", "act3814", "pd603", "pd1179", "ra7659", "rpc", "labor", "civil", "rules"}
+    assert found("ra3019") == {"ra1379", "rpc"}
+    assert found("bp22") == {"rpc"} and found("pd1612") == {"rpc"}
+    assert gr.law_mentions_in("x", "Republic Act Numbered One thousand three hundred seventy-nine, a public")[0]["law"] == "ra1379"
+
+
+def test_every_mention_of_a_repealed_law_has_a_finding():
+    """RA 6425 is repealed by RA 9165 Sec. 100: each mention of it by a law in force is a fossil finding."""
+    ids = all_finding_ids()
+    mentions = [(i, m["source"]) for i in SPL for m in reader(i)["law_mentions"] if m["law"] == "ra6425"]
+    assert mentions == [("ra9165", "55"), ("ra9165", "100")]
+    findings = {f["id"]: f for f in load_json(DATA / "findings" / "spl-refs.json")["findings"]}
+    fossil = findings["spl-refs-ra9165-names-ra6425"]
+    assert fossil["category"] == "fossil" and {"ra9165.sec55", "ra9165.sec66", "ra9165.sec100"} <= set(fossil["articles"])
+    assert "spl-refs-ra10175-sec8-names-repealed-4c1" in ids
+
+
+def lean_names(file: str) -> set[str]:
+    text = (ROOT / file).read_text(encoding="utf-8")
+    space = re.search(r"^namespace (\S+)", text, re.M).group(1)
+    return {f"{space}.{n}" for n in re.findall(r"^(?:cite|theorem) ([\w']+)", text, re.M)}
+
+
+@pytest.mark.parametrize("name,file,count", [("spl-refs", "PhLaw/Findings/SplRefs.lean", 11), ("spl-typos", "PhLaw/Findings/SplTypos.lean", 8)])
+def test_spl_findings_name_theorems_and_quote_the_text(name, file, count):
+    data = load_json(DATA / "findings" / f"{name}.json")["findings"]
+    assert len(data) == count
+    own = lean_names(file)
+    generated = set()
+    for path in sorted((ROOT / "PhLaw" / "Refs").glob("*.lean")) + sorted((ROOT / "PhLaw" / "Numbering").glob("*.lean")):
+        text = path.read_text(encoding="utf-8")
+        space = re.search(r"^namespace (\S+)", text, re.M).group(1)
+        generated |= {f"{space}.{n}" for n in re.findall(r"^theorem ([\w']+)", text, re.M)}
+    versions = {}
+    for f in data:
+        assert f["file"] == file
+        for n in f["names"]:
+            assert n in own | generated, (f["id"], n)
+        for qt in f["quotes"]:
+            inst, art = qt["article"].split(".")
+            v = versions.setdefault((inst, qt["at"]), None)
+            files = sorted((DATA / inst / "versions").glob("*.json")) if inst != "rpc" else sorted((DATA / "rpc" / "versions").glob("*.json"))
+            on_or_before = [p for p in files if p.stem <= qt["at"]]
+            arts = {a["id"]: a for a in load_json(on_or_before[-1])["articles"]}
+            assert qt["text"] in arts[art.removeprefix("sec").removeprefix("art")]["text"], (f["id"], qt)
+    # Every cite of the Lean file is named by a finding.
+    named = {n for f in data for n in f["names"]}
+    cites = set(re.findall(r"^cite ([\w']+)", (ROOT / file).read_text(encoding="utf-8"), re.M))
+    prefix = file.split("/")[-1].removesuffix(".lean")
+    unnamed = {c for c in cites if f"PhLaw.Findings.{prefix}.{c}" not in named}
+    assert not unnamed, unnamed
+
+
+def test_spl_numbers_in_statements_match_the_reader():
+    text = " ".join(f["statement"] for f in load_json(DATA / "findings" / "spl-refs.json")["findings"] if f["id"] == "spl-refs-all-resolve")
+    total_mentions = sum(reader(i)["mentions"] for i in SPL)
+    total_pairs = sum(len(reader(i)["refs"]) for i in SPL)
+    assert f"{total_mentions} times" in text and f"{total_pairs} references" in text
+    assert sum(len(reader(i)["other_law"]) for i in SPL) == 7
+    assert sum(reader(i)["out_of_scope"]["relative"] for i in SPL) == 56

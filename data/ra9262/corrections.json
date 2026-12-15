@@ -1,4 +1,72 @@
 {
   "source": "sc-elibrary-ra9262",
-  "corrections": []
+  "corrections": [
+    {
+      "article": "3",
+      "from": "rap, sexual harassment",
+      "to": "rape, sexual harassment",
+      "source": "sc-elibrary-ra9262",
+      "copies": [
+        "ra9262",
+        "chanrobles-ra9262"
+      ],
+      "context": "rape, sexual harassment, acts of lasciviousness"
+    },
+    {
+      "article": "3",
+      "from": "coercion, harrasment or arbitrary",
+      "to": "coercion, harassment or arbitrary",
+      "source": "sc-elibrary-ra9262",
+      "copies": [
+        "ra9262",
+        "chanrobles-ra9262"
+      ],
+      "context": "coercion, harassment or arbitrary deprivation"
+    },
+    {
+      "article": "5",
+      "from": "personal belongingness",
+      "to": "personal belongings",
+      "source": "sc-elibrary-ra9262",
+      "copies": [
+        "ra9262",
+        "chanrobles-ra9262"
+      ],
+      "context": "personal belongings or inflicting harm"
+    },
+    {
+      "article": "8",
+      "from": "personal belongingness",
+      "to": "personal belongings",
+      "source": "sc-elibrary-ra9262",
+      "copies": [
+        "ra9262",
+        "chanrobles-ra9262"
+      ],
+      "context": "respondent's removal of personal belongings"
+    },
+    {
+      "article": "24",
+      "from": "Prescription Period.",
+      "to": "Prescriptive Period.",
+      "source": "sc-elibrary-ra9262",
+      "copies": [
+        "ra9262",
+        "chanrobles-ra9262"
+      ],
+      "context": "Prescriptive Period",
+      "field": "heading"
+    },
+    {
+      "article": "26",
+      "from": "do not incure any",
+      "to": "do not incur any",
+      "source": "sc-elibrary-ra9262",
+      "copies": [
+        "ra9262",
+        "chanrobles-ra9262"
+      ],
+      "context": "syndrome do not incur any criminal and civil"
+    }
+  ]
 }

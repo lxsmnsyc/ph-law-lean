@@ -1,0 +1,22 @@
+{
+  "instrument": "bp22",
+  "date": "1979-04-24",
+  "units": 7,
+  "units_with_text": 7,
+  "mentions": 0,
+  "refs": [],
+  "other_law": [],
+  "out_of_scope": {
+    "relative": 0,
+    "words": 0,
+    "division": 0,
+    "unread": 0
+  },
+  "law_mentions": [
+    {
+      "source": "5",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    }
+  ]
+}

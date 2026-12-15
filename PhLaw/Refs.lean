@@ -8,4 +8,10 @@ import PhLaw.Refs.Nirc
 import PhLaw.Refs.Ra9344
 import PhLaw.Refs.Ra9346
 import PhLaw.Refs.Rpc
+import PhLaw.Refs.Ra9165
+import PhLaw.Refs.Ra10175
+import PhLaw.Refs.Bp22
+import PhLaw.Refs.Ra3019
+import PhLaw.Refs.Pd1612
+import PhLaw.Refs.Ra9262
 import PhLaw.Refs.Cross

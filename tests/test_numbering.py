@@ -35,7 +35,10 @@ def test_generator_is_deterministic():
 
 
 def test_every_instrument_has_a_module():
-    assert set(ALL) == {"rpc", "nirc", "civil", "family", "const", "ra9346", "ra9344", "act4103", "labor"}
+    assert set(ALL) == {
+        "rpc", "nirc", "civil", "family", "const", "ra9346", "ra9344", "act4103", "labor",
+        "ra9165", "ra10175", "bp22", "ra3019", "pd1612", "ra9262",
+    }
     root = (ROOT / "PhLaw" / "Numbering.lean").read_text(encoding="utf-8")
     for inst in ALL:
         assert module(inst).exists()
@@ -224,3 +227,14 @@ def test_lean_rejects_a_mutated_series(tmp_path):
     dropped = text.replace("PhLaw.ra9346.sec3, ", "", 1)
     assert dropped != text
     assert lean_failures(dropped, tmp_path) == {"all_keys"}
+
+
+SPL = {"ra9165": "102", "ra10175": "31", "bp22": "7", "ra3019": "16", "pd1612": "8", "ra9262": "50"}
+
+
+@pytest.mark.parametrize("inst", list(SPL))
+def test_special_penal_laws_run_from_one_to_the_last_section_on_every_version(inst):
+    """No letter suffix, no gap, no exception: ids are "1" to the law's last Section on each date."""
+    assert gn.EXCEPTIONS[inst] == []
+    for date, ids in gn.versions(inst):
+        assert ids == [str(n) for n in range(1, int(SPL[inst]) + 1)], (inst, date)

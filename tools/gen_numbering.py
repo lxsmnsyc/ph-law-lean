@@ -40,6 +40,12 @@ VERSIONED = {
     "family": ("PhLaw.Family", "1"),
     "act4103": ("PhLaw.Act4103", "1"),
     "labor": ("PhLaw.Labor", "1"),
+    "ra9165": ("PhLaw.Ra9165", "1"),
+    "ra10175": ("PhLaw.Ra10175", "1"),
+    "bp22": ("PhLaw.Bp22", "1"),
+    "ra3019": ("PhLaw.Ra3019", "1"),
+    "pd1612": ("PhLaw.Pd1612", "1"),
+    "ra9262": ("PhLaw.Ra9262", "1"),
 }
 
 # Instruments with one text, in provision order: id -> (Lean module, name prefix).
@@ -61,6 +67,12 @@ EXCEPTIONS = {
     "civil": [],
     "family": [],
     "act4103": [],
+    "ra9165": [],
+    "ra10175": [],
+    "bp22": [],
+    "ra3019": [],
+    "pd1612": [],
+    "ra9262": [],
     "labor": [
         ("lower-case ids", "72 ids (19-a, 124-a, 208-a to 208-k, 209-a to 209-y and so on) carry a lower-case suffix: the base text of 1974 holds an article under the number of the one before it, and the Code's later laws repeal every one; none has text on 2019-10-01"),
         ("208-a", "the lower-case 208-a (Notice as Claim, repealed) and the upper-case 208-A (Repeal of Laws, PD 1368) read as the same key 208 plus A, so from 1978-05-01 two ids share one key; the rule is checked with the one repeat allowed"),

@@ -1,4 +1,27 @@
 {
   "source": "sc-elibrary-ra9165",
-  "corrections": []
+  "corrections": [
+    {
+      "article": "21",
+      "from": "Provider, further",
+      "to": "Provided, further",
+      "source": "sc-elibrary-ra9165",
+      "copies": [
+        "ra9165",
+        "chanrobles-ra9165"
+      ],
+      "context": "Provided, further, That a representative"
+    },
+    {
+      "article": "97",
+      "from": "from the effectively of this Act",
+      "to": "from the effectivity of this Act",
+      "source": "sc-elibrary-ra9165",
+      "copies": [
+        "ra9165",
+        "chanrobles-ra9165"
+      ],
+      "context": "ten (10) years from the effectivity of this Act and may be extended"
+    }
+  ]
 }

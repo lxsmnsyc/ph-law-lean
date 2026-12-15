@@ -24,6 +24,28 @@
         "ra3019"
       ],
       "context": "under any law, but if he is acquitted"
+    },
+    {
+      "article": "3",
+      "from": "or haying any",
+      "to": "or having any",
+      "source": "sc-elibrary-ra3019",
+      "copies": [
+        "ra3019",
+        "chanrobles-ra3019"
+      ],
+      "context": "or having any member of his family accept employment"
+    },
+    {
+      "article": "3",
+      "from": "during the tendency thereof",
+      "to": "during the pendency thereof",
+      "source": "sc-elibrary-ra3019",
+      "copies": [
+        "ra3019",
+        "chanrobles-ra3019"
+      ],
+      "context": "during the pendency thereof or within one year"
     }
   ]
 }

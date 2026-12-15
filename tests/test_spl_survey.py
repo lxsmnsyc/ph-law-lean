@@ -15,6 +15,11 @@ ACTIONS = {"amend", "insert", "repeal", "restore"}
 KEYS = {"id", "title", "kind", "number", "approved", "effective", "changes", "source", "sha256", "evidence"}
 # Pages saved to back a left-out decision (outcome.md says why each law is not listed).
 LEFT_OUT = {"ra3019": {"pd77", "ra6713"}}
+# Third copies of the base law (not a law that changed it), saved to settle a typo by two other copies.
+THIRD_COPIES = {
+    "ra9165": {"chanrobles-ra9165"}, "ra10175": {"chanrobles-ra10175"}, "ra3019": {"chanrobles-ra3019"},
+    "pd1612": {"chanrobles-pd1612"}, "ra9262": {"chanrobles-ra9262"},
+}
 # Law ids per instrument that the survey must find.
 EXPECTED = {
     "ra9165": {"ra10640": {"21"}},
@@ -137,4 +142,18 @@ def test_sums_match_pages(inst):
     assert f"{inst}.html" in names, "the base law's own page is saved"
     extra = names - listed - {f"{inst}.html"}
     allowed = {n for n in names if n.startswith("sc-elibrary-")} | {n + ".html" for n in LEFT_OUT.get(inst, ())}
+    allowed |= {n + ".html" for n in THIRD_COPIES.get(inst, ())}
     assert extra <= allowed, extra - allowed
+
+
+@pytest.mark.parametrize("inst", list(THIRD_COPIES))
+def test_third_copy_is_the_base_law(inst):
+    """A third copy is the base law's own text, not a page of another law (the site's home page is not one)."""
+    for name in THIRD_COPIES[inst]:
+        assert (sources(inst) / f"{name}.html").exists() and f"  {name}.html" in (sources(inst) / "SHA256SUMS").read_text()
+        text = page_text(inst, name)
+        title = {"ra9165": "Comprehensive Dangerous Drugs Act", "ra10175": "Cybercrime Prevention Act",
+                 "ra3019": "Anti-Graft and Corrupt Practices Act", "pd1612": "Anti-Fencing",
+                 "ra9262": "Anti-Violence Against Women"}[inst]
+        assert title.lower() in text.lower()
+        assert "Home About the Firm" not in text

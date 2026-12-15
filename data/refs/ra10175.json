@@ -1,0 +1,139 @@
+{
+  "instrument": "ra10175",
+  "date": "2022-08-23",
+  "units": 31,
+  "units_with_text": 31,
+  "mentions": 13,
+  "refs": [
+    {
+      "source": "4",
+      "target_inst": "rpc",
+      "target": "355",
+      "mentions": 1,
+      "quotes": [
+        "Article 355"
+      ],
+      "ok": true
+    },
+    {
+      "source": "8",
+      "target_inst": "ra10175",
+      "target": "4",
+      "mentions": 7,
+      "quotes": [
+        "Sections 4(a) and 4(b)",
+        "Section 4(a)(5)",
+        "Section 4(a)",
+        "Section 4(c)(1)",
+        "Section 4(c)(2)",
+        "Section 4(c)(3)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "8",
+      "target_inst": "ra10175",
+      "target": "5",
+      "mentions": 1,
+      "quotes": [
+        "Section 5"
+      ],
+      "ok": true
+    },
+    {
+      "source": "9",
+      "target_inst": "ra10175",
+      "target": "7",
+      "mentions": 2,
+      "quotes": [
+        "Section 7"
+      ],
+      "ok": true
+    },
+    {
+      "source": "17",
+      "target_inst": "ra10175",
+      "target": "13",
+      "mentions": 1,
+      "quotes": [
+        "Sections 13 and 15"
+      ],
+      "ok": true
+    },
+    {
+      "source": "17",
+      "target_inst": "ra10175",
+      "target": "15",
+      "mentions": 1,
+      "quotes": [
+        "Sections 13 and 15"
+      ],
+      "ok": true
+    }
+  ],
+  "other_law": [
+    {
+      "source": "30",
+      "quote": "Section 33(a)",
+      "law": "Republic Act No. 8792"
+    }
+  ],
+  "out_of_scope": {
+    "relative": 2,
+    "words": 0,
+    "division": 0,
+    "unread": 0
+  },
+  "law_mentions": [
+    {
+      "source": "4",
+      "law": "ra9775",
+      "quote": "Republic Act No. 9775"
+    },
+    {
+      "source": "4",
+      "law": "ra9775",
+      "quote": "Republic Act No. 9775"
+    },
+    {
+      "source": "4",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    },
+    {
+      "source": "6",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    },
+    {
+      "source": "6",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    },
+    {
+      "source": "7",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    },
+    {
+      "source": "8",
+      "law": "ra9775",
+      "quote": "Republic Act No. 9775"
+    },
+    {
+      "source": "8",
+      "law": "ra9775",
+      "quote": "Republic Act No. 9775"
+    },
+    {
+      "source": "20",
+      "law": "pd1829",
+      "quote": "Presidential Decree No. 1829"
+    },
+    {
+      "source": "30",
+      "law": "ra8792",
+      "quote": "Republic Act No. 8792"
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "findings": [
+    {
+      "id": "spl-typo-base-corrected",
+      "instrument": [
+        "ra3019",
+        "ra9262",
+        "ra9165",
+        "pd1612"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Thirteen words of the base texts are corrected in data/<id>/corrections.json, each because the E-Library page prints a slip and both other copies (Lawphil and Chan Robles) print the same corrected word: RA 3019 Sec. 3 'haying' to 'having' and 'tendency' to 'pendency'; RA 9262 Sec. 3 'rap,' to 'rape,' and 'harrasment' to 'harassment', Sec. 5 and Sec. 8 'belongingness' to 'belongings', Sec. 26 'incure' to 'incur', and the heading of Sec. 24 'Prescription Period.' to 'Prescriptive Period.'; RA 9165 Sec. 21 'Provider, further' to 'Provided, further' (the same word in the RA 10640 text of Sec. 21, which keeps the base's paragraphs (2) and (4) to (8)) and Sec. 97 'effectively' to 'effectivity'; PD 1612 Sec. 3 'prision correctional' to 'prision correccional', three times. Every correction replaces a word that does not fit its sentence, and the corrected word is the Code's own where one exists (Art. 25 of the Revised Penal Code spells 'Prision correccional'). The cites check the corrected sentences; the old words stay on the saved page.",
+      "articles": [
+        "ra3019.sec3",
+        "ra9262.sec3",
+        "ra9262.sec5",
+        "ra9262.sec8",
+        "ra9262.sec24",
+        "ra9262.sec26",
+        "ra9165.sec21",
+        "ra9165.sec97",
+        "pd1612.sec3"
+      ],
+      "names": [
+        "PhLaw.Findings.SplTypos.fix1_ra3019_sec3",
+        "PhLaw.Findings.SplTypos.fix2_ra3019_sec3",
+        "PhLaw.Findings.SplTypos.fix3_ra9262_sec3",
+        "PhLaw.Findings.SplTypos.fix4_ra9262_sec3",
+        "PhLaw.Findings.SplTypos.fix5_ra9262_sec5",
+        "PhLaw.Findings.SplTypos.fix6_ra9262_sec8",
+        "PhLaw.Findings.SplTypos.fix7_ra9262_sec26",
+        "PhLaw.Findings.SplTypos.fix8_ra9262_sec24_heading",
+        "PhLaw.Findings.SplTypos.fix9_ra9165_sec21",
+        "PhLaw.Findings.SplTypos.fix9b_ra9165_sec21",
+        "PhLaw.Findings.SplTypos.fix10_ra9165_sec97",
+        "PhLaw.Findings.SplTypos.fix11_pd1612_sec3",
+        "PhLaw.Findings.SplTypos.fix12_pd1612_sec3",
+        "PhLaw.Findings.SplTypos.fix13_pd1612_sec3"
+      ],
+      "file": "PhLaw/Findings/SplTypos.lean",
+      "quotes": [
+        {
+          "article": "ra9262.sec3",
+          "at": "2004-03-27",
+          "text": "(a) rape, sexual harassment, acts of lasciviousness"
+        },
+        {
+          "article": "ra9165.sec97",
+          "at": "2002-07-04",
+          "text": "ten (10) years from the effectivity of this Act"
+        },
+        {
+          "article": "pd1612.sec3",
+          "at": "1979-03-02",
+          "text": "to prision correccional in its minimum period"
+        }
+      ]
+    },
+    {
+      "id": "spl-typo-ra3019-bp195-sec13",
+      "instrument": [
+        "ra3019"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "BP 195 Sec. 13 prints 'snail' for 'shall' and 'bur' for 'but' in the E-Library page; the corrections are made in the BP 195 edit (data/ra3019/corrections.json, made by the spl-text node) because Lawphil's page of BP 195 and Lawphil's consolidated page of RA 3019 both print 'shall' and 'but' in the same sentence.",
+      "articles": [
+        "ra3019.sec13"
+      ],
+      "names": [
+        "PhLaw.Findings.SplTypos.fix14_ra3019_sec13",
+        "PhLaw.Findings.SplTypos.fix15_ra3019_sec13"
+      ],
+      "file": "PhLaw/Findings/SplTypos.lean",
+      "quotes": [
+        {
+          "article": "ra3019.sec13",
+          "at": "1982-03-16",
+          "text": "he shall lose all retirement or gratuity benefits"
+        }
+      ]
+    },
+    {
+      "id": "spl-typo-ra9262-sec39-chr",
+      "instrument": [
+        "ra9262"
+      ],
+      "category": "typo",
+      "proof": "lean",
+      "statement": "RA 9262 Sec. 39 lists the agencies of the Inter-Agency Council. The E-Library page lists eleven agencies and has no Commission on Human Rights. Lawphil and Chan Robles both print '(d) Commission on Human rights (CHR)' between the Civil Service Commission (CSC) and the Council for the Welfare of Children (CWC), which makes twelve. Sec. 39 has one version, so no later law took the Commission out. The base keeps the E-Library list, because the item letters of the base are fixed by the parser (tools/parse_spl.py, not a file of this node), and a corrections entry cannot add an item and move the later letters. Whether the law's own text names the Commission is therefore not settled by the base: two saved copies say it does.",
+      "articles": [
+        "ra9262.sec39"
+      ],
+      "names": [
+        "PhLaw.Findings.SplTypos.sec39_without_chr",
+        "PhLaw.Findings.SplTypos.sec39_no_chr"
+      ],
+      "file": "PhLaw/Findings/SplTypos.lean",
+      "quotes": [
+        {
+          "article": "ra9262.sec39",
+          "at": "2004-03-27",
+          "text": "(c) Civil Service Commission (CSC);\n(d) Council for the Welfare of Children (CWC);"
+        }
+      ]
+    },
+    {
+      "id": "spl-typo-ra9262-sec5-big-i",
+      "instrument": [
+        "ra9262"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "RA 9262 Sec. 23 ('Section 5(g) to 5(I)') and Sec. 24 ('Sections 5(g) to 5(I)') name the last item of Sec. 5 with a capital I. E-Library and Lawphil print '5(I)'; Chan Robles prints '5(i)' (one copy), and the item of Sec. 5 is '(i)'. The base keeps '(I)', since two of three copies print it. The reference resolves to Sec. 5 either way.",
+      "articles": [
+        "ra9262.sec23",
+        "ra9262.sec24",
+        "ra9262.sec5"
+      ],
+      "names": [
+        "PhLaw.Findings.SplTypos.sec23_big_i",
+        "PhLaw.Findings.SplTypos.sec24_big_i",
+        "PhLaw.Findings.SplTypos.sec5_item_i"
+      ],
+      "file": "PhLaw/Findings/SplTypos.lean",
+      "quotes": [
+        {
+          "article": "ra9262.sec23",
+          "at": "2004-03-27",
+          "text": "acts punishable under Section 5(g) to 5(I)."
+        }
+      ]
+    },
+    {
+      "id": "spl-typo-ra9165-copies-differ",
+      "instrument": [
+        "ra9165"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "Words where Lawphil and Chan Robles print the same word against the E-Library page and the E-Library word reads in its sentence, so the base is not corrected: Sec. 11 'methylenedioxymethamphetamine (MDMA)' (they print '(MDA)', but MDMA is the drug that the sentence goes on to call 'ecstasy' and that Sec. 11 names again further on); Sec. 59 'and be subjected under Section 61' (they print 'he'); Sec. 62 'In the event the Board determines' (they print 'he Board', which is not a sentence); Sec. 81 'seizures of and estimated need for' ('estimates'); Sec. 84 'action on seized or confiscated drugs' ('seize'). In each, Lawphil and Chan Robles share one reading and the base's word is the one that fits the sentence, so the two copies are not taken as confirming a slip (Chan Robles reads like a copy of Lawphil here). Counted: five sites.",
+      "articles": [
+        "ra9165.sec11",
+        "ra9165.sec59",
+        "ra9165.sec62",
+        "ra9165.sec81",
+        "ra9165.sec84"
+      ],
+      "names": [
+        "PhLaw.Findings.SplTypos.sec11_mdma",
+        "PhLaw.Findings.SplTypos.sec59_be",
+        "PhLaw.Findings.SplTypos.sec62_the",
+        "PhLaw.Findings.SplTypos.sec81_estimated",
+        "PhLaw.Findings.SplTypos.sec84_seized"
+      ],
+      "file": "PhLaw/Findings/SplTypos.lean",
+      "quotes": [
+        {
+          "article": "ra9165.sec62",
+          "at": "2002-07-04",
+          "text": "In the event the Board determines"
+        }
+      ]
+    },
+    {
+      "id": "spl-typo-ra3019-copies-drop-words",
+      "instrument": [
+        "ra3019"
+      ],
+      "category": "typo",
+      "proof": "lean",
+      "statement": "Lawphil and Chan Robles each leave out words that E-Library prints in the base of RA 3019. Sec. 7 'may file their first statements' (they print 'their statements'; RA 3047's own pages, E-Library and Lawphil, print 'first statements' in the same clause); Sec. 9(a) 'or the fair value of such thing' (they print 'the value'); Sec. 9(b) 'Any public officer violating any of the provisions' (they print 'violation'). Sec. 9 is edited by BP 195, whose own two saved pages print 'fair value' and 'violating'. So the omission is Lawphil's, and Chan Robles repeats it. The base keeps E-Library's words, and the lead 'Lawphil drops words the E-Library prints' is confirmed for RA 3019 Secs. 7 and 9.",
+      "articles": [
+        "ra3019.sec7",
+        "ra3019.sec9"
+      ],
+      "names": [
+        "PhLaw.Findings.SplTypos.sec7_first",
+        "PhLaw.Findings.SplTypos.sec9_fair",
+        "PhLaw.Findings.SplTypos.sec9_violating",
+        "PhLaw.Findings.SplTypos.sec9_fair_bp195",
+        "PhLaw.Findings.SplTypos.ra3019_sec9_edit_law"
+      ],
+      "file": "PhLaw/Findings/SplTypos.lean",
+      "quotes": [
+        {
+          "article": "ra3019.sec7",
+          "at": "1960-08-17",
+          "text": "may file their first statements in the following months of January"
+        },
+        {
+          "article": "ra3019.sec9",
+          "at": "1960-08-17",
+          "text": "or the fair value of such thing"
+        }
+      ]
+    },
+    {
+      "id": "spl-typo-bp22-sec2-five",
+      "instrument": [
+        "bp22"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "BP 22 Sec. 2 says the maker must pay or arrange payment 'within five (5) banking days after receiving notice'. E-Library prints 'five (5)'; Lawphil prints '(5) banking days' and leaves out the word 'five'. No third copy was saved (the Chan Robles page could not be fetched), so the base keeps the sentence as E-Library prints it, with the number written both ways.",
+      "articles": [
+        "bp22.sec2"
+      ],
+      "names": [
+        "PhLaw.Findings.SplTypos.bp22_five"
+      ],
+      "file": "PhLaw/Findings/SplTypos.lean",
+      "quotes": [
+        {
+          "article": "bp22.sec2",
+          "at": "1979-04-24",
+          "text": "within five (5) banking days after receiving notice"
+        }
+      ]
+    },
+    {
+      "id": "spl-typo-ra10175-closing-quote",
+      "instrument": [
+        "ra10175"
+      ],
+      "category": "typo",
+      "proof": "read",
+      "statement": "RA 10175 Sec. 1 ends its title with 'Cybercrime Prevention Act of 2012?.' and Sec. 8 has 'Anti-Child Pornography Act of 2009?: Provided' in the base text: the E-Library page prints a question mark where the closing quotation mark belongs. Lawphil and Chan Robles print a double prime (U+2033) there. It is a character the page could not show, not a word, so the base keeps what the page prints.",
+      "articles": [
+        "ra10175.sec1",
+        "ra10175.sec8"
+      ],
+      "names": [
+        "PhLaw.Findings.SplTypos.sec1_query",
+        "PhLaw.Findings.SplTypos.sec8_query"
+      ],
+      "file": "PhLaw/Findings/SplTypos.lean",
+      "quotes": [
+        {
+          "article": "ra10175.sec1",
+          "at": "2012-10-03",
+          "text": "Cybercrime Prevention Act of 2012?."
+        }
+      ]
+    }
+  ]
+}

@@ -153,7 +153,7 @@ def test_headings_as_printed():
     assert heads["ra9165"]["21"].startswith("Custody and Disposition of Confiscated, Seized")
     assert heads["ra10175"]["4"] == "Cybercrime Offenses."
     assert heads["pd1612"]["1"] == "Title."
-    assert heads["ra9262"]["24"] == "Prescription Period."
+    assert heads["ra9262"]["24"] == "Prescriptive Period."  # E-Library prints "Prescription Period."
 
 
 @pytest.mark.parametrize("inst", IDS)
@@ -177,8 +177,8 @@ def test_every_base_section_is_printed_on_the_page(inst):
     for art in base(inst)["articles"]:
         for line in art["text"].split("\n"):
             # A corrected word is printed in its old form on the page.
-            for fix in fixes:
-                if fix["article"] == art["id"]:
+            for fix in reversed(fixes):
+                if fix["article"] == art["id"] and fix.get("field", "text") == "text":
                     line = line.replace(fix["to"], fix["from"])
             line = re.sub(r"^\(\w{1,3}\)\s*", "", line)  # a label the page leaves to its list
             assert words(line) in page, (inst, art["id"], line[:80])
@@ -189,7 +189,7 @@ def test_headings_follow_the_page_label_rule():
     s = sections("ra9262")["3"]["text"].split("\n")
     assert s[1].startswith('(a) "Violence against women')
     assert s[2].startswith('(A) "Physical Violence"') and s[3].startswith('(B) "Sexual violence"')
-    assert s[4].startswith("(a) rap, sexual harassment")
+    assert s[4].startswith("(a) rape, sexual harassment")
     assert sections("ra3019")["3"]["text"].split("\n")[1].startswith("(a) Persuading")
     # E-Library puts the support relief of RA 9262 Sec. 8 inside the custody item; Lawphil prints (a) to (k).
     relief = [l[:3] for l in sections("ra9262")["8"]["text"].split("\n") if re.match(r"\([a-z]\) ", l)]
@@ -350,7 +350,7 @@ def test_corrections_are_confirmed_by_two_other_copies(inst):
     assert data["source"] == f"sc-elibrary-{inst}"
     raw_sections, _ = parse_spl.base_sections(inst)
     for fix in data["corrections"]:
-        assert set(fix) - {"law"} == {"article", "from", "to", "source", "copies", "context"}
+        assert set(fix) - {"law", "field"} == {"article", "from", "to", "source", "copies", "context"}
         assert len(set(fix["copies"])) == 2 and fix["source"] not in fix["copies"]
         law = fix.get("law")
         printed = page_text(inst, fix["source"])
@@ -362,7 +362,7 @@ def test_corrections_are_confirmed_by_two_other_copies(inst):
         if law is None:
             hit = [s for s in raw_sections if s["id"] == fix["article"]]
             assert hit[0]["text"].count(fix["from"]) + hit[0]["heading"].count(fix["from"]) == 1
-            assert fix["from"] not in sections(inst)[fix["article"]]["text"]
+            assert fix["from"] not in sections(inst)[fix["article"]][fix.get("field", "text")]
         else:
             file = edits(inst, law)
             assert {"article": fix["article"], "from": fix["from"], "to": fix["to"]} in file["corrections"]
@@ -371,13 +371,36 @@ def test_corrections_are_confirmed_by_two_other_copies(inst):
 
 
 def test_corrections_made():
-    data = load_json(DATA / "ra3019/corrections.json")["corrections"]
-    assert [(c.get("law"), c["article"], c["from"], c["to"]) for c in data] == [
+    """Every word of the base that the E-Library page prints wrongly and two other copies print right."""
+    made = {
+        inst: [(c.get("law"), c["article"], c["from"], c["to"]) for c in load_json(DATA / inst / "corrections.json")["corrections"]]
+        for inst in IDS
+    }
+    assert made["ra3019"] == [
         ("bp195", "13", "he snail lose", "he shall lose"),
         ("bp195", "13", "bur if he is acquitted", "but if he is acquitted"),
+        (None, "3", "or haying any", "or having any"),
+        (None, "3", "during the tendency thereof", "during the pendency thereof"),
     ]
-    for inst in ("ra9165", "ra10175", "bp22", "pd1612", "ra9262"):
-        assert load_json(DATA / inst / "corrections.json")["corrections"] == []
+    assert made["ra9262"] == [
+        (None, "3", "rap, sexual harassment", "rape, sexual harassment"),
+        (None, "3", "coercion, harrasment or arbitrary", "coercion, harassment or arbitrary"),
+        (None, "5", "personal belongingness", "personal belongings"),
+        (None, "8", "personal belongingness", "personal belongings"),
+        (None, "24", "Prescription Period.", "Prescriptive Period."),
+        (None, "26", "do not incure any", "do not incur any"),
+    ]
+    assert made["ra9165"] == [
+        (None, "21", "Provider, further", "Provided, further"),
+        (None, "97", "from the effectively of this Act", "from the effectivity of this Act"),
+    ]
+    assert [m[1:] for m in made["pd1612"]] == [
+        ("3", "prision correctional in its medium", "prision correccional in its medium"),
+        ("3", "prision correctional in its minimum and", "prision correccional in its minimum and"),
+        ("3", "to prision correctional in its minimum period", "to prision correccional in its minimum period"),
+    ]
+    for inst in ("ra10175", "bp22"):
+        assert made[inst] == []
 
 
 # ---- dates -----------------------------------------------------------------------------------

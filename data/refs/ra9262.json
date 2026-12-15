@@ -1,0 +1,204 @@
+{
+  "instrument": "ra9262",
+  "date": "2004-03-27",
+  "units": 50,
+  "units_with_text": 50,
+  "mentions": 25,
+  "refs": [
+    {
+      "source": "3",
+      "target_inst": "family",
+      "target": "73",
+      "mentions": 1,
+      "quotes": [
+        "Article 73"
+      ],
+      "ok": true
+    },
+    {
+      "source": "6",
+      "target_inst": "ra9262",
+      "target": "5",
+      "mentions": 10,
+      "quotes": [
+        "Section 5",
+        "Section 5(a)",
+        "Section 5(b)",
+        "Section 5(c) and 5(d)",
+        "Section 5(e)",
+        "Section 5(f)",
+        "Section 5(g)",
+        "Section 5(h)",
+        "Section 5(i)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "8",
+      "target_inst": "ra9262",
+      "target": "5",
+      "mentions": 2,
+      "quotes": [
+        "Section 5"
+      ],
+      "ok": true
+    },
+    {
+      "source": "11",
+      "target_inst": "ra9262",
+      "target": "8",
+      "mentions": 1,
+      "quotes": [
+        "Section 8"
+      ],
+      "ok": true
+    },
+    {
+      "source": "14",
+      "target_inst": "ra9262",
+      "target": "5",
+      "mentions": 1,
+      "quotes": [
+        "Section 5"
+      ],
+      "ok": true
+    },
+    {
+      "source": "16",
+      "target_inst": "ra9262",
+      "target": "8",
+      "mentions": 1,
+      "quotes": [
+        "Section 8"
+      ],
+      "ok": true
+    },
+    {
+      "source": "19",
+      "target_inst": "family",
+      "target": "58",
+      "mentions": 1,
+      "quotes": [
+        "Article 58"
+      ],
+      "ok": true
+    },
+    {
+      "source": "23",
+      "target_inst": "ra9262",
+      "target": "5",
+      "mentions": 4,
+      "quotes": [
+        "Section 5(a) to 5(f)",
+        "Section 5(g) to 5(I)"
+      ],
+      "ok": true
+    },
+    {
+      "source": "24",
+      "target_inst": "ra9262",
+      "target": "5",
+      "mentions": 4,
+      "quotes": [
+        "Sections 5(a) to 5(f)",
+        "Sections 5(g) to 5(I)"
+      ],
+      "ok": true
+    }
+  ],
+  "other_law": [
+    {
+      "source": "10",
+      "quote": "Section 409",
+      "law": "Local Government Code"
+    },
+    {
+      "source": "33",
+      "quote": "Section 7",
+      "law": "Family Courts Act"
+    },
+    {
+      "source": "33",
+      "quote": "Sections 410, 411, 412 and 413",
+      "law": "Local Government Code"
+    }
+  ],
+  "out_of_scope": {
+    "relative": 7,
+    "words": 0,
+    "division": 0,
+    "unread": 0
+  },
+  "law_mentions": [
+    {
+      "source": "3",
+      "law": "ra7610",
+      "quote": "Republic Act No. 7610"
+    },
+    {
+      "source": "3",
+      "law": "family",
+      "quote": "Family Code"
+    },
+    {
+      "source": "6",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    },
+    {
+      "source": "6",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    },
+    {
+      "source": "10",
+      "law": "lgc",
+      "quote": "Local Government Code"
+    },
+    {
+      "source": "19",
+      "law": "family",
+      "quote": "Family Code"
+    },
+    {
+      "source": "21",
+      "law": "rules",
+      "quote": "Rules of Court"
+    },
+    {
+      "source": "21",
+      "law": "rules",
+      "quote": "Rules of Court"
+    },
+    {
+      "source": "26",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    },
+    {
+      "source": "33",
+      "law": "lgc",
+      "quote": "Local Government Code"
+    },
+    {
+      "source": "35",
+      "law": "family",
+      "quote": "Family Code"
+    },
+    {
+      "source": "43",
+      "law": "labor",
+      "quote": "Labor Code"
+    },
+    {
+      "source": "43",
+      "law": "labor",
+      "quote": "Labor Code"
+    },
+    {
+      "source": "47",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    }
+  ]
+}

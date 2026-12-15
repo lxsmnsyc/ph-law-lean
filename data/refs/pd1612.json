@@ -1,0 +1,22 @@
+{
+  "instrument": "pd1612",
+  "date": "1979-03-02",
+  "units": 8,
+  "units_with_text": 8,
+  "mentions": 0,
+  "refs": [],
+  "other_law": [],
+  "out_of_scope": {
+    "relative": 3,
+    "words": 0,
+    "division": 0,
+    "unread": 0
+  },
+  "law_mentions": [
+    {
+      "source": "3",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    }
+  ]
+}

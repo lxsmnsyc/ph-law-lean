@@ -1,4 +1,38 @@
 {
   "source": "sc-elibrary-pd1612",
-  "corrections": []
+  "corrections": [
+    {
+      "article": "3",
+      "from": "prision correctional in its medium",
+      "to": "prision correccional in its medium",
+      "source": "sc-elibrary-pd1612",
+      "copies": [
+        "pd1612",
+        "chanrobles-pd1612"
+      ],
+      "context": "The penalty of prision correccional in its medium and maximum periods"
+    },
+    {
+      "article": "3",
+      "from": "prision correctional in its minimum and",
+      "to": "prision correccional in its minimum and",
+      "source": "sc-elibrary-pd1612",
+      "copies": [
+        "pd1612",
+        "chanrobles-pd1612"
+      ],
+      "context": "The penalty of prision correccional in its minimum and medium periods"
+    },
+    {
+      "article": "3",
+      "from": "to prision correctional in its minimum period",
+      "to": "to prision correccional in its minimum period",
+      "source": "sc-elibrary-pd1612",
+      "copies": [
+        "pd1612",
+        "chanrobles-pd1612"
+      ],
+      "context": "arresto mayor in its medium period to prision correccional in its minimum period"
+    }
+  ]
 }

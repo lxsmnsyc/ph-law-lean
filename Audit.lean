@@ -139,6 +139,8 @@ import PhLaw.Findings.ReadingBook1
 import PhLaw.Findings.ReadingBook2a
 import PhLaw.Findings.ReadingBook2b
 import PhLaw.Findings.RefsCheck
+import PhLaw.Findings.SplRefs
+import PhLaw.Findings.SplTypos
 import PhLaw.Isl
 import PhLaw.Kernel
 import PhLaw.Kernel.Article
@@ -192,11 +194,17 @@ import PhLaw.Nirc.Title13
 import PhLaw.Nirc.Title14
 import PhLaw.Numbering
 import PhLaw.Numbering.Act4103
+import PhLaw.Numbering.Bp22
 import PhLaw.Numbering.Civil
 import PhLaw.Numbering.Const
 import PhLaw.Numbering.Family
 import PhLaw.Numbering.Labor
 import PhLaw.Numbering.Nirc
+import PhLaw.Numbering.Pd1612
+import PhLaw.Numbering.Ra10175
+import PhLaw.Numbering.Ra3019
+import PhLaw.Numbering.Ra9165
+import PhLaw.Numbering.Ra9262
 import PhLaw.Numbering.Ra9344
 import PhLaw.Numbering.Ra9346
 import PhLaw.Numbering.Rpc
@@ -241,12 +249,18 @@ import PhLaw.Ra9262.Edits
 import PhLaw.Ra9262.Main
 import PhLaw.Refs
 import PhLaw.Refs.Act4103
+import PhLaw.Refs.Bp22
 import PhLaw.Refs.Civil
 import PhLaw.Refs.Const
 import PhLaw.Refs.Cross
 import PhLaw.Refs.Family
 import PhLaw.Refs.Labor
 import PhLaw.Refs.Nirc
+import PhLaw.Refs.Pd1612
+import PhLaw.Refs.Ra10175
+import PhLaw.Refs.Ra3019
+import PhLaw.Refs.Ra9165
+import PhLaw.Refs.Ra9262
 import PhLaw.Refs.Ra9344
 import PhLaw.Refs.Ra9346
 import PhLaw.Refs.Rpc
@@ -1286,6 +1300,156 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Findings.RefsCheck.art202_repealed
 #print axioms PhLaw.Findings.RefsCheck.art202_gone
 #print axioms PhLaw.refs.cross.ra9344_rpc_fail_sec58_202
+#print axioms PhLaw.refs.ra9165.live_ok
+#print axioms PhLaw.refs.ra9165.resolved_ok
+#print axioms PhLaw.refs.ra9165.resolved_real
+#print axioms PhLaw.refs.ra9165.count
+#print axioms PhLaw.refs.ra10175.live_ok
+#print axioms PhLaw.refs.ra10175.resolved_ok
+#print axioms PhLaw.refs.ra10175.resolved_real
+#print axioms PhLaw.refs.ra10175.count
+#print axioms PhLaw.refs.bp22.live_ok
+#print axioms PhLaw.refs.bp22.resolved_ok
+#print axioms PhLaw.refs.bp22.resolved_real
+#print axioms PhLaw.refs.bp22.count
+#print axioms PhLaw.refs.ra3019.live_ok
+#print axioms PhLaw.refs.ra3019.resolved_ok
+#print axioms PhLaw.refs.ra3019.resolved_real
+#print axioms PhLaw.refs.ra3019.count
+#print axioms PhLaw.refs.pd1612.live_ok
+#print axioms PhLaw.refs.pd1612.resolved_ok
+#print axioms PhLaw.refs.pd1612.resolved_real
+#print axioms PhLaw.refs.pd1612.count
+#print axioms PhLaw.refs.ra9262.live_ok
+#print axioms PhLaw.refs.ra9262.resolved_ok
+#print axioms PhLaw.refs.ra9262.resolved_real
+#print axioms PhLaw.refs.ra9262.count
+#print axioms PhLaw.refs.cross.ra9165_labor_resolved_ok
+#print axioms PhLaw.refs.cross.ra9165_labor_resolved_real
+#print axioms PhLaw.refs.cross.ra9165_labor_count
+#print axioms PhLaw.refs.cross.ra10175_rpc_resolved_ok
+#print axioms PhLaw.refs.cross.ra10175_rpc_resolved_real
+#print axioms PhLaw.refs.cross.ra10175_rpc_count
+#print axioms PhLaw.refs.cross.ra9262_family_resolved_ok
+#print axioms PhLaw.refs.cross.ra9262_family_resolved_real
+#print axioms PhLaw.refs.cross.ra9262_family_count
+#print axioms PhLaw.Findings.SplRefs.refs_resolve
+#print axioms PhLaw.Findings.SplRefs.ra9262_art73
+#print axioms PhLaw.Findings.SplRefs.family_art73
+#print axioms PhLaw.Findings.SplRefs.ra9262_art58
+#print axioms PhLaw.Findings.SplRefs.family_art58
+#print axioms PhLaw.Findings.SplRefs.labor_art282
+#print axioms PhLaw.Findings.SplRefs.labor_art282_subject
+#print axioms PhLaw.numbering.ra9165.keys_ok_s0
+#print axioms PhLaw.numbering.ra9165.keys_ok_s1
+#print axioms PhLaw.numbering.ra9165.keys_ok
+#print axioms PhLaw.numbering.ra9165.v20020704
+#print axioms PhLaw.numbering.ra9165.v20140807
+#print axioms PhLaw.numbering.ra10175.keys_ok
+#print axioms PhLaw.numbering.ra10175.v20121003
+#print axioms PhLaw.numbering.ra10175.v20220823
+#print axioms PhLaw.numbering.bp22.keys_ok
+#print axioms PhLaw.numbering.bp22.v19790424
+#print axioms PhLaw.numbering.ra3019.keys_ok
+#print axioms PhLaw.numbering.ra3019.v19600817
+#print axioms PhLaw.numbering.ra3019.v19610617
+#print axioms PhLaw.numbering.ra3019.v19760101
+#print axioms PhLaw.numbering.ra3019.v19780124
+#print axioms PhLaw.numbering.ra3019.v19820316
+#print axioms PhLaw.numbering.ra3019.v20160816
+#print axioms PhLaw.numbering.pd1612.keys_ok
+#print axioms PhLaw.numbering.pd1612.v19790302
+#print axioms PhLaw.numbering.ra9262.keys_ok
+#print axioms PhLaw.numbering.ra9262.v20040327
+#print axioms PhLaw.Findings.SplRefs.sec3_names
+#print axioms PhLaw.Findings.SplRefs.sec3_names_ix
+#print axioms PhLaw.Findings.SplRefs.sec3_names_pdea
+#print axioms PhLaw.Findings.SplRefs.sec3_subjects
+#print axioms PhLaw.Findings.SplRefs.sec8_names
+#print axioms PhLaw.Findings.SplRefs.sec4_cybersex
+#print axioms PhLaw.Findings.SplRefs.sec4_after
+#print axioms PhLaw.Findings.SplRefs.sec8_names_repealed
+#print axioms PhLaw.Findings.SplRefs.sec55_names
+#print axioms PhLaw.Findings.SplRefs.sec66_names
+#print axioms PhLaw.Findings.SplRefs.sec100_repeals
+#print axioms PhLaw.Findings.SplRefs.ra6425_in_force_text
+#print axioms PhLaw.Findings.SplRefs.sec98_act
+#print axioms PhLaw.Findings.SplRefs.rpc_art10
+#print axioms PhLaw.Findings.SplRefs.ra9262_47
+#print axioms PhLaw.Findings.SplRefs.bp22_5
+#print axioms PhLaw.Findings.SplRefs.ra10175_7
+#print axioms PhLaw.Findings.SplRefs.ra10175_6
+#print axioms PhLaw.Findings.SplRefs.pd1612_3
+#print axioms PhLaw.Findings.SplRefs.ra9165_98
+#print axioms PhLaw.Findings.SplRefs.ra9165_25
+#print axioms PhLaw.Findings.SplRefs.ra10175_355
+#print axioms PhLaw.Findings.SplRefs.rpc_355
+#print axioms PhLaw.Findings.SplRefs.ra3019_12
+#print axioms PhLaw.Findings.SplRefs.ra3019_13
+#print axioms PhLaw.Findings.SplRefs.rpc_headings
+#print axioms PhLaw.Findings.SplRefs.ra9262_6_prison
+#print axioms PhLaw.Findings.SplRefs.ra9262_6_correccional
+#print axioms PhLaw.Findings.SplRefs.ra10175_20_correctional
+#print axioms PhLaw.Findings.SplRefs.ra10175_8_mayor
+#print axioms PhLaw.Findings.SplRefs.pd1612_3_reclusion
+#print axioms PhLaw.Findings.SplRefs.penalty_names_in_art25
+#print axioms PhLaw.Findings.SplRefs.ra3019_thirteen
+#print axioms PhLaw.Findings.SplRefs.ra3019_nine
+#print axioms PhLaw.Findings.SplRefs.ra3019_ra1379
+#print axioms PhLaw.Findings.SplRefs.ra3019_words_resolve
+#print axioms PhLaw.Findings.SplRefs.ra9262_5a
+#print axioms PhLaw.Findings.SplRefs.ra9262_5f
+#print axioms PhLaw.Findings.SplRefs.ra9262_5g
+#print axioms PhLaw.Findings.SplRefs.ra9262_5h
+#print axioms PhLaw.Findings.SplRefs.ra9262_5i
+#print axioms PhLaw.Findings.SplRefs.ra9262_23
+#print axioms PhLaw.Findings.SplRefs.ra10175_4a5
+#print axioms PhLaw.Findings.SplRefs.ra10175_4b
+#print axioms PhLaw.Findings.SplRefs.ra10175_4c2
+#print axioms PhLaw.Findings.SplRefs.ra10175_4c3
+#print axioms PhLaw.Findings.SplRefs.ra3019_3b
+#print axioms PhLaw.Findings.SplRefs.ra3019_3k
+#print axioms PhLaw.Findings.SplRefs.ra9165_pd603
+#print axioms PhLaw.Findings.SplRefs.ra9165_rule119
+#print axioms PhLaw.Findings.SplRefs.ra9165_rule113
+#print axioms PhLaw.Findings.SplRefs.ra9165_labor
+#print axioms PhLaw.Findings.SplRefs.ra9262_lgc
+#print axioms PhLaw.Findings.SplRefs.ra10175_8792
+#print axioms PhLaw.Findings.SplRefs.ra9344_repeal
+#print axioms PhLaw.Findings.SplTypos.fix1_ra3019_sec3
+#print axioms PhLaw.Findings.SplTypos.fix2_ra3019_sec3
+#print axioms PhLaw.Findings.SplTypos.fix3_ra9262_sec3
+#print axioms PhLaw.Findings.SplTypos.fix4_ra9262_sec3
+#print axioms PhLaw.Findings.SplTypos.fix5_ra9262_sec5
+#print axioms PhLaw.Findings.SplTypos.fix6_ra9262_sec8
+#print axioms PhLaw.Findings.SplTypos.fix7_ra9262_sec26
+#print axioms PhLaw.Findings.SplTypos.fix8_ra9262_sec24_heading
+#print axioms PhLaw.Findings.SplTypos.fix9_ra9165_sec21
+#print axioms PhLaw.Findings.SplTypos.fix9b_ra9165_sec21
+#print axioms PhLaw.Findings.SplTypos.fix10_ra9165_sec97
+#print axioms PhLaw.Findings.SplTypos.fix11_pd1612_sec3
+#print axioms PhLaw.Findings.SplTypos.fix12_pd1612_sec3
+#print axioms PhLaw.Findings.SplTypos.fix13_pd1612_sec3
+#print axioms PhLaw.Findings.SplTypos.fix14_ra3019_sec13
+#print axioms PhLaw.Findings.SplTypos.fix15_ra3019_sec13
+#print axioms PhLaw.Findings.SplTypos.sec39_without_chr
+#print axioms PhLaw.Findings.SplTypos.sec39_no_chr
+#print axioms PhLaw.Findings.SplTypos.sec23_big_i
+#print axioms PhLaw.Findings.SplTypos.sec24_big_i
+#print axioms PhLaw.Findings.SplTypos.sec5_item_i
+#print axioms PhLaw.Findings.SplTypos.sec11_mdma
+#print axioms PhLaw.Findings.SplTypos.sec59_be
+#print axioms PhLaw.Findings.SplTypos.sec62_the
+#print axioms PhLaw.Findings.SplTypos.sec81_estimated
+#print axioms PhLaw.Findings.SplTypos.sec84_seized
+#print axioms PhLaw.Findings.SplTypos.sec7_first
+#print axioms PhLaw.Findings.SplTypos.sec9_fair
+#print axioms PhLaw.Findings.SplTypos.sec9_violating
+#print axioms PhLaw.Findings.SplTypos.sec9_fair_bp195
+#print axioms PhLaw.Findings.SplTypos.ra3019_sec9_edit_law
+#print axioms PhLaw.Findings.SplTypos.bp22_five
+#print axioms PhLaw.Findings.SplTypos.sec1_query
+#print axioms PhLaw.Findings.SplTypos.sec8_query
 #print axioms PhLaw.act4103.replay_ok
 #print axioms PhLaw.act4103.history_ok
 #print axioms PhLaw.act4103.listed_ok
@@ -1572,6 +1736,9 @@ import PhLawTest.Mutation
 #print axioms PhLaw.refs.cross.nirc_rpc_resolved_ok
 #print axioms PhLaw.refs.cross.nirc_rpc_resolved_real
 #print axioms PhLaw.refs.cross.nirc_rpc_count
+#print axioms PhLaw.refs.cross.ra10175_rpc_resolved0_ok
+#print axioms PhLaw.refs.cross.ra9165_labor_resolved0_ok
+#print axioms PhLaw.refs.cross.ra9262_family_resolved0_ok
 #print axioms PhLaw.refs.cross.ra9344_rpc_resolved0_ok
 #print axioms PhLaw.refs.cross.ra9344_rpc_resolved_ok
 #print axioms PhLaw.refs.cross.ra9344_rpc_resolved_real
@@ -1594,6 +1761,10 @@ import PhLawTest.Mutation
 #print axioms PhLaw.refs.nirc.resolved_ok
 #print axioms PhLaw.refs.nirc.resolved_real
 #print axioms PhLaw.refs.nirc.count
+#print axioms PhLaw.refs.ra10175.resolved0_ok
+#print axioms PhLaw.refs.ra3019.resolved0_ok
+#print axioms PhLaw.refs.ra9165.resolved0_ok
+#print axioms PhLaw.refs.ra9262.resolved0_ok
 #print axioms PhLaw.refs.ra9344.live_ok
 #print axioms PhLaw.refs.ra9344.resolved0_ok
 #print axioms PhLaw.refs.ra9344.resolved_ok
