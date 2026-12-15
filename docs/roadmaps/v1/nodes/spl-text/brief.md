@@ -1,7 +1,8 @@
 ---
 id: spl-text
 title: The six special penal laws as instruments with history
-status: active
+status: done
+spent: 421297
 priority: should
 type: feature
 milestone: special-penal
