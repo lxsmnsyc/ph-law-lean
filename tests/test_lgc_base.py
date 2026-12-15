@@ -247,6 +247,8 @@ def test_base_pages_are_hashed_and_verify_passes():
 
 
 def test_base_lean_modules_are_the_generated_base_text(monkeypatch):
+    # TEMPORARY: `lgc-edits` must delete this test (and `lgc` from the skip in tests/test_instrument.py)
+    # when it writes the edit files, so that `gen_lean.py lgc --check` is the real check.
     # data/lgc/amendments.json lists 13 laws whose edits belong to `lgc-edits`, so the full replay cannot run yet.
     # The committed modules hold the base text and no laws: generating with an empty law list must give them.
     monkeypatch.setattr(replay, "amendments", lambda inst: [])
