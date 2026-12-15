@@ -3,6 +3,7 @@ name: lgc-tax-model
 version: 1
 status: draft
 audience: public
+approved: 2026-12-15
 defined_by: lgc-tax
 ---
 
