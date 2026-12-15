@@ -1,0 +1,18 @@
+{
+  "id": "pd1612",
+  "title": "Anti-Fencing Law of 1979",
+  "unit": "Section",
+  "base": {
+    "law": "pd1612",
+    "effective": "1979-03-02",
+    "source": "sources/sc-elibrary-pd1612.html"
+  },
+  "groups": [
+    {
+      "module": "Main",
+      "from": "1",
+      "to": "8",
+      "title": "Sections 1 to 8"
+    }
+  ]
+}

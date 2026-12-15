@@ -1,0 +1,18 @@
+{
+  "id": "ra3019",
+  "title": "Anti-Graft and Corrupt Practices Act",
+  "unit": "Section",
+  "base": {
+    "law": "ra3019",
+    "effective": "1960-08-17",
+    "source": "sources/sc-elibrary-ra3019.html"
+  },
+  "groups": [
+    {
+      "module": "Main",
+      "from": "1",
+      "to": "16",
+      "title": "Sections 1 to 16"
+    }
+  ]
+}

@@ -4,6 +4,9 @@ import PhLaw.Act4103.Edits
 import PhLaw.Act4103.Main
 import PhLaw.Bills.Examplefine
 import PhLaw.Bills.Examplerepeal
+import PhLaw.Bp22
+import PhLaw.Bp22.Edits
+import PhLaw.Bp22.Main
 import PhLaw.Civil
 import PhLaw.Civil.Book1.Title01
 import PhLaw.Civil.Book1.Title02
@@ -197,11 +200,45 @@ import PhLaw.Numbering.Nirc
 import PhLaw.Numbering.Ra9344
 import PhLaw.Numbering.Ra9346
 import PhLaw.Numbering.Rpc
+import PhLaw.Pd1612
+import PhLaw.Pd1612.Edits
+import PhLaw.Pd1612.Main
 import PhLaw.Penalty
 import PhLaw.Penalty.Basic
 import PhLaw.Penalty.Cites
 import PhLaw.Penalty.Degree
 import PhLaw.Penalty.Theorems
+import PhLaw.Ra10175
+import PhLaw.Ra10175.Ch01
+import PhLaw.Ra10175.Ch02
+import PhLaw.Ra10175.Ch03
+import PhLaw.Ra10175.Ch04
+import PhLaw.Ra10175.Ch05
+import PhLaw.Ra10175.Ch06
+import PhLaw.Ra10175.Ch07
+import PhLaw.Ra10175.Ch08
+import PhLaw.Ra10175.Edits
+import PhLaw.Ra3019
+import PhLaw.Ra3019.Edits
+import PhLaw.Ra3019.Main
+import PhLaw.Ra9165
+import PhLaw.Ra9165.Art01
+import PhLaw.Ra9165.Art02
+import PhLaw.Ra9165.Art03
+import PhLaw.Ra9165.Art04
+import PhLaw.Ra9165.Art05
+import PhLaw.Ra9165.Art06
+import PhLaw.Ra9165.Art07
+import PhLaw.Ra9165.Art08
+import PhLaw.Ra9165.Art09
+import PhLaw.Ra9165.Art10
+import PhLaw.Ra9165.Art11
+import PhLaw.Ra9165.Art12
+import PhLaw.Ra9165.Art13
+import PhLaw.Ra9165.Edits
+import PhLaw.Ra9262
+import PhLaw.Ra9262.Edits
+import PhLaw.Ra9262.Main
 import PhLaw.Refs
 import PhLaw.Refs.Act4103
 import PhLaw.Refs.Civil
@@ -1252,6 +1289,9 @@ import PhLawTest.Mutation
 #print axioms PhLaw.act4103.replay_ok
 #print axioms PhLaw.act4103.history_ok
 #print axioms PhLaw.act4103.listed_ok
+#print axioms PhLaw.bp22.replay_ok
+#print axioms PhLaw.bp22.history_ok
+#print axioms PhLaw.bp22.listed_ok
 #print axioms PhLaw.civil.replay_ok
 #print axioms PhLaw.civil.history_ok
 #print axioms PhLaw.civil.listed_ok
@@ -1264,6 +1304,21 @@ import PhLawTest.Mutation
 #print axioms PhLaw.nirc.replay_ok
 #print axioms PhLaw.nirc.history_ok
 #print axioms PhLaw.nirc.listed_ok
+#print axioms PhLaw.pd1612.replay_ok
+#print axioms PhLaw.pd1612.history_ok
+#print axioms PhLaw.pd1612.listed_ok
+#print axioms PhLaw.ra10175.replay_ok
+#print axioms PhLaw.ra10175.history_ok
+#print axioms PhLaw.ra10175.listed_ok
+#print axioms PhLaw.ra3019.replay_ok
+#print axioms PhLaw.ra3019.history_ok
+#print axioms PhLaw.ra3019.listed_ok
+#print axioms PhLaw.ra9165.replay_ok
+#print axioms PhLaw.ra9165.history_ok
+#print axioms PhLaw.ra9165.listed_ok
+#print axioms PhLaw.ra9262.replay_ok
+#print axioms PhLaw.ra9262.history_ok
+#print axioms PhLaw.ra9262.listed_ok
 #print axioms PhLaw.rpc.replay_ok
 #print axioms PhLaw.rpc.history_ok
 #print axioms PhLaw.rpc.listed_ok

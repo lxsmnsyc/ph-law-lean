@@ -1,0 +1,29 @@
+{
+  "source": "sc-elibrary-ra3019",
+  "corrections": [
+    {
+      "law": "bp195",
+      "article": "13",
+      "from": "he snail lose",
+      "to": "he shall lose",
+      "source": "sc-elibrary-bp195",
+      "copies": [
+        "bp195",
+        "ra3019"
+      ],
+      "context": "he shall lose all retirement or gratuity benefits"
+    },
+    {
+      "law": "bp195",
+      "article": "13",
+      "from": "bur if he is acquitted",
+      "to": "but if he is acquitted",
+      "source": "sc-elibrary-bp195",
+      "copies": [
+        "bp195",
+        "ra3019"
+      ],
+      "context": "under any law, but if he is acquitted"
+    }
+  ]
+}

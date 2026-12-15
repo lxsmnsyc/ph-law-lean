@@ -1,0 +1,18 @@
+{
+  "id": "ra9262",
+  "title": "Anti-Violence Against Women and Their Children Act of 2004",
+  "unit": "Section",
+  "base": {
+    "law": "ra9262",
+    "effective": "2004-03-27",
+    "source": "sources/sc-elibrary-ra9262.html"
+  },
+  "groups": [
+    {
+      "module": "Main",
+      "from": "1",
+      "to": "50",
+      "title": "Sections 1 to 50"
+    }
+  ]
+}

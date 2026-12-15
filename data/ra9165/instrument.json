@@ -1,0 +1,90 @@
+{
+  "id": "ra9165",
+  "title": "Comprehensive Dangerous Drugs Act of 2002",
+  "unit": "Section",
+  "base": {
+    "law": "ra9165",
+    "effective": "2002-07-04",
+    "source": "sources/sc-elibrary-ra9165.html"
+  },
+  "groups": [
+    {
+      "module": "Art01",
+      "from": "1",
+      "to": "3",
+      "title": "Sections 1 to 2 and Article I: Definition of Terms"
+    },
+    {
+      "module": "Art02",
+      "from": "4",
+      "to": "35",
+      "title": "Article II: Unlawful Acts and Penalties"
+    },
+    {
+      "module": "Art03",
+      "from": "36",
+      "to": "40",
+      "title": "Article III: Dangerous Drugs Testand Record Requirements"
+    },
+    {
+      "module": "Art04",
+      "from": "41",
+      "to": "46",
+      "title": "Article IV: Participation of the Family, Students, Teachers and School Authorities in the Enforcement of this Act"
+    },
+    {
+      "module": "Art05",
+      "from": "47",
+      "to": "48",
+      "title": "Article V: Promotion of a National Drug-Free Workplace Program with the Participation of Private and Labor Sectors and the Department of Labor and Employment"
+    },
+    {
+      "module": "Art06",
+      "from": "49",
+      "to": "50",
+      "title": "Article VI: Participation of the Private and Labor Sectors in the Enforcement of this Act"
+    },
+    {
+      "module": "Art07",
+      "from": "51",
+      "to": "53",
+      "title": "Article VII: Participation of Local Government Units"
+    },
+    {
+      "module": "Art08",
+      "from": "54",
+      "to": "76",
+      "title": "Article VIII: Program for Treatment and Rehabilitation of Drug Dependents"
+    },
+    {
+      "module": "Art09",
+      "from": "77",
+      "to": "86",
+      "title": "Article IX: Dangerous Drugs Board and Philippine Drug Enforcement Agency"
+    },
+    {
+      "module": "Art10",
+      "from": "87",
+      "to": "89",
+      "title": "Article X: Appropriations, Management of Funds and Annual Report"
+    },
+    {
+      "module": "Art11",
+      "from": "90",
+      "to": "93",
+      "title": "Article XI: Jurisdiction Over Dangerous Drugs Cases"
+    },
+    {
+      "module": "Art12",
+      "from": "94",
+      "to": "94",
+      "title": "Article XII: Implementing Rules and Regulations"
+    },
+    {
+      "module": "Art13",
+      "from": "95",
+      "to": "102",
+      "title": "Article XIII: Final Provisions"
+    }
+  ]
+}

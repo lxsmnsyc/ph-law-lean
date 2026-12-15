@@ -760,6 +760,41 @@
       "theirs": "",
       "key": "pd-1288",
       "evidence": "laws.csv has no row `pd-1288`. Sec. 2 says the decree takes effect \"beginning with the statement of assets and liabilities for the calendar year 1977\" and names no day. Our date is the signing date, 1978-01-24, which is before the new filing day of April 15, 1978 that the decree sets (data/ra3019/sources/pd1288.html). No publication date was found."
+    },
+    {
+      "instrument": "ra9165",
+      "law": "ra9165",
+      "kind": "theirs-wrong",
+      "ours": "2002-07-04",
+      "theirs": "2002-06-19",
+      "url": "data/ra9165/sources/sc-elibrary-ra9165.html (Supreme Court E-Library page)",
+      "clause": "This Act shall take effect fifteen (15) days upon its publication in at least two (2) national newspapers of general circulation.",
+      "publication": "Mla. Standard & Mla. Times 6/19/02; 98 OG No. 32, 4325 (Aug. 12, 2002)",
+      "evidence": "The clause gives fifteen days after publication in two newspapers. The E-Library line names the Manila Standard and the Manila Times of 2002-06-19, so the clause was met that day and fifteen days later is 2002-07-04. Lexifina uses the publication day itself (2002-06-19) and drops the fifteen days. The Official Gazette issue of 2002-08-12 is later and is not what the clause asks for."
+    },
+    {
+      "instrument": "ra10175",
+      "law": "ra10175",
+      "kind": "reading",
+      "ours": "2012-10-03",
+      "theirs": "2012-11-13",
+      "url": "data/ra10175/sources/sc-elibrary-ra10175.html (Supreme Court E-Library page)",
+      "clause": "This Act shall take effect fifteen (15) days after the completion of its publication in the Official Gazette or in at least two (2) newspapers of general circulation.",
+      "publication": "108 OG No. 44, 5652 (October 29, 2012); Philippine Star; Manila Bulletin, September 18, 2012",
+      "evidence": "The clause allows the Official Gazette or two newspapers. The E-Library line names the Philippine Star and the Manila Bulletin of 2012-09-18 (it prints the month as \"Septemmber\"), so two newspapers printed the Act that day. The Official Gazette issue is 2012-10-29.",
+      "ours_reading": "counts fifteen days from the two newspapers of 2012-09-18, which meets the clause that day (2012-10-03)",
+      "theirs_reading": "counts fifteen days from the Official Gazette issue of 2012-10-29 (2012-11-13), the later of the two ways the clause allows"
+    },
+    {
+      "instrument": "pd1612",
+      "law": "pd1612",
+      "kind": "theirs-wrong",
+      "ours": "1979-03-02",
+      "theirs": "1979-06-15",
+      "url": "data/pd1612/sources/sc-elibrary-pd1612.html (Supreme Court E-Library page)",
+      "clause": "This Decree shall take effect upon approval.",
+      "publication": "E-Library heading: June 15, 1979; Lawphil page: \"Done in the City of Manila, this 2nd day of March\" 1979",
+      "evidence": "Sec. 8 makes the Decree take effect on approval. The Lawphil page (data/pd1612/sources/pd1612.html) and the E-Library page both end the Decree with \"Done in the City of Manila, this 2nd day of March, in the year of Our Lord, nineteen hundred and seventy-nine\", so approval is 1979-03-02. Lexifina's date, 1979-06-15, is the day the implementing rules take effect, which the E-Library heading also shows; the rules are not the law."
     }
   ],
   "checks": [

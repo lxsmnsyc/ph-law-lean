@@ -1,0 +1,18 @@
+{
+  "id": "bp22",
+  "title": "Bouncing Checks Law",
+  "unit": "Section",
+  "base": {
+    "law": "bp22",
+    "effective": "1979-04-24",
+    "source": "sources/sc-elibrary-bp22.html"
+  },
+  "groups": [
+    {
+      "module": "Main",
+      "from": "1",
+      "to": "7",
+      "title": "Sections 1 to 7"
+    }
+  ]
+}

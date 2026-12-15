@@ -10,12 +10,12 @@
       "changes": [
         {
           "article": "4",
-          "action": "repeal"
+          "action": "amend"
         }
       ],
       "source": "https://lawphil.net/statutes/repacts/ra2022/ra_11930_2022.html",
       "sha256": "cfbbe9287998d735fd630de736beb7aaf832c03984179506aa5549bc77b5c4a1",
-      "evidence": "Sec. 44 of the saved page (data/ra10175/sources/ra11930.html): \"Republic Act No. 9775 and Section 4 (c) (1) of Republic Act No. 10175, otherwise known as the 'Cybercrime Prevention Act of 2012,' are hereby repealed.\" Only paragraph (c)(1), Cybersex, of Sec. 4 is named; the rest of Sec. 4 stays, so the change is recorded on article 4 and spl-text must remove only that paragraph. Sec. 45: \"take effect after fifteen (15) days following its complete publication in the Official Gazette or in a newspaper of general circulation.\" The E-Library line (data/ra10175/sources/sc-elibrary-ra11930.html) lists the Daily Tribune of August 8, 2022, so the clause was met that day and fifteen days later is 2022-08-23; the Official Gazette issue of 2022-08-22 is later. The Act lapsed into law on 2022-07-30 without signature. Lexifina agrees on the effective date. Other mentions of RA 10175 in the Act (for example Sec. 17, \"Notwithstanding the provisions of Sections 15 and 16\") change how it applies, not its text."
+      "evidence": "Sec. 44 of the saved page (data/ra10175/sources/ra11930.html): \"Republic Act No. 9775 and Section 4 (c) (1) of Republic Act No. 10175, otherwise known as the 'Cybercrime Prevention Act of 2012,' are hereby repealed.\" Only paragraph (c)(1), Cybersex, of Sec. 4 is named; the rest of Sec. 4 stays, so the change is recorded on article 4 as an amend: the edit holds Sec. 4 without paragraph (c)(1) and keeps the rest as printed (spl-text, by the orchestrator's decision after the survey review; the action was a repeal of the whole article before). Sec. 45: \"take effect after fifteen (15) days following its complete publication in the Official Gazette or in a newspaper of general circulation.\" The E-Library line (data/ra10175/sources/sc-elibrary-ra11930.html) lists the Daily Tribune of August 8, 2022, so the clause was met that day and fifteen days later is 2022-08-23; the Official Gazette issue of 2022-08-22 is later. The Act lapsed into law on 2022-07-30 without signature. Lexifina agrees on the effective date. Other mentions of RA 10175 in the Act (for example Sec. 17, \"Notwithstanding the provisions of Sections 15 and 16\") change how it applies, not its text."
     }
   ]
 }

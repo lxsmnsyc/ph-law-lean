@@ -1,0 +1,60 @@
+{
+  "id": "ra10175",
+  "title": "Cybercrime Prevention Act of 2012",
+  "unit": "Section",
+  "base": {
+    "law": "ra10175",
+    "effective": "2012-10-03",
+    "source": "sources/sc-elibrary-ra10175.html"
+  },
+  "groups": [
+    {
+      "module": "Ch01",
+      "from": "1",
+      "to": "3",
+      "title": "Chapter I: PRELIMINARY PROVISIONS"
+    },
+    {
+      "module": "Ch02",
+      "from": "4",
+      "to": "7",
+      "title": "Chapter II: PUNISHABLE ACTS"
+    },
+    {
+      "module": "Ch03",
+      "from": "8",
+      "to": "9",
+      "title": "Chapter III: PENALTIES"
+    },
+    {
+      "module": "Ch04",
+      "from": "10",
+      "to": "20",
+      "title": "Chapter IV: ENFORCEMENT AND IMPLEMENTATION"
+    },
+    {
+      "module": "Ch05",
+      "from": "21",
+      "to": "21",
+      "title": "Chapter V: JURISDICTION"
+    },
+    {
+      "module": "Ch06",
+      "from": "22",
+      "to": "22",
+      "title": "Chapter VI: INTERNATIONAL COOPERATION"
+    },
+    {
+      "module": "Ch07",
+      "from": "23",
+      "to": "26",
+      "title": "Chapter VII: COMPETENT AUTHORITIES"
+    },
+    {
+      "module": "Ch08",
+      "from": "27",
+      "to": "31",
+      "title": "Chapter VIII: FINAL PROVISIONS"
+    }
+  ]
+}
