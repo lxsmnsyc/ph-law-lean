@@ -25,7 +25,7 @@ Signatures are as in the contract. Additions and readings:
 
 ## Findings (`data/findings/lgc-tax.json`)
 
-1. `lgc-tax-sec152c-ra11032` (history, Lean): RA 11032 Sec. 11 says Sec. 152(c) "is hereby amended accordingly" and prints no text; the Code's 152(c) is the same in 1992 and 2024 and Sec. 152 has one version. RA 11032 is not an instrument, so its words come from the saved page `data/lgc/sources/ra11032.html` and the statement does not quote it. The `quotes` are the Code's 152(c).
+1. `lgc-tax-sec152c-ra11032` (history, Lean): RA 11032 Sec. 11 says Sec. 152(c) "is hereby amended accordingly" and prints no text; the Code's 152(c) is the same in 1992 and 2024 and Sec. 152 has one version. RA 11032 is not an instrument, so the statement gives its words as the saved page `data/lgc/sources/ra11032.html` prints them, and no `cite` checks them. The `quotes` are the Code's 152(c).
 2. `lgc-tax-amusement-rate` (history, Lean): Sec. 140(a) 30% in 1992, 10% from RA 9640 (2009-08-25).
 3. `lgc-tax-ira-national-taxes` (contradiction, Lean): Sec. 284 "national internal revenue taxes" against Art. X Sec. 6 "national taxes".
 4. `lgc-tax-nirc-bar-133` (model, Lean): Sec. 133(a), (h), (i) against Sec. 143(f), (h) and NIRC Secs. 106, 116, 121; the model reads Sec. 143 as the exception of 133(i), subtracts no NIRC tax, and proves the local 2% and 0.5% are under the NIRC 3% and 1%.
