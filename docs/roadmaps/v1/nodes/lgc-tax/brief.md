@@ -1,7 +1,7 @@
 ---
 id: lgc-tax
 title: Local tax limits as Lean functions, against the NIRC and the Constitution
-status: todo
+status: active
 priority: should
 type: feature
 milestone: local-gov
