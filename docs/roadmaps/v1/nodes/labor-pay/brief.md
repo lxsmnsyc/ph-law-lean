@@ -1,7 +1,8 @@
 ---
 id: labor-pay
 title: Labor standards pay rules as Lean functions
-status: active
+status: done
+spent: 200953
 priority: should
 type: feature
 milestone: labor
