@@ -5,6 +5,7 @@
 - The Supreme Court E-Library page of each law is the base text, as for the Labor Code: one uniform shape and UTF-8. Lawphil's page is the second copy. Lawphil is not the better page: it drops words (RA 3019 Sec. 7 "first", Sec. 9 "fair"; BP 22 Sec. 2 "five"), and its RA 9165 headings are irregular.
 - Both copies of RA 3019 are the Act as enacted (Sec. 7 says "every other year"), not a consolidated text.
 - E-Library prints no label for items in an HTML list. The parser gives the label the list type implies: `(a)` for type a, `(A)` for type A, `(1)` for a plain list. Checked against the Lawphil label sequence for every section of every law: only RA 3019 Sec. 3 differs (plain list that puts two items in one `<li>` twice). Its items get (a) to (k) by the words they start with (`LETTERED` in the parser); the section itself cites (b), (c), (d), (k).
+- RA 9262 Sec. 8: E-Library puts the support relief inside the custody `<li>`, so the derived labels ran one short (the last was (j)). The items get (a) to (k) by their first words (`RELETTERED`), as Lawphil prints them. Found in review.
 - Three lines of the E-Library pages break a sentence in the middle (RA 10175 Sec. 4(b)(2) and Sec. 26, RA 9262 Sec. 16). A line that starts in lower case continues the line before.
 
 ## Corrections

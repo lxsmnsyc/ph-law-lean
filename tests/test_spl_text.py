@@ -191,6 +191,10 @@ def test_headings_follow_the_page_label_rule():
     assert s[2].startswith('(A) "Physical Violence"') and s[3].startswith('(B) "Sexual violence"')
     assert s[4].startswith("(a) rap, sexual harassment")
     assert sections("ra3019")["3"]["text"].split("\n")[1].startswith("(a) Persuading")
+    # E-Library puts the support relief of RA 9262 Sec. 8 inside the custody item; Lawphil prints (a) to (k).
+    relief = [l[:3] for l in sections("ra9262")["8"]["text"].split("\n") if re.match(r"\([a-z]\) ", l)]
+    assert relief == [f"({c})" for c in "abcdefghijk"]
+    assert sections("ra9262")["8"]["text"].count("\n(g) Directing the respondent to provide support") == 1
 
 
 # ---- groups ----------------------------------------------------------------------------------

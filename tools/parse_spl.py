@@ -87,6 +87,18 @@ LETTERED = {
     ]
 }
 
+# Sec. 8 of RA 9262: the E-Library page puts the support relief ("Directing the respondent to provide
+# support ...") inside the `<li>` of the custody relief, so the list derives (a) to (j) for eleven items.
+# Lawphil prints (a) to (k). Each item gets its letter, by the words it starts with.
+RELETTERED = {
+    ("ra9262", "8"): [
+        "Prohibition of the respondent from threatening", "Prohibition of the respondent from harassing",
+        "Removal and exclusion", "Directing the respondent to stay away", "Directing lawful possession",
+        "Granting a temporary", "Directing the respondent to provide support", "Prohibition of the respondent from any use",
+        "Restitution", "Directing the DSWD", "Provision of such other",
+    ]
+}
+
 # The base page of each law ends at the first of these lines after its last section.
 END = re.compile(r"^(Approved|Done in|DONE in)\b")
 SECTION = re.compile(r"^\s*(?:SECTION|SEC|Section|Sec)\.?\s+(\d+(?:-?[A-Za-z]{1,2})?)\s*(?:[.,])?\s*(.*)$", re.S)
@@ -256,9 +268,28 @@ def base_sections(inst: str) -> tuple[list[dict], list[dict]]:
     out = []
     for sec in sections:
         letter_items(inst, sec)
+        reletter_items(inst, sec)
         body = "\n".join(l.strip() for l in join_wrapped(sec["lines"]) if l.strip())
         out.append({"id": sec["id"], "heading": sec["heading"], "text": body})
     return out, structure
+
+
+def reletter_items(inst: str, sec: dict) -> None:
+    """Give each item of a RELETTERED section the letter of its place, whatever the list derived."""
+    starts = RELETTERED.get((inst, sec["id"]))
+    if not starts:
+        return
+    k = 0
+    lines = []
+    for line in sec["lines"]:
+        bare = re.sub(r"^\([a-z]\)\s+", "", line)
+        if k < len(starts) and bare.startswith(starts[k]):
+            line = f"({chr(97 + k)}) {bare}"
+            k += 1
+        lines.append(line)
+    if k != len(starts):
+        raise ValueError(f"{inst} Sec. {sec['id']}: found {k} items of {len(starts)}")
+    sec["lines"] = lines
 
 
 def letter_items(inst: str, sec: dict) -> None:
