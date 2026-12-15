@@ -28,17 +28,17 @@ This is not an official edition and gives no legal advice.
 The program found fossils, contradictions, dangling references and typos in the RPC, the NIRC, the Civil Code and the Constitution. They are listed in [FINDINGS.md](FINDINGS.md).
 
 <!-- readme:summary -->
-243 findings in 29 files under `data/findings/`.
+258 findings in 31 files under `data/findings/`.
 
 | Category | Lean | Read | Total |
 |---|---:|---:|---:|
-| fossil | 25 | 4 | 29 |
+| fossil | 26 | 4 | 30 |
 | contradiction | 6 | 15 | 21 |
 | model | 42 | 3 | 45 |
-| history | 23 | 5 | 28 |
-| reference | 33 | 6 | 39 |
-| typo | 9 | 72 | 81 |
-| total | 138 | 105 | 243 |
+| history | 24 | 5 | 29 |
+| reference | 36 | 8 | 44 |
+| typo | 13 | 76 | 89 |
+| total | 147 | 111 | 258 |
 <!-- /readme:summary -->
 
 **Lean** means a theorem proves the claim. **Read** means the claim is a human reading, and Lean checks only its quotes.
@@ -96,7 +96,7 @@ Local Government Code:
 - 12 amending laws in `data/lgc/amendments.json`, from ra7808 (1994-09-03) to ra12001 (2024-07-05).
 - 13 dated versions in `data/lgc/versions/`, from 1992-01-01 to 2024-07-05.
 - 536 sections in the 2024-07-05 version. 20 of them have no text.
-- 135 corrections to the 1991 source text in `data/lgc/corrections.json`.
+- 136 corrections to the 1991 source text in `data/lgc/corrections.json`.
 <!-- /readme:lgc-history -->
 
 The 1987 Constitution, RA 9346, RA 9344 (as amended by RA 10630) and Act No. 4103 are in Lean as one version each.

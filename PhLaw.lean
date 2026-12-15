@@ -131,6 +131,8 @@ import PhLaw.Findings.LaborPay
 import PhLaw.Findings.LaborRefs
 import PhLaw.Findings.LaborRenumber
 import PhLaw.Findings.LaborTypos
+import PhLaw.Findings.LgcRefs
+import PhLaw.Findings.LgcTypos
 import PhLaw.Findings.NircHistory
 import PhLaw.Findings.NircRefs
 import PhLaw.Findings.NircTax
@@ -216,6 +218,7 @@ import PhLaw.Numbering.Civil
 import PhLaw.Numbering.Const
 import PhLaw.Numbering.Family
 import PhLaw.Numbering.Labor
+import PhLaw.Numbering.Lgc
 import PhLaw.Numbering.Nirc
 import PhLaw.Numbering.Pd1612
 import PhLaw.Numbering.Ra10175
@@ -272,6 +275,7 @@ import PhLaw.Refs.Const
 import PhLaw.Refs.Cross
 import PhLaw.Refs.Family
 import PhLaw.Refs.Labor
+import PhLaw.Refs.Lgc
 import PhLaw.Refs.Nirc
 import PhLaw.Refs.Pd1612
 import PhLaw.Refs.Ra10175

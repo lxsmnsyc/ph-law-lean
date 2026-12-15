@@ -5,6 +5,7 @@ import PhLaw.Numbering.Civil
 import PhLaw.Numbering.Const
 import PhLaw.Numbering.Family
 import PhLaw.Numbering.Labor
+import PhLaw.Numbering.Lgc
 import PhLaw.Numbering.Nirc
 import PhLaw.Numbering.Pd1612
 import PhLaw.Numbering.Ra10175

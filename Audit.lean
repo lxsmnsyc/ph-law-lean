@@ -131,6 +131,8 @@ import PhLaw.Findings.LaborPay
 import PhLaw.Findings.LaborRefs
 import PhLaw.Findings.LaborRenumber
 import PhLaw.Findings.LaborTypos
+import PhLaw.Findings.LgcRefs
+import PhLaw.Findings.LgcTypos
 import PhLaw.Findings.NircHistory
 import PhLaw.Findings.NircRefs
 import PhLaw.Findings.NircTax
@@ -216,6 +218,7 @@ import PhLaw.Numbering.Civil
 import PhLaw.Numbering.Const
 import PhLaw.Numbering.Family
 import PhLaw.Numbering.Labor
+import PhLaw.Numbering.Lgc
 import PhLaw.Numbering.Nirc
 import PhLaw.Numbering.Pd1612
 import PhLaw.Numbering.Ra10175
@@ -272,6 +275,7 @@ import PhLaw.Refs.Const
 import PhLaw.Refs.Cross
 import PhLaw.Refs.Family
 import PhLaw.Refs.Labor
+import PhLaw.Refs.Lgc
 import PhLaw.Refs.Nirc
 import PhLaw.Refs.Pd1612
 import PhLaw.Refs.Ra10175
@@ -1031,6 +1035,89 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Findings.LaborTypos.fix23_art277
 #print axioms PhLaw.Findings.LaborTypos.art215_there
 #print axioms PhLaw.Findings.LaborTypos.art214_eight
+#print axioms PhLaw.Findings.LgcRefs.refs_resolve
+#print axioms PhLaw.Findings.LgcRefs.sec27_names
+#print axioms PhLaw.Findings.LgcRefs.sec2_para_c
+#print axioms PhLaw.numbering.lgc.keys_ok
+#print axioms PhLaw.numbering.lgc.v19920101
+#print axioms PhLaw.numbering.lgc.v19940903
+#print axioms PhLaw.numbering.lgc.v19960705
+#print axioms PhLaw.numbering.lgc.v19980307
+#print axioms PhLaw.numbering.lgc.v19980310
+#print axioms PhLaw.numbering.lgc.v20010630
+#print axioms PhLaw.numbering.lgc.v20020402
+#print axioms PhLaw.numbering.lgc.v20040316
+#print axioms PhLaw.numbering.lgc.v20090825
+#print axioms PhLaw.numbering.lgc.v20160204
+#print axioms PhLaw.numbering.lgc.v20210511
+#print axioms PhLaw.numbering.lgc.v20220410
+#print axioms PhLaw.numbering.lgc.v20240705
+#print axioms PhLaw.Findings.LgcRefs.sec532_names_328
+#print axioms PhLaw.Findings.LgcRefs.sec328_text
+#print axioms PhLaw.Findings.LgcRefs.sec329_text
+#print axioms PhLaw.Findings.LgcRefs.sec329_repealed
+#print axioms PhLaw.Findings.LgcRefs.sec328_is_not_the_reserve
+#print axioms PhLaw.Findings.LgcRefs.sec532_bp337_103
+#print axioms PhLaw.Findings.LgcRefs.sec532_bp337_elections
+#print axioms PhLaw.Findings.LgcRefs.sec534_repeals_bp337
+#print axioms PhLaw.Findings.LgcRefs.sec534_repeals_pd231
+#print axioms PhLaw.Findings.LgcRefs.names_repealed_laws
+#print axioms PhLaw.Findings.LgcRefs.sec20_said_act
+#print axioms PhLaw.Findings.LgcRefs.sec20_names_ra6657
+#print axioms PhLaw.Findings.LgcRefs.sec41_ra6637
+#print axioms PhLaw.Findings.LgcRefs.sec534_ra1939
+#print axioms PhLaw.Findings.LgcRefs.sec534_pd704
+#print axioms PhLaw.Findings.LgcRefs.sec534_pd463
+#print axioms PhLaw.Findings.LgcRefs.other_laws_not_read
+#print axioms PhLaw.Findings.LgcRefs.div_244
+#print axioms PhLaw.Findings.LgcRefs.div_252
+#print axioms PhLaw.Findings.LgcRefs.div_447
+#print axioms PhLaw.Findings.LgcRefs.div_472
+#print axioms PhLaw.Findings.LgcRefs.div_515
+#print axioms PhLaw.Findings.LgcRefs.div_520
+#print axioms PhLaw.Findings.LgcRefs.div_9
+#print axioms PhLaw.Findings.LgcRefs.nirc_133
+#print axioms PhLaw.Findings.LgcRefs.nirc_143
+#print axioms PhLaw.Findings.LgcRefs.nirc_186
+#print axioms PhLaw.Findings.LgcRefs.rpc_177
+#print axioms PhLaw.Findings.LgcRefs.rules_119
+#print axioms PhLaw.Findings.LgcRefs.civil_479
+#print axioms PhLaw.Findings.LgcRefs.const_43
+#print axioms PhLaw.Findings.LgcTypos.fix_sec41
+#print axioms PhLaw.Findings.LgcTypos.fix_sec100
+#print axioms PhLaw.Findings.LgcTypos.fix_sec111
+#print axioms PhLaw.Findings.LgcTypos.fix_sec334
+#print axioms PhLaw.Findings.LgcTypos.fix_sec43
+#print axioms PhLaw.Findings.LgcTypos.fix_sec140
+#print axioms PhLaw.Findings.LgcTypos.fix_sec444
+#print axioms PhLaw.Findings.LgcTypos.fix_sec458
+#print axioms PhLaw.Findings.LgcTypos.title_two_under
+#print axioms PhLaw.Findings.LgcTypos.sec472_one_version
+#print axioms PhLaw.Findings.LgcTypos.sec143_302
+#print axioms PhLaw.Findings.LgcTypos.sec143_19800
+#print axioms PhLaw.Findings.LgcTypos.sec143_last
+#print axioms PhLaw.Findings.LgcTypos.sec143_one_version
+#print axioms PhLaw.Findings.LgcTypos.elib_484
+#print axioms PhLaw.Findings.LgcTypos.elib_486
+#print axioms PhLaw.Findings.LgcTypos.elib_490
+#print axioms PhLaw.Findings.LgcTypos.sec140_admissions
+#print axioms PhLaw.Findings.LgcTypos.sec140_devided
+#print axioms PhLaw.Findings.LgcTypos.sec140_paintings
+#print axioms PhLaw.Findings.LgcTypos.sec140_interest
+#print axioms PhLaw.Findings.LgcTypos.sec140_slips_come_from_ra9640
+#print axioms PhLaw.Findings.LgcTypos.sec70_nits
+#print axioms PhLaw.Findings.LgcTypos.sec70_positive
+#print axioms PhLaw.Findings.LgcTypos.sec70_form
+#print axioms PhLaw.Findings.LgcTypos.sec70_in
+#print axioms PhLaw.Findings.LgcTypos.sec70_therefore
+#print axioms PhLaw.Findings.LgcTypos.sec70_slips_come_from_ra9244
+#print axioms PhLaw.Findings.LgcTypos.sec450_territory
+#print axioms PhLaw.Findings.LgcTypos.sec450_population
+#print axioms PhLaw.Findings.LgcTypos.sec450_before
+#print axioms PhLaw.Findings.LgcTypos.sec450_slips_come_from_ra11683
+#print axioms PhLaw.Findings.LgcTypos.sec463_stop
+#print axioms PhLaw.Findings.LgcTypos.sec463_al
+#print axioms PhLaw.Findings.LgcTypos.sec487_preferable
 #print axioms PhLaw.Findings.NircHistory.section_counts
 #print axioms PhLaw.Findings.NircHistory.sec109_most_versions
 #print axioms PhLaw.Findings.NircHistory.sec109_only_section_with_eleven
@@ -1660,6 +1747,12 @@ import PhLawTest.Mutation
 #print axioms PhLaw.numbering.family.v20040319
 #print axioms PhLaw.numbering.family.v20100216
 #print axioms PhLaw.numbering.family.v20130615
+#print axioms PhLaw.numbering.lgc.keys_ok_s0
+#print axioms PhLaw.numbering.lgc.keys_ok_s1
+#print axioms PhLaw.numbering.lgc.keys_ok_s2
+#print axioms PhLaw.numbering.lgc.keys_ok_s3
+#print axioms PhLaw.numbering.lgc.keys_ok_s4
+#print axioms PhLaw.numbering.lgc.keys_ok_s5
 #print axioms PhLaw.numbering.nirc.keys_ok_s0
 #print axioms PhLaw.numbering.nirc.keys_ok_s1
 #print axioms PhLaw.numbering.nirc.keys_ok_s2
@@ -1846,6 +1939,11 @@ import PhLawTest.Mutation
 #print axioms PhLaw.refs.family.fail_249_235
 #print axioms PhLaw.refs.family.count
 #print axioms PhLaw.refs.labor.resolved0_ok
+#print axioms PhLaw.refs.lgc.live_ok
+#print axioms PhLaw.refs.lgc.resolved0_ok
+#print axioms PhLaw.refs.lgc.resolved_ok
+#print axioms PhLaw.refs.lgc.resolved_real
+#print axioms PhLaw.refs.lgc.count
 #print axioms PhLaw.refs.nirc.live_ok
 #print axioms PhLaw.refs.nirc.resolved0_ok
 #print axioms PhLaw.refs.nirc.resolved1_ok

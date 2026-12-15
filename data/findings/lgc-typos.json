@@ -1,0 +1,250 @@
+{
+ "findings": [
+  {
+   "id": "lgc-typo-base-corrected",
+   "instrument": [
+    "lgc"
+   ],
+   "category": "typo",
+   "proof": "read",
+   "statement": "The base text is the E-Library page of RA 7160, with Lawphil as the second copy and Chan Robles (the full text) as the third. 136 corrections in 76 Sections (131 in text and 5 in headings) are in data/lgc/corrections.json, each applied only where Lawphil and Chan Robles print the same corrected words (tests/test_lgc_base.py checks both copies for every one). They fall in three groups: later amendments of the E-Library page undone (Secs. 43, 70, 71, 140, 324, 424, 428, 450, 532, where the page prints the text of a later law and the corrected text is that of 1991); words the page prints differently from both other copies ('for the law' for 'for by law' in Sec. 41, 'ensuring' for 'ensuing' in Sec. 100, 'government as' for 'governor as' in Sec. 111, 'COA' for 'Commission on Audit' in Secs. 334 to 354, one list item fewer in Secs. 444, 455 and 465); and wording both copies print that the page does not, mostly in Secs. 468 to 490. Sec. 472 is the last one added: Lawphil and Chan Robles print 'Title Two under Book II' and E-Library prints 'Title Two, Book II' (see lgc-typo-sec472-title-two). The corrected text is the 1991 text as passed, and replaying the 12 laws onto it gives today's text.",
+   "articles": [
+    "lgc.sec41",
+    "lgc.sec100",
+    "lgc.sec111",
+    "lgc.sec334",
+    "lgc.sec43",
+    "lgc.sec140",
+    "lgc.sec444",
+    "lgc.sec458"
+   ],
+   "names": [
+    "PhLaw.Findings.LgcTypos.fix_sec41",
+    "PhLaw.Findings.LgcTypos.fix_sec100",
+    "PhLaw.Findings.LgcTypos.fix_sec111",
+    "PhLaw.Findings.LgcTypos.fix_sec334",
+    "PhLaw.Findings.LgcTypos.fix_sec43",
+    "PhLaw.Findings.LgcTypos.fix_sec140",
+    "PhLaw.Findings.LgcTypos.fix_sec444",
+    "PhLaw.Findings.LgcTypos.fix_sec458"
+   ],
+   "file": "PhLaw/Findings/LgcTypos.lean",
+   "quotes": [
+    {
+     "article": "lgc.sec100",
+     "at": "1992-01-01",
+     "text": "the ensuing fiscal"
+    },
+    {
+     "article": "lgc.sec111",
+     "at": "1992-01-01",
+     "text": "the governor as"
+    }
+   ]
+  },
+  {
+   "id": "lgc-typo-sec472-title-two",
+   "instrument": [
+    "lgc"
+   ],
+   "category": "typo",
+   "proof": "lean",
+   "statement": "Sec. 472(b)(8) says the assessor prepares the schedule of the fair market value of real properties 'in accordance with Title Two under Book II of this Code'. Lawphil and Chan Robles print 'Title Two under Book II'; E-Library prints 'Title Two, Book II'. The two other copies agree, so the base is corrected to their wording (data/lgc/corrections.json, Sec. 472), the wording RA 7160 uses elsewhere ('Section 54 under Book I' in Sec. 469, 'Sections 56 and 57 under Book I'). The meaning is the same: Title Two of Book II is Real Property Taxation. Sec. 472 has one version.",
+   "articles": [
+    "lgc.sec472"
+   ],
+   "names": [
+    "PhLaw.Findings.LgcTypos.title_two_under",
+    "PhLaw.Findings.LgcTypos.sec472_one_version"
+   ],
+   "file": "PhLaw/Findings/LgcTypos.lean",
+   "quotes": [
+    {
+     "article": "lgc.sec472",
+     "at": "1992-01-01",
+     "text": "in accordance with Title Two under Book II of this Code;"
+    }
+   ]
+  },
+  {
+   "id": "lgc-typo-sec143-figures",
+   "instrument": [
+    "lgc"
+   ],
+   "category": "typo",
+   "proof": "read",
+   "statement": "Sec. 143(a)'s schedule of the tax on manufacturers, assemblers, repackers, processors, brewers, distillers, rectifiers and compounders of liquors has three figures on which the copies differ. (1) For gross sales of at least 15,000.00 but under 20,000.00, E-Library prints 302.00, Lawphil prints 202.00 and Chan Robles prints no amount in that row (nor in the rows on either side of it, from 10,000.00 to 30,000.00). One copy each, so the base keeps E-Library's 302.00 as printed. (2) For 3,000,000.00 to under 4,000,000.00, E-Library and Chan Robles print 19,800.00 and Lawphil prints 19,000.00; the steps of the rows around it are 3,300.00 (16,500.00, 19,800.00, 23,100.00), which fits 19,800.00, so Lawphil is the outlier and the base needs no change. (3) E-Library and Chan Robles print the last two brackets as 'less than 6,500,000.00' and '6,500,000.00 or more'; Lawphil prints 'less than 6,500,000.00' and '6,000,000.00 or more', which leaves 500,000.00 of gross sales in no bracket, so Lawphil is the outlier here too. The cites quote the base text on 1992-01-01; Sec. 143 has one version. The 302.00 versus 202.00 pair cannot be settled from the saved copies and stays as printed by E-Library.",
+   "articles": [
+    "lgc.sec143"
+   ],
+   "names": [
+    "PhLaw.Findings.LgcTypos.sec143_302",
+    "PhLaw.Findings.LgcTypos.sec143_19800",
+    "PhLaw.Findings.LgcTypos.sec143_last",
+    "PhLaw.Findings.LgcTypos.sec143_one_version"
+   ],
+   "file": "PhLaw/Findings/LgcTypos.lean",
+   "quotes": [
+    {
+     "article": "lgc.sec143",
+     "at": "1992-01-01",
+     "text": "15,000.00 or more but less than | 20,000.00 | 302.00"
+    },
+    {
+     "article": "lgc.sec143",
+     "at": "1992-01-01",
+     "text": "3,000,000.00 or more but less than | 4,000,000.00 | 19,800.00"
+    }
+   ]
+  },
+  {
+   "id": "lgc-typo-elibrary-consolidated",
+   "instrument": [
+    "lgc"
+   ],
+   "category": "typo",
+   "proof": "read",
+   "statement": "The E-Library page of RA 7160 is the consolidated copy: it prints the text of later amending laws in Sec. 43 (RA 8524), 70 and 71 (RA 9244), 140 (RA 9640), 324 (RA 8185), 424 and 428 (RA 9164), 450 (RA 9009) and 532 (RA 7808), and the corrections undo that wherever Lawphil and Chan Robles agree. In Secs. 468 to 490 (Book III, Titles Four and Five, the provincial and appointive local officials) it also prints wording that neither other copy has: 31 corrections in 13 of Secs. 468 to 490 (for example 'natural disasters and calamities' for 'natural calamities and disasters' in Secs. 484, 485, 486, 489 and 490, 'officer shall be mandatory' for 'officer is mandatory' in Sec. 490, 'and one' for 'and at least one' in Sec. 486), which read as later editing of the page, not as the Act. The page's wording in these Sections is not a later amendment by a listed law: no law of the 12 changes Secs. 468 to 490 except RA 11535 (Secs. 463 and 487), which the replay applies on the corrected text. Lawphil and Chan Robles print the 1991 text, not a consolidated one; Lawphil drops sentences elsewhere (Secs. 94(b), 107, 114, 230, 263) that Chan Robles keeps.",
+   "articles": [
+    "lgc.sec484",
+    "lgc.sec486",
+    "lgc.sec490"
+   ],
+   "names": [
+    "PhLaw.Findings.LgcTypos.elib_484",
+    "PhLaw.Findings.LgcTypos.elib_486",
+    "PhLaw.Findings.LgcTypos.elib_490"
+   ],
+   "file": "PhLaw/Findings/LgcTypos.lean",
+   "quotes": [
+    {
+     "article": "lgc.sec484",
+     "at": "1992-01-01",
+     "text": "natural calamities and disasters"
+    },
+    {
+     "article": "lgc.sec490",
+     "at": "1992-01-01",
+     "text": "officer is mandatory"
+    }
+   ]
+  },
+  {
+   "id": "lgc-typo-ra9640-sec140",
+   "instrument": [
+    "lgc"
+   ],
+   "category": "typo",
+   "proof": "lean",
+   "statement": "RA 9640 Sec. 140 (amusement tax) has four slips. Lawphil and Chan Robles print 'the gross receipts from the admissions fees' with no full stop (paragraph (a)), 'devided' for 'divided' (b), 'paintings, and art exhibitions' (c) and 'interest and penalties' (d). E-Library prints 'admission fees.', 'divided', 'painting and art exhibitions' and 'interests and penalties'. The text taken is Lawphil's; E-Library is the only copy that prints the corrected words, and the Chan Robles page (saved as chanrobles-ra9640.html) prints the same four slips as Lawphil. A correction needs two other copies that agree on the corrected word, so none is made; the amended Section keeps the four slips. The version of RA 9640 holds them and the one before does not.",
+   "articles": [
+    "lgc.sec140"
+   ],
+   "names": [
+    "PhLaw.Findings.LgcTypos.sec140_admissions",
+    "PhLaw.Findings.LgcTypos.sec140_devided",
+    "PhLaw.Findings.LgcTypos.sec140_paintings",
+    "PhLaw.Findings.LgcTypos.sec140_interest",
+    "PhLaw.Findings.LgcTypos.sec140_slips_come_from_ra9640"
+   ],
+   "file": "PhLaw/Findings/LgcTypos.lean",
+   "quotes": [
+    {
+     "article": "lgc.sec140",
+     "at": "2009-08-25",
+     "text": "before the gross receipts are devided between said proprietors"
+    },
+    {
+     "article": "lgc.sec140",
+     "at": "2009-08-25",
+     "text": "such surcharges, interest and penalties as it may deem appropriate."
+    }
+   ]
+  },
+  {
+   "id": "lgc-typo-ra9244-sec70",
+   "instrument": [
+    "lgc"
+   ],
+   "category": "typo",
+   "proof": "lean",
+   "statement": "RA 9244 Sec. 70 (recall) has five slips. Lawphil and Chan Robles print 'local government nits' (paragraph (b)(3), for 'units'), 'acceptance of candidates to the positive' (for 'position'), 'within three (3) days form the issuance' (for 'from'), 'cause its publication a national newspaper' (no 'in') and 'reasons and justifications therefore' (for 'therefor'). E-Library prints 'units', 'position', 'from', 'in a national newspaper' and 'therefor'. The text taken is Lawphil's; Chan Robles (chanrobles-ra9244.html) prints the same five slips, so only E-Library prints the corrected words and no correction is made. The version of RA 9244 holds them and the one before does not.",
+   "articles": [
+    "lgc.sec70"
+   ],
+   "names": [
+    "PhLaw.Findings.LgcTypos.sec70_nits",
+    "PhLaw.Findings.LgcTypos.sec70_positive",
+    "PhLaw.Findings.LgcTypos.sec70_form",
+    "PhLaw.Findings.LgcTypos.sec70_in",
+    "PhLaw.Findings.LgcTypos.sec70_therefore",
+    "PhLaw.Findings.LgcTypos.sec70_slips_come_from_ra9244"
+   ],
+   "file": "PhLaw/Findings/LgcTypos.lean",
+   "quotes": [
+    {
+     "article": "lgc.sec70",
+     "at": "2004-03-16",
+     "text": "within three (3) days form the issuance of the certification"
+    },
+    {
+     "article": "lgc.sec70",
+     "at": "2004-03-16",
+     "text": "cause its publication a national newspaper of general circulation"
+    }
+   ]
+  },
+  {
+   "id": "lgc-typo-ra11683-sec450",
+   "instrument": [
+    "lgc"
+   ],
+   "category": "typo",
+   "proof": "lean",
+   "statement": "RA 11683 Sec. 450 prints 'a contiguous territory of at least territory of at least one hundred (100) square kilometers' (paragraph (a)(i): 'of at least' twice) and 'a population of not less than one by the PSA' (the number of inhabitants is missing). Lawphil and E-Library print both the same. RA 9009's Sec. 450, the version before, reads 'a contiguous territory of at least one hundred (100) square kilometers', but that is a different law, so it does not count as a copy of RA 11683. No Chan Robles page of RA 11683 could be fetched (every URL tried gave the home page), so the Act has two copies, and both print the slips. Left as printed. A reader cannot supply the missing number from the page.",
+   "articles": [
+    "lgc.sec450"
+   ],
+   "names": [
+    "PhLaw.Findings.LgcTypos.sec450_territory",
+    "PhLaw.Findings.LgcTypos.sec450_population",
+    "PhLaw.Findings.LgcTypos.sec450_before",
+    "PhLaw.Findings.LgcTypos.sec450_slips_come_from_ra11683"
+   ],
+   "file": "PhLaw/Findings/LgcTypos.lean",
+   "quotes": [
+    {
+     "article": "lgc.sec450",
+     "at": "2022-04-10",
+     "text": "either a population of not less than one by the PSA"
+    }
+   ]
+  },
+  {
+   "id": "lgc-typo-ra11535-slips",
+   "instrument": [
+    "lgc"
+   ],
+   "category": "typo",
+   "proof": "read",
+   "statement": "RA 11535 prints three slips that E-Library and Lawphil both print: 'a provincial accountant. a provincial engineer' (Sec. 463(a), a full stop for a comma), 'Al provincial CDO shall also be appointed' (Sec. 463(a), for 'A') and 'preferable a resident of the local government unit concerned' (Sec. 487(a), for 'preferably'). Only two copies exist (no Chan Robles page of RA 11535 could be fetched), so the corrected words have no source, and the slips stay as printed. The x x x marks of the Act are filled from the version before by lgc-edits (data/lgc/printed/ra11535.json).",
+   "articles": [
+    "lgc.sec463",
+    "lgc.sec487"
+   ],
+   "names": [
+    "PhLaw.Findings.LgcTypos.sec463_stop",
+    "PhLaw.Findings.LgcTypos.sec463_al",
+    "PhLaw.Findings.LgcTypos.sec487_preferable"
+   ],
+   "file": "PhLaw/Findings/LgcTypos.lean",
+   "quotes": [
+    {
+     "article": "lgc.sec463",
+     "at": "2021-05-11",
+     "text": "Al provincial CDO shall also be appointed"
+    }
+   ]
+  }
+ ]
+}

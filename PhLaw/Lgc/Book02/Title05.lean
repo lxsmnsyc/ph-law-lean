@@ -105,7 +105,7 @@ def sec327 : Article := article "327" [
 
 def sec328 : Article := article "328" [
   version (date! 1992-01-01) "ra7160" "Duration of Appropriation."
-    (some (text! "Appropriations for ordinary administrative purposes not duly obligated shall terminate with the fiscal year and all unexpended balances thereof shall be automatically reverted on the thirty-first (31st) day of December of each year to the general fund of the local government unit.\nArticle Two. - Barangay Budgets"))]
+    (some (text! "Appropriations for ordinary administrative purposes not duly obligated shall terminate with the fiscal year and all unexpended balances thereof shall be automatically reverted on the thirty-first (31st) day of December of each year to the general fund of the local government unit."))]
 
 def sec329 : Article := article "329" [
   version (date! 1992-01-01) "ra7160" "Barangay Funds."

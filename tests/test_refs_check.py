@@ -50,7 +50,7 @@ def test_generator_is_deterministic():
 def test_every_instrument_has_a_module_and_an_import():
     assert set(gr.INSTRUMENTS) == {
         "rpc", "nirc", "civil", "family", "const", "ra9346", "ra9344", "act4103", "labor",
-        "ra9165", "ra10175", "bp22", "ra3019", "pd1612", "ra9262",
+        "ra9165", "ra10175", "bp22", "ra3019", "pd1612", "ra9262", "lgc",
     }
     root = (ROOT / "PhLaw" / "Refs.lean").read_text(encoding="utf-8")
     for inst in gr.INSTRUMENTS:
@@ -487,3 +487,53 @@ def test_spl_numbers_in_statements_match_the_reader():
     assert f"{total_mentions} times" in text and f"{total_pairs} references" in text
     assert sum(len(reader(i)["other_law"]) for i in SPL) == 7
     assert sum(reader(i)["out_of_scope"]["relative"] for i in SPL) == 56
+
+
+# ---------------------------------------------------------------- the Local Government Code (node `lgc-refs`)
+
+
+def test_lgc_reader_counts_and_every_reference_resolves():
+    data = reader("lgc")
+    assert (len(data["refs"]), data["mentions"], len(data["other_law"])) == (68, 70, 9)
+    assert (data["out_of_scope"]["relative"], data["out_of_scope"]["words"]) == (48, 0)
+    assert all(r["ok"] for r in data["refs"]) and data["units"] == 536 and data["units_with_text"] == 516
+    assert all(r["target_inst"] == "lgc" and re.fullmatch(r"\d+", r["target"]) for r in data["refs"])
+    assert len({r["source"] for r in data["refs"]}) == 41 and len({r["target"] for r in data["refs"]}) == 28
+
+
+def test_lgc_names_no_section_of_a_repealed_section():
+    """No reference names Sec. 329, Secs. 423 to 439, Sec. 212 or Sec. 219: repealed Sections have no text."""
+    targets = {int(r["target"]) for r in reader("lgc")["refs"]}
+    assert not targets & ({329, 212, 219} | set(range(423, 440)))
+
+
+def test_a_section_of_another_law_is_not_a_section_of_the_code():
+    """The class of bug found in `spl-refs`: 'Section N of <other law>' read as a Section of the Code."""
+    mentions = lambda text: [(m["kind"], m.get("target") or m.get("law")) for m in gr.mentions_in("lgc", "1", text)]
+    assert mentions("as provided for in Section 103 of Batas Pambansa Blg. 337 is") == [("other", "Batas Pambansa Blg. 337")]
+    assert mentions("governed by Section 65 of said Act.") == [("other", "said Act")]
+    assert mentions("Section 3, a (3) and b (2) of Republic Act No. 5447 regarding") == [("other", "Republic Act No. 5447")]
+    assert mentions("Sec. 2 of Republic Act No. 6637.") == [("other", "Republic Act No. 6637")]
+    assert mentions("Section 17, Rule 119 of the Rules of Court") == [("other", "Rule 119 of the Rules of Court")]
+    # The Code's own Sections, with a space before the paragraph letter.
+    assert mentions("mentioned in Sections 2 (c) and 26 hereof") == [("ref", "2"), ("ref", "26")]
+    assert mentions("provided for in Section 44, Book I of this Code") == [("ref", "44")]
+    # Another instrument is still read: the number is a Section of the Code only when no law is named.
+    assert mentions("under Section 139 of this Code") == [("ref", "139")]
+
+
+def test_lgc_law_mentions_name_the_repealed_laws():
+    laws = [(m["source"], m["law"]) for m in reader("lgc")["law_mentions"] if m["law"] in ("bp337", "pd231")]
+    assert laws == [("532", "bp337"), ("532", "bp337"), ("534", "bp337"), ("534", "pd231")]
+    findings = {f["id"]: f for f in load_json(DATA / "findings" / "lgc-refs.json")["findings"]}
+    fossil = findings["lgc-refs-sec532-names-repealed-bp337"]
+    assert fossil["category"] == "fossil" and {"lgc.sec532", "lgc.sec534"} <= set(fossil["articles"])
+    assert "lgc-refs-other-laws-not-read" in findings
+
+
+def test_lgc_text_has_no_structure_line_inside_a_section():
+    """Three lines of the E-Library page that outline the Code are not centred; they must not be in a Section's text."""
+    for date_file in sorted((DATA / "lgc" / "versions").glob("*.json")):
+        for a in load_json(date_file)["articles"]:
+            for line in (a["text"] or "").split("\n"):
+                assert not re.match(r"^(CHAPTER \d+\s*\.?\s*-|Article (One|Two|Three)\.? ?-)", line), (date_file.name, a["id"], line)

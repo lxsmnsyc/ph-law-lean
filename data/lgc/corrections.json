@@ -1485,6 +1485,17 @@
     "ra7160",
     "chanrobles-ra7160-full"
    ]
+  },
+  {
+   "article": "472",
+   "field": "text",
+   "from": "in accordance with Title Two, Book II of this Code",
+   "to": "in accordance with Title Two under Book II of this Code",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
   }
  ]
 }

@@ -202,7 +202,7 @@ def test_groups_cover_sections_once_in_runs_by_book_and_title(sections):
 
 def test_corrections_apply_once_and_are_confirmed_by_two_copies(sections):
     data = load_json(LGC / "corrections.json")
-    assert data["source"] == "sc-elibrary-ra7160" and len(data["corrections"]) == 135
+    assert data["source"] == "sc-elibrary-ra7160" and len(data["corrections"]) == 136
     raw, _ = parse_lgc.build(raw=True)
     raw_by_id = {s["id"]: s for s in raw}
     second, chan = parse_lgc.lawphil_sections(), parse_lgc.chanrobles_sections()
@@ -222,7 +222,7 @@ def test_corrections_leave_other_text_as_printed(sections):
     changed = [s["id"] for s, r in zip(sections, raw) if s != r]
     corrected = {c["article"] for c in load_json(LGC / "corrections.json")["corrections"]}
     assert changed == sorted(corrected, key=int)
-    assert len(changed) == 75
+    assert len(changed) == 76
 
 
 def test_second_copies_are_complete_enough_to_check_against():

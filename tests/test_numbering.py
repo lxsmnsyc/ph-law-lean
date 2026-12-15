@@ -37,7 +37,7 @@ def test_generator_is_deterministic():
 def test_every_instrument_has_a_module():
     assert set(ALL) == {
         "rpc", "nirc", "civil", "family", "const", "ra9346", "ra9344", "act4103", "labor",
-        "ra9165", "ra10175", "bp22", "ra3019", "pd1612", "ra9262",
+        "ra9165", "ra10175", "bp22", "ra3019", "pd1612", "ra9262", "lgc",
     }
     root = (ROOT / "PhLaw" / "Numbering.lean").read_text(encoding="utf-8")
     for inst in ALL:
@@ -229,7 +229,7 @@ def test_lean_rejects_a_mutated_series(tmp_path):
     assert lean_failures(dropped, tmp_path) == {"all_keys"}
 
 
-SPL = {"ra9165": "102", "ra10175": "31", "bp22": "7", "ra3019": "16", "pd1612": "8", "ra9262": "50"}
+SPL = {"ra9165": "102", "ra10175": "31", "bp22": "7", "ra3019": "16", "pd1612": "8", "ra9262": "50", "lgc": "536"}
 
 
 @pytest.mark.parametrize("inst", list(SPL))
@@ -238,3 +238,10 @@ def test_special_penal_laws_run_from_one_to_the_last_section_on_every_version(in
     assert gn.EXCEPTIONS[inst] == []
     for date, ids in gn.versions(inst):
         assert ids == [str(n) for n in range(1, int(SPL[inst]) + 1)], (inst, date)
+
+
+def test_lgc_has_thirteen_versions_and_no_exception():
+    """The Local Government Code (node `lgc-refs`): Sections 1 to 536 on all 13 dates; a repealed Section keeps its id."""
+    assert gn.EXCEPTIONS["lgc"] == []
+    dates = [d for d, _ in gn.versions("lgc")]
+    assert len(dates) == 13 and dates[0] == "1992-01-01" and dates[-1] == "2024-07-05"

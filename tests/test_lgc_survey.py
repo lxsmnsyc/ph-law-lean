@@ -139,4 +139,4 @@ def test_sums_match_pages():
     assert "ra7160.html" in names
     extra = names - {law["id"] + ".html" for law in laws()} - {"ra7160.html"}
     # lgc-base adds a third copy of RA 7160, `chanrobles-ra7160-full.html`
-    assert extra <= {n for n in names if n.startswith("sc-elibrary-")} | {n + ".html" for n in LEFT_OUT} | {"chanrobles-ra7160-full.html"}
+    assert extra <= {n for n in names if n.startswith("sc-elibrary-")} | {n + ".html" for n in LEFT_OUT} | {"chanrobles-ra7160-full.html", "chanrobles-ra9640.html", "chanrobles-ra9244.html"}

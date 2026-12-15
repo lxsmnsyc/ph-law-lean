@@ -41,7 +41,7 @@
       "target": "204",
       "mentions": 1,
       "quotes": [
-        "Sec. 204"
+        "Sec. 204 (A)(2)"
       ],
       "ok": true
     },
@@ -51,7 +51,7 @@
       "target": "204",
       "mentions": 1,
       "quotes": [
-        "Sec. 204"
+        "Sec. 204 (A)"
       ],
       "ok": true
     },
@@ -201,7 +201,8 @@
       "target": "24",
       "mentions": 2,
       "quotes": [
-        "Section 24"
+        "Section 24",
+        "Section 24 (A)"
       ],
       "ok": true
     },
@@ -376,7 +377,8 @@
       "target": "22",
       "mentions": 2,
       "quotes": [
-        "Section 22"
+        "Section 22 (DD)",
+        "Section 22 (EE)"
       ],
       "ok": true
     },
@@ -459,7 +461,7 @@
       "target": "36",
       "mentions": 2,
       "quotes": [
-        "Section 36"
+        "Section 36 (B)"
       ],
       "ok": true
     },
@@ -479,7 +481,7 @@
       "target": "22",
       "mentions": 2,
       "quotes": [
-        "Section 22",
+        "Section 22 (T)",
         "Section 22(T)"
       ],
       "ok": true
@@ -702,7 +704,7 @@
       "target": "32",
       "mentions": 1,
       "quotes": [
-        "Section 32"
+        "Section 32 (B)"
       ],
       "ok": true
     },
@@ -922,7 +924,7 @@
       "target": "27",
       "mentions": 1,
       "quotes": [
-        "Section 27"
+        "Section 27 (A)"
       ],
       "ok": true
     },
@@ -1325,7 +1327,8 @@
       "target": "108",
       "mentions": 2,
       "quotes": [
-        "Section 108"
+        "Section 108 (B)(1)",
+        "Section 108 (B)(6)"
       ],
       "ok": true
     },
@@ -2124,8 +2127,9 @@
       "target": "232",
       "mentions": 3,
       "quotes": [
-        "Section 232",
-        "Section 232(B)"
+        "Section 232 (A)",
+        "Section 232(B)",
+        "Section 232"
       ],
       "ok": true
     },

@@ -49,10 +49,10 @@ sys.path.insert(0, str(ROOT / "tools"))
 import gen_numbering as gn  # noqa: E402
 
 INSTRUMENTS = ["act4103", "civil", "const", "family", "labor", "nirc", "ra9344", "ra9346", "rpc",
-               "ra9165", "ra10175", "bp22", "ra3019", "pd1612", "ra9262"]
+               "ra9165", "ra10175", "bp22", "ra3019", "pd1612", "ra9262", "lgc"]
 VERSIONED = list(gn.VERSIONED)
 # The six special penal laws: Sections numbered "1", "2", ... like the Labor Code's Articles.
-SPL = ["ra9165", "ra10175", "bp22", "ra3019", "pd1612", "ra9262"]
+SPL = ["ra9165", "ra10175", "bp22", "ra3019", "pd1612", "ra9262", "lgc"]
 CHUNK = 100
 
 # The date of today's text per instrument is the date of its latest version.
@@ -67,7 +67,7 @@ ROMAN = {
 
 KW = r"(?:articles?|arts?\.|sections?|secs?\.)"
 NUM = r"\d+(?:-?[A-Z](?![A-Za-z\d]))?"
-PAR = r"(?:\([A-Za-z0-9]+\))*"
+PAR = r"(?:\s?\([A-Za-z0-9]+\))*"
 ITEM = NUM + PAR
 SKIP = r"(?:,\s*(?:paragraphs?|par\.|Nos?\.|subsections?)\s*\(?\d+\)?(?:\s*(?:,|and|or)\s*\(?\d+\)?)*)?"
 SEP = r"(?:\s*,\s*(?:and\s+|or\s+)?|\s+(?:and|or|and/or)\s+|\s+to\s+)"
@@ -83,8 +83,8 @@ ART_ONLY = re.compile(r"\barticles?\s+" + ROMAN_RE + CONST_END, re.I)
 
 # Words that follow a list and name a law (the text up to a comma or a stop).
 AFTER_SKIP = re.compile(
-    r"^(?:\s*(?:\([A-Za-z0-9]+\))+)?(?:,?\s*(?:paragraphs?|par\.|subparagraphs?|subsections?|items?|nos?\.|numbers?)"
-    r"\s*[\w\s,()]{0,24}?)?,?\s*(?:of|in|under)\s+(?:the\s+|said\s+)?",
+    r"^(?:\s*(?:\([A-Za-z0-9]+\))+)?(?:,\s*[a-z]\s*\(\d+\)(?:\s*(?:,|and)\s*[a-z]\s*\(\d+\))*)?(?:,?\s*(?:paragraphs?|par\.|subparagraphs?|subsections?|items?|nos?\.|numbers?)"
+    r"\s*[\w\s,()]{0,24}?)?,?\s*(?:of|in|under)\s+(?:the\s+)?",
     re.I,
 )
 OWN = re.compile(r"this\s+(?:code|act|title|chapter|book|section|subsection|article|part|rule|constitution)\b", re.I)
@@ -103,7 +103,8 @@ NAMED = [
 OTHER = re.compile(
     r"(?:(?:republic\s+act|executive\s+order|presidential\s+decree|batas\s+pambansa|commonwealth\s+act|act|proclamation|"
     r"general\s+order|administrative\s+order|memorandum\s+order|memorandum\s+circular|revenue\s+(?:regulations|memorandum\s+order))"
-    r"\s+(?:nos?\.?\s*)?\d[\w-]*"
+    r"\s+(?:(?:nos?|blg)\.?\s*)?\d[\w-]*"
+    r"|(?:the\s+)?said\s+(?:act|decree|order)\b"
     r"|(?:the\s+)?(?:revised\s+)?rules?\s+of\s+court|(?:the\s+)?revised\s+rules\b[\w\s]{0,40}"
     r"|(?:the\s+)?same\s+rule|(?:the\s+)?(?:labor|local\s+government|administrative|corporation|insurance|election|"
     r"omnibus\s+election|customs|tariff|water|revised\s+administrative|civil\s+code\s+of\s+1889)\s+(?:code|code\s+of\s+1889)"

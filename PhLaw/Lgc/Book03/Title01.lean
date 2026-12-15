@@ -257,7 +257,7 @@ def sec437 : Article := article "437" [
 
 def sec438 : Article := article "438" [
   version (date! 1992-01-01) "ra7160" "Membership in the Sanggunian."
-    (some (text! "(a) A sangguniang kabataan chairman shall, upon certification of his election by the COMELEC and during his tenure of office is elected as pederasyon president, serve as an ex officio member of the sangguniang panlalawigan, sangguniang panlungsod, and sangguniang bayan, as the case may be, without need of further appointment.\n(b) The vice-president of the pederasyon whose president has been elected as president of a higher pederasyon shall serve as ex officio member of the sanggunian concerned without need of further appointment.\n(c) The pederasyon president or vice-president, as the case may be, shall be the chairman of the committee on youth and sports development of the sanggunian concerned.\nCHAPTER 10. - Linggo ng Kabataan")),
+    (some (text! "(a) A sangguniang kabataan chairman shall, upon certification of his election by the COMELEC and during his tenure of office is elected as pederasyon president, serve as an ex officio member of the sangguniang panlalawigan, sangguniang panlungsod, and sangguniang bayan, as the case may be, without need of further appointment.\n(b) The vice-president of the pederasyon whose president has been elected as president of a higher pederasyon shall serve as ex officio member of the sanggunian concerned without need of further appointment.\n(c) The pederasyon president or vice-president, as the case may be, shall be the chairman of the committee on youth and sports development of the sanggunian concerned.")),
   version (date! 2016-02-04) "ra10742" "Membership in the Sanggunian."
     none]
 

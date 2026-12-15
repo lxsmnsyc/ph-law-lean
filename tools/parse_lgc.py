@@ -166,6 +166,12 @@ def split_head(rest: str) -> tuple[str, str]:
     return " ".join(plain(m.group(1)).split()), plain(m.group(2)).strip()
 
 
+# Two structure lines are not centred on the page and would end up in the text of the Section before
+# them: "CHAPTER 7. - Disposition of Proceeds" (after Sec. 270) and "Article Two. - Barangay Budgets"
+# (after Sec. 328). No Section body has a line like these.
+UNCENTRED = re.compile(r"^(?:CHAPTER \d+\s*\.?\s*-\s*[A-Z][^.]{3,90}|Article (?:One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten)\s*\.?\s*-\s*[A-Z][^.]{3,90})$")
+
+
 def base_sections() -> tuple[list[dict], list[dict]]:
     """The Code's sections as {id, heading, text} in page order, and its structure lines
     (`{"text", "index"}`: the centred lines and the count of sections before them)."""
@@ -186,7 +192,7 @@ def base_sections() -> tuple[list[dict], list[dict]]:
             continue
         if len(sections) == COUNT and re.match(r"^Approved\b", text):
             break
-        if centred:
+        if centred or UNCENTRED.match(text):
             structure.append({"text": text, "index": len(sections)})
             current = None
             continue

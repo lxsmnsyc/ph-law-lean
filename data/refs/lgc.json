@@ -1,0 +1,869 @@
+{
+  "instrument": "lgc",
+  "date": "2024-07-05",
+  "units": 536,
+  "units_with_text": 516,
+  "mentions": 70,
+  "refs": [
+    {
+      "source": "9",
+      "target_inst": "lgc",
+      "target": "7",
+      "mentions": 1,
+      "quotes": [
+        "Section 7"
+      ],
+      "ok": true
+    },
+    {
+      "source": "23",
+      "target_inst": "lgc",
+      "target": "17",
+      "mentions": 1,
+      "quotes": [
+        "Section 17"
+      ],
+      "ok": true
+    },
+    {
+      "source": "27",
+      "target_inst": "lgc",
+      "target": "2",
+      "mentions": 1,
+      "quotes": [
+        "Sections 2 (c) and 26"
+      ],
+      "ok": true
+    },
+    {
+      "source": "27",
+      "target_inst": "lgc",
+      "target": "26",
+      "mentions": 1,
+      "quotes": [
+        "Sections 2 (c) and 26"
+      ],
+      "ok": true
+    },
+    {
+      "source": "131",
+      "target_inst": "lgc",
+      "target": "139",
+      "mentions": 1,
+      "quotes": [
+        "Section 139"
+      ],
+      "ok": true
+    },
+    {
+      "source": "143",
+      "target_inst": "lgc",
+      "target": "152",
+      "mentions": 1,
+      "quotes": [
+        "Section 152"
+      ],
+      "ok": true
+    },
+    {
+      "source": "146",
+      "target_inst": "lgc",
+      "target": "143",
+      "mentions": 3,
+      "quotes": [
+        "Section 143"
+      ],
+      "ok": true
+    },
+    {
+      "source": "147",
+      "target_inst": "lgc",
+      "target": "139",
+      "mentions": 1,
+      "quotes": [
+        "Section 139"
+      ],
+      "ok": true
+    },
+    {
+      "source": "150",
+      "target_inst": "lgc",
+      "target": "143",
+      "mentions": 1,
+      "quotes": [
+        "Section 143"
+      ],
+      "ok": true
+    },
+    {
+      "source": "183",
+      "target_inst": "lgc",
+      "target": "194",
+      "mentions": 1,
+      "quotes": [
+        "Section 194"
+      ],
+      "ok": true
+    },
+    {
+      "source": "204",
+      "target_inst": "lgc",
+      "target": "202",
+      "mentions": 1,
+      "quotes": [
+        "Section 202"
+      ],
+      "ok": true
+    },
+    {
+      "source": "251",
+      "target_inst": "lgc",
+      "target": "250",
+      "mentions": 1,
+      "quotes": [
+        "Section 250"
+      ],
+      "ok": true
+    },
+    {
+      "source": "255",
+      "target_inst": "lgc",
+      "target": "250",
+      "mentions": 1,
+      "quotes": [
+        "Section 250"
+      ],
+      "ok": true
+    },
+    {
+      "source": "266",
+      "target_inst": "lgc",
+      "target": "270",
+      "mentions": 1,
+      "quotes": [
+        "Section 270"
+      ],
+      "ok": true
+    },
+    {
+      "source": "293",
+      "target_inst": "lgc",
+      "target": "286",
+      "mentions": 1,
+      "quotes": [
+        "Section 286"
+      ],
+      "ok": true
+    },
+    {
+      "source": "309",
+      "target_inst": "lgc",
+      "target": "272",
+      "mentions": 1,
+      "quotes": [
+        "Section 272"
+      ],
+      "ok": true
+    },
+    {
+      "source": "314",
+      "target_inst": "lgc",
+      "target": "17",
+      "mentions": 1,
+      "quotes": [
+        "Section 17"
+      ],
+      "ok": true
+    },
+    {
+      "source": "389",
+      "target_inst": "lgc",
+      "target": "16",
+      "mentions": 1,
+      "quotes": [
+        "Section 16"
+      ],
+      "ok": true
+    },
+    {
+      "source": "389",
+      "target_inst": "lgc",
+      "target": "17",
+      "mentions": 1,
+      "quotes": [
+        "Section 17"
+      ],
+      "ok": true
+    },
+    {
+      "source": "406",
+      "target_inst": "lgc",
+      "target": "393",
+      "mentions": 1,
+      "quotes": [
+        "Section 393"
+      ],
+      "ok": true
+    },
+    {
+      "source": "416",
+      "target_inst": "lgc",
+      "target": "408",
+      "mentions": 1,
+      "quotes": [
+        "Section 408"
+      ],
+      "ok": true
+    },
+    {
+      "source": "444",
+      "target_inst": "lgc",
+      "target": "16",
+      "mentions": 1,
+      "quotes": [
+        "Section 16"
+      ],
+      "ok": true
+    },
+    {
+      "source": "444",
+      "target_inst": "lgc",
+      "target": "22",
+      "mentions": 1,
+      "quotes": [
+        "Section 22"
+      ],
+      "ok": true
+    },
+    {
+      "source": "444",
+      "target_inst": "lgc",
+      "target": "18",
+      "mentions": 1,
+      "quotes": [
+        "Section 18"
+      ],
+      "ok": true
+    },
+    {
+      "source": "444",
+      "target_inst": "lgc",
+      "target": "17",
+      "mentions": 1,
+      "quotes": [
+        "Section 17"
+      ],
+      "ok": true
+    },
+    {
+      "source": "445",
+      "target_inst": "lgc",
+      "target": "44",
+      "mentions": 1,
+      "quotes": [
+        "Section 44"
+      ],
+      "ok": true
+    },
+    {
+      "source": "445",
+      "target_inst": "lgc",
+      "target": "46",
+      "mentions": 1,
+      "quotes": [
+        "Section 46"
+      ],
+      "ok": true
+    },
+    {
+      "source": "447",
+      "target_inst": "lgc",
+      "target": "16",
+      "mentions": 1,
+      "quotes": [
+        "Section 16"
+      ],
+      "ok": true
+    },
+    {
+      "source": "447",
+      "target_inst": "lgc",
+      "target": "22",
+      "mentions": 1,
+      "quotes": [
+        "Section 22"
+      ],
+      "ok": true
+    },
+    {
+      "source": "447",
+      "target_inst": "lgc",
+      "target": "18",
+      "mentions": 1,
+      "quotes": [
+        "Section 18"
+      ],
+      "ok": true
+    },
+    {
+      "source": "447",
+      "target_inst": "lgc",
+      "target": "17",
+      "mentions": 1,
+      "quotes": [
+        "Section 17"
+      ],
+      "ok": true
+    },
+    {
+      "source": "455",
+      "target_inst": "lgc",
+      "target": "16",
+      "mentions": 1,
+      "quotes": [
+        "Section 16"
+      ],
+      "ok": true
+    },
+    {
+      "source": "455",
+      "target_inst": "lgc",
+      "target": "22",
+      "mentions": 1,
+      "quotes": [
+        "Section 22"
+      ],
+      "ok": true
+    },
+    {
+      "source": "455",
+      "target_inst": "lgc",
+      "target": "18",
+      "mentions": 1,
+      "quotes": [
+        "Section 18"
+      ],
+      "ok": true
+    },
+    {
+      "source": "455",
+      "target_inst": "lgc",
+      "target": "17",
+      "mentions": 1,
+      "quotes": [
+        "Section 17"
+      ],
+      "ok": true
+    },
+    {
+      "source": "456",
+      "target_inst": "lgc",
+      "target": "44",
+      "mentions": 1,
+      "quotes": [
+        "Section 44"
+      ],
+      "ok": true
+    },
+    {
+      "source": "456",
+      "target_inst": "lgc",
+      "target": "46",
+      "mentions": 1,
+      "quotes": [
+        "Section 46"
+      ],
+      "ok": true
+    },
+    {
+      "source": "458",
+      "target_inst": "lgc",
+      "target": "16",
+      "mentions": 1,
+      "quotes": [
+        "Section 16"
+      ],
+      "ok": true
+    },
+    {
+      "source": "458",
+      "target_inst": "lgc",
+      "target": "22",
+      "mentions": 1,
+      "quotes": [
+        "Section 22"
+      ],
+      "ok": true
+    },
+    {
+      "source": "458",
+      "target_inst": "lgc",
+      "target": "18",
+      "mentions": 1,
+      "quotes": [
+        "Section 18"
+      ],
+      "ok": true
+    },
+    {
+      "source": "458",
+      "target_inst": "lgc",
+      "target": "17",
+      "mentions": 1,
+      "quotes": [
+        "Section 17"
+      ],
+      "ok": true
+    },
+    {
+      "source": "465",
+      "target_inst": "lgc",
+      "target": "16",
+      "mentions": 1,
+      "quotes": [
+        "Section 16"
+      ],
+      "ok": true
+    },
+    {
+      "source": "465",
+      "target_inst": "lgc",
+      "target": "22",
+      "mentions": 1,
+      "quotes": [
+        "Section 22"
+      ],
+      "ok": true
+    },
+    {
+      "source": "465",
+      "target_inst": "lgc",
+      "target": "18",
+      "mentions": 1,
+      "quotes": [
+        "Section 18"
+      ],
+      "ok": true
+    },
+    {
+      "source": "465",
+      "target_inst": "lgc",
+      "target": "17",
+      "mentions": 1,
+      "quotes": [
+        "Section 17"
+      ],
+      "ok": true
+    },
+    {
+      "source": "466",
+      "target_inst": "lgc",
+      "target": "44",
+      "mentions": 1,
+      "quotes": [
+        "Section 44"
+      ],
+      "ok": true
+    },
+    {
+      "source": "466",
+      "target_inst": "lgc",
+      "target": "46",
+      "mentions": 1,
+      "quotes": [
+        "Section 46"
+      ],
+      "ok": true
+    },
+    {
+      "source": "468",
+      "target_inst": "lgc",
+      "target": "16",
+      "mentions": 1,
+      "quotes": [
+        "Section 16"
+      ],
+      "ok": true
+    },
+    {
+      "source": "468",
+      "target_inst": "lgc",
+      "target": "22",
+      "mentions": 1,
+      "quotes": [
+        "Section 22"
+      ],
+      "ok": true
+    },
+    {
+      "source": "468",
+      "target_inst": "lgc",
+      "target": "18",
+      "mentions": 1,
+      "quotes": [
+        "Section 18"
+      ],
+      "ok": true
+    },
+    {
+      "source": "468",
+      "target_inst": "lgc",
+      "target": "17",
+      "mentions": 1,
+      "quotes": [
+        "Section 17"
+      ],
+      "ok": true
+    },
+    {
+      "source": "469",
+      "target_inst": "lgc",
+      "target": "54",
+      "mentions": 1,
+      "quotes": [
+        "Section 54"
+      ],
+      "ok": true
+    },
+    {
+      "source": "469",
+      "target_inst": "lgc",
+      "target": "56",
+      "mentions": 1,
+      "quotes": [
+        "Sections 56 and 57"
+      ],
+      "ok": true
+    },
+    {
+      "source": "469",
+      "target_inst": "lgc",
+      "target": "57",
+      "mentions": 1,
+      "quotes": [
+        "Sections 56 and 57"
+      ],
+      "ok": true
+    },
+    {
+      "source": "478",
+      "target_inst": "lgc",
+      "target": "17",
+      "mentions": 1,
+      "quotes": [
+        "Section 17"
+      ],
+      "ok": true
+    },
+    {
+      "source": "481",
+      "target_inst": "lgc",
+      "target": "17",
+      "mentions": 1,
+      "quotes": [
+        "Section 17"
+      ],
+      "ok": true
+    },
+    {
+      "source": "482",
+      "target_inst": "lgc",
+      "target": "17",
+      "mentions": 1,
+      "quotes": [
+        "Section 17"
+      ],
+      "ok": true
+    },
+    {
+      "source": "483",
+      "target_inst": "lgc",
+      "target": "17",
+      "mentions": 1,
+      "quotes": [
+        "Section 17"
+      ],
+      "ok": true
+    },
+    {
+      "source": "484",
+      "target_inst": "lgc",
+      "target": "17",
+      "mentions": 1,
+      "quotes": [
+        "Section 17"
+      ],
+      "ok": true
+    },
+    {
+      "source": "485",
+      "target_inst": "lgc",
+      "target": "17",
+      "mentions": 1,
+      "quotes": [
+        "Section 17"
+      ],
+      "ok": true
+    },
+    {
+      "source": "487",
+      "target_inst": "lgc",
+      "target": "443",
+      "mentions": 1,
+      "quotes": [
+        "Sections 443, 454 and 463"
+      ],
+      "ok": true
+    },
+    {
+      "source": "487",
+      "target_inst": "lgc",
+      "target": "454",
+      "mentions": 1,
+      "quotes": [
+        "Sections 443, 454 and 463"
+      ],
+      "ok": true
+    },
+    {
+      "source": "487",
+      "target_inst": "lgc",
+      "target": "463",
+      "mentions": 1,
+      "quotes": [
+        "Sections 443, 454 and 463"
+      ],
+      "ok": true
+    },
+    {
+      "source": "489",
+      "target_inst": "lgc",
+      "target": "17",
+      "mentions": 1,
+      "quotes": [
+        "Section 17"
+      ],
+      "ok": true
+    },
+    {
+      "source": "490",
+      "target_inst": "lgc",
+      "target": "17",
+      "mentions": 1,
+      "quotes": [
+        "Section 17"
+      ],
+      "ok": true
+    },
+    {
+      "source": "512",
+      "target_inst": "lgc",
+      "target": "393",
+      "mentions": 1,
+      "quotes": [
+        "Section 393"
+      ],
+      "ok": true
+    },
+    {
+      "source": "514",
+      "target_inst": "lgc",
+      "target": "89",
+      "mentions": 1,
+      "quotes": [
+        "Section 89"
+      ],
+      "ok": true
+    },
+    {
+      "source": "532",
+      "target_inst": "lgc",
+      "target": "328",
+      "mentions": 1,
+      "quotes": [
+        "Section 328"
+      ],
+      "ok": true
+    }
+  ],
+  "other_law": [
+    {
+      "source": "20",
+      "quote": "Section 65",
+      "law": "said Act"
+    },
+    {
+      "source": "41",
+      "quote": "Sec. 2",
+      "law": "Republic Act No. 6637"
+    },
+    {
+      "source": "532",
+      "quote": "Section 103",
+      "law": "Batas Pambansa Blg. 337"
+    },
+    {
+      "source": "534",
+      "quote": "Sections 2, 3, and 4",
+      "law": "Republic Act No. 1939"
+    },
+    {
+      "source": "534",
+      "quote": "Section 3",
+      "law": "Republic Act No. 5447"
+    },
+    {
+      "source": "534",
+      "quote": "Sections 2, 16 and 29",
+      "law": "Presidential Decree No. 704"
+    },
+    {
+      "source": "534",
+      "quote": "Section 12",
+      "law": "Presidential Decree No. 87"
+    },
+    {
+      "source": "534",
+      "quote": "Section 52, 53, 66, 67, 68, 69, 70, 71, 72, 73, and 74",
+      "law": "Presidential Decree No. 463"
+    },
+    {
+      "source": "534",
+      "quote": "Section 16",
+      "law": "Presidential Decree No. 972"
+    }
+  ],
+  "out_of_scope": {
+    "relative": 48,
+    "words": 0,
+    "division": 0,
+    "unread": 0
+  },
+  "law_mentions": [
+    {
+      "source": "1",
+      "law": "lgc",
+      "quote": "Local Government Code"
+    },
+    {
+      "source": "41",
+      "law": "ra6637",
+      "quote": "Republic Act No. 6637"
+    },
+    {
+      "source": "119",
+      "law": "rules",
+      "quote": "Rules of Court"
+    },
+    {
+      "source": "177",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    },
+    {
+      "source": "259",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    },
+    {
+      "source": "388",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    },
+    {
+      "source": "406",
+      "law": "rpc",
+      "quote": "Revised Penal Code"
+    },
+    {
+      "source": "479",
+      "law": "civil",
+      "quote": "Civil Code"
+    },
+    {
+      "source": "532",
+      "law": "bp337",
+      "quote": "Batas Pambansa Blg. 337"
+    },
+    {
+      "source": "532",
+      "law": "bp337",
+      "quote": "Batas Pambansa Blg. 337"
+    },
+    {
+      "source": "534",
+      "law": "bp337",
+      "quote": "Batas Pambansa Blg. 337"
+    },
+    {
+      "source": "534",
+      "law": "eo112",
+      "quote": "Executive Order No. 112"
+    },
+    {
+      "source": "534",
+      "law": "eo319",
+      "quote": "Executive Order No. 319"
+    },
+    {
+      "source": "534",
+      "law": "ra1939",
+      "quote": "Republic Act No. 1939"
+    },
+    {
+      "source": "534",
+      "law": "ra5447",
+      "quote": "Republic Act No. 5447"
+    },
+    {
+      "source": "534",
+      "law": "pd144",
+      "quote": "Presidential Decree No. 144"
+    },
+    {
+      "source": "534",
+      "law": "pd231",
+      "quote": "Presidential Decree No. 231"
+    },
+    {
+      "source": "534",
+      "law": "pd436",
+      "quote": "Presidential Decree No. 436"
+    },
+    {
+      "source": "534",
+      "law": "pd558",
+      "quote": "Presidential Decree No. 558"
+    },
+    {
+      "source": "534",
+      "law": "pd1594",
+      "quote": "Presidential Decree No. 1594"
+    },
+    {
+      "source": "534",
+      "law": "pd704",
+      "quote": "Presidential Decree No. 704"
+    },
+    {
+      "source": "534",
+      "law": "pd87",
+      "quote": "Presidential Decree No. 87"
+    },
+    {
+      "source": "534",
+      "law": "pd463",
+      "quote": "Presidential Decree No. 463"
+    },
+    {
+      "source": "534",
+      "law": "pd972",
+      "quote": "Presidential Decree No. 972"
+    },
+    {
+      "source": "534",
+      "law": "lgc",
+      "quote": "Local Government Code"
+    }
+  ]
+}
