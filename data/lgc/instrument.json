@@ -1,0 +1,17 @@
+{"id": "lgc", "title": "Local Government Code of 1991", "unit": "Section", "base": {"law": "ra7160", "effective": "1992-01-01", "source": "sources/sc-elibrary-ra7160.html"},
+  "groups": [
+    {"module": "Book01/Title01", "from": "1", "to": "38", "title": "Book I, Title One: Basic Principles"},
+    {"module": "Book01/Title02", "from": "39", "to": "75", "title": "Book I, Title Two: Elective Officials"},
+    {"module": "Book01/Title03", "from": "76", "to": "97", "title": "Book I, Title Three: Human Resources and Development"},
+    {"module": "Book01/Title0409", "from": "98", "to": "127", "title": "Book I, Titles Four to Nine: School Boards, Health Boards, Development Councils, Peace and Order Council, Special Economic Zones and Other Provisions"},
+    {"module": "Book02/Title01", "from": "128", "to": "196", "title": "Book II, Title One: Local Government Taxation"},
+    {"module": "Book02/Title02", "from": "197", "to": "283", "title": "Book II, Title Two: Real Property Taxation"},
+    {"module": "Book02/Title0304", "from": "284", "to": "303", "title": "Book II, Titles Three and Four: Shares in National Taxes and Credit Financing"},
+    {"module": "Book02/Title05", "from": "304", "to": "354", "title": "Book II, Title Five: Local Fiscal Administration"},
+    {"module": "Book02/Title06", "from": "355", "to": "383", "title": "Book II, Title Six: Property and Supply Management"},
+    {"module": "Book03/Title01", "from": "384", "to": "439", "title": "Book III, Title One: The Barangay"},
+    {"module": "Book03/Title0203", "from": "440", "to": "458", "title": "Book III, Titles Two and Three: The Municipality and the City"},
+    {"module": "Book03/Title0405", "from": "459", "to": "490", "title": "Book III, Titles Four and Five: The Province and Appointive Local Officials"},
+    {"module": "Book03/Title06", "from": "491", "to": "510", "title": "Book III, Title Six: Leagues of Local Government Units and Elective Officials"},
+    {"module": "Book04", "from": "511", "to": "536", "title": "Book IV: Miscellaneous and Final Provisions"}
+  ] }

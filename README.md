@@ -9,6 +9,7 @@ Philippine law as Lean 4 programs.
 | Civil Code of the Philippines (RA 386, 1950) | `civil` | Full history from 1950, legitime model |
 | Family Code of the Philippines (EO 209, 1987) | `family` | Full history from 1988 |
 | Labor Code of the Philippines (PD 442, 1974) | `labor` | Full history from 1974 |
+| Local Government Code of 1991 (RA 7160) | `lgc` | Base text of 1992 only |
 | 1987 Constitution | `const` | One version, cross-references, vote and martial law models, spent provisions |
 | RA 9346 (death penalty abolished) | `ra9346` | One version |
 | RA 9344, as amended by RA 10630 (juvenile justice) | `ra9344` | One version |
@@ -88,6 +89,15 @@ Labor Code:
 - 393 articles in the 2019-10-01 version. 87 of them have no text.
 - 36 corrections to the 1974 source text in `data/labor/corrections.json`.
 <!-- /readme:labor-history -->
+
+Local Government Code:
+
+<!-- readme:lgc-history -->
+- 13 amending laws in `data/lgc/amendments.json`, from ra7808 (1994-09-03) to ra12001 (2024-07-05).
+- 1 dated versions in `data/lgc/versions/`, from 1992-01-01 to 1992-01-01.
+- 536 sections in the 1992-01-01 version. 0 of them have no text.
+- 135 corrections to the 1991 source text in `data/lgc/corrections.json`.
+<!-- /readme:lgc-history -->
 
 The 1987 Constitution, RA 9346, RA 9344 (as amended by RA 10630) and Act No. 4103 are in Lean as one version each.
 

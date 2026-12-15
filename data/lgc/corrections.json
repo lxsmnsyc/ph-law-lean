@@ -1,0 +1,1490 @@
+{
+ "source": "sc-elibrary-ra7160",
+ "corrections": [
+  {
+   "article": "7",
+   "field": "text",
+   "from": "two (2) or",
+   "to": "two or",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "13",
+   "field": "text",
+   "from": "(b) The sanggunians of highly",
+   "to": "(b) The sanggunian of highly",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "17",
+   "field": "text",
+   "from": "hall, multi-purpose pavement,",
+   "to": "hall, multipurpose pavement,",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "17",
+   "field": "text",
+   "from": "irrigation systems; water",
+   "to": "irrigation system; water",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "26",
+   "field": "text",
+   "from": "of cropland, rangeland,",
+   "to": "of crop land, rangeland,",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "41",
+   "field": "text",
+   "from": "for the law.",
+   "to": "for by law.",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "43",
+   "field": "text",
+   "from": "all elective",
+   "to": "all local elective",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "43",
+   "field": "text",
+   "from": "officials and members of the sangguniang kabataan: Provided,",
+   "to": "officials: Provided,",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "43",
+   "field": "text",
+   "from": "term of barangay officials",
+   "to": "term of office of barangay officials",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "43",
+   "field": "text",
+   "from": "for five (5) years,",
+   "to": "for three (3) years,",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "44",
+   "field": "text",
+   "from": "(a) If",
+   "to": "If",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "52",
+   "field": "text",
+   "from": "of majority",
+   "to": "of a majority",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "55",
+   "field": "text",
+   "from": "executive by",
+   "to": "executive concerned by",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "56",
+   "field": "text",
+   "from": "to the sangguniang panlungsod or",
+   "to": "to the sanggunian panlungsod or",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "70",
+   "field": "text",
+   "from": "(a) may",
+   "to": "(a) Recall may",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "70",
+   "field": "text",
+   "from": "local government unit concerned during the election in which the local official",
+   "to": "local official",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "70",
+   "field": "text",
+   "from": "filed withe Comelec through or",
+   "to": "filed with the COMELEC through its office in the local government unit concerned. The COMELEC or",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "71",
+   "field": "text",
+   "from": "valid petition",
+   "to": "valid resolution or petition",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "71",
+   "field": "text",
+   "from": "the Comelec or",
+   "to": "the Commission or",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "71",
+   "field": "text",
+   "from": "election or recall,",
+   "to": "election on recall,",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "71",
+   "field": "text",
+   "from": "days upon the completion of the procedure outlined in the preceding article, in",
+   "to": "days after the filing of the resolution or petition for recall in",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "71",
+   "field": "text",
+   "from": "The officials",
+   "to": "The official or officials",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "100",
+   "field": "text",
+   "from": "the ensuring fiscal",
+   "to": "the ensuing fiscal",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "111",
+   "field": "text",
+   "from": "the government as",
+   "to": "the governor as",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "140",
+   "field": "text",
+   "from": "than ten percent (10%) of",
+   "to": "than thirty percent (30%) of",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "146",
+   "field": "text",
+   "from": "other businesses for",
+   "to": "other business for",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "174",
+   "field": "text",
+   "from": "action through distraint",
+   "to": "action thru distraint",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "185",
+   "field": "text",
+   "from": "and levy,",
+   "to": "and the levy,",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "199",
+   "field": "text",
+   "from": "Title, the term:\n(a)",
+   "to": "Title:\n(a)",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "212",
+   "field": "text",
+   "from": "two (2) other",
+   "to": "two other",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "246",
+   "field": "text",
+   "from": "first (1st) day",
+   "to": "first day",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "250",
+   "field": "text",
+   "from": "before the thirty-first (31st) of March; the",
+   "to": "before March Thirty-first (31st); the",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "250",
+   "field": "text",
+   "from": "before the thirty (30th) of June; the",
+   "to": "before June Thirty (30); the",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "250",
+   "field": "text",
+   "from": "before the thirtieth (30th) of September; and",
+   "to": "before September Thirty (30); and",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "250",
+   "field": "text",
+   "from": "before the thirty-first (31st) of December, except",
+   "to": "before December Thirty-first (31st), except",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "256",
+   "field": "text",
+   "from": "action through levy",
+   "to": "action thru levy",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "257",
+   "field": "text",
+   "from": "Title constitute a",
+   "to": "Title constitutes a",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "260",
+   "field": "text",
+   "from": "collection through the",
+   "to": "collection thru the",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "268",
+   "field": "text",
+   "from": "motu proprio or",
+   "to": "motu propio or",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "269",
+   "field": "text",
+   "from": "or his deputy shall",
+   "to": "or their deputies shall",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "269",
+   "field": "text",
+   "from": "before the thirty-first (31st) of December of",
+   "to": "before December thirty-first (31st) of",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "271",
+   "field": "text",
+   "from": "(2) Barangay - Thirty",
+   "to": "(2) Thirty",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "271",
+   "field": "text",
+   "from": "located; and\n(ii)",
+   "to": "located;\n(ii)",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "297",
+   "field": "text",
+   "from": "financing and livelihood",
+   "to": "financing projects, livelihood",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "300",
+   "field": "text",
+   "from": "respective sanggunians, jointly",
+   "to": "respective sanggunian, jointly",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "306",
+   "field": "text",
+   "from": "the local government unit concerned;",
+   "to": "the local unit concerned;",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "309",
+   "field": "text",
+   "from": "(SEF) which shall",
+   "to": "(SEF) shall",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "321",
+   "field": "text",
+   "from": "declared in",
+   "to": "declared by the President in",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "321",
+   "field": "text",
+   "from": "calamity by the President. Such",
+   "to": "calamity. Such",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "321",
+   "field": "text",
+   "from": "attested to by",
+   "to": "attested by",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "324",
+   "field": "text",
+   "from": "as annual lump sum appropriations for relief, rehabilitation, reconstruction and other works or services in connection with calamities which may occur during the budget year. Provided,",
+   "to": "as an annual lump sum appropriation for unforeseen expenditures arising from the occurrence of calamities: Provided,",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "324",
+   "field": "text",
+   "from": "such fund shall",
+   "to": "such appropriation shall",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "324",
+   "field": "text",
+   "from": "areas affected by a disaster or calamity, as determined and declared by the local sanggunian concerned.\nCalamity shall be defined as a state of extreme distress or misfortune, produced by some adverse circumstance or event or any great misfortune or cause or loss or misery caused by natural forces.\nIn case of fire or conflagration, the calamity fund shall be utilized only for relief operations.\nThe local development council shall more monitor the use and disbursement of the calamity fund.",
+   "to": "areas declared by the President in a state of calamity.",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "334",
+   "field": "text",
+   "from": "Audit (COA). Representatives of the COA shall",
+   "to": "Audit. Representatives of the Commission on Audit shall",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "334",
+   "field": "text",
+   "from": "The COA shall",
+   "to": "The Commission on Audit shall",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "339",
+   "field": "text",
+   "from": "the COA may",
+   "to": "the Commission on Audit may",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "347",
+   "field": "text",
+   "from": "the COA may",
+   "to": "the Commission on Audit may",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "347",
+   "field": "text",
+   "from": "the COA and",
+   "to": "the Commission on Audit and",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "348",
+   "field": "text",
+   "from": "the COA or",
+   "to": "the Commission on Audit or",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "348",
+   "field": "text",
+   "from": "contents and notify the COA, the",
+   "to": "contents, notify the Commission on Audit, the",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "353",
+   "field": "text",
+   "from": "first (1st) day",
+   "to": "first day",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "353",
+   "field": "text",
+   "from": "-first (31st) day",
+   "to": "-first day",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "354",
+   "field": "text",
+   "from": "the COA shall,",
+   "to": "the Commission on Audit shall,",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "424",
+   "field": "text",
+   "from": "of Filipino citizens actually",
+   "to": "of all citizens of the Philippines actually",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "424",
+   "field": "text",
+   "from": "but less than eighteen (18) years of age on the day of the election, and",
+   "to": "but not more than twenty-one (21) years of age, and",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "426",
+   "field": "text",
+   "from": "delegate or as",
+   "to": "delegate; and\n(i) Exercise such other powers and perform such other duties and functions as",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "428",
+   "field": "text",
+   "from": "a Filipino citizen, a",
+   "to": "a citizen of the Philippines, a",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "428",
+   "field": "text",
+   "from": "but less than eighteen (18) years",
+   "to": "but not more than twenty- one (21) years",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "428",
+   "field": "text",
+   "from": "of the election,",
+   "to": "of his election,",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "433",
+   "field": "text",
+   "from": "and the katipunan",
+   "to": "and katipunan",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "444",
+   "field": "text",
+   "from": "municipality;\n(viii) Provide efficient",
+   "to": "municipality; provide efficient",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "444",
+   "field": "text",
+   "from": "and\n(ix) Institute",
+   "to": "and\n(viii) Institute",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "450",
+   "field": "text",
+   "from": "has a locally generated average",
+   "to": "has an average",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "450",
+   "field": "text",
+   "from": "the Land Management",
+   "to": "the Lands Management",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "455",
+   "field": "text",
+   "from": "Solemnize marriages, any",
+   "to": "Solemnize marriage, any",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "455",
+   "field": "text",
+   "from": "budget preparation process",
+   "to": "budget preparations process",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "455",
+   "field": "text",
+   "from": "city;\n(viii) Provide efficient",
+   "to": "city; provide efficient",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "455",
+   "field": "text",
+   "from": "and\n(ix) Institute",
+   "to": "and\n(viii) Institute",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "458",
+   "field": "text",
+   "from": "city; and\n(vii)",
+   "to": "city;\n(vii)",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "458",
+   "field": "text",
+   "from": "such franchise.",
+   "to": "such a franchise.",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "458",
+   "field": "text",
+   "from": "for poor",
+   "to": "for the poor",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "458",
+   "field": "text",
+   "from": "under Republic Act No. 6758",
+   "to": "under R.A. 6758",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "465",
+   "field": "text",
+   "from": "municipalities;\n(vi) Provide efficient",
+   "to": "municipalities; provide efficient",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "465",
+   "field": "text",
+   "from": "and\n(vii) Institute",
+   "to": "and\n(vi) Institute",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "468",
+   "field": "text",
+   "from": "and in their",
+   "to": "and their",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "470",
+   "field": "text",
+   "from": "the provincial or city treasurer,",
+   "to": "the city or provincial treasurer,",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "470",
+   "field": "text",
+   "from": "custody and",
+   "to": "custody of and",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "473",
+   "field": "text",
+   "from": "the provincial or city assistant",
+   "to": "the city or provincial assistant",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "473",
+   "field": "text",
+   "from": "assessor is optional",
+   "to": "assessor shall be optional",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "478",
+   "field": "text",
+   "from": "health services and shall:\n(1) Supervise the",
+   "to": "health and shall:\n(1) Take charge of the office on health services, supervise the",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "478",
+   "field": "text",
+   "from": "of the delivery of health services, particularly",
+   "to": "of health services, delivery, particularly",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "481",
+   "field": "text",
+   "from": "privilege, and recommend appropriate action",
+   "to": "privilege, and recommending appropriate action",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "482",
+   "field": "text",
+   "from": "provincial or city",
+   "to": "provincial and city",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "482",
+   "field": "text",
+   "from": "of an agriculturist",
+   "to": "of the agriculturist",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "482",
+   "field": "text",
+   "from": "crops, prevention and",
+   "to": "crops, preventive and",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "484",
+   "field": "text",
+   "from": "utilization, for at",
+   "to": "utilization, of at",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "484",
+   "field": "text",
+   "from": "greenbelts, commercial forests and",
+   "to": "greenbelts and",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "484",
+   "field": "text",
+   "from": "projects like",
+   "to": "projects and commercial forest, like",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "484",
+   "field": "text",
+   "from": "natural disasters and calamities;\n(5)",
+   "to": "natural calamities and disasters;\n(5)",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "485",
+   "field": "text",
+   "from": "character, and a",
+   "to": "character, a",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "485",
+   "field": "text",
+   "from": "to the foregoing",
+   "to": "to foregoing",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "485",
+   "field": "text",
+   "from": "natural disasters and calamities;\n(5)",
+   "to": "natural calamities and disasters;\n(5)",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "486",
+   "field": "text",
+   "from": "mass communications or",
+   "to": "mass communication or",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "486",
+   "field": "text",
+   "from": "media for at",
+   "to": "media of at",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "486",
+   "field": "text",
+   "from": "and one",
+   "to": "and at least one",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "486",
+   "field": "text",
+   "from": "natural disasters and calamities, with",
+   "to": "natural calamities and disasters, with",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "487",
+   "field": "text",
+   "from": "appointed cooperatives officer",
+   "to": "appointed cooperative officer",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "487",
+   "field": "text",
+   "from": "management for at",
+   "to": "management of at",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "489",
+   "field": "text",
+   "from": "with veterinary-",
+   "to": "with the veterinary-",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "489",
+   "field": "text",
+   "from": "natural disasters and calamities;\n(5)",
+   "to": "natural calamities and disasters;\n(5)",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "490",
+   "field": "text",
+   "from": "sanitation for at",
+   "to": "sanitation, of at",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "490",
+   "field": "text",
+   "from": "officer shall be mandatory",
+   "to": "officer is mandatory",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "490",
+   "field": "text",
+   "from": "with general",
+   "to": "with the general",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "490",
+   "field": "text",
+   "from": "natural disasters and calamities;\n(5)",
+   "to": "natural calamities and disasters;\n(5)",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "495",
+   "field": "text",
+   "from": "The Liga ng mga Barangay shall:",
+   "to": "The liga shall:",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "496",
+   "field": "text",
+   "from": "as the League of",
+   "to": "as league of",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "498",
+   "field": "text",
+   "from": "of policies,",
+   "to": "of the policies,",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "501",
+   "field": "text",
+   "from": "employment within the",
+   "to": "employment the",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "505",
+   "field": "text",
+   "from": "pertinent provisions of",
+   "to": "pertinent provision of",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "505",
+   "field": "text",
+   "from": "and the",
+   "to": "and the pertinent provisions of the",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "506",
+   "field": "text",
+   "from": "activities of the chapter and",
+   "to": "activities of chapter and",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "508",
+   "field": "text",
+   "from": "or federations, subject",
+   "to": "or federation, subject",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "508",
+   "field": "text",
+   "from": "of the sangguniang panlalawigan concerned.",
+   "to": "of the sanggunian panlalawigan concerned.",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "510",
+   "field": "text",
+   "from": "the league or",
+   "to": "the leagues or",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "514",
+   "field": "text",
+   "from": "six (6) months and one (1) day to six (6) years,",
+   "to": "six months and one day to six years,",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "530",
+   "field": "text",
+   "from": "local water district concerned",
+   "to": "local government unit concerned",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "532",
+   "field": "text",
+   "from": "held on the first Monday of May 1996: Provided, further, That the succeeding regular elections for the sangguniang kabataan shall be held every three (3) years thereafter: Provided, finally, That the national, special metropolitan, provincial, city and municipal federations of the sangguniang kabataan shall conduct the election of their respective officers thirty (30) days after the May 1996 sangguniang kabataan elections on dates to be scheduled by the Commission on Elections.\nThe conduct of the sangguniang kabataan elections shall be under the supervision of the Commission on Elections.\nThe Omnibus Election Code shall govern the elections of the sangguniang kabataan.\n(b)",
+   "to": "held one hundred twenty (120) days after the barangay elections thereafter.\n(b)",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "533",
+   "field": "text",
+   "from": ",000.00), which",
+   "to": ",000), which",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "199",
+   "field": "heading",
+   "from": "Definition of Terms.",
+   "to": "Definitions.",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "306",
+   "field": "heading",
+   "from": "Definition of Terms.",
+   "to": "Definitions.",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "235",
+   "field": "heading",
+   "from": "Special Education Fund (SEF).",
+   "to": "Special Education Fund.",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "495",
+   "field": "heading",
+   "from": "Liga ng mga Barangay.",
+   "to": "Liga.",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "501",
+   "field": "heading",
+   "from": "League of Cities.",
+   "to": "League of City.",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "43",
+   "field": "text",
+   "from": "May 1997: Provided, That the sangguniang kabataan members who were elected in the May 1996 elections shall serve until the next regular election of barangay officials.",
+   "to": "May 1994.",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  },
+  {
+   "article": "346",
+   "field": "text",
+   "from": "prescribed by the COA.",
+   "to": "prescribed by the Commission on Audit.",
+   "source": "sc-elibrary-ra7160",
+   "copies": [
+    "ra7160",
+    "chanrobles-ra7160-full"
+   ]
+  }
+ ]
+}

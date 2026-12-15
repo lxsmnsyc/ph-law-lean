@@ -79,7 +79,7 @@ def render_history(inst: str, base: str) -> str:
     versions = sorted(p.stem for p in (DATA / inst / "versions").glob("*.json"))
     latest = load(DATA / inst / "versions" / f"{versions[-1]}.json")["articles"]
     no_text = sum(1 for a in latest if not a.get("text"))
-    unit = "sections" if inst == "nirc" else "articles"
+    unit = "sections" if inst in ("nirc", "lgc") else "articles"
     corrections = load(DATA / inst / "corrections.json")["corrections"]
     return "\n".join([
         f"- {len(laws)} amending laws in `data/{inst}/amendments.json`,"
@@ -104,6 +104,7 @@ def render_blocks(findings: list[dict]) -> dict[Path, dict[str, str]]:
             "civil-history": render_history("civil", "1950"),
             "family-history": render_history("family", "1988"),
             "labor-history": render_history("labor", "1974"),
+            "lgc-history": render_history("lgc", "1991"),
         },
         FINDINGS: findings_blocks,
     }
