@@ -1,5 +1,5 @@
 ---
-milestones: [v1, constitution, tax, labor, civil, integrity, mercantile, special-penal, local-gov, remedial]
+milestones: [v1, constitution, tax, labor, civil, integrity, special-penal, local-gov, mercantile, remedial, administrative, election, agrarian, ip, customs, finance, social, privacy]
 run: parallel
 review: auto
 merge:

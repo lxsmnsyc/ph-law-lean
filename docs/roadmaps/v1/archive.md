@@ -80,3 +80,4 @@ Done nodes whose folders were removed. Their full text is in git history.
 - labor-edits-b: Labor Code edits, 1986 to today, and the replayed history (done, 892866 tokens, milestone labor)
 - labor-pay: Labor standards pay rules as Lean functions (done, 200953 tokens, milestone labor)
 - labor-renumber: Map the Labor Code's 2015 renumbering (done, 155279 tokens, milestone labor)
+- special-penal-laws: Special penal laws (dropped, split into spl-survey, spl-text, spl-refs, spl-penalties, milestone special-penal, 2026-12-15)
