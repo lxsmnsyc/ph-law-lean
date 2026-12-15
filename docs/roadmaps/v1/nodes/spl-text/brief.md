@@ -1,7 +1,7 @@
 ---
 id: spl-text
 title: The six special penal laws as instruments with history
-status: todo
+status: active
 priority: should
 type: feature
 milestone: special-penal
@@ -87,6 +87,10 @@ Add the six special penal laws as instruments with history: `ra9165` (Comprehens
 - One parser for all six, `tools/parse_spl.py`, reading the saved pages. Keep each law's text as printed. A word is corrected in `data/<id>/corrections.json` only when two other copies of the same sentence print it; otherwise it stays and `spl-refs` can make it a finding.
 - Section ids follow each law's own numbering, with letter suffixes as printed (`"5-A"`). RA 9165 has Articles grouping Sections: the unit is still `Section`; Articles become module groups when that keeps modules near 1 GB peak RSS.
 - Keep each Lean module near 1 GB peak RSS (measure with `/usr/bin/time -l lake env lean <file>`). Split groups if a module goes over.
+- Read `spl-survey`'s outcome (`docs/roadmaps/v1/nodes/spl-survey/outcome.md`, or archived: `git log --all --oneline -- docs/roadmaps/v1/nodes/spl-survey/outcome.md`).
+- Orchestrator decisions after the survey review:
+  - RA 11930 Sec. 44 repeals only paragraph (c)(1) of RA 10175 Sec. 4. `amendments.json` lists it as `"4" repeal`; write its edit as an `amend` of Sec. 4 whose new text is Sec. 4 without paragraph (c)(1), keeping the rest as printed, and change the `amendments.json` action to `amend` with that reason in `evidence` (a shared path for this node). Sec. 8 still cites 4(c)(1): leave it, `spl-refs` makes it a finding.
+  - Add the three base-date entries the survey deferred to `data/dates-check.json` once each `instrument.json` exists: RA 9165 2002-07-04 (lexifina 2002-06-19, the publication day), RA 10175 2012-10-03 (lexifina 2012-11-13, counted from the Gazette; the clause allows two newspapers, printed 2012-09-18: kind reading), PD 1612 1979-03-02 (lexifina 1979-06-15, the implementing rules' date: theirs-wrong).
 - Check the dates in `data/<id>/amendments.json` against the versions written; `tests/test_dates_check.py` must still pass.
 
 ## Acceptance
