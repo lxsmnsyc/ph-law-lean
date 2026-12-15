@@ -246,18 +246,6 @@ def test_base_pages_are_hashed_and_verify_passes():
     assert result.returncode == 0, result.stdout
 
 
-def test_base_lean_modules_are_the_generated_base_text(monkeypatch):
-    # TEMPORARY: `lgc-edits` must delete this test (and `lgc` from the skip in tests/test_instrument.py)
-    # when it writes the edit files, so that `gen_lean.py lgc --check` is the real check.
-    # data/lgc/amendments.json lists 13 laws whose edits belong to `lgc-edits`, so the full replay cannot run yet.
-    # The committed modules hold the base text and no laws: generating with an empty law list must give them.
-    monkeypatch.setattr(replay, "amendments", lambda inst: [])
-    files = gen_lean.render_all("lgc")
-    assert len(files) == 16
-    for rel, text in files.items():
-        assert (ROOT / rel).read_text(encoding="utf-8") == text, rel
-
-
 def test_lean_modules_and_cites_exist():
     assert (ROOT / "PhLaw/Lgc/Book02/Title01.lean").is_file() and (ROOT / "PhLaw/Lgc.lean").is_file()
     text = (ROOT / "PhLawTest/LgcBase.lean").read_text(encoding="utf-8")

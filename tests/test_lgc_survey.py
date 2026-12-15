@@ -23,7 +23,6 @@ EXPECTED = {
     "ra9244": {"70": "amend", "71": "amend"},
     "ra9640": {"140": "amend"},
     "ra10742": {"329": "repeal", **{str(n): "repeal" for n in range(423, 440)}},
-    "ra11032": {"152": "amend"},
     "ra11535": {"443": "amend", "454": "amend", "463": "amend", "487": "amend"},
     "ra11683": {"450": "amend"},
     "ra12001": {"199": "amend", "212": "repeal", "219": "repeal"},
@@ -32,6 +31,7 @@ EXPECTED = {
 LEFT_OUT = {
     "ra9340", "ra10632", "ra10656", "ra10923", "ra10952", "ra11462", "ra11935",  # amend RA 9164 only
     "ra10156", "ra11292", "ra11768", "ra7643", "ra12232", "ra12326", "ra8295", "ra11054",
+    "ra11032",  # Sec. 11 says Sec. 152(c) is "amended accordingly" and prints no text: lgc-edits took it out of the list
 }
 
 

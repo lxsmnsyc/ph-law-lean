@@ -93,9 +93,9 @@ Labor Code:
 Local Government Code:
 
 <!-- readme:lgc-history -->
-- 13 amending laws in `data/lgc/amendments.json`, from ra7808 (1994-09-03) to ra12001 (2024-07-05).
-- 1 dated versions in `data/lgc/versions/`, from 1992-01-01 to 1992-01-01.
-- 536 sections in the 1992-01-01 version. 0 of them have no text.
+- 12 amending laws in `data/lgc/amendments.json`, from ra7808 (1994-09-03) to ra12001 (2024-07-05).
+- 13 dated versions in `data/lgc/versions/`, from 1992-01-01 to 2024-07-05.
+- 536 sections in the 2024-07-05 version. 20 of them have no text.
 - 135 corrections to the 1991 source text in `data/lgc/corrections.json`.
 <!-- /readme:lgc-history -->
 
