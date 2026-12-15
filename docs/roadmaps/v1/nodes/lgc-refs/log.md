@@ -1,9 +1,0 @@
-# Log: lgc-refs
-
-- Added `lgc` to `INSTRUMENTS`, `SPL` (law mentions) in `tools/gen_refs.py` and `VERSIONED`, `EXCEPTIONS` in `tools/gen_numbering.py`. First run: 78 mentions, 6 of them other laws.
-- Reader bugs found by reading each mention in context (the spl-refs class): `Section 103 of Batas Pambansa Blg. 337` (Sec. 532) read as the Code's Sec. 103 because `OTHER` needed `No.`, not `Blg.`; `Section 65 of said Act` (Sec. 20) read as the Code's Sec. 65 because `AFTER_SKIP` ate `said`; `Section 3, a (3) and b (2) of Republic Act No. 5447` (Sec. 534) read as Sec. 3; `Sections 2 (c) and 26` (Sec. 27) lost Sec. 26 because of the space before `(c)`. All four fixed in `tools/gen_refs.py`. Other instruments' reader output changed only in the quotes (a paragraph letter after a space now stays in the quote).
-- First run of `lake env lean` on a theorem that scanned all 516 Sections for a phrase ran over two minutes at 1 GB; I killed it and used per-Section theorems.
-- Chan Robles pages fetched with `survey.py lgc fetch`: RA 9640 and RA 9244 are the Acts (kept); RA 11683 and RA 11535 gave the site's home page under three URL forms each (deleted, their `SHA256SUMS` lines removed).
-- Sec. 472: E-Library "Title Two, Book II", Lawphil and Chan Robles "Title Two under Book II". Two other copies agree, so a correction (136 now).
-- Sec. 328 text held the line `Article Two. - Barangay Budgets`, Sec. 270 `CHAPTER 7. - Disposition of Proceeds`, Sec. 438 `CHAPTER 10. - Linggo ng Kabataan`: structure lines that the E-Library page does not centre. `parse_lgc.py` now reads them as structure (`UNCENTRED`). It removed the false "number in words" hit ("Article Two").
-- Sec. 143(a) figures: Lawphil `202.00`, `19,000.00`, `6,000,000.00`; E-Library `302.00`, `19,800.00`, `6,500,000.00`; Chan Robles has `19,800.00`, `6,500,000.00` and no amount in the 10,000 to 30,000 rows. No change.

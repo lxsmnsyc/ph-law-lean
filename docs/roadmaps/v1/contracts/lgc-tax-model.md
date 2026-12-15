@@ -1,9 +1,8 @@
 ---
 name: lgc-tax-model
-version: 1
-status: draft
+version: 2
+status: frozen
 audience: public
-approved: 2026-12-15
 defined_by: lgc-tax
 ---
 
@@ -79,12 +78,20 @@ def adjusted (rate : Nat) : Nat
 def mayAdjust (lastYear thisYear : Nat) : Bool
 def rptCap : Lgu → Option Ppm
 def sefRate : Ppm
+def otherNircCap (lgu : Lgu) (gross : Centavos) : Option Centavos
 def assessmentLevel (k : PropClass) (marketValue : Centavos) : Option Ppm
+def landLevel : PropClass → Option Ppm
+def machineryLevel : PropClass → Option Ppm
+def rptDueAt (lgu : Lgu) (level : Ppm) (marketValue : Centavos) : Option Centavos
 def rptDue (lgu : Lgu) (k : PropClass) (marketValue : Centavos) : Option Centavos
 def iraShare (year : Nat) : Nat
 
 theorem businessCap_city_ge (c : BizClass) (g m t : Nat) :
   businessCap c .municipality g = some m → businessCap c .city g = some t → m ≤ t
+theorem businessCap_mono (c : BizClass)
+    (hc : c = .manufacturer ∨ c = .wholesaler ∨ c = .bank ∨ c = .peddler) (lgu : Lgu)
+    {g g' a b : Nat} (hg : g ≤ g') (ha : businessCap c lgu g = some a)
+    (hb : businessCap c lgu g' = some b) : a ≤ b
 theorem rptCap_city_double : rptCap .city = (rptCap .province).map (2 * ·)
 theorem adjusted_le (r : Nat) : adjusted r * 10 ≤ r * 11
 theorem iraShare_floor (y : Nat) : 30 ≤ iraShare y
@@ -96,7 +103,15 @@ end PhLaw.Lgc.Tax
 - Every number is tied by `cite` to the section's text at 2024-07-05.
 - Where two texts give different answers (Sec. 152(c) and RA 11032; Sec. 140's rate before and after RA 9640; the copies of Sec. 143's figures; Sec. 284's "national internal revenue taxes" against the Constitution's "national taxes" in Art. X Sec. 6), the model follows the Code's printed text and a finding states the difference. No case law.
 - `businessCap` for a `PropClass` or sales row the text does not print returns `none`, never a guess.
+- `businessCap .other` is `none`: Sec. 143(h) prints a figure only for a business already subject to a NIRC tax, and `otherNircCap` gives that 2%.
+- `businessCap .retailer` is `none` in the barangays' range under the Sec. 143(d) proviso and Sec. 152(a): P30,000 or less for a municipality or Metro Manila municipality, P50,000 or less for a city.
+- `businessCap .essential` is half of the largest of the (a), (b) and (d) figures, without the barangay proviso. The Code does not say which applies; a finding records it.
+- `mmMunicipality` takes the city's 3/2 factor under Sec. 144. The 3/2 applies to the exact amount, rounded up to the centavo once, so a city's ceiling is never below a municipality's.
+- `assessmentLevel` is Sec. 218(b)'s buildings table, the only one that varies by value; mineral, machinery and special are `none` there. `landLevel` is Sec. 218(a), `machineryLevel` Sec. 218(c), and `rptDueAt` computes the tax at any level. "Not over X" reads as "X or less".
+- `businessCap_mono` holds for manufacturers, wholesalers, banks and peddlers only. The retailer ceiling halves just above P400,000, and the top contractor row is below the row under it; findings record both.
+- `iraShare 0` is 30.
 
 ## Changes
 
 - v1: initial.
+- v2: from what `lgc-tax` found in the text: `otherNircCap`, `landLevel`, `machineryLevel`, `rptDueAt`; `businessCap_mono` restricted to the classes whose schedules rise; the `.other`, barangay-range and `.essential` rules; `mmMunicipality` under Sec. 144; the rounding rule; `iraShare 0`. `approved:` cleared until the user agrees.
