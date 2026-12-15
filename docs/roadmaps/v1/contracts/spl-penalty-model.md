@@ -3,6 +3,7 @@ name: spl-penalty-model
 version: 2
 status: frozen
 audience: public
+approved: 2026-12-15
 defined_by: spl-penalties
 ---
 
