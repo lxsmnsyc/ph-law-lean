@@ -72,7 +72,8 @@ cite nirc121_1 : nirc.sec121 at 2026-04-09 says "Maturity period is more than fi
 
 /-- The local ceiling under Sec. 143(h), 2% of the gross, is under the NIRC's 3% of gross sales
 of Sec. 116 for every gross; and a bank's local ceiling under Sec. 143(f), 0.5% of the gross
-receipts, is under the lowest NIRC rate of Sec. 121, 1%. -/
+receipts, is under the lower NIRC rate of Sec. 121(a) on lending receipts, 1%. Sec. 121(b) puts
+dividends at 0%, which Sec. 143(f) also reaches, so this holds for lending receipts only. -/
 theorem local_under_nirc (g : Nat) :
     (otherNircCap .municipality g).getD 0 ≤ ceilDiv (g * 30_000) 1_000_000 ∧
     (businessCap .bank .municipality g).getD 0 ≤ ceilDiv (g * 10_000) 1_000_000 := by
