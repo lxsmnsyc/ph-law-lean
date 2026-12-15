@@ -1,7 +1,8 @@
 ---
 id: lgc-edits
 title: Local Government Code edits and the replayed history
-status: active
+status: done
+spent: 313308
 priority: should
 type: feature
 milestone: local-gov
