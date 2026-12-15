@@ -1,9 +1,8 @@
 ---
 name: spl-penalty-model
-version: 1
-status: draft
+version: 2
+status: frozen
 audience: public
-approved: 2026-12-15
 defined_by: spl-penalties
 ---
 
@@ -20,7 +19,7 @@ The penalty clauses of the six special penal laws (`ra9165`, `ra10175`, `bp22`, 
   ```lean
   open PhLaw.Spl
   #eval (clauses.filter (·.law == "bp22")).map (·.prison)
-  -- [some (.years ⟨30⟩ ⟨360⟩)]
+  -- [some (.years ⟨30⟩ ⟨360⟩), some (.years ⟨30⟩ ⟨360⟩)]   (two clauses: Sec. 1, first and second paragraphs)
   #eval islRange .specialLaw (.years (days 6 1 0) (days 15 0 0))
   -- some ((days 6 1 0, days 15 0 0), (days 6 1 0, days 15 0 0))
   example : barredByRa9346 (.indivPair .reclusionPerpetua .death |> .rpc) = true := by decide
@@ -57,11 +56,16 @@ inductive Term where
   | years (lo hi : Days)
   | life
   | death
+  | lifeToDeath                   -- "life imprisonment to death", one penalty of two (RA 9165)
+  | yearsToLife (lo : Days)       -- "twenty years and one day to life imprisonment" (RA 9165 Sec. 11)
+  | shift (n : Int)               -- "one degree higher" / "two degrees lower" than a penalty fixed elsewhere
   deriving DecidableEq, Repr
 
 inductive Fine where
   | pesos (lo hi : Nat)
-  | multiple (lo hi : Nat)        -- times the amount involved, e.g. BP 22: 1 to 2
+  | multiple (lo hi : Nat)        -- times the amount involved
+  | atLeast (lo : Nat)            -- no top printed (RA 10175 Sec. 8, RA 9165 Sec. 91)
+  | multipleCap (lo hi cap : Nat) -- a multiple with a peso cap (BP 22: 0 to 2, at most 200,000)
   deriving DecidableEq, Repr
 
 inductive Joins where
@@ -70,7 +74,7 @@ inductive Joins where
 
 structure Clause where
   law : String
-  section : String
+  «section» : String                  -- `section` is a Lean keyword
   offense : String
   prison : Option Term
   fine : Option Fine
@@ -95,9 +99,12 @@ end PhLaw.Spl
 ## Behavior
 
 - Every `Clause` in `clauses` has a `cite` on the law's section at today's date with the words that fix its term, fine and joins.
-- `higherDegree` of a penalty at the top of its scale is `none`; so is any penalty `lowerDegree` cannot reach.
+- `higherDegree` of a penalty at the top of its scale is `none`; so is any penalty `lowerDegree` cannot reach. `lowerDegree` is not injective, so `higherDegree` takes the first whole penalty (scale 1, then scale 2) that `lowerDegree` brings down to the argument, then blocks of rungs, then the pair "reclusion perpetua to death".
+- `islRange` is `none` for `lifeToDeath`, `yearsToLife` and `shift`; `islExcluded` is true for `lifeToDeath` and `yearsToLife`; `barredByRa9346` is true for `death` and `lifeToDeath`. `islRange .specialLaw (.rpc p)` is the span of `p` for both ranges; `islRange .rpcLaw (.years _ _)` is `none`.
+- `Fine.pesos 0 hi` is "not more than hi" with no lower figure printed. BP 22's fine is `multipleCap 0 2 200000`: no figure follows "not less than" in either saved copy.
 - Expected findings (the worker proves or drops each): RA 9165 clauses with death, barred by RA 9346; BP 22's one-year maximum excluded by Act No. 4103 Sec. 2; the two ISL rules giving different minimum ranges for a clause written in RPC names (PD 1612, RA 9262); PD 1612's value brackets against the RPC's after RA 10951.
 
 ## Changes
 
 - v1: initial.
+- v2: from the `spl-penalties` change request: `Term.lifeToDeath`, `Term.yearsToLife`, `Term.shift`, `Fine.atLeast`, `Fine.multipleCap`, the `«section»` field name, and the `higherDegree` choice rule. The law text needs each. `approved:` cleared until the user agrees.
