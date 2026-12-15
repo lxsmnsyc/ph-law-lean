@@ -1,0 +1,120 @@
+{
+  "findings": [
+    {
+      "id": "labor-pay-holiday-93-94",
+      "instrument": [
+        "labor"
+      ],
+      "category": "contradiction",
+      "proof": "lean",
+      "statement": "Art. 93(c) pays work on a legal holiday an additional 30% of the regular wage (50% when the holiday is also the rest day), so 130% (150%) for the first eight hours. Art. 94(b) pays 'twice his regular rate' for work on any holiday, so 200%. The Code does not say which governs, and Art. 94 says nothing of a rest day. Art. 87 sets overtime on a holiday at 'the rate for the first eight hours' plus 30%, so the answer carries over: 130% x 130% = 169% of the hourly wage by Art. 93, 200% x 130% = 260% by Art. 94. The model (PhLaw/Labor/Pay.lean) keeps both tables (`dayRate93`, `dayRate94`) and computes overtime with Art. 93, the only one that covers every kind of day. Implementing rules are not used.",
+      "articles": [
+        "labor.art87",
+        "labor.art93",
+        "labor.art94"
+      ],
+      "names": [
+        "PhLaw.Labor.Pay.holiday_rates_differ",
+        "PhLaw.Findings.LaborPay.holiday_93_below_94",
+        "PhLaw.Findings.LaborPay.rest_days_gap",
+        "PhLaw.Findings.LaborPay.holiday_overtime_readings",
+        "PhLaw.Findings.LaborPay.holiday93c",
+        "PhLaw.Findings.LaborPay.holidayRest93c",
+        "PhLaw.Findings.LaborPay.twice94b",
+        "PhLaw.Findings.LaborPay.ot87_special"
+      ],
+      "file": "PhLaw/Findings/LaborPay.lean",
+      "quotes": [
+        {
+          "article": "labor.art93",
+          "at": "2019-10-01",
+          "text": "Work performed on any legal holiday shall be paid an additional compensation of at least thirty percent of the regular wage of the employee."
+        },
+        {
+          "article": "labor.art93",
+          "at": "2019-10-01",
+          "text": "Where such holiday work falls on the employee's scheduled rest day, he shall be entitled to an additional compensation of at least fifty percent of his regular wage."
+        },
+        {
+          "article": "labor.art94",
+          "at": "2019-10-01",
+          "text": "such employee shall be paid a compensation equivalent to twice his regular rate"
+        },
+        {
+          "article": "labor.art87",
+          "at": "2019-10-01",
+          "text": "Work performed beyond eight hours on a holiday or rest day shall be paid an additional compensation equivalent to the rate for the first eight hours on a holiday or rest day plus at least thirty percent thereof."
+        }
+      ]
+    },
+    {
+      "id": "labor-pay-ten-workers",
+      "instrument": [
+        "labor"
+      ],
+      "category": "contradiction",
+      "proof": "lean",
+      "statement": "Arts. 94(a) and 95(b) leave out establishments 'regularly employing less than ten' workers or employees. Art. 287 exempts those 'employing not more than ten (10)'. A retail or service establishment with exactly ten workers therefore owes holiday pay and service incentive leave but is exempt from the retirement rule. The thresholds agree for every other number of workers. In the model `holidayPaid` and `silDays` follow 'less than ten', and `mayRetire` takes the Art. 287 exemption as a flag.",
+      "articles": [
+        "labor.art94",
+        "labor.art95",
+        "labor.art287"
+      ],
+      "names": [
+        "PhLaw.Findings.LaborPay.ten_workers",
+        "PhLaw.Findings.LaborPay.thresholds_differ_at_ten",
+        "PhLaw.Findings.LaborPay.holiday94a",
+        "PhLaw.Findings.LaborPay.sil95b",
+        "PhLaw.Findings.LaborPay.small287"
+      ],
+      "file": "PhLaw/Findings/LaborPay.lean",
+      "quotes": [
+        {
+          "article": "labor.art94",
+          "at": "2019-10-01",
+          "text": "except in retail and service establishments regularly employing less than ten workers"
+        },
+        {
+          "article": "labor.art95",
+          "at": "2019-10-01",
+          "text": "those employed in establishments regularly employing less than ten employees"
+        },
+        {
+          "article": "labor.art287",
+          "at": "2019-10-01",
+          "text": "Retail, service and agricultural establishments or operations employing not more than ten (10) employees or workers are exempted from the coverage of this provision."
+        }
+      ]
+    },
+    {
+      "id": "labor-pay-five-years-fraction",
+      "instrument": [
+        "labor"
+      ],
+      "category": "model",
+      "proof": "lean",
+      "statement": "Art. 287 lets an employee retire who 'has served at least five (5) years', and counts 'a fraction of at least six (6) months' as one whole year. The second rule is written for the amount of the pay. If it also applies to the five years, an employee with four years and six months of service may retire; if the five years are read as 60 months, that employee may not, yet the pay formula already counts five years for them. The model reads the condition as 60 months (`mayRetire`) and counts years only for the amount (`yearsCounted`, `retirementPay`).",
+      "articles": [
+        "labor.art287"
+      ],
+      "names": [
+        "PhLaw.Findings.LaborPay.fraction_counts_not_serves",
+        "PhLaw.Findings.LaborPay.served287",
+        "PhLaw.Findings.LaborPay.fraction287"
+      ],
+      "file": "PhLaw/Findings/LaborPay.lean",
+      "quotes": [
+        {
+          "article": "labor.art287",
+          "at": "2019-10-01",
+          "text": "who has served at least five (5) years in the said establishment, may retire"
+        },
+        {
+          "article": "labor.art287",
+          "at": "2019-10-01",
+          "text": "a fraction of at least six (6) months-being considered as one (1) whole year."
+        }
+      ]
+    }
+  ]
+}

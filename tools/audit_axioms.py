@@ -64,7 +64,7 @@ def read_names() -> list[str]:
     for name in bill_theorems():
         if name not in seen:
             names.append(name)
-    for name in numbering_theorems() + refs_theorems() + renumbering_theorems():
+    for name in numbering_theorems() + refs_theorems() + renumbering_theorems() + pay_theorems():
         if name not in seen:
             names.append(name)
     return names
@@ -91,6 +91,16 @@ def renumbering_theorems() -> list[str]:
         if space:
             names += [f"{space.group(1)}.{m}" for m in re.findall(r"^theorem ([\w']+)\b", text, re.M)]
     return names
+
+
+def pay_theorems() -> list[str]:
+    """Every theorem in PhLaw/Labor/Pay.lean (the pay model), whether or not a finding names it."""
+    path = ROOT / "PhLaw" / "Labor" / "Pay.lean"
+    if not path.exists():
+        return []
+    text = path.read_text(encoding="utf-8")
+    space = re.search(r"^namespace (\S+)", text, re.M)
+    return [f"{space.group(1)}.{m}" for m in re.findall(r"^theorem ([\w']+)\b", text, re.M)] if space else []
 
 
 def numbering_theorems() -> list[str]:

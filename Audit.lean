@@ -124,6 +124,7 @@ import PhLaw.Findings.FamilyRefs
 import PhLaw.Findings.FamilyTypos
 import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
+import PhLaw.Findings.LaborPay
 import PhLaw.Findings.LaborRefs
 import PhLaw.Findings.LaborRenumber
 import PhLaw.Findings.LaborTypos
@@ -155,6 +156,7 @@ import PhLaw.Labor.Book05
 import PhLaw.Labor.Book06
 import PhLaw.Labor.Book07
 import PhLaw.Labor.Edits
+import PhLaw.Labor.Pay
 import PhLaw.Labor.Preliminary
 import PhLaw.Nirc
 import PhLaw.Nirc.Edits
@@ -758,6 +760,22 @@ import PhLawTest.Mutation
 #print axioms PhLaw.Isl.sec2_pardon
 #print axioms PhLaw.Isl.sec2_final
 #print axioms PhLaw.Isl.sec1_prison_sentence
+#print axioms PhLaw.Labor.Pay.holiday_rates_differ
+#print axioms PhLaw.Findings.LaborPay.holiday_93_below_94
+#print axioms PhLaw.Findings.LaborPay.rest_days_gap
+#print axioms PhLaw.Findings.LaborPay.holiday_overtime_readings
+#print axioms PhLaw.Findings.LaborPay.holiday93c
+#print axioms PhLaw.Findings.LaborPay.holidayRest93c
+#print axioms PhLaw.Findings.LaborPay.twice94b
+#print axioms PhLaw.Findings.LaborPay.ot87_special
+#print axioms PhLaw.Findings.LaborPay.ten_workers
+#print axioms PhLaw.Findings.LaborPay.thresholds_differ_at_ten
+#print axioms PhLaw.Findings.LaborPay.holiday94a
+#print axioms PhLaw.Findings.LaborPay.sil95b
+#print axioms PhLaw.Findings.LaborPay.small287
+#print axioms PhLaw.Findings.LaborPay.fraction_counts_not_serves
+#print axioms PhLaw.Findings.LaborPay.served287
+#print axioms PhLaw.Findings.LaborPay.fraction287
 #print axioms PhLaw.refs.labor.live_ok
 #print axioms PhLaw.refs.labor.resolved_ok
 #print axioms PhLaw.refs.labor.resolved_real
@@ -1546,3 +1564,44 @@ import PhLawTest.Mutation
 #print axioms PhLaw.renumbering.labor.incr_gt
 #print axioms PhLaw.renumbering.labor.incr_nodup
 #print axioms PhLaw.renumbering.labor.subseq_sublist
+#print axioms PhLaw.Labor.Pay.le_mul_ceilDiv
+#print axioms PhLaw.Labor.Pay.mul_ceilDiv_lt
+#print axioms PhLaw.Labor.Pay.ceilDiv_two_le
+#print axioms PhLaw.Labor.Pay.max_mono_right
+#print axioms PhLaw.Labor.Pay.ceilDiv_mono
+#print axioms PhLaw.Labor.Pay.yearsCounted_eq
+#print axioms PhLaw.Labor.Pay.yearsCounted_ge
+#print axioms PhLaw.Labor.Pay.yearsCounted_le
+#print axioms PhLaw.Labor.Pay.yearsCounted_bounds
+#print axioms PhLaw.Labor.Pay.yearsCounted_mono
+#print axioms PhLaw.Labor.Pay.yearsCounted_five
+#print axioms PhLaw.Labor.Pay.nightDiff_floor
+#print axioms PhLaw.Labor.Pay.dayRate93_ge
+#print axioms PhLaw.Labor.Pay.overtime_ordinary_floor
+#print axioms PhLaw.Labor.Pay.overtime_special_floor
+#print axioms PhLaw.Labor.Pay.overtime_mono
+#print axioms PhLaw.Labor.Pay.overtime_holiday_readings
+#print axioms PhLaw.Labor.Pay.holidayPaid_not_retail
+#print axioms PhLaw.Labor.Pay.holidayPaid_iff
+#print axioms PhLaw.Labor.Pay.silDays_cases
+#print axioms PhLaw.Labor.Pay.silDays_five_iff
+#print axioms PhLaw.Labor.Pay.separation_redundancy_example
+#print axioms PhLaw.Labor.Pay.separation_retrenchment_example
+#print axioms PhLaw.Labor.Pay.separation_floor
+#print axioms PhLaw.Labor.Pay.separation_closureLosses
+#print axioms PhLaw.Labor.Pay.separation_mono
+#print axioms PhLaw.Labor.Pay.redundancy_ge_retrenchment
+#print axioms PhLaw.Labor.Pay.laborSaving_eq_redundancy
+#print axioms PhLaw.Labor.Pay.retrenchment_eq_closure
+#print axioms PhLaw.Labor.Pay.retrenchment_one_year
+#print axioms PhLaw.Labor.Pay.halfMonth_usual_bounds
+#print axioms PhLaw.Labor.Pay.halfMonth_usual
+#print axioms PhLaw.Labor.Pay.halfMonth_ge
+#print axioms PhLaw.Labor.Pay.halfMonth_sil_cap
+#print axioms PhLaw.Labor.Pay.retirement_mono
+#print axioms PhLaw.Labor.Pay.retirement_example
+#print axioms PhLaw.Labor.Pay.retirementPay_ge
+#print axioms PhLaw.Labor.Pay.exempt_no_retire
+#print axioms PhLaw.Labor.Pay.mayRetire_general
+#print axioms PhLaw.Labor.Pay.mayRetire_mining
+#print axioms PhLaw.Labor.Pay.mayRetire_jockey

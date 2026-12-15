@@ -124,6 +124,7 @@ import PhLaw.Findings.FamilyRefs
 import PhLaw.Findings.FamilyTypos
 import PhLaw.Findings.Fossils
 import PhLaw.Findings.History
+import PhLaw.Findings.LaborPay
 import PhLaw.Findings.LaborRefs
 import PhLaw.Findings.LaborRenumber
 import PhLaw.Findings.LaborTypos
@@ -155,6 +156,7 @@ import PhLaw.Labor.Book05
 import PhLaw.Labor.Book06
 import PhLaw.Labor.Book07
 import PhLaw.Labor.Edits
+import PhLaw.Labor.Pay
 import PhLaw.Labor.Preliminary
 import PhLaw.Nirc
 import PhLaw.Nirc.Edits
