@@ -1,7 +1,8 @@
 ---
 id: spl-survey
 title: List every law that changed the six special penal laws
-status: active
+status: done
+spent: 211175
 priority: should
 type: feature
 milestone: special-penal
