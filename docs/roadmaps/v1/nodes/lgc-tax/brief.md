@@ -37,6 +37,7 @@ Model the Code's local tax limits as computable Lean functions over today's text
 
 - Interface: `contracts/lgc-tax-model.md` (public; the orchestrator drafts it before this node starts). Build exactly that interface.
 - Book II: Sec. 130 (fundamental principles), Sec. 133 (common limitations, including the bar on taxes the NIRC levies), Secs. 135 to 143 (provincial and municipal taxes, rate caps, the graduated business tax schedules), Sec. 151 (cities may exceed by 50%), Sec. 191 (adjustment of rates once every five years, not more than 10%), real property tax Secs. 232 to 235 and assessment levels Sec. 218, and the share in national taxes Sec. 284.
+- Lead: RA 11032 Sec. 11 (new RA 9485 Sec. 11) says RA 7160 "Article IV, Section 152(c) is hereby amended accordingly" without restating it; the Code's Sec. 152(c) text is unchanged. Record what each text says as a finding.
 - Every number is tied by `cite` to today's text. Where two sections give different answers, model both and record a finding. No case law (Mandanas and other rulings are out).
 
 ## Acceptance

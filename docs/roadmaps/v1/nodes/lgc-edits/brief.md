@@ -44,6 +44,10 @@ Write the edits of every law in `data/lgc/amendments.json`, replay them, and gen
 
 - Formats: `contracts/edit-format.md`; partial amendments (`x x x`) go in `data/lgc/printed/` as evidence and are filled to full text in `data/lgc/edits/` from the version before, as `nirc-merge` and `spl-text` did. Read the outcomes of `lgc-survey` and `lgc-base`, and the archived `labor-edits-a`/`labor-edits-b` outcomes.
 - An amending law that changes only part of a section (one paragraph, one item) still produces a full-text edit of that section. A slip in an amending law's own text is recorded in that edit file's corrections only with two other copies of the same sentence.
+- Orchestrator decisions after the survey review:
+  - RA 11032 (Ease of Doing Business) says "Section 152(c) is hereby amended accordingly" without restating the text. There is no new text to replay, and writing one would invent it. Remove the `ra11032` entry from `data/lgc/amendments.json` and its expectations from `tests/test_lgc_survey.py`, keep its saved pages, and say so in `outcome.md`; `lgc-tax` records it as a finding.
+  - RA 11054 (Bangsamoro Organic Law) amends Secs. 25, 129, 289, 290, 297 and 442 only where inconsistent: implied, left out, as the survey did.
+  - RA 11683's effective date is its approval date (no publication found); keep the `missing` dates-check entry.
 - Fix the amendment list where reading the laws shows an error (a missed section, a wrong action), and say so in `outcome.md`.
 - Keep every module near 1 GB peak RSS; the `Edits` module may need splitting (see how `PhLaw/Labor/` and `tools/gen_lean.py` chunk edits).
 
